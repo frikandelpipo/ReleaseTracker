@@ -1,0 +1,216 @@
+name: Update Releases Daily
+
+on:
+  schedule:
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-json:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Fetch Movies, TV Series, VOD, Blu-ray, Ratings, Trailers & US/NL Regions
+        env:
+          TMDB_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: |
+          python3 - << 'EOF'
+          import os, json, urllib.request, urllib.parse
+          from datetime import datetime, timedelta, timezone
+
+          api_key = os.environ["TMDB_KEY"].strip()
+          now_utc = datetime.now(timezone.utc)
+          start_date = (now_utc - timedelta(days=2)).strftime("%Y-%m-%d")
+          end_date = (now_utc + timedelta(days=180)).strftime("%Y-%m-%d")
+
+          def get_json(url):
+              req = urllib.request.Request(url, headers={"User-Agent": "dropdated-bot/2.0"})
+              with urllib.request.urlopen(req, timeout=20) as resp:
+                  return json.loads(resp.read().decode("utf-8"))
+
+          genre_map = {}
+          for kind in ["movie", "tv"]:
+              g_data = get_json(f"https://api.themoviedb.org/3/genre/{kind}/list?api_key={api_key}")
+              for g in g_data.get("genres", []):
+                  genre_map[g["id"]] = g["name"]
+
+          items = []
+          seen = set()
+
+          def pick_trailer(videos_block):
+              results = (videos_block or {}).get("results", [])
+              for v in results:
+                  if v.get("site") == "YouTube" and v.get("type") == "Trailer" and v.get("official"):
+                      return v.get("key")
+              for v in results:
+                  if v.get("site") == "YouTube" and v.get("type") == "Trailer":
+                      return v.get("key")
+              for v in results:
+                  if v.get("site") == "YouTube":
+                      return v.get("key")
+              return None
+
+          def add_item(tmdb_id, date_str, title, category, media_type, region, platform, genres, overview, poster_path, backdrop_path, popularity, rating, vote_count, trailer_key):
+              if not date_str or date_str < start_date:
+                  return
+              key = f"{region}|{date_str}|{title.lower()}|{category}"
+              if key in seen:
+                  return
+              seen.add(key)
+              poster = (
+                  f"https://image.tmdb.org/t/p/w342{poster_path}"
+                  if poster_path
+                  else f"https://placehold.co/342x513/151924/9ca3af?text={urllib.parse.quote(title[:24])}"
+              )
+              backdrop = f"https://image.tmdb.org/t/p/w780{backdrop_path}" if backdrop_path else ""
+              items.append({
+                  "tmdb_id": tmdb_id,
+                  "date": date_str,
+                  "title": title,
+                  "category": category,
+                  "media_type": media_type,
+                  "region": region,
+                  "platform": platform,
+                  "genres": genres,
+                  "overview": overview or "",
+                  "poster": poster,
+                  "backdrop": backdrop,
+                  "popularity": round(popularity, 1),
+                  "rating": round(float(rating or 0), 1),
+                  "vote_count": int(vote_count or 0),
+                  "trailer": trailer_key or ""
+              })
+
+          # 1. Fetch Upcoming Movies (pages 1..8) + US & NL release dates + YouTube trailers
+          for page in range(1, 9):
+              url = (
+                  f"https://api.themoviedb.org/3/discover/movie?api_key={api_key}"
+                  f"&sort_by=popularity.desc"
+                  f"&primary_release_date.gte={start_date}&primary_release_date.lte={end_date}"
+                  f"&page={page}"
+              )
+              data = get_json(url)
+              for m in data.get("results", []):
+                  mid = m["id"]
+                  title = m.get("title") or m.get("original_title") or "Untitled"
+                  genres = [genre_map[gid] for gid in m.get("genre_ids", []) if gid in genre_map]
+                  overview = m.get("overview", "")
+                  poster_path = m.get("poster_path")
+                  backdrop_path = m.get("backdrop_path")
+                  pop = m.get("popularity", 0)
+                  rating = m.get("vote_average", 0)
+                  votes = m.get("vote_count", 0)
+                  trailer_key = ""
+
+                  added_regions = set()
+
+                  if page <= 4:
+                      try:
+                          det = get_json(f"https://api.themoviedb.org/3/movie/{mid}?api_key={api_key}&append_to_response=release_dates,videos")
+                          trailer_key = pick_trailer(det.get("videos")) or ""
+                          for country_block in det.get("release_dates", {}).get("results", []):
+                              iso = country_block.get("iso_3166_1")
+                              if iso in ("US", "NL"):
+                                  for rel in country_block.get("release_dates", []):
+                                      rtype = rel.get("type")
+                                      rdate = (rel.get("release_date") or "")[:10]
+                                      note = (rel.get("note") or "").strip()
+                                      if rtype in (2, 3):
+                                          add_item(mid, rdate, title, "CINEMA", "movie", iso, "Cinema", genres, overview, poster_path, backdrop_path, pop, rating, votes, trailer_key)
+                                          added_regions.add(iso)
+                                      elif rtype == 4:
+                                          plat = note if note else "Digital / VOD"
+                                          add_item(mid, rdate, title, "VOD", "movie", iso, plat, genres, overview, poster_path, backdrop_path, pop, rating, votes, trailer_key)
+                                      elif rtype == 5:
+                                          add_item(mid, rdate, title, "BLURAY", "movie", iso, "4K Blu-ray / DVD", genres, overview, poster_path, backdrop_path, pop, rating, votes, trailer_key)
+                      except Exception:
+                          pass
+
+                  # Ensure both US and NL have a fallback Cinema entry if global release_date is in range
+                  if m.get("release_date"):
+                      for iso in ("US", "NL"):
+                          if iso not in added_regions:
+                              add_item(mid, m["release_date"], title, "CINEMA", "movie", iso, "Cinema", genres, overview, poster_path, backdrop_path, pop, rating, votes, trailer_key)
+
+          # 2. Fetch TV Series / Shows (pages 1..6) + US & NL watch providers + trailers
+          for page in range(1, 7):
+              url = (
+                  f"https://api.themoviedb.org/3/discover/tv?api_key={api_key}"
+                  f"&sort_by=popularity.desc"
+                  f"&air_date.gte={start_date}&air_date.lte={end_date}"
+                  f"&page={page}"
+              )
+              data = get_json(url)
+              for tv in data.get("results", []):
+                  tid = tv["id"]
+                  name = tv.get("name") or tv.get("original_name") or "Untitled Series"
+                  genres = [genre_map[gid] for gid in tv.get("genre_ids", []) if gid in genre_map]
+                  overview = tv.get("overview", "")
+                  poster_path = tv.get("poster_path")
+                  backdrop_path = tv.get("backdrop_path")
+                  pop = tv.get("popularity", 0)
+                  rating = tv.get("vote_average", 0)
+                  votes = tv.get("vote_count", 0)
+
+                  air_date = tv.get("first_air_date") or ""
+                  default_net = "TV Series"
+                  ep_label = name
+                  trailer_key = ""
+                  regional_platforms = {}
+
+                  if page <= 4:
+                      try:
+                          det = get_json(f"https://api.themoviedb.org/3/tv/{tid}?api_key={api_key}&append_to_response=videos,watch/providers")
+                          trailer_key = pick_trailer(det.get("videos")) or ""
+                          nets = det.get("networks") or []
+                          if nets:
+                              default_net = nets[0].get("name") or "TV Series"
+                          nxt = det.get("next_episode_to_air")
+                          if nxt and nxt.get("air_date"):
+                              air_date = nxt["air_date"]
+                              s_num = nxt.get("season_number")
+                              e_num = nxt.get("episode_number")
+                              if s_num and e_num == 1:
+                                  ep_label = f"{name} — Season {s_num}"
+                              elif s_num and e_num:
+                                  ep_label = f"{name} (S{s_num:02d}E{e_num:02d})"
+
+                          wp = det.get("watch/providers", {}).get("results", {})
+                          for iso in ("US", "NL"):
+                              flatrate = wp.get(iso, {}).get("flatrate") or []
+                              if flatrate:
+                                  regional_platforms[iso] = flatrate[0].get("provider_name") or default_net
+                      except Exception:
+                          pass
+
+                  if air_date:
+                      for iso in ("US", "NL"):
+                          plat = regional_platforms.get(iso, default_net)
+                          add_item(tid, air_date, ep_label, "TV", "tv", iso, plat, genres, overview, poster_path, backdrop_path, pop, rating, votes, trailer_key)
+
+          items.sort(key=lambda x: (x["date"], -x["popularity"]))
+
+          output = {
+              "updated_at": now_utc.isoformat(),
+              "count": len(items),
+              "items": items
+          }
+
+          with open("releases.json", "w", encoding="utf-8") as f:
+              json.dump(output, f, ensure_ascii=False, indent=2)
+
+          print(f"Saved {len(items)} total regional items.")
+          EOF
+
+      - name: Commit and push updated releases.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add releases.json
+          git commit -m "Update releases.json" || exit 0
+          git push

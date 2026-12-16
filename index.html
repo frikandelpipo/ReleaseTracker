@@ -3,43 +3,43 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>dropdated.com — Upcoming Movie, VOD &amp; 4K Blu-ray Releases</title>
-  <meta name="description" content="Fast, clean chronological release calendar for upcoming cinema, VOD/streaming, and 4K Blu-ray movies starting from today." />
+  <title>dropdated.com — Movies, TV Series, VOD &amp; 4K Blu-ray Release Calendar</title>
+  <meta name="description" content="Fast chronological release calendar for Movies, TV Series, Digital VOD, and 4K Blu-ray drops in US and NL starting from today." />
   <link rel="canonical" href="https://dropdated.com/" />
   <style>
     :root {
-      --bg: #0b0d12;
-      --card: #12151e;
-      --card-hover: #171b26;
-      --border: #232838;
+      --bg: #0b0d13;
+      --panel: #121621;
+      --panel-hover: #181d2c;
+      --border: #22283a;
       --text: #f3f4f6;
       --muted: #9ca3af;
       --accent: #10b981;
-      --accent-dark: #064e3b;
       --cinema: #fb7185;
+      --tv: #a78bfa;
       --vod: #38bdf8;
       --bluray: #fbbf24;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      background-color: var(--bg);
+      background: var(--bg);
       color: var(--text);
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      line-height: 1.45;
+      line-height: 1.4;
       min-height: 100vh;
     }
     header {
       position: sticky;
       top: 0;
-      z-index: 30;
-      background: rgba(11, 13, 18, 0.92);
-      backdrop-filter: blur(10px);
+      z-index: 40;
+      background: rgba(11, 13, 19, 0.94);
+      backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border);
     }
-    .nav-wrap {
-      max-width: 1120px;
+    .topbar {
+      max-width: 1380px;
       margin: 0 auto;
-      padding: 12px 16px;
+      padding: 12px 20px;
       display: flex;
       flex-wrap: wrap;
       align-items: center;
@@ -49,8 +49,8 @@
     .brand {
       display: flex;
       align-items: center;
-      gap: 8px;
-      font-size: 1.2rem;
+      gap: 9px;
+      font-size: 1.25rem;
       font-weight: 800;
       letter-spacing: -0.02em;
     }
@@ -60,290 +60,755 @@
       color: var(--accent);
       font-size: 0.68rem;
       font-weight: 700;
-      padding: 2px 6px;
+      padding: 2px 7px;
       border-radius: 4px;
       letter-spacing: 0.05em;
     }
-    .controls {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 8px;
+    .search-box {
+      position: relative;
       flex: 1;
-      justify-content: flex-end;
+      max-width: 380px;
+      min-width: 200px;
     }
-    input[type="text"] {
-      background: #161a24;
+    .search-box input {
+      width: 100%;
+      background: #161b28;
       border: 1px solid var(--border);
       color: var(--text);
-      padding: 7px 12px;
+      padding: 8px 14px 8px 34px;
       border-radius: 8px;
-      font-size: 0.875rem;
-      min-width: 200px;
+      font-size: 0.88rem;
       outline: none;
     }
-    input[type="text"]:focus { border-color: var(--accent); }
-    .pills {
+    .search-box input:focus { border-color: var(--accent); }
+    .search-icon {
+      position: absolute;
+      left: 11px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--muted);
+      font-size: 0.85rem;
+      pointer-events: none;
+    }
+    .right-controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .top-tabs {
       display: flex;
       gap: 6px;
       flex-wrap: wrap;
     }
-    .pill {
-      background: #1a1f2c;
+    .tab-btn {
+      background: #171c29;
       color: var(--muted);
       border: 1px solid var(--border);
       padding: 6px 12px;
       border-radius: 999px;
-      font-size: 0.78rem;
+      font-size: 0.8rem;
       font-weight: 600;
       cursor: pointer;
       transition: 0.15s;
     }
-    .pill:hover { color: var(--text); border-color: #374151; }
-    .pill.active {
+    .tab-btn:hover { color: #fff; border-color: #3a435e; }
+    .tab-btn.active {
       background: var(--accent);
       color: #052e16;
       border-color: var(--accent);
     }
-    main {
-      max-width: 1120px;
-      margin: 0 auto;
-      padding: 24px 16px 64px;
+
+    /* Region Toggle (US / NL) */
+    .region-switch {
+      display: inline-flex;
+      background: #161b28;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 2px;
     }
-    .status-bar {
+    .reg-btn {
+      background: transparent;
+      border: none;
+      color: var(--muted);
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: 0.15s;
+    }
+    .reg-btn.active {
+      background: #252d42;
+      color: #fff;
+    }
+
+    /* Main 2-Column Layout */
+    .layout {
+      max-width: 1380px;
+      margin: 0 auto;
+      padding: 22px 20px 64px;
+      display: grid;
+      grid-template-columns: 1fr 270px;
+      gap: 28px;
+      align-items: start;
+    }
+    .status-strip {
       display: flex;
       justify-content: space-between;
       align-items: center;
       font-size: 0.8rem;
       color: var(--muted);
-      margin-bottom: 20px;
+      margin-bottom: 18px;
       padding-bottom: 10px;
       border-bottom: 1px solid var(--border);
     }
-    .date-group { margin-bottom: 34px; }
-    .date-header {
+    .date-section { margin-bottom: 34px; }
+    .date-sticky {
       position: sticky;
-      top: 60px;
+      top: 58px;
       z-index: 20;
-      background: rgba(11, 13, 18, 0.95);
+      background: rgba(11, 13, 19, 0.96);
       padding: 8px 0;
-      margin-bottom: 12px;
+      margin-bottom: 14px;
       display: flex;
       align-items: center;
       gap: 12px;
     }
-    .date-header h2 {
-      font-size: 0.9rem;
+    .date-sticky h2 {
+      font-size: 0.92rem;
       font-weight: 800;
       text-transform: uppercase;
-      letter-spacing: 0.06em;
+      letter-spacing: 0.05em;
       color: var(--accent);
       white-space: nowrap;
     }
-    .date-line {
-      height: 1px;
-      background: var(--border);
-      flex: 1;
-    }
-    .date-count {
-      font-size: 0.75rem;
-      color: var(--muted);
-      white-space: nowrap;
-    }
-    .grid {
+    .date-sticky h2.is-today { color: #34d399; }
+    .date-divider { height: 1px; background: var(--border); flex: 1; }
+    .date-count { font-size: 0.76rem; color: var(--muted); white-space: nowrap; }
+
+    /* Poster Grid */
+    .poster-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
-      gap: 14px;
+      grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+      gap: 16px;
     }
     .card {
-      background: var(--card);
+      background: var(--panel);
       border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 12px;
+      border-radius: 10px;
+      overflow: hidden;
       display: flex;
-      gap: 12px;
-      transition: 0.15s;
+      flex-direction: column;
+      cursor: pointer;
+      transition: transform 0.15s, border-color 0.15s;
     }
     .card:hover {
-      background: var(--card-hover);
-      border-color: #363f57;
+      transform: translateY(-3px);
+      border-color: #3f4b6e;
+      background: var(--panel-hover);
     }
-    .poster {
-      width: 78px;
-      height: 116px;
-      border-radius: 8px;
+    .poster-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 2 / 3;
+      background: #181d2b;
+      overflow: hidden;
+    }
+    .poster-wrap img {
+      width: 100%;
+      height: 100%;
       object-fit: cover;
-      background: #1f2433;
-      flex-shrink: 0;
+      display: block;
     }
-    .card-body {
+    .cat-pill {
+      position: absolute;
+      top: 8px;
+      left: 8px;
+      font-size: 0.64rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      padding: 3px 7px;
+      border-radius: 4px;
+      letter-spacing: 0.04em;
+    }
+    .cat-CINEMA { background: rgba(251, 113, 133, 0.92); color: #1f050a; }
+    .cat-TV { background: rgba(167, 139, 250, 0.92); color: #160a33; }
+    .cat-VOD { background: rgba(56, 189, 248, 0.92); color: #041e2b; }
+    .cat-BLURAY { background: rgba(251, 191, 36, 0.92); color: #241702; }
+
+    .score-pill {
+      position: absolute;
+      top: 8px;
+      right: 8px;
+      background: rgba(11, 13, 19, 0.85);
+      color: #fbbf24;
+      border: 1px solid rgba(251, 191, 36, 0.35);
+      font-size: 0.68rem;
+      font-weight: 800;
+      padding: 2px 6px;
+      border-radius: 4px;
+      backdrop-filter: blur(4px);
+    }
+
+    .card-info {
+      padding: 10px 11px 12px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      min-width: 0;
       flex: 1;
+      gap: 8px;
     }
-    .tag {
-      display: inline-block;
-      font-size: 0.66rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      padding: 2px 7px;
-      border-radius: 4px;
-      margin-bottom: 6px;
-      letter-spacing: 0.04em;
-    }
-    .tag-CINEMA { background: rgba(251, 113, 133, 0.15); color: var(--cinema); }
-    .tag-VOD { background: rgba(56, 189, 248, 0.15); color: var(--vod); }
-    .tag-BLURAY { background: rgba(251, 191, 36, 0.15); color: var(--bluray); }
-    .title {
-      font-size: 0.95rem;
+    .card-title {
+      font-size: 0.88rem;
       font-weight: 700;
       color: #fff;
-      margin-bottom: 4px;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-    .overview {
-      font-size: 0.78rem;
-      color: var(--muted);
       display: -webkit-box;
       -webkit-line-clamp: 2;
       -webkit-box-orient: vertical;
       overflow: hidden;
     }
-    .cta {
-      display: inline-block;
-      margin-top: 8px;
-      background: #1f2536;
+    .card-platform {
+      font-size: 0.74rem;
+      color: var(--muted);
+      margin-top: 2px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .cta-btn {
+      display: block;
+      text-align: center;
+      background: #1b2131;
       color: var(--accent);
       text-decoration: none;
-      font-size: 0.75rem;
+      font-size: 0.74rem;
       font-weight: 600;
-      padding: 5px 10px;
+      padding: 6px 8px;
       border-radius: 6px;
       transition: 0.15s;
-      align-self: flex-start;
     }
-    .cta:hover {
+    .cta-btn:hover {
       background: var(--accent);
       color: #052e16;
     }
-    footer {
-      text-align: center;
-      padding: 24px 16px;
-      font-size: 0.78rem;
+
+    /* Right Filter Sidebar */
+    aside.sidebar {
+      position: sticky;
+      top: 76px;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .sidebar-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 10px;
+    }
+    .sidebar-head h3 { font-size: 0.92rem; font-weight: 700; color: #fff; }
+    .reset-btn {
+      background: none;
+      border: none;
+      color: var(--accent);
+      font-size: 0.75rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .reset-btn:hover { text-decoration: underline; }
+    .filter-group h4 {
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
       color: var(--muted);
-      border-top: 1px solid var(--border);
+      margin-bottom: 8px;
+    }
+    .check-list {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      max-height: 220px;
+      overflow-y: auto;
+    }
+    .check-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.82rem;
+      color: #d1d5db;
+      cursor: pointer;
+      user-select: none;
+    }
+    .check-item input[type="checkbox"] {
+      accent-color: var(--accent);
+      width: 15px;
+      height: 15px;
+      cursor: pointer;
+    }
+
+    /* Detail Modal Pop-up */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(5, 7, 11, 0.82);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      background: #131824;
+      border: 1px solid #2a334a;
+      border-radius: 16px;
+      max-width: 780px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      position: relative;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.75);
+    }
+    .modal-close {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      z-index: 10;
+      width: 34px;
+      height: 34px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.15);
+      background: rgba(11, 13, 19, 0.8);
+      color: #fff;
+      font-size: 1.1rem;
+      cursor: pointer;
+    }
+    .modal-close:hover { background: #ef4444; border-color: #ef4444; }
+    .modal-hero {
+      padding: 22px;
+      display: flex;
+      gap: 20px;
+      background: linear-gradient(180deg, rgba(24, 30, 46, 0.9) 0%, #131824 100%);
+    }
+    .modal-poster {
+      width: 150px;
+      height: 225px;
+      border-radius: 10px;
+      object-fit: cover;
+      flex-shrink: 0;
+      border: 1px solid var(--border);
+    }
+    .modal-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      flex: 1;
+    }
+    .modal-title {
+      font-size: 1.45rem;
+      font-weight: 800;
+      color: #fff;
+      line-height: 1.2;
+      padding-right: 32px;
+    }
+    .modal-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+    .m-badge {
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 6px;
+      background: #1e2538;
+      color: #e5e7eb;
+    }
+    .m-score {
+      background: rgba(251, 191, 36, 0.15);
+      color: #fbbf24;
+      border: 1px solid rgba(251, 191, 36, 0.35);
+    }
+    .modal-overview {
+      font-size: 0.88rem;
+      color: #cbd5e1;
+      line-height: 1.55;
+    }
+    .modal-body {
+      padding: 0 22px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .release-table {
+      background: #0e121b;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+    .release-table h4 {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+    .rel-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 6px 0;
+      border-top: 1px solid #1b2232;
+      font-size: 0.84rem;
+    }
+    .rel-row:first-of-type { border-top: none; }
+    .trailer-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border-radius: 10px;
+      overflow: hidden;
+      background: #090b10;
+      border: 1px solid var(--border);
+    }
+    .trailer-wrap iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .modal-actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .modal-cta {
+      background: var(--accent);
+      color: #052e16;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.86rem;
+      padding: 10px 16px;
+      border-radius: 8px;
+      display: inline-block;
+    }
+    .modal-cta:hover { filter: brightness(1.08); }
+
+    @media (max-width: 900px) {
+      .layout { grid-template-columns: 1fr; }
+      aside.sidebar { position: static; order: -1; }
     }
     @media (max-width: 600px) {
-      .date-header { top: 98px; }
-      input[type="text"] { width: 100%; }
+      .modal-hero { flex-direction: column; align-items: center; text-align: center; }
+      .modal-badges { justify-content: center; }
     }
   </style>
 </head>
 <body>
   <header>
-    <div class="nav-wrap">
+    <div class="topbar">
       <div class="brand">
         <span class="badge-live">LIVE</span>
         <div>dropdated<span>.com</span></div>
       </div>
-      <div class="controls">
-        <input type="text" id="searchInput" placeholder="Search title..." />
-        <div class="pills" id="filterPills">
-          <button class="pill active" data-filter="ALL">All</button>
-          <button class="pill" data-filter="CINEMA">Cinema</button>
-          <button class="pill" data-filter="VOD">VOD / Streaming</button>
-          <button class="pill" data-filter="BLURAY">4K Blu-ray</button>
+
+      <div class="search-box">
+        <span class="search-icon">🔍</span>
+        <input type="text" id="searchInput" placeholder="Search movies, TV series, networks..." />
+      </div>
+
+      <div class="right-controls">
+        <div class="top-tabs" id="categoryTabs">
+          <button class="tab-btn active" data-cat="ALL">All</button>
+          <button class="tab-btn" data-cat="CINEMA">Movies</button>
+          <button class="tab-btn" data-cat="TV">TV Series</button>
+          <button class="tab-btn" data-cat="VOD">VOD / Digital</button>
+          <button class="tab-btn" data-cat="BLURAY">4K Blu-ray</button>
+        </div>
+
+        <!-- US / NL Region Switcher -->
+        <div class="region-switch" id="regionSwitch" title="Switch release dates & Amazon store">
+          <button class="reg-btn active" data-region="US">🇺🇸 US</button>
+          <button class="reg-btn" data-region="NL">🇳🇱 NL</button>
         </div>
       </div>
     </div>
   </header>
 
-  <main>
-    <div class="status-bar">
-      <span id="statusText">Loading live releases...</span>
-      <span id="updatedText"></span>
-    </div>
-    <div id="timeline"></div>
-  </main>
+  <div class="layout">
+    <main>
+      <div class="status-strip">
+        <span id="statusText">Loading releases...</span>
+        <span id="updatedText"></span>
+      </div>
+      <div id="timeline"></div>
+    </main>
 
-  <footer>
-    dropdated.com — Fast chronological movie, digital &amp; physical release calendar.
-  </footer>
+    <!-- Right Filter Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-head">
+        <h3>Filter</h3>
+        <button class="reset-btn" id="resetFiltersBtn">Reset all</button>
+      </div>
+
+      <div class="filter-group">
+        <h4>Format &amp; Type</h4>
+        <div class="check-list" id="formatChecks">
+          <label class="check-item"><input type="checkbox" value="CINEMA" /> Movies (Cinema)</label>
+          <label class="check-item"><input type="checkbox" value="TV" /> TV Series / Shows</label>
+          <label class="check-item"><input type="checkbox" value="VOD" /> Digital / VOD</label>
+          <label class="check-item"><input type="checkbox" value="BLURAY" /> 4K Blu-ray / Disc</label>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <h4>Platforms &amp; Networks</h4>
+        <div class="check-list" id="platformChecks"></div>
+      </div>
+
+      <div class="filter-group">
+        <h4>Genres</h4>
+        <div class="check-list" id="genreChecks"></div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Detail Modal Pop-up -->
+  <div class="modal-backdrop" id="detailModal">
+    <div class="modal" role="dialog" aria-modal="true">
+      <button class="modal-close" id="closeModalBtn" aria-label="Close">✕</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
 
   <script>
-    const AMAZON_TAG = "dropdated-20";
-    let allItems = [];
-    let activeFilter = "ALL";
-    let searchQuery = "";
+    // Replace with your real Amazon Associates tags once approved
+    const AMAZON_TAGS = {
+      US: "dropdated-20",
+      NL: "dropdated-21"
+    };
 
-    function getAmazonUrl(title, type) {
-      const suffix = type === "BLURAY" ? "4K Blu-ray" : "Prime Video";
-      return `https://www.amazon.com/s?k=${encodeURIComponent(title + " " + suffix)}&tag=${AMAZON_TAG}`;
+    let allItems = [];
+    let currentFiltered = [];
+    let activeRegion = "US";
+    let activeTopCat = "ALL";
+    let searchQuery = "";
+    let selectedFormats = new Set();
+    let selectedPlatforms = new Set();
+    let selectedGenres = new Set();
+
+    function getLocalTodayStr() {
+      const now = new Date();
+      return `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
+    }
+
+    function getTomorrowStr() {
+      const now = new Date();
+      now.setDate(now.getDate() + 1);
+      return `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
     }
 
     function formatDateHeader(dateStr) {
-      const today = new Date().toISOString().split("T")[0];
-      const d = new Date(dateStr + "T00:00:00");
-      const label = d.toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric", year: "numeric" });
-      return dateStr === today ? `TODAY — ${label}` : label;
+      const today = getLocalTodayStr();
+      const tomorrow = getTomorrowStr();
+      const d = new Date(dateStr + "T12:00:00");
+      const formatted = d.toLocaleDateString("en-US", {
+        weekday: "short",
+        month: "short",
+        day: "numeric",
+        year: "numeric"
+      });
+      if (dateStr === today) return `TODAY — ${formatted}`;
+      if (dateStr === tomorrow) return `TOMORROW — ${formatted}`;
+      return formatted;
+    }
+
+    function catBadgeLabel(cat) {
+      if (cat === "CINEMA") return "Cinema";
+      if (cat === "TV") return "TV Series";
+      if (cat === "BLURAY") return "4K Blu-ray";
+      return "VOD";
+    }
+
+    function getAmazonUrl(title, cat) {
+      const domain = activeRegion === "NL" ? "www.amazon.nl" : "www.amazon.com";
+      const tag = AMAZON_TAGS[activeRegion] || AMAZON_TAGS.US;
+      const suffix = cat === "BLURAY" ? "4K Blu-ray" : "Prime Video";
+      return `https://${domain}/s?k=${encodeURIComponent(title + " " + suffix)}&tag=${tag}`;
+    }
+
+    function buildSidebarOptions() {
+      const today = getLocalTodayStr();
+      const regionItems = allItems.filter(i => i.date >= today && (i.region || "US") === activeRegion);
+
+      const platforms = new Set();
+      const genres = new Set();
+
+      regionItems.forEach(item => {
+        if (item.platform) platforms.add(item.platform);
+        (item.genres || []).forEach(g => genres.add(g));
+      });
+
+      document.getElementById("platformChecks").innerHTML = Array.from(platforms).sort().map(p => `
+        <label class="check-item">
+          <input type="checkbox" value="${p}" ${selectedPlatforms.has(p) ? "checked" : ""} />
+          <span>${p}</span>
+        </label>
+      `).join("");
+
+      document.getElementById("genreChecks").innerHTML = Array.from(genres).sort().map(g => `
+        <label class="check-item">
+          <input type="checkbox" value="${g}" ${selectedGenres.has(g) ? "checked" : ""} />
+          <span>${g}</span>
+        </label>
+      `).join("");
     }
 
     function render() {
+      const today = getLocalTodayStr();
       const timeline = document.getElementById("timeline");
-      const today = new Date().toISOString().split("T")[0];
 
-      const filtered = allItems
+      currentFiltered = allItems
         .filter(item => item.date >= today)
-        .filter(item => activeFilter === "ALL" || item.type === activeFilter)
-        .filter(item => item.title.toLowerCase().includes(searchQuery.toLowerCase()))
+        .filter(item => (item.region || "US") === activeRegion)
+        .filter(item => activeTopCat === "ALL" || item.category === activeTopCat)
+        .filter(item => selectedFormats.size === 0 || selectedFormats.has(item.category))
+        .filter(item => selectedPlatforms.size === 0 || selectedPlatforms.has(item.platform))
+        .filter(item => selectedGenres.size === 0 || (item.genres || []).some(g => selectedGenres.has(g)))
+        .filter(item => {
+          if (!searchQuery) return true;
+          const q = searchQuery.toLowerCase();
+          return (
+            item.title.toLowerCase().includes(q) ||
+            (item.platform || "").toLowerCase().includes(q) ||
+            (item.genres || []).some(g => g.toLowerCase().includes(q))
+          );
+        })
         .sort((a, b) => a.date.localeCompare(b.date));
 
-      document.getElementById("statusText").textContent = `Showing ${filtered.length} upcoming releases`;
+      document.getElementById("statusText").textContent =
+        `[${activeRegion}] Showing ${currentFiltered.length} releases starting from Today (${today})`;
 
-      if (filtered.length === 0) {
-        timeline.innerHTML = `<p style="text-align:center;color:#9ca3af;padding:48px 0;">No upcoming releases match your filter.</p>`;
+      if (currentFiltered.length === 0) {
+        timeline.innerHTML = `<p style="text-align:center;color:#9ca3af;padding:60px 0;">No releases match your current filters.</p>`;
         return;
       }
 
-      const grouped = filtered.reduce((acc, item) => {
-        (acc[item.date] = acc[item.date] || []).push(item);
+      const grouped = currentFiltered.reduce((acc, item, idx) => {
+        (acc[item.date] = acc[item.date] || []).push({ ...item, _idx: idx });
         return acc;
       }, {});
 
       timeline.innerHTML = Object.keys(grouped).map(date => {
-        const items = grouped[date];
-        const cards = items.map(m => {
-          const cta = m.type === "BLURAY" ? "Pre-order 4K / Blu-ray" : "Check on Amazon";
+        const list = grouped[date];
+        const isToday = date === today;
+        const cards = list.map(m => {
+          const ctaText = m.category === "BLURAY" ? "Pre-order 4K Disc" : "Check on Amazon";
+          const scoreHtml = m.rating > 0 ? `<span class="score-pill">★ ${m.rating.toFixed(1)}</span>` : "";
           return `
-            <article class="card">
-              <img class="poster" src="${m.poster}" alt="${m.title}" loading="lazy" />
-              <div class="card-body">
+            <article class="card" data-idx="${m._idx}">
+              <div class="poster-wrap">
+                <span class="cat-pill cat-${m.category}">${catBadgeLabel(m.category)}</span>
+                ${scoreHtml}
+                <img src="${m.poster}" alt="${m.title}" loading="lazy" />
+              </div>
+              <div class="card-info">
                 <div>
-                  <span class="tag tag-${m.type}">${m.platform || m.type}</span>
-                  <h3 class="title" title="${m.title}">${m.title}</h3>
-                  <p class="overview">${m.overview || "Release details coming soon."}</p>
+                  <h3 class="card-title" title="${m.title}">${m.title}</h3>
+                  <div class="card-platform">${m.platform || catBadgeLabel(m.category)}</div>
                 </div>
-                <a class="cta" href="${getAmazonUrl(m.title, m.type)}" target="_blank" rel="nofollow sponsored noopener">${cta} →</a>
+                <a class="cta-btn" href="${getAmazonUrl(m.title, m.category)}" target="_blank" rel="nofollow sponsored noopener">${ctaText} →</a>
               </div>
             </article>
           `;
         }).join("");
 
         return `
-          <section class="date-group">
-            <div class="date-header">
-              <h2>${formatDateHeader(date)}</h2>
-              <div class="date-line"></div>
-              <span class="date-count">${items.length} title${items.length > 1 ? "s" : ""}</span>
+          <section class="date-section">
+            <div class="date-sticky">
+              <h2 class="${isToday ? "is-today" : ""}">${formatDateHeader(date)}</h2>
+              <div class="date-divider"></div>
+              <span class="date-count">${list.length} title${list.length > 1 ? "s" : ""}</span>
             </div>
-            <div class="grid">${cards}</div>
+            <div class="poster-grid">${cards}</div>
           </section>
         `;
       }).join("");
+    }
+
+    function openDetailModal(item) {
+      // Find all release dates for this same title in the active region (e.g., Cinema + VOD + Blu-ray)
+      const relatedReleases = allItems
+        .filter(x => (x.region || "US") === activeRegion && (
+          (item.tmdb_id && x.tmdb_id === item.tmdb_id && x.media_type === item.media_type) ||
+          x.title.toLowerCase() === item.title.toLowerCase()
+        ))
+        .sort((a, b) => a.date.localeCompare(b.date));
+
+      const releaseRows = relatedReleases.map(r => `
+        <div class="rel-row">
+          <span><strong>${catBadgeLabel(r.category)}</strong> — ${r.platform}</span>
+          <span style="color:#10b981;font-weight:700;">${r.date}</span>
+        </div>
+      `).join("");
+
+      const scoreBadge = item.rating > 0
+        ? `<span class="m-badge m-score">★ ${item.rating.toFixed(1)} / 10 (${item.vote_count} votes)</span>`
+        : `<span class="m-badge">Upcoming (Not yet rated)</span>`;
+
+      const genreBadges = (item.genres || []).map(g => `<span class="m-badge">${g}</span>`).join("");
+
+      const trailerSection = item.trailer
+        ? `<div>
+             <h4 style="font-size:0.75rem;text-transform:uppercase;letter-spacing:0.06em;color:#9ca3af;margin-bottom:8px;">Official Trailer</h4>
+             <div class="trailer-wrap">
+               <iframe src="https://www.youtube-nocookie.com/embed/${item.trailer}" title="Trailer" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+             </div>
+           </div>`
+        : "";
+
+      const storeLabel = activeRegion === "NL" ? "Bekijk op Amazon.nl" : "Check on Amazon.com";
+
+      document.getElementById("modalContent").innerHTML = `
+        <div class="modal-hero">
+          <img class="modal-poster" src="${item.poster}" alt="${item.title}" />
+          <div class="modal-meta">
+            <h2 class="modal-title">${item.title}</h2>
+            <div class="modal-badges">
+              ${scoreBadge}
+              ${genreBadges}
+            </div>
+            <p class="modal-overview">${item.overview || "No synopsis available yet."}</p>
+            <div class="modal-actions">
+              <a class="modal-cta" href="${getAmazonUrl(item.title, item.category)}" target="_blank" rel="nofollow sponsored noopener">
+                ${storeLabel} →
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="modal-body">
+          <div class="release-table">
+            <h4>Release Schedule (${activeRegion})</h4>
+            ${releaseRows}
+          </div>
+          ${trailerSection}
+        </div>
+      `;
+
+      document.getElementById("detailModal").classList.add("open");
+    }
+
+    function closeDetailModal() {
+      document.getElementById("detailModal").classList.remove("open");
+      document.getElementById("modalContent").innerHTML = ""; // stops YouTube audio
     }
 
     async function init() {
@@ -352,9 +817,22 @@
         if (!res.ok) throw new Error("Could not load releases.json");
         const data = await res.json();
         allItems = Array.isArray(data) ? data : (data.items || []);
+
+        allItems = allItems.map(item => ({
+          ...item,
+          category: item.category || item.type || "CINEMA",
+          region: item.region || "US",
+          genres: item.genres || [],
+          rating: item.rating || 0,
+          vote_count: item.vote_count || 0,
+          trailer: item.trailer || ""
+        }));
+
         if (data.updated_at) {
           document.getElementById("updatedText").textContent = "Updated: " + data.updated_at.split("T")[0];
         }
+
+        buildSidebarOptions();
         render();
       } catch (err) {
         document.getElementById("statusText").textContent = "Error loading releases.";
@@ -362,16 +840,77 @@
       }
     }
 
-    document.getElementById("filterPills").addEventListener("click", (e) => {
-      if (!e.target.classList.contains("pill")) return;
-      activeFilter = e.target.dataset.filter;
-      document.querySelectorAll(".pill").forEach(p => p.classList.remove("active"));
+    // Open modal when clicking a card (ignore direct clicks on the Amazon button)
+    document.getElementById("timeline").addEventListener("click", (e) => {
+      if (e.target.closest(".cta-btn")) return;
+      const card = e.target.closest(".card");
+      if (!card) return;
+      const item = currentFiltered[Number(card.dataset.idx)];
+      if (item) openDetailModal(item);
+    });
+
+    document.getElementById("closeModalBtn").addEventListener("click", closeDetailModal);
+    document.getElementById("detailModal").addEventListener("click", (e) => {
+      if (e.target.id === "detailModal") closeDetailModal();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeDetailModal();
+    });
+
+    // Region Switcher (US / NL)
+    document.getElementById("regionSwitch").addEventListener("click", (e) => {
+      const btn = e.target.closest(".reg-btn");
+      if (!btn) return;
+      activeRegion = btn.dataset.region;
+      document.querySelectorAll(".reg-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      selectedPlatforms.clear();
+      buildSidebarOptions();
+      render();
+    });
+
+    document.getElementById("categoryTabs").addEventListener("click", (e) => {
+      if (!e.target.classList.contains("tab-btn")) return;
+      activeTopCat = e.target.dataset.cat;
+      document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
       e.target.classList.add("active");
       render();
     });
 
     document.getElementById("searchInput").addEventListener("input", (e) => {
       searchQuery = e.target.value;
+      render();
+    });
+
+    document.getElementById("formatChecks").addEventListener("change", (e) => {
+      if (e.target.checked) selectedFormats.add(e.target.value);
+      else selectedFormats.delete(e.target.value);
+      render();
+    });
+
+    document.getElementById("platformChecks").addEventListener("change", (e) => {
+      if (e.target.checked) selectedPlatforms.add(e.target.value);
+      else selectedPlatforms.delete(e.target.value);
+      render();
+    });
+
+    document.getElementById("genreChecks").addEventListener("change", (e) => {
+      if (e.target.checked) selectedGenres.add(e.target.value);
+      else selectedGenres.delete(e.target.value);
+      render();
+    });
+
+    document.getElementById("resetFiltersBtn").addEventListener("click", () => {
+      activeTopCat = "ALL";
+      searchQuery = "";
+      selectedFormats.clear();
+      selectedPlatforms.clear();
+      selectedGenres.clear();
+      document.getElementById("searchInput").value = "";
+      document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+      document.querySelector('.tab-btn[data-cat="ALL"]').classList.add("active");
+      document.querySelectorAll('aside input[type="checkbox"]').forEach(cb => cb.checked = false);
+      buildSidebarOptions();
       render();
     });
 
