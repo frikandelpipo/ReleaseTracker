@@ -59,6 +59,9 @@ jobs:
               "BritBox",
           }
 
+          # Genres die we nooit op de frontpage willen (soaps, talkshows, nieuws)
+          BLOCKED_TV_GENRES = {"Soap", "Talk", "News"}
+
           def tmdb_get(path, params=None):
               params = params or {}
               params["api_key"] = api_key
@@ -269,13 +272,24 @@ jobs:
               else:
                   continue
 
-              networks = [normalize_platform(n["name"]) for n in details.get("networks", []) if n.get("name")]
               genres = [tv_genres.get(gid) for gid in t.get("genre_ids", []) if tv_genres.get(gid)]
               popularity = float(t.get("popularity") or 0)
 
-              # Sla dagelijkse soaps/talkshows met lage populariteit over
-              if popularity < 4 and ("Soap" in genres or "Talk" in genres or "News" in genres):
+              # 1. Blokkeer soaps, talkshows en nieuws altijd
+              if any(g in BLOCKED_TV_GENRES for g in genres):
                   continue
+
+              # 2. Filter op minimale populariteit (voorkomt onbekende vulling)
+              if popularity < 15:
+                  continue
+
+              # 3. Filter dagelijkse shows met enorme afleveringsnummers (> 50 per seizoen)
+              if next_ep and air_date == next_ep_date:
+                  ep_num = next_ep.get("episode_number", 1) or 1
+                  if ep_num > 50 and popularity < 60:
+                      continue
+
+              networks = [normalize_platform(n["name"]) for n in details.get("networks", []) if n.get("name")]
 
               trailer_key = None
               for v in details.get("videos", {}).get("results", []):
@@ -302,7 +316,7 @@ jobs:
                   # Behoud alleen grote netwerken/streamers (tenzij heel populair)
                   if major_plats:
                       plat = major_plats[0]
-                  elif popularity >= 25:
+                  elif popularity >= 40:
                       plat = networks[0] if networks else (flatrate[0] if flatrate else "TV / Streaming")
                   else:
                       continue
@@ -356,5 +370,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add releases.json sitemap.xml robots.txt
-          git diff --staged --quiet || git commit -m "Update curated releases, 4K Blu-ray items, and ReleasesTracker SEO files"
+          git diff --staged --quiet || git commit -m "Filter out soaps/talkshows/news and raise TV popularity threshold"
           git push
