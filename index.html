@@ -257,7 +257,6 @@
     let selectedGenres = new Set();
     let favorites = new Set(JSON.parse(localStorage.getItem(FAV_STORAGE_KEY) || "[]"));
     let globalLikes = {};
-    let kvAvailable = false;
 
     function getLikeCount(item) {
       const k = getFavKey(item);
@@ -273,7 +272,6 @@
         const res = await fetch("/api/likes?keys=" + encodeURIComponent(uniqueKeys.join(",")));
         if (!res.ok) return;
         const data = await res.json();
-        kvAvailable = Boolean(data.kvConfigured);
         if (data.counts && typeof data.counts === "object") {
           globalLikes = { ...globalLikes, ...data.counts };
         }
@@ -293,8 +291,7 @@
         if (res.ok) {
           const data = await res.json();
           if (data.ok && typeof data.count === "number") {
-            kvAvailable = Boolean(data.kvConfigured);
-            globalLikes[k] = data.count;
+                globalLikes[k] = data.count;
             render();
           }
         }
@@ -428,7 +425,7 @@
       }
       if (likes > 0) {
         // Elke gedeelde like geeft een stevige boost zodat geliefde titels snel omhoog schuiven
-        score += likes * 45;
+        score += likes * 80;
       }
       return score;
     }

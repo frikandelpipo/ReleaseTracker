@@ -3,7 +3,7 @@ export default {
     const url = new URL(request.url);
 
     if (url.pathname === "/api/likes") {
-      const corsHeaders = {
+      const headers = {
         "Content-Type": "application/json; charset=utf-8",
         "Cache-Control": "no-store",
       };
@@ -11,7 +11,7 @@ export default {
       if (!env.LIKES_KV) {
         return new Response(
           JSON.stringify({ ok: false, kvConfigured: false, counts: {} }),
-          { status: 200, headers: corsHeaders }
+          { status: 200, headers }
         );
       }
 
@@ -32,7 +32,7 @@ export default {
 
         return new Response(
           JSON.stringify({ ok: true, kvConfigured: true, counts }),
-          { status: 200, headers: corsHeaders }
+          { status: 200, headers }
         );
       }
 
@@ -45,7 +45,7 @@ export default {
           if (!/^(movie|tv)_[0-9]+$/.test(key)) {
             return new Response(
               JSON.stringify({ ok: false, error: "Invalid key" }),
-              { status: 400, headers: corsHeaders }
+              { status: 400, headers }
             );
           }
 
@@ -58,19 +58,19 @@ export default {
 
           return new Response(
             JSON.stringify({ ok: true, kvConfigured: true, key, count: nextCount }),
-            { status: 200, headers: corsHeaders }
+            { status: 200, headers }
           );
-        } catch (err) {
+        } catch (_) {
           return new Response(
             JSON.stringify({ ok: false, error: "Bad request" }),
-            { status: 400, headers: corsHeaders }
+            { status: 400, headers }
           );
         }
       }
 
       return new Response(JSON.stringify({ ok: false, error: "Method not allowed" }), {
         status: 405,
-        headers: corsHeaders,
+        headers,
       });
     }
 
