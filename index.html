@@ -14,18 +14,56 @@
   <link rel="apple-touch-icon" href="/favicon.png" />
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
-    body { background-color: #0b0d12; color: #e5e7eb; font-family: system-ui, -apple-system, sans-serif; }
+    body {
+      background-color: #090b10;
+      background-image: radial-gradient(circle at 18% 0%, rgba(147, 51, 234, 0.08), transparent 42%),
+                        radial-gradient(circle at 85% 12%, rgba(56, 189, 248, 0.06), transparent 45%);
+      color: #e5e7eb;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
     .no-scrollbar::-webkit-scrollbar { display: none; }
-    .custom-scroll::-webkit-scrollbar { width: 6px; }
-    .custom-scroll::-webkit-scrollbar-track { background: #0f1219; }
-    .custom-scroll::-webkit-scrollbar-thumb { background: #27272a; border-radius: 9999px; }
+    .custom-scroll::-webkit-scrollbar { width: 5px; }
+    .custom-scroll::-webkit-scrollbar-track { background: transparent; }
+    .custom-scroll::-webkit-scrollbar-thumb { background: rgba(113, 113, 122, 0.35); border-radius: 9999px; }
+    .custom-scroll::-webkit-scrollbar-thumb:hover { background: rgba(148, 163, 184, 0.55); }
+
+    /* Modern 2026 filter checkboxes */
+    input[type="checkbox"].rt-check {
+      appearance: none;
+      -webkit-appearance: none;
+      width: 1rem;
+      height: 1rem;
+      flex-shrink: 0;
+      border-radius: 0.375rem;
+      border: 1px solid rgba(113, 113, 122, 0.55);
+      background-color: rgba(24, 24, 27, 0.9);
+      display: inline-grid;
+      place-content: center;
+      cursor: pointer;
+      transition: all 140ms ease;
+    }
+    input[type="checkbox"].rt-check:hover {
+      border-color: rgba(56, 189, 248, 0.75);
+      background-color: rgba(39, 39, 42, 0.95);
+    }
+    input[type="checkbox"].rt-check:checked {
+      border-color: #38bdf8;
+      background: linear-gradient(135deg, #38bdf8 0%, #818cf8 100%);
+    }
+    input[type="checkbox"].rt-check:checked::before {
+      content: "";
+      width: 0.55rem;
+      height: 0.55rem;
+      clip-path: polygon(14% 44%, 0 65%, 50% 100%, 100% 16%, 80% 0%, 43% 62%);
+      background-color: #090b10;
+    }
   </style>
 </head>
 <body class="min-h-screen antialiased flex flex-col">
 
   <!-- Sticky Top Bar -->
   <header class="sticky top-0 z-30 border-b border-zinc-800/80 bg-[#0b0d12]/95 backdrop-blur-md">
-    <div class="mx-auto flex max-w-[1400px] flex-wrap items-center justify-between gap-4 px-4 sm:px-6 py-3.5">
+    <div class="mx-auto flex max-w-[1720px] flex-wrap items-center justify-between gap-4 px-4 sm:px-6 py-3.5">
       <!-- Brand Logo (Extra ruimte voor groter / hogere resolutie logo) -->
       <a href="/" class="flex items-center shrink-0 focus:outline-none py-0.5">
         <img
@@ -57,7 +95,7 @@
 
     <!-- Sub-bar: Calendar / Hot / Favorites boven de Format Category Pills -->
     <div class="border-t border-zinc-900/90 bg-zinc-950/60">
-      <div class="mx-auto max-w-[1400px] px-4 sm:px-6 py-2.5 space-y-2">
+      <div class="mx-auto max-w-[1720px] px-4 sm:px-6 py-2.5 space-y-2">
         <!-- Row 1: Calendar / Hot / Favorites View Switcher -->
         <div class="flex flex-wrap items-center justify-between gap-2">
           <div class="flex items-center rounded-xl border border-zinc-800 bg-zinc-900/90 p-1 text-xs font-semibold shrink-0" id="viewModeSwitch">
@@ -88,7 +126,7 @@
   </header>
 
   <!-- Main Content + Right Filter Sidebar -->
-  <div class="mx-auto flex w-full max-w-[1400px] flex-1 flex-col lg:flex-row gap-6 px-4 sm:px-6 py-6">
+  <div class="mx-auto flex w-full max-w-[1720px] flex-1 flex-col lg:flex-row gap-6 px-4 sm:px-6 py-6">
 
     <!-- Left / Center Chronological Timeline OR Hot View -->
     <main class="min-w-0 flex-1">
@@ -104,72 +142,75 @@
       <div id="sentinel" class="py-10 text-center text-xs text-zinc-500"></div>
     </main>
 
-    <!-- Right Sidebar Filter Panel (Inklapbare Dropdowns) -->
-    <aside id="filterSidebar" class="w-full lg:w-72 shrink-0">
-      <div class="sticky top-32 rounded-xl border border-zinc-800/90 bg-zinc-900/60 p-4 space-y-3 max-h-[calc(100vh-9rem)] overflow-y-auto custom-scroll">
-        <div class="flex items-center justify-between border-b border-zinc-800 pb-2.5">
-          <h2 class="text-sm font-bold text-white tracking-wide flex items-center gap-1.5">
-            <span>Filters</span>
-          </h2>
-          <button id="resetFiltersBtn" class="text-xs font-medium text-sky-400 hover:underline">Reset all</button>
+    <!-- Right Sidebar Filter Panel (Modern 2026 Collapsible Panel) -->
+    <aside id="filterSidebar" class="w-full lg:w-80 xl:w-[336px] shrink-0">
+      <div class="sticky top-32 rounded-2xl border border-white/10 bg-[#111520]/85 backdrop-blur-xl p-4 shadow-2xl space-y-3 max-h-[calc(100vh-9rem)] overflow-y-auto custom-scroll">
+        <div class="flex items-center justify-between border-b border-white/10 pb-3">
+          <div class="flex items-center gap-2">
+            <span class="inline-flex h-6 w-6 items-center justify-center rounded-lg bg-sky-400/15 text-sky-400 text-xs">⚡</span>
+            <h2 class="text-sm font-bold text-white tracking-tight">Filters</h2>
+          </div>
+          <button id="resetFiltersBtn" class="rounded-lg border border-white/10 bg-white/5 px-2.5 py-1 text-[11px] font-medium text-sky-300 transition hover:border-sky-400/40 hover:bg-sky-400/10 hover:text-sky-200">
+            Reset all
+          </button>
         </div>
 
         <!-- Dropdown 1: Curation -->
-        <details open class="group border-b border-zinc-800/80 pb-3">
-          <summary class="flex cursor-pointer list-none items-center justify-between text-[11px] font-bold uppercase tracking-wider text-zinc-300 hover:text-white">
+        <details open class="group rounded-xl border border-white/[0.06] bg-white/[0.02] px-3 py-2.5 transition">
+          <summary class="flex cursor-pointer list-none items-center justify-between text-[11px] font-semibold uppercase tracking-wider text-zinc-300 hover:text-white">
             <span>Curation</span>
-            <span class="text-zinc-500 transition-transform group-open:rotate-180">▾</span>
+            <span class="text-zinc-500 transition-transform duration-200 group-open:rotate-180">▾</span>
           </summary>
-          <div class="mt-2.5">
-            <label class="flex items-center gap-2 cursor-pointer text-xs text-zinc-200 hover:text-white">
-              <input type="checkbox" id="majorOnlyToggle" checked class="rounded border-zinc-700 bg-zinc-800 text-sky-400 focus:ring-0" />
+          <div class="mt-2.5 pt-1">
+            <label class="flex items-center gap-2.5 cursor-pointer rounded-lg px-2 py-1.5 text-xs text-zinc-200 transition hover:bg-white/[0.05] hover:text-white">
+              <input type="checkbox" id="majorOnlyToggle" checked class="rt-check" />
               <span>Major networks &amp; streamers only</span>
             </label>
           </div>
         </details>
 
         <!-- Dropdown 2: Format & Type -->
-        <details open class="group border-b border-zinc-800/80 pb-3">
-          <summary class="flex cursor-pointer list-none items-center justify-between text-[11px] font-bold uppercase tracking-wider text-zinc-300 hover:text-white">
+        <details open class="group rounded-xl border border-white/[0.06] bg-white/[0.02] px-3 py-2.5 transition">
+          <summary class="flex cursor-pointer list-none items-center justify-between text-[11px] font-semibold uppercase tracking-wider text-zinc-300 hover:text-white">
             <span>Format &amp; Type</span>
-            <span class="text-zinc-500 transition-transform group-open:rotate-180">▾</span>
+            <span class="text-zinc-500 transition-transform duration-200 group-open:rotate-180">▾</span>
           </summary>
-          <div class="mt-2.5 space-y-1.5 text-xs text-zinc-300" id="formatCheckboxes">
-            <label class="flex items-center gap-2 cursor-pointer hover:text-white">
-              <input type="checkbox" value="CINEMA" checked class="fmt-cb rounded border-zinc-700 bg-zinc-800 text-sky-400 focus:ring-0" />
+          <div class="mt-2.5 space-y-1 text-xs text-zinc-300" id="formatCheckboxes">
+            <label class="flex items-center gap-2.5 cursor-pointer rounded-lg px-2 py-1.5 transition hover:bg-white/[0.05] hover:text-white">
+              <input type="checkbox" value="CINEMA" checked class="fmt-cb rt-check" />
               <span>🎬 Movies (Cinema)</span>
             </label>
-            <label class="flex items-center gap-2 cursor-pointer hover:text-white">
-              <input type="checkbox" value="TV" checked class="fmt-cb rounded border-zinc-700 bg-zinc-800 text-sky-400 focus:ring-0" />
+            <label class="flex items-center gap-2.5 cursor-pointer rounded-lg px-2 py-1.5 transition hover:bg-white/[0.05] hover:text-white">
+              <input type="checkbox" value="TV" checked class="fmt-cb rt-check" />
               <span>📺 TV Series / Shows</span>
             </label>
-            <label class="flex items-center gap-2 cursor-pointer hover:text-white">
-              <input type="checkbox" value="VOD" checked class="fmt-cb rounded border-zinc-700 bg-zinc-800 text-sky-400 focus:ring-0" />
+            <label class="flex items-center gap-2.5 cursor-pointer rounded-lg px-2 py-1.5 transition hover:bg-white/[0.05] hover:text-white">
+              <input type="checkbox" value="VOD" checked class="fmt-cb rt-check" />
               <span>▶️ Digital / VOD</span>
             </label>
-            <label class="flex items-center gap-2 cursor-pointer hover:text-white">
-              <input type="checkbox" value="BLURAY" checked class="fmt-cb rounded border-zinc-700 bg-zinc-800 text-sky-400 focus:ring-0" />
+            <label class="flex items-center gap-2.5 cursor-pointer rounded-lg px-2 py-1.5 transition hover:bg-white/[0.05] hover:text-white">
+              <input type="checkbox" value="BLURAY" checked class="fmt-cb rt-check" />
               <span>💿 4K Blu-ray / Disc</span>
             </label>
           </div>
         </details>
 
         <!-- Dropdown 3: Platforms & Networks -->
-        <details open class="group border-b border-zinc-800/80 pb-3">
-          <summary class="flex cursor-pointer list-none items-center justify-between text-[11px] font-bold uppercase tracking-wider text-zinc-300 hover:text-white">
+        <details open class="group rounded-xl border border-white/[0.06] bg-white/[0.02] px-3 py-2.5 transition">
+          <summary class="flex cursor-pointer list-none items-center justify-between text-[11px] font-semibold uppercase tracking-wider text-zinc-300 hover:text-white">
             <span>Platforms &amp; Networks</span>
-            <span class="text-zinc-500 transition-transform group-open:rotate-180">▾</span>
+            <span class="text-zinc-500 transition-transform duration-200 group-open:rotate-180">▾</span>
           </summary>
-          <div class="mt-2.5 space-y-1.5 text-xs text-zinc-300 max-h-48 overflow-y-auto custom-scroll pr-1" id="platformCheckboxes"></div>
+          <div class="mt-2.5 space-y-1 text-xs text-zinc-300 max-h-52 overflow-y-auto custom-scroll pr-1" id="platformCheckboxes"></div>
         </details>
 
         <!-- Dropdown 4: Genres -->
-        <details class="group pb-1">
-          <summary class="flex cursor-pointer list-none items-center justify-between text-[11px] font-bold uppercase tracking-wider text-zinc-300 hover:text-white">
+        <details open class="group rounded-xl border border-white/[0.06] bg-white/[0.02] px-3 py-2.5 transition">
+          <summary class="flex cursor-pointer list-none items-center justify-between text-[11px] font-semibold uppercase tracking-wider text-zinc-300 hover:text-white">
             <span>Genres</span>
-            <span class="text-zinc-500 transition-transform group-open:rotate-180">▾</span>
+            <span class="text-zinc-500 transition-transform duration-200 group-open:rotate-180">▾</span>
           </summary>
-          <div class="mt-2.5 space-y-1.5 text-xs text-zinc-300 max-h-48 overflow-y-auto custom-scroll pr-1" id="genreCheckboxes"></div>
+          <div class="mt-2.5 space-y-1 text-xs text-zinc-300 max-h-52 overflow-y-auto custom-scroll pr-1" id="genreCheckboxes"></div>
         </details>
       </div>
     </aside>
@@ -539,26 +580,26 @@
       const sortedPlats = Object.entries(platformCounts).sort((a, b) => b[1] - a[1]);
       platEl.innerHTML = sortedPlats.length > 0
         ? sortedPlats.map(([plat, count]) => `
-            <label class="flex items-center justify-between gap-2 cursor-pointer hover:text-white">
-              <span class="flex items-center gap-2 truncate">
-                <input type="checkbox" value="${plat}" ${selectedPlatforms.has(plat) ? "checked" : ""} class="plat-cb rounded border-zinc-700 bg-zinc-800 text-sky-400 focus:ring-0" />
+            <label class="flex items-center justify-between gap-2 cursor-pointer rounded-lg px-2 py-1.5 transition hover:bg-white/[0.05] hover:text-white">
+              <span class="flex items-center gap-2.5 truncate">
+                <input type="checkbox" value="${plat}" ${selectedPlatforms.has(plat) ? "checked" : ""} class="plat-cb rt-check" />
                 <span class="truncate">${plat}</span>
               </span>
-              <span class="text-[10px] text-zinc-500">${count}</span>
+              <span class="rounded-md bg-white/[0.06] px-1.5 py-0.5 text-[10px] font-medium text-zinc-400">${count}</span>
             </label>
           `).join("")
-        : `<p class="text-[11px] text-zinc-500">No platforms for selected type</p>`;
+        : `<p class="px-2 py-1 text-[11px] text-zinc-500">No platforms for selected type</p>`;
 
       const genEl = document.getElementById("genreCheckboxes");
       genEl.innerHTML = Object.entries(genreCounts)
         .sort((a, b) => b[1] - a[1])
         .map(([gen, count]) => `
-          <label class="flex items-center justify-between gap-2 cursor-pointer hover:text-white">
-            <span class="flex items-center gap-2 truncate">
-              <input type="checkbox" value="${gen}" ${selectedGenres.has(gen) ? "checked" : ""} class="gen-cb rounded border-zinc-700 bg-zinc-800 text-sky-400 focus:ring-0" />
+          <label class="flex items-center justify-between gap-2 cursor-pointer rounded-lg px-2 py-1.5 transition hover:bg-white/[0.05] hover:text-white">
+            <span class="flex items-center gap-2.5 truncate">
+              <input type="checkbox" value="${gen}" ${selectedGenres.has(gen) ? "checked" : ""} class="gen-cb rt-check" />
               <span class="truncate">${gen}</span>
             </span>
-            <span class="text-[10px] text-zinc-500">${count}</span>
+            <span class="rounded-md bg-white/[0.06] px-1.5 py-0.5 text-[10px] font-medium text-zinc-400">${count}</span>
           </label>
         `).join("");
     }
@@ -752,7 +793,7 @@
           </div>
         `;
         const grid = document.createElement("div");
-        grid.className = "grid grid-cols-2 gap-3.5 sm:grid-cols-3 md:grid-cols-4";
+        grid.className = "grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4 2xl:grid-cols-5";
         sec.items.forEach((item, idx) => {
           grid.appendChild(createCardElement(item, { showDateOnCard: true, isSpotlight: idx === 0 && getEffectivePopularity(item) >= 55 }));
         });
@@ -838,7 +879,7 @@
         section.appendChild(header);
 
         const grid = document.createElement("div");
-        grid.className = "grid grid-cols-2 gap-3.5 sm:grid-cols-3 md:grid-cols-4";
+        grid.className = "grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4 2xl:grid-cols-5";
         const dayItems = grouped[date];
         dayItems.forEach((item, idx) => {
           const spotlight = idx === 0 && getEffectivePopularity(item) >= 55 && dayItems.length >= 2;
