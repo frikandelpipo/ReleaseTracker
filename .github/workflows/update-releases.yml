@@ -20,7 +20,7 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Fetch TMDB Movies, TV Series, VOD, 4K Blu-ray, Popularity & Generate Sitemap
+      - name: Fetch TMDB Movies, TV Series, Major Streaming Platforms (Netflix, HBO/Max, Amazon, Disney+, Apple TV+, Hulu, Paramount+, Peacock, SkyShowtime, Videoland), VOD, 4K Blu-ray & Sitemap
         env:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
         run: |
@@ -45,11 +45,48 @@ jobs:
               with urllib.request.urlopen(req, timeout=20) as resp:
                   return json.loads(resp.read().decode("utf-8"))
 
+          def normalize_platform(raw_name):
+              if not raw_name:
+                  return ""
+              n = raw_name.strip()
+              low = n.lower()
+              if "netflix" in low:
+                  return "Netflix"
+              if "hbo" in low or low == "max" or "max originals" in low:
+                  return "HBO / Max"
+              if "amazon" in low or "prime video" in low:
+                  return "Amazon Prime Video"
+              if "disney" in low:
+                  return "Disney+"
+              if "apple tv" in low:
+                  return "Apple TV+"
+              if "paramount" in low:
+                  return "Paramount+"
+              if "hulu" in low:
+                  return "Hulu"
+              if "peacock" in low:
+                  return "Peacock"
+              if "skyshowtime" in low:
+                  return "SkyShowtime"
+              if "videoland" in low:
+                  return "Videoland"
+              if "crunchyroll" in low:
+                  return "Crunchyroll"
+              if "starz" in low:
+                  return "Starz"
+              if "showtime" in low:
+                  return "Showtime"
+              if "fx" == low or "fxx" == low:
+                  return "FX"
+              if "amc" == low:
+                  return "AMC"
+              return n
+
           movie_genres = {g["id"]: g["name"] for g in tmdb_get("/genre/movie/list").get("genres", [])}
           tv_genres = {g["id"]: g["name"] for g in tmdb_get("/genre/tv/list").get("genres", [])}
 
           movies_map = {}
-          for page in range(1, 7):
+          for page in range(1, 8):
               data = tmdb_get("/discover/movie", {
                   "sort_by": "popularity.desc",
                   "primary_release_date.gte": (today_dt - timedelta(days=45)).isoformat(),
@@ -59,10 +96,24 @@ jobs:
               for m in data.get("results", []):
                   movies_map[m["id"]] = m
 
+          # Fetch broad popular TV + targeted discovery across major streaming networks so Netflix, HBO/Max, Prime, Disney+, Apple TV+, Hulu, Paramount+, Peacock are always richly represented
           tv_map = {}
+          for page in range(1, 7):
+              data = tmdb_get("/discover/tv", {
+                  "sort_by": "popularity.desc",
+                  "air_date.gte": today_str,
+                  "air_date.lte": end_str,
+                  "page": page
+              })
+              for t in data.get("results", []):
+                  tv_map[t["id"]] = t
+
+          # TMDB Network IDs: Netflix=213, HBO=49, Max=6783, Amazon=1024, Disney+=2739, Apple TV+=2552, Hulu=453, Paramount+=4330, Peacock=3353, SkyShowtime=6194, Videoland=1163
+          major_network_ids = "213|49|6783|1024|2739|2552|453|4330|3353|6194|1163"
           for page in range(1, 6):
               data = tmdb_get("/discover/tv", {
                   "sort_by": "popularity.desc",
+                  "with_networks": major_network_ids,
                   "air_date.gte": today_str,
                   "air_date.lte": end_str,
                   "page": page
@@ -74,7 +125,7 @@ jobs:
 
           for mid, m in movies_map.items():
               try:
-                  details = tmdb_get(f"/movie/{mid}", {"append_to_response": "release_dates,videos"})
+                  details = tmdb_get(f"/movie/{mid}", {"append_to_response": "release_dates,videos,watch/providers"})
               except Exception:
                   continue
 
@@ -92,23 +143,35 @@ jobs:
               title = m.get("title") or "Untitled"
 
               rel_countries = {c["iso_3166_1"]: c["release_dates"] for c in details.get("release_dates", {}).get("results", [])}
+              wp_results = details.get("watch/providers", {}).get("results", {})
 
               for region in ["US", "NL"]:
                   entries = rel_countries.get(region) or rel_countries.get("US") or []
+                  region_wp = wp_results.get(region, {})
+                  flatrate_names = [normalize_platform(p.get("provider_name")) for p in region_wp.get("flatrate", []) if p.get("provider_name")]
+
                   seen_types = set()
                   for r in entries:
                       r_date = (r.get("release_date") or "")[:10]
                       if not r_date or r_date < today_str or r_date > end_str:
                           continue
                       r_type_num = r.get("type")
-                      note = (r.get("note") or "").strip()
+                      note = normalize_platform(r.get("note") or "")
 
                       if r_type_num in (2, 3):
-                          fmt, plat = "CINEMA", (note if note else "In Theaters")
+                          fmt = "CINEMA"
+                          plat = note if note else "In Theaters"
                       elif r_type_num == 4:
-                          fmt, plat = "VOD", (note if note else "Digital / VOD")
+                          fmt = "VOD"
+                          if note:
+                              plat = note
+                          elif flatrate_names:
+                              plat = flatrate_names[0]
+                          else:
+                              plat = "Digital / VOD"
                       elif r_type_num == 5:
-                          fmt, plat = "BLURAY", (note if note else "4K Ultra HD / Blu-ray")
+                          fmt = "BLURAY"
+                          plat = note if note else "4K Ultra HD / Blu-ray"
                       else:
                           continue
 
@@ -134,7 +197,7 @@ jobs:
 
           for tid, t in tv_map.items():
               try:
-                  details = tmdb_get(f"/tv/{tid}", {"append_to_response": "videos"})
+                  details = tmdb_get(f"/tv/{tid}", {"append_to_response": "videos,watch/providers"})
               except Exception:
                   continue
 
@@ -149,8 +212,9 @@ jobs:
                       trailer_key = v.get("key")
                       break
 
-              networks = [n["name"] for n in details.get("networks", []) if n.get("name")]
-              plat = networks[0] if networks else "TV / Streaming"
+              networks = [normalize_platform(n["name"]) for n in details.get("networks", []) if n.get("name")]
+              wp_results = details.get("watch/providers", {}).get("results", {})
+
               genres = [tv_genres.get(gid) for gid in t.get("genre_ids", []) if tv_genres.get(gid)]
               poster = f"https://image.tmdb.org/t/p/w342{t['poster_path']}" if t.get("poster_path") else "https://placehold.co/342x513/18181b/a1a1aa?text=No+Poster"
               rating = float(t.get("vote_average") or 0)
@@ -161,23 +225,26 @@ jobs:
               if next_ep:
                   ep_info = f"S{next_ep.get('season_number', 1):02d}E{next_ep.get('episode_number', 1):02d} — {next_ep.get('name', '')}".strip(" —")
 
-              item_obj = {
-                  "tmdb_id": tid,
-                  "media_type": "tv",
-                  "date": air_date,
-                  "title": title,
-                  "type": "TV",
-                  "platform": plat,
-                  "episode_info": ep_info,
-                  "genres": genres,
-                  "rating": rating,
-                  "popularity": popularity,
-                  "overview": overview,
-                  "poster": poster,
-                  "trailer_key": trailer_key
-              }
-              releases["US"].append(item_obj)
-              releases["NL"].append(item_obj)
+              for region in ["US", "NL"]:
+                  region_wp = wp_results.get(region, {})
+                  flatrate = [normalize_platform(p.get("provider_name")) for p in region_wp.get("flatrate", []) if p.get("provider_name")]
+                  plat = networks[0] if networks else (flatrate[0] if flatrate else "TV / Streaming")
+
+                  releases[region].append({
+                      "tmdb_id": tid,
+                      "media_type": "tv",
+                      "date": air_date,
+                      "title": title,
+                      "type": "TV",
+                      "platform": plat,
+                      "episode_info": ep_info,
+                      "genres": genres,
+                      "rating": rating,
+                      "popularity": popularity,
+                      "overview": overview,
+                      "poster": poster,
+                      "trailer_key": trailer_key
+                  })
 
           for reg in ["US", "NL"]:
               releases[reg].sort(key=lambda x: (x["date"], x["title"]))
@@ -202,7 +269,7 @@ jobs:
           with open("robots.txt", "w", encoding="utf-8") as f:
               f.write(robots)
 
-          print(f"Saved {len(releases['US'])} US and {len(releases['NL'])} NL releases + popularity & sitemap.xml")
+          print(f"Saved {len(releases['US'])} US and {len(releases['NL'])} NL releases across all major streaming networks")
           EOF
 
       - name: Commit updated releases.json and SEO files
@@ -210,5 +277,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add releases.json sitemap.xml robots.txt
-          git diff --staged --quiet || git commit -m "Daily releases, popularity & sitemap update"
+          git diff --staged --quiet || git commit -m "Daily releases with all major streaming platforms & sitemap"
           git push
