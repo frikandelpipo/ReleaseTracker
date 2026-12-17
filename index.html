@@ -23,49 +23,49 @@
 
   <!-- Sticky Top Bar -->
   <header class="sticky top-0 z-30 border-b border-zinc-800/80 bg-[#0b0d12]/95 backdrop-blur-md">
-    <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-2.5">
-      <!-- Brand Logo -->
-      <a href="/" class="flex items-center shrink-0 focus:outline-none">
+    <div class="mx-auto flex max-w-[1400px] flex-wrap items-center justify-between gap-4 px-4 sm:px-6 py-3">
+      <!-- Brand Logo (Enlarged & Auto-trimmed) -->
+      <a href="/" class="flex items-center shrink-0 focus:outline-none py-0.5">
         <img
           src="/logo.png"
           alt="Dropdated.com — Film, Serie, Show, VOD Releases"
-          class="h-11 sm:h-12 w-auto object-contain transition-transform duration-150 hover:scale-[1.02]"
+          class="h-14 sm:h-16 md:h-[68px] w-auto object-contain transition-transform duration-150 hover:scale-[1.02]"
         />
       </a>
 
-      <!-- Calendar / Hot / Favorites View Switcher (Like Releases.com) -->
+      <!-- Calendar / Hot / Favorites View Switcher -->
       <div class="flex items-center rounded-xl border border-zinc-800 bg-zinc-900/90 p-1 text-xs font-semibold shrink-0" id="viewModeSwitch">
-        <button data-view="CALENDAR" class="view-btn flex items-center gap-1.5 rounded-lg bg-purple-600 px-3 py-1.5 text-white shadow">
+        <button data-view="CALENDAR" class="view-btn flex items-center gap-1.5 rounded-lg bg-purple-600 px-3.5 py-2 text-white shadow">
           <span>📅</span> <span>Calendar</span>
         </button>
-        <button data-view="HOT" class="view-btn flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-zinc-400 hover:text-white">
+        <button data-view="HOT" class="view-btn flex items-center gap-1.5 rounded-lg px-3.5 py-2 text-zinc-400 hover:text-white">
           <span>🔥</span> <span>Hot</span>
         </button>
-        <button data-view="FAVORITES" class="view-btn flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-zinc-400 hover:text-white">
+        <button data-view="FAVORITES" class="view-btn flex items-center gap-1.5 rounded-lg px-3.5 py-2 text-zinc-400 hover:text-white">
           <span>❤️</span> <span>Favorites</span>
           <span id="favCountBadge" class="ml-0.5 rounded-full bg-zinc-800 px-1.5 py-0.2 text-[10px] text-zinc-300">0</span>
         </button>
       </div>
 
       <!-- Search -->
-      <div class="relative w-full sm:w-64 lg:w-72 order-4 sm:order-3">
+      <div class="relative w-full sm:w-64 lg:w-80 order-4 sm:order-3">
         <span class="pointer-events-none absolute inset-y-0 left-3 flex items-center text-zinc-500 text-xs">🔍</span>
         <input
           id="searchInput"
           type="text"
           placeholder="Search movies, TV series, networks..."
-          class="w-full rounded-lg border border-zinc-800 bg-zinc-900/90 pl-8 pr-3 py-1.5 text-sm text-white placeholder-zinc-500 focus:border-purple-500 focus:outline-none"
+          class="w-full rounded-lg border border-zinc-800 bg-zinc-900/90 pl-8 pr-3 py-2 text-sm text-white placeholder-zinc-500 focus:border-purple-500 focus:outline-none"
         />
       </div>
 
       <!-- Region Switcher + Future Account Button -->
       <div class="flex items-center gap-2 order-3 sm:order-4 shrink-0">
         <div class="flex items-center rounded-lg border border-zinc-800 bg-zinc-900 p-0.5 text-xs font-semibold" id="regionSwitch">
-          <button data-region="US" class="region-btn rounded-md bg-zinc-700 px-2 py-1 text-white">🇺🇸 US</button>
-          <button data-region="NL" class="region-btn rounded-md px-2 py-1 text-zinc-400 hover:text-white">🇳🇱 NL</button>
+          <button data-region="US" class="region-btn rounded-md bg-zinc-700 px-2.5 py-1.5 text-white">🇺🇸 US</button>
+          <button data-region="NL" class="region-btn rounded-md px-2.5 py-1.5 text-zinc-400 hover:text-white">🇳🇱 NL</button>
         </div>
 
-        <button id="accountBtn" class="flex items-center gap-1.5 rounded-lg border border-zinc-800 bg-zinc-900 px-2.5 py-1.5 text-xs font-medium text-zinc-300 hover:border-zinc-700 hover:text-white">
+        <button id="accountBtn" class="flex items-center gap-1.5 rounded-lg border border-zinc-800 bg-zinc-900 px-3 py-1.5 text-xs font-medium text-zinc-300 hover:border-zinc-700 hover:text-white">
           <span>👤</span> <span class="hidden md:inline">Sign in</span>
         </button>
       </div>
@@ -73,7 +73,7 @@
 
     <!-- Sub-bar: Format Category Pills -->
     <div class="border-t border-zinc-900/90 bg-zinc-950/60">
-      <div class="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-2 overflow-x-auto no-scrollbar">
+      <div class="mx-auto flex max-w-[1400px] items-center justify-between gap-3 px-4 sm:px-6 py-2 overflow-x-auto no-scrollbar">
         <div class="flex items-center gap-1.5 text-xs font-medium" id="topTypePills">
           <button data-type="ALL" class="top-type-btn rounded-full bg-emerald-500 px-3 py-1 text-zinc-950 font-semibold">All</button>
           <button data-type="CINEMA" class="top-type-btn rounded-full bg-zinc-800/90 px-3 py-1 text-zinc-300 hover:bg-zinc-700">Movies</button>
@@ -87,7 +87,7 @@
   </header>
 
   <!-- Main Content + Right Filter Sidebar -->
-  <div class="mx-auto flex w-full max-w-7xl flex-1 flex-col lg:flex-row gap-6 px-4 py-6">
+  <div class="mx-auto flex w-full max-w-[1400px] flex-1 flex-col lg:flex-row gap-6 px-4 sm:px-6 py-6">
 
     <!-- Left / Center Chronological Timeline OR Hot View -->
     <main class="min-w-0 flex-1">
@@ -105,7 +105,7 @@
 
     <!-- Right Sidebar Filter Panel -->
     <aside id="filterSidebar" class="hidden lg:block w-full lg:w-72 shrink-0">
-      <div class="sticky top-28 rounded-xl border border-zinc-800/90 bg-zinc-900/60 p-4 space-y-5 max-h-[calc(100vh-8rem)] overflow-y-auto custom-scroll">
+      <div class="sticky top-32 rounded-xl border border-zinc-800/90 bg-zinc-900/60 p-4 space-y-5 max-h-[calc(100vh-9rem)] overflow-y-auto custom-scroll">
         <div class="flex items-center justify-between border-b border-zinc-800 pb-2.5">
           <h2 class="text-sm font-bold text-white tracking-wide">Filter</h2>
           <button id="resetFiltersBtn" class="text-xs font-medium text-emerald-400 hover:underline">Reset all</button>
@@ -190,7 +190,7 @@
 
     let rawData = { US: [], NL: [] };
     let currentRegion = "US";
-    let currentView = "CALENDAR"; // CALENDAR | HOT | FAVORITES
+    let currentView = "CALENDAR";
     let searchQuery = "";
     let selectedFormats = new Set(["CINEMA", "TV", "VOD", "BLURAY"]);
     let selectedPlatforms = new Set();
@@ -457,7 +457,6 @@
       const today = getTodayLocalISO();
       const in30Days = addDaysISO(today, 30);
 
-      // Deduplicate by media_type + tmdb_id keeping earliest upcoming date
       const uniqueMap = new Map();
       filtered
         .slice()
@@ -468,24 +467,11 @@
         });
 
       const uniqueList = Array.from(uniqueMap.values());
-
-      // Sort by popularity (fallback to rating if popularity missing)
       const byHype = (a, b) => (b.popularity || b.rating * 10 || 0) - (a.popularity || a.rating * 10 || 0);
 
-      const hotMovies = uniqueList
-        .filter(x => x.media_type === "movie")
-        .sort(byHype)
-        .slice(0, 12);
-
-      const hotSeries = uniqueList
-        .filter(x => x.media_type === "tv")
-        .sort(byHype)
-        .slice(0, 12);
-
-      const droppingSoonHot = uniqueList
-        .filter(x => x.date <= in30Days)
-        .sort(byHype)
-        .slice(0, 8);
+      const hotMovies = uniqueList.filter(x => x.media_type === "movie").sort(byHype).slice(0, 12);
+      const hotSeries = uniqueList.filter(x => x.media_type === "tv").sort(byHype).slice(0, 12);
+      const droppingSoonHot = uniqueList.filter(x => x.date <= in30Days).sort(byHype).slice(0, 8);
 
       const sections = [
         { title: "🔥 Hot This Month — Most Anticipated", subtitle: "Highest buzz & trending scores dropping in the next 30 days", items: droppingSoonHot },
@@ -577,7 +563,7 @@
         section.className = "space-y-3";
 
         const header = document.createElement("div");
-        header.className = "sticky top-[104px] z-20 flex items-center gap-3 bg-[#0b0d12]/95 py-2 backdrop-blur";
+        header.className = "sticky top-[116px] z-20 flex items-center gap-3 bg-[#0b0d12]/95 py-2 backdrop-blur";
         header.innerHTML = `
           <h2 class="text-sm font-bold uppercase tracking-wider text-emerald-400">${formatDateHeader(date)}</h2>
           <div class="h-px flex-1 bg-zinc-800/80"></div>
@@ -614,19 +600,17 @@
       }
     }
 
-    // View Mode Switcher (Calendar / Hot / Favorites)
     document.getElementById("viewModeSwitch").addEventListener("click", (e) => {
       const btn = e.target.closest(".view-btn");
       if (!btn) return;
       currentView = btn.dataset.view;
       document.querySelectorAll(".view-btn").forEach(b => {
-        b.className = "view-btn flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-zinc-400 hover:text-white";
+        b.className = "view-btn flex items-center gap-1.5 rounded-lg px-3.5 py-2 text-zinc-400 hover:text-white";
       });
-      btn.className = "view-btn flex items-center gap-1.5 rounded-lg bg-purple-600 px-3 py-1.5 text-white shadow";
+      btn.className = "view-btn flex items-center gap-1.5 rounded-lg bg-purple-600 px-3.5 py-2 text-white shadow";
       render();
     });
 
-    // Top Category Pills
     document.getElementById("topTypePills").addEventListener("click", (e) => {
       if (!e.target.matches(".top-type-btn")) return;
       const chosen = e.target.dataset.type;
@@ -646,14 +630,13 @@
       render();
     });
 
-    // Region Switcher
     document.getElementById("regionSwitch").addEventListener("click", (e) => {
       if (!e.target.matches(".region-btn")) return;
       currentRegion = e.target.dataset.region;
       document.querySelectorAll(".region-btn").forEach(btn => {
-        btn.className = "region-btn rounded-md px-2 py-1 text-zinc-400 hover:text-white";
+        btn.className = "region-btn rounded-md px-2.5 py-1.5 text-zinc-400 hover:text-white";
       });
-      e.target.className = "region-btn rounded-md bg-zinc-700 px-2 py-1 text-white";
+      e.target.className = "region-btn rounded-md bg-zinc-700 px-2.5 py-1.5 text-white";
       selectedPlatforms.clear();
       selectedGenres.clear();
       buildSidebarFilters();
@@ -706,7 +689,6 @@
       document.getElementById("filterSidebar").classList.toggle("hidden");
     });
 
-    // Modals
     document.getElementById("closeModalBtn").addEventListener("click", () => {
       const modal = document.getElementById("detailModal");
       modal.classList.add("hidden");
