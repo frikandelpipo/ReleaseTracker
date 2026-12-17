@@ -48,10 +48,6 @@
 
       <!-- Region Switcher + Future Account Button -->
       <div class="flex items-center gap-2 order-2 sm:order-3 shrink-0">
-        <div class="flex items-center rounded-lg border border-zinc-800 bg-zinc-900 p-0.5 text-xs font-semibold" id="regionSwitch">
-          <button data-region="US" class="region-btn rounded-md bg-zinc-700 px-2.5 py-1.5 text-white">🇺🇸 US</button>
-          <button data-region="NL" class="region-btn rounded-md px-2.5 py-1.5 text-zinc-400 hover:text-white">🇳🇱 NL</button>
-        </div>
 
         <button id="accountBtn" class="flex items-center gap-1.5 rounded-lg border border-zinc-800 bg-zinc-900 px-3 py-1.5 text-xs font-medium text-zinc-300 hover:border-zinc-700 hover:text-white">
           <span>👤</span> <span class="hidden md:inline">Sign in</span>
@@ -268,7 +264,7 @@
   <footer class="border-t border-zinc-900 py-6 px-4 text-center text-xs text-zinc-500 space-y-1.5">
     <p>&copy; <span id="footerYear"></span> ReleasesTracker.com — Film, Serie, Show &amp; VOD Releases. Powered by TMDB.</p>
     <p class="text-[11px] text-zinc-500/90">
-      Affiliate disclosure: As an Amazon Associate, ReleasesTracker.com may earn from qualifying purchases made through Amazon US &amp; NL links. ·
+      Affiliate disclosure: As an Amazon Associate, ReleasesTracker.com may earn from qualifying purchases made through Amazon links. ·
       <button type="button" id="openCookieSettingsBtn" class="underline hover:text-zinc-300">Cookie-instellingen</button>
     </p>
   </footer>
@@ -917,18 +913,6 @@
       render();
     });
 
-    document.getElementById("regionSwitch").addEventListener("click", (e) => {
-      if (!e.target.matches(".region-btn")) return;
-      currentRegion = e.target.dataset.region;
-      document.querySelectorAll(".region-btn").forEach(btn => {
-        btn.className = "region-btn rounded-md px-2.5 py-1.5 text-zinc-400 hover:text-white";
-      });
-      e.target.className = "region-btn rounded-md bg-zinc-700 px-2.5 py-1.5 text-white";
-      selectedPlatforms.clear();
-      selectedGenres.clear();
-      buildSidebarFilters();
-      render();
-    });
 
     document.getElementById("formatCheckboxes").addEventListener("change", (e) => {
       if (!e.target.matches(".fmt-cb")) return;
