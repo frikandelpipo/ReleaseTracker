@@ -20,6 +20,24 @@
       "trailer_key": "pWdt8WMCqnc"
     },
     {
+      "tmdb_id": 32209,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "Al Fondo Hay Sitio",
+      "type": "TV",
+      "platform": "América Televisión",
+      "episode_info": "S13E191 — Episode 191",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "rating": 7.805,
+      "popularity": 69.2817,
+      "overview": "One of Lima’s most exclusive residential neighborhoods is turned upside down by the arrival of the Gonzales family, who have come from the countryside to settle into a half-finished house they inherited. Their down-to-earth ways will rub the neighbors the wrong way, especially the Maldinis, who will do everything in their power to get rid of them.\n\nAs the years go by and new seasons unfold, the story deepens with the arrival of the Montalván family, who will bring even more conflicts and unexpected situations to this unique neighborhood.",
+      "poster": "https://image.tmdb.org/t/p/w342/4BkYVoybIvM2U7zeg2JTT5M5dwF.jpg",
+      "trailer_key": "CuXB5ffN6-A"
+    },
+    {
       "tmdb_id": 321421,
       "media_type": "tv",
       "date": "2026-12-17",
@@ -51,7 +69,7 @@
         "Soap"
       ],
       "rating": 5.443,
-      "popularity": 392.4092,
+      "popularity": 411.1815,
       "overview": "A South African Afrikaans soap opera. It is set in and around the fictional private hospital, Binneland Kliniek, in Pretoria, and the storyline follows the trials, trauma and tribulations of the staff and patients of the hospital.",
       "poster": "https://image.tmdb.org/t/p/w342/3bzECfllho8PphdYujLUIuhncJD.jpg",
       "trailer_key": null
@@ -91,6 +109,24 @@
       "popularity": 99.7564,
       "overview": "Critical Role is a weekly actual play series that uses tabletop role-playing game mechanics as a means to explore and develop stories from the vast fantasy worlds of Exandria, Aramán, and beyond, with sweeping narratives intricately woven through collaboration between Game Masters and players.",
       "poster": "https://image.tmdb.org/t/p/w342/keSNwdzmSgQzluKmqTI6kwDOFa7.jpg",
+      "trailer_key": null
+    },
+    {
+      "tmdb_id": 881,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "Days of Our Lives",
+      "type": "TV",
+      "platform": "NBC",
+      "episode_info": "S62E84 — Thursday, December 17, 2026",
+      "genres": [
+        "Soap",
+        "Drama"
+      ],
+      "rating": 6.2,
+      "popularity": 45.9122,
+      "overview": "The Horton and Brady broods endure the romantic trials of life in Salem, a Midwestern hamlet filled with evil geniuses, star-crossed lovers and a rich family history.",
+      "poster": "https://image.tmdb.org/t/p/w342/7Zm7epVFEovMEVLpM6FvrjhaNXn.jpg",
       "trailer_key": null
     },
     {
@@ -160,7 +196,7 @@
         "Crime"
       ],
       "rating": 4.377,
-      "popularity": 234.2475,
+      "popularity": 247.9945,
       "overview": "The everyday lives of working-class residents of Albert Square, a traditional Victorian square of terrace houses surrounding a park in the East End of London's Walford borough.",
       "poster": "https://image.tmdb.org/t/p/w342/ETFWCToRFx45vNAsNexh31ufSE.jpg",
       "trailer_key": null
@@ -213,7 +249,7 @@
         "Soap"
       ],
       "rating": 4.75,
-      "popularity": 348.5306,
+      "popularity": 345.7251,
       "overview": "Goede tijden, slechte tijden, also known as GTST, is the longest-running Dutch soap opera,  revolving around the lives of the families Alberts, Sanders, De Jong, Van Houten and Bouwhuis. It all takes place in the fictional town of Meerdijk.",
       "poster": "https://image.tmdb.org/t/p/w342/p1oXgtJ0q0wAcEp3tHA5DpiynxL.jpg",
       "trailer_key": null
@@ -253,6 +289,24 @@
       "overview": "This television drama series is centered around the prestigious culinary school of renowned chef Auguste Armand. The show follows the lives of students and staff as they navigate the challenges and pressures of the culinary world—delving into their personal and professional lives, revealing secrets, rivalries, and complex relationships.",
       "poster": "https://image.tmdb.org/t/p/w342/umIMGX0BucQ0AFFd3NYrOaV1lMY.jpg",
       "trailer_key": null
+    },
+    {
+      "tmdb_id": 2912,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "Jeopardy!",
+      "type": "TV",
+      "platform": "Syndication",
+      "episode_info": "S43E69 — Show #9684",
+      "genres": [
+        "Reality",
+        "Family"
+      ],
+      "rating": 6.9,
+      "popularity": 211.0702,
+      "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
+      "poster": "https://image.tmdb.org/t/p/w342/11rWvQOEZBouD7wet0sWHwu7NDs.jpg",
+      "trailer_key": "UNiCrolP7hA"
     },
     {
       "tmdb_id": 1489,
@@ -321,7 +375,7 @@
         "Comedy"
       ],
       "rating": 5.1,
-      "popularity": 327.6768,
+      "popularity": 332.2068,
       "overview": "Seth Meyers, who is \"Saturday Night Live's\" longest serving anchor on the show's wildly popular \"Weekend Update,\" takes over as host of NBC's \"Late Night\" — home to A-list celebrity guests, memorable comedy and the best in musical talent. As the Emmy Award-winning head writer for \"SNL,\" Meyers has established a reputation for sharp wit and perfectly timed comedy, and has gained fame for his spot-on jokes and satire. Meyers takes his departure from \"SNL\" to his new post at \"Late Night,\" as Jimmy Fallon moves to \"The Tonight Show\".",
       "poster": "https://image.tmdb.org/t/p/w342/hZYQjSo7mHZ06w52mzfN8izFTwZ.jpg",
       "trailer_key": "rLwbzGyC6t4"
@@ -392,7 +446,7 @@
         "Drama"
       ],
       "rating": 0.0,
-      "popularity": 6.335,
+      "popularity": 6.4243,
       "overview": "Every crime poses a question. Every clue signals a dangerous answer. As law enforcement and criminals engage in a battle of intellect and deception, the pursuit of justice becomes a test of who can read between the lies.",
       "poster": "https://image.tmdb.org/t/p/w342/tUFAy5HDUztZ098ICRR9RLQu2ZG.jpg",
       "trailer_key": null
@@ -612,6 +666,24 @@
       "trailer_key": null
     },
     {
+      "tmdb_id": 22980,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "Watch What Happens Live with Andy Cohen",
+      "type": "TV",
+      "platform": "Bravo",
+      "episode_info": "S23E206 — Carla Gugino & Regina King",
+      "genres": [
+        "Talk",
+        "Comedy"
+      ],
+      "rating": 4.886,
+      "popularity": 620.6147,
+      "overview": "Bravo network executive Andy Cohen discusses pop culture topics with celebrities and reality show personalities.",
+      "poster": "https://image.tmdb.org/t/p/w342/onSD9UXfJwrMXWhq7UY7hGF2S1h.jpg",
+      "trailer_key": null
+    },
+    {
       "tmdb_id": 63613,
       "media_type": "tv",
       "date": "2026-12-17",
@@ -727,7 +799,7 @@
         "Soap"
       ],
       "rating": 5.268,
-      "popularity": 311.1308,
+      "popularity": 326.423,
       "overview": "The residents of Coronation Street are ordinary, working-class people, and the show follows them through regular social and family interactions at home, in the workplace, and in their local pub, the Rovers Return Inn. Britain's longest-running soap.",
       "poster": "https://image.tmdb.org/t/p/w342/5x1HXqYqPyYw7oc7Isu1lvVmwRP.jpg",
       "trailer_key": null
@@ -1303,7 +1375,7 @@
         "Family"
       ],
       "rating": 8.053,
-      "popularity": 432.6746,
+      "popularity": 476.2584,
       "overview": "Robotic cat Doraemon is sent back in time from the 22nd century to protect 10-year-old Noby, a lazy and uncoordinated boy who is destined to have a tragic future. Doraemon can create secret gadgets from a pocket on his stomach, but they usually cause more bad than good because of Noby's propensity to misuse them.",
       "poster": "https://image.tmdb.org/t/p/w342/9ZN1P32SHviL3SV51qLivxycvcx.jpg",
       "trailer_key": null
@@ -1676,7 +1748,7 @@
         "Drama"
       ],
       "rating": 6.442,
-      "popularity": 369.0098,
+      "popularity": 459.5867,
       "overview": "Takeshi Hongo is a promising young man with a passion for motorcycle racing. However, his dreams are suddenly ruined when he gets kidnapped by Shocker, the evil secret organization planning to dominate the world. After being remodeled into a cyborg, Takeshi escapes and swears to protect the world from the inhuman monsters.",
       "poster": "https://image.tmdb.org/t/p/w342/lv3OlrXyTNg4Dz0JrtopOmMziNs.jpg",
       "trailer_key": "FY4TBfTLPEM"
@@ -1694,7 +1766,7 @@
         "Drama"
       ],
       "rating": 0.0,
-      "popularity": 9.0342,
+      "popularity": 9.0163,
       "overview": "Shota, a college student, is sentenced to prison following a drunk-driving hit-and-run that claims a woman’s life. Years after serving his sentence, he finds himself living alongside the victim’s grieving husband, Fumihisa Noriwa, as their lives become intertwined in an unexpected turn of events that explores guilt, grief, and the lasting consequences of an unforgivable crime.",
       "poster": "https://image.tmdb.org/t/p/w342/1Lkx8PLlpe2NEV18OKTyZIpMpxW.jpg",
       "trailer_key": null
@@ -1747,8 +1819,8 @@
         "Comedy",
         "Reality"
       ],
-      "rating": 8.095,
-      "popularity": 727.0514,
+      "rating": 8.1,
+      "popularity": 768.8114,
       "overview": "These days, as variety shows are gradually disappearing, this is one of Korea’s representative variety shows that has been responsible for Sunday evenings for over 10 years. This program features numerous stars and members going around various places, playing games, and completing missions. In particular, among the many fun elements of variety shows, this one focuses solely on laughter.\n\nOpen your eyes! Big fun is coming in!\n\nOpen your mouth! Big laughter is coming in!\n\nOpen your heart! Useful lessons are coming in!",
       "poster": "https://image.tmdb.org/t/p/w342/2Wmmu1MkqxJ48J7aySET9EKEjXz.jpg",
       "trailer_key": null
@@ -1820,7 +1892,7 @@
         "Comedy"
       ],
       "rating": 8.03,
-      "popularity": 389.6269,
+      "popularity": 423.5864,
       "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
       "poster": "https://image.tmdb.org/t/p/w342/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
       "trailer_key": "_jgYEYERYFQ"
@@ -2319,9 +2391,26 @@
         "Talk"
       ],
       "rating": 5.3,
-      "popularity": 248.0583,
+      "popularity": 278.8718,
       "overview": "“Radio Star” is a South Korean music talk show where the guests and hosts talk openly and intimately about their lives, their pasts and their work. It is part of Munhwa Broadcasting Corporation's \"Golden Fishery\" programming block.",
       "poster": "https://image.tmdb.org/t/p/w342/uRUZDsvUfIP3JUEgOC8ReBlQQUU.jpg",
+      "trailer_key": null
+    },
+    {
+      "tmdb_id": 41018,
+      "media_type": "tv",
+      "date": "2026-12-23",
+      "title": "SOKO Wismar",
+      "type": "TV",
+      "platform": "ZDF",
+      "episode_info": "S23E12 — Der smarte Delfin",
+      "genres": [
+        "Crime"
+      ],
+      "rating": 5.9,
+      "popularity": 61.4662,
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w342/jvc2fWkPfr5CdiK18k9VOM6xYZ5.jpg",
       "trailer_key": null
     },
     {
@@ -3093,7 +3182,7 @@
         "Drama"
       ],
       "rating": 0.0,
-      "popularity": 7.6261,
+      "popularity": 7.6288,
       "overview": "A debt-collection lawyer becomes a rural market leader overnight and starts taking on local problems!",
       "poster": "https://image.tmdb.org/t/p/w342/iOWFQeGo7HLLhyiyBX6MqmNIZ1y.jpg",
       "trailer_key": null
@@ -3148,7 +3237,7 @@
         "Comedy"
       ],
       "rating": 6.431,
-      "popularity": 416.0835,
+      "popularity": 418.1819,
       "overview": "The World's Fakest News Team tackle the biggest stories in news, politics and pop culture.",
       "poster": "https://image.tmdb.org/t/p/w342/ixcfyK7it6FjRM36Te4OdblAq4X.jpg",
       "trailer_key": null
@@ -3313,7 +3402,7 @@
         "Drama"
       ],
       "rating": 0.0,
-      "popularity": 5.1768,
+      "popularity": 5.2469,
       "overview": "Following in the footsteps of his legendary father, Hobie Buchannon serves as a Baywatch Captain, leading new generation of lifeguards to the Southern California coast, where high-stakes rescues collide with attraction, friendship, family and responsibility. But Hobie's world is turned upside down when his daughter Charlie Vale shows up on his doorstep eager to carry on the Buchannon family legacy.",
       "poster": "https://image.tmdb.org/t/p/w342/xScACnOUTiIpkKfQzwz0gjjejLP.jpg",
       "trailer_key": "-9WoJ3d6WkY"
@@ -3473,7 +3562,7 @@
         "Animation"
       ],
       "rating": 0.0,
-      "popularity": 9.5384,
+      "popularity": 9.7183,
       "overview": "A mysterious tower crawling with monsters has suddenly appeared, drawing Hunters willing to risk their lives for glory and riches. Kim Gongja, a weak F-rank Hunter, spends his days envying the Flame Emperor who reigns as the top Hunter. But his chance at greatness finally arrives when he joins forces with the Sword Emperor and gains a rare S-rank skill, with one catch: he must die to activate it.",
       "poster": "https://image.tmdb.org/t/p/w342/sUiKKFyWy6gnOP4QfVIIunCUkWR.jpg",
       "trailer_key": null
@@ -3600,7 +3689,7 @@
         "Drama"
       ],
       "rating": 8.197,
-      "popularity": 247.1082,
+      "popularity": 244.0645,
       "overview": "Follows the personal and professional lives of a group of doctors at Seattle's Grey Sloan Memorial Hospital.",
       "poster": "https://image.tmdb.org/t/p/w342/gO8Fo47KV1opiutRDdBS5jclTQB.jpg",
       "trailer_key": null
@@ -3636,7 +3725,7 @@
         "Drama"
       ],
       "rating": 7.273,
-      "popularity": 322.6975,
+      "popularity": 348.6986,
       "overview": "In cases ripped from the headlines, police investigate serious and often deadly crimes, weighing the evidence and questioning the suspects until someone is taken into custody. The district attorney's office then builds a case to convict the perpetrator by proving the person guilty beyond a reasonable doubt. Working together, these expert teams navigate all sides of the complex criminal justice system to make New York a safer place.",
       "poster": "https://image.tmdb.org/t/p/w342/hmd2tEtjolLWpNLCTvXS2PO5VCi.jpg",
       "trailer_key": "RzN8cPlcMTU"
@@ -3655,7 +3744,7 @@
         "Mystery"
       ],
       "rating": 7.961,
-      "popularity": 355.2958,
+      "popularity": 384.632,
       "overview": "In the criminal justice system, sexually-based offenses are considered especially heinous. In New York City, the dedicated detectives who investigate these vicious felonies are members of an elite squad known as the Special Victims Unit. These are their stories.",
       "poster": "https://image.tmdb.org/t/p/w342/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
       "trailer_key": "O53wYUc_fA4"
@@ -3745,7 +3834,7 @@
         "Drama"
       ],
       "rating": 0.0,
-      "popularity": 7.7711,
+      "popularity": 8.403,
       "overview": "",
       "poster": "https://image.tmdb.org/t/p/w342/21PXQxzSYy3LgEBvIVkQZK5budv.jpg",
       "trailer_key": null
@@ -4178,8 +4267,8 @@
         "Drama",
         "Action & Adventure"
       ],
-      "rating": 7.602,
-      "popularity": 468.7888,
+      "rating": 7.601,
+      "popularity": 417.4169,
       "overview": "From murder and espionage to terrorism and stolen submarines, a team of special agents investigates any crime that has any connection to Navy and Marine Corps personnel, regardless of rank or position.",
       "poster": "https://image.tmdb.org/t/p/w342/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
       "trailer_key": "BhtDgn31XZo"
@@ -4283,7 +4372,7 @@
       "episode_info": "S01E01 — Episode 1",
       "genres": [],
       "rating": 0.0,
-      "popularity": 5.9725,
+      "popularity": 5.1874,
       "overview": "Shinbi Apartment",
       "poster": "https://placehold.co/342x513/18181b/a1a1aa?text=No+Poster",
       "trailer_key": null
@@ -4920,7 +5009,7 @@
         "Action & Adventure"
       ],
       "rating": 0.0,
-      "popularity": 12.2818,
+      "popularity": 11.006,
       "overview": "",
       "poster": "https://placehold.co/342x513/18181b/a1a1aa?text=No+Poster",
       "trailer_key": null
@@ -6098,6 +6187,24 @@
       "trailer_key": "pWdt8WMCqnc"
     },
     {
+      "tmdb_id": 32209,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "Al Fondo Hay Sitio",
+      "type": "TV",
+      "platform": "América Televisión",
+      "episode_info": "S13E191 — Episode 191",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "rating": 7.805,
+      "popularity": 69.2817,
+      "overview": "One of Lima’s most exclusive residential neighborhoods is turned upside down by the arrival of the Gonzales family, who have come from the countryside to settle into a half-finished house they inherited. Their down-to-earth ways will rub the neighbors the wrong way, especially the Maldinis, who will do everything in their power to get rid of them.\n\nAs the years go by and new seasons unfold, the story deepens with the arrival of the Montalván family, who will bring even more conflicts and unexpected situations to this unique neighborhood.",
+      "poster": "https://image.tmdb.org/t/p/w342/4BkYVoybIvM2U7zeg2JTT5M5dwF.jpg",
+      "trailer_key": "CuXB5ffN6-A"
+    },
+    {
       "tmdb_id": 321421,
       "media_type": "tv",
       "date": "2026-12-17",
@@ -6129,7 +6236,7 @@
         "Soap"
       ],
       "rating": 5.443,
-      "popularity": 392.4092,
+      "popularity": 411.1815,
       "overview": "A South African Afrikaans soap opera. It is set in and around the fictional private hospital, Binneland Kliniek, in Pretoria, and the storyline follows the trials, trauma and tribulations of the staff and patients of the hospital.",
       "poster": "https://image.tmdb.org/t/p/w342/3bzECfllho8PphdYujLUIuhncJD.jpg",
       "trailer_key": null
@@ -6169,6 +6276,24 @@
       "popularity": 99.7564,
       "overview": "Critical Role is a weekly actual play series that uses tabletop role-playing game mechanics as a means to explore and develop stories from the vast fantasy worlds of Exandria, Aramán, and beyond, with sweeping narratives intricately woven through collaboration between Game Masters and players.",
       "poster": "https://image.tmdb.org/t/p/w342/keSNwdzmSgQzluKmqTI6kwDOFa7.jpg",
+      "trailer_key": null
+    },
+    {
+      "tmdb_id": 881,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "Days of Our Lives",
+      "type": "TV",
+      "platform": "NBC",
+      "episode_info": "S62E84 — Thursday, December 17, 2026",
+      "genres": [
+        "Soap",
+        "Drama"
+      ],
+      "rating": 6.2,
+      "popularity": 45.9122,
+      "overview": "The Horton and Brady broods endure the romantic trials of life in Salem, a Midwestern hamlet filled with evil geniuses, star-crossed lovers and a rich family history.",
+      "poster": "https://image.tmdb.org/t/p/w342/7Zm7epVFEovMEVLpM6FvrjhaNXn.jpg",
       "trailer_key": null
     },
     {
@@ -6238,7 +6363,7 @@
         "Crime"
       ],
       "rating": 4.377,
-      "popularity": 234.2475,
+      "popularity": 247.9945,
       "overview": "The everyday lives of working-class residents of Albert Square, a traditional Victorian square of terrace houses surrounding a park in the East End of London's Walford borough.",
       "poster": "https://image.tmdb.org/t/p/w342/ETFWCToRFx45vNAsNexh31ufSE.jpg",
       "trailer_key": null
@@ -6291,7 +6416,7 @@
         "Soap"
       ],
       "rating": 4.75,
-      "popularity": 348.5306,
+      "popularity": 345.7251,
       "overview": "Goede tijden, slechte tijden, also known as GTST, is the longest-running Dutch soap opera,  revolving around the lives of the families Alberts, Sanders, De Jong, Van Houten and Bouwhuis. It all takes place in the fictional town of Meerdijk.",
       "poster": "https://image.tmdb.org/t/p/w342/p1oXgtJ0q0wAcEp3tHA5DpiynxL.jpg",
       "trailer_key": null
@@ -6331,6 +6456,24 @@
       "overview": "This television drama series is centered around the prestigious culinary school of renowned chef Auguste Armand. The show follows the lives of students and staff as they navigate the challenges and pressures of the culinary world—delving into their personal and professional lives, revealing secrets, rivalries, and complex relationships.",
       "poster": "https://image.tmdb.org/t/p/w342/umIMGX0BucQ0AFFd3NYrOaV1lMY.jpg",
       "trailer_key": null
+    },
+    {
+      "tmdb_id": 2912,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "Jeopardy!",
+      "type": "TV",
+      "platform": "Syndication",
+      "episode_info": "S43E69 — Show #9684",
+      "genres": [
+        "Reality",
+        "Family"
+      ],
+      "rating": 6.9,
+      "popularity": 211.0702,
+      "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
+      "poster": "https://image.tmdb.org/t/p/w342/11rWvQOEZBouD7wet0sWHwu7NDs.jpg",
+      "trailer_key": "UNiCrolP7hA"
     },
     {
       "tmdb_id": 1489,
@@ -6399,7 +6542,7 @@
         "Comedy"
       ],
       "rating": 5.1,
-      "popularity": 327.6768,
+      "popularity": 332.2068,
       "overview": "Seth Meyers, who is \"Saturday Night Live's\" longest serving anchor on the show's wildly popular \"Weekend Update,\" takes over as host of NBC's \"Late Night\" — home to A-list celebrity guests, memorable comedy and the best in musical talent. As the Emmy Award-winning head writer for \"SNL,\" Meyers has established a reputation for sharp wit and perfectly timed comedy, and has gained fame for his spot-on jokes and satire. Meyers takes his departure from \"SNL\" to his new post at \"Late Night,\" as Jimmy Fallon moves to \"The Tonight Show\".",
       "poster": "https://image.tmdb.org/t/p/w342/hZYQjSo7mHZ06w52mzfN8izFTwZ.jpg",
       "trailer_key": "rLwbzGyC6t4"
@@ -6487,7 +6630,7 @@
         "Drama"
       ],
       "rating": 0.0,
-      "popularity": 6.335,
+      "popularity": 6.4243,
       "overview": "Every crime poses a question. Every clue signals a dangerous answer. As law enforcement and criminals engage in a battle of intellect and deception, the pursuit of justice becomes a test of who can read between the lies.",
       "poster": "https://image.tmdb.org/t/p/w342/tUFAy5HDUztZ098ICRR9RLQu2ZG.jpg",
       "trailer_key": null
@@ -6707,6 +6850,24 @@
       "trailer_key": null
     },
     {
+      "tmdb_id": 22980,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "Watch What Happens Live with Andy Cohen",
+      "type": "TV",
+      "platform": "Bravo",
+      "episode_info": "S23E206 — Carla Gugino & Regina King",
+      "genres": [
+        "Talk",
+        "Comedy"
+      ],
+      "rating": 4.886,
+      "popularity": 620.6147,
+      "overview": "Bravo network executive Andy Cohen discusses pop culture topics with celebrities and reality show personalities.",
+      "poster": "https://image.tmdb.org/t/p/w342/onSD9UXfJwrMXWhq7UY7hGF2S1h.jpg",
+      "trailer_key": null
+    },
+    {
       "tmdb_id": 63613,
       "media_type": "tv",
       "date": "2026-12-17",
@@ -6804,7 +6965,7 @@
         "Soap"
       ],
       "rating": 5.268,
-      "popularity": 311.1308,
+      "popularity": 326.423,
       "overview": "The residents of Coronation Street are ordinary, working-class people, and the show follows them through regular social and family interactions at home, in the workplace, and in their local pub, the Rovers Return Inn. Britain's longest-running soap.",
       "poster": "https://image.tmdb.org/t/p/w342/5x1HXqYqPyYw7oc7Isu1lvVmwRP.jpg",
       "trailer_key": null
@@ -7363,7 +7524,7 @@
         "Family"
       ],
       "rating": 8.053,
-      "popularity": 432.6746,
+      "popularity": 476.2584,
       "overview": "Robotic cat Doraemon is sent back in time from the 22nd century to protect 10-year-old Noby, a lazy and uncoordinated boy who is destined to have a tragic future. Doraemon can create secret gadgets from a pocket on his stomach, but they usually cause more bad than good because of Noby's propensity to misuse them.",
       "poster": "https://image.tmdb.org/t/p/w342/9ZN1P32SHviL3SV51qLivxycvcx.jpg",
       "trailer_key": null
@@ -7736,7 +7897,7 @@
         "Drama"
       ],
       "rating": 6.442,
-      "popularity": 369.0098,
+      "popularity": 459.5867,
       "overview": "Takeshi Hongo is a promising young man with a passion for motorcycle racing. However, his dreams are suddenly ruined when he gets kidnapped by Shocker, the evil secret organization planning to dominate the world. After being remodeled into a cyborg, Takeshi escapes and swears to protect the world from the inhuman monsters.",
       "poster": "https://image.tmdb.org/t/p/w342/lv3OlrXyTNg4Dz0JrtopOmMziNs.jpg",
       "trailer_key": "FY4TBfTLPEM"
@@ -7754,7 +7915,7 @@
         "Drama"
       ],
       "rating": 0.0,
-      "popularity": 9.0342,
+      "popularity": 9.0163,
       "overview": "Shota, a college student, is sentenced to prison following a drunk-driving hit-and-run that claims a woman’s life. Years after serving his sentence, he finds himself living alongside the victim’s grieving husband, Fumihisa Noriwa, as their lives become intertwined in an unexpected turn of events that explores guilt, grief, and the lasting consequences of an unforgivable crime.",
       "poster": "https://image.tmdb.org/t/p/w342/1Lkx8PLlpe2NEV18OKTyZIpMpxW.jpg",
       "trailer_key": null
@@ -7807,8 +7968,8 @@
         "Comedy",
         "Reality"
       ],
-      "rating": 8.095,
-      "popularity": 727.0514,
+      "rating": 8.1,
+      "popularity": 768.8114,
       "overview": "These days, as variety shows are gradually disappearing, this is one of Korea’s representative variety shows that has been responsible for Sunday evenings for over 10 years. This program features numerous stars and members going around various places, playing games, and completing missions. In particular, among the many fun elements of variety shows, this one focuses solely on laughter.\n\nOpen your eyes! Big fun is coming in!\n\nOpen your mouth! Big laughter is coming in!\n\nOpen your heart! Useful lessons are coming in!",
       "poster": "https://image.tmdb.org/t/p/w342/2Wmmu1MkqxJ48J7aySET9EKEjXz.jpg",
       "trailer_key": null
@@ -7880,7 +8041,7 @@
         "Comedy"
       ],
       "rating": 8.03,
-      "popularity": 389.6269,
+      "popularity": 423.5864,
       "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
       "poster": "https://image.tmdb.org/t/p/w342/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
       "trailer_key": "_jgYEYERYFQ"
@@ -8379,9 +8540,26 @@
         "Talk"
       ],
       "rating": 5.3,
-      "popularity": 248.0583,
+      "popularity": 278.8718,
       "overview": "“Radio Star” is a South Korean music talk show where the guests and hosts talk openly and intimately about their lives, their pasts and their work. It is part of Munhwa Broadcasting Corporation's \"Golden Fishery\" programming block.",
       "poster": "https://image.tmdb.org/t/p/w342/uRUZDsvUfIP3JUEgOC8ReBlQQUU.jpg",
+      "trailer_key": null
+    },
+    {
+      "tmdb_id": 41018,
+      "media_type": "tv",
+      "date": "2026-12-23",
+      "title": "SOKO Wismar",
+      "type": "TV",
+      "platform": "ZDF",
+      "episode_info": "S23E12 — Der smarte Delfin",
+      "genres": [
+        "Crime"
+      ],
+      "rating": 5.9,
+      "popularity": 61.4662,
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w342/jvc2fWkPfr5CdiK18k9VOM6xYZ5.jpg",
       "trailer_key": null
     },
     {
@@ -9100,7 +9278,7 @@
         "Drama"
       ],
       "rating": 0.0,
-      "popularity": 7.6261,
+      "popularity": 7.6288,
       "overview": "A debt-collection lawyer becomes a rural market leader overnight and starts taking on local problems!",
       "poster": "https://image.tmdb.org/t/p/w342/iOWFQeGo7HLLhyiyBX6MqmNIZ1y.jpg",
       "trailer_key": null
@@ -9155,7 +9333,7 @@
         "Comedy"
       ],
       "rating": 6.431,
-      "popularity": 416.0835,
+      "popularity": 418.1819,
       "overview": "The World's Fakest News Team tackle the biggest stories in news, politics and pop culture.",
       "poster": "https://image.tmdb.org/t/p/w342/ixcfyK7it6FjRM36Te4OdblAq4X.jpg",
       "trailer_key": null
@@ -9320,7 +9498,7 @@
         "Drama"
       ],
       "rating": 0.0,
-      "popularity": 5.1768,
+      "popularity": 5.2469,
       "overview": "Following in the footsteps of his legendary father, Hobie Buchannon serves as a Baywatch Captain, leading new generation of lifeguards to the Southern California coast, where high-stakes rescues collide with attraction, friendship, family and responsibility. But Hobie's world is turned upside down when his daughter Charlie Vale shows up on his doorstep eager to carry on the Buchannon family legacy.",
       "poster": "https://image.tmdb.org/t/p/w342/xScACnOUTiIpkKfQzwz0gjjejLP.jpg",
       "trailer_key": "-9WoJ3d6WkY"
@@ -9480,7 +9658,7 @@
         "Animation"
       ],
       "rating": 0.0,
-      "popularity": 9.5384,
+      "popularity": 9.7183,
       "overview": "A mysterious tower crawling with monsters has suddenly appeared, drawing Hunters willing to risk their lives for glory and riches. Kim Gongja, a weak F-rank Hunter, spends his days envying the Flame Emperor who reigns as the top Hunter. But his chance at greatness finally arrives when he joins forces with the Sword Emperor and gains a rare S-rank skill, with one catch: he must die to activate it.",
       "poster": "https://image.tmdb.org/t/p/w342/sUiKKFyWy6gnOP4QfVIIunCUkWR.jpg",
       "trailer_key": null
@@ -9607,7 +9785,7 @@
         "Drama"
       ],
       "rating": 8.197,
-      "popularity": 247.1082,
+      "popularity": 244.0645,
       "overview": "Follows the personal and professional lives of a group of doctors at Seattle's Grey Sloan Memorial Hospital.",
       "poster": "https://image.tmdb.org/t/p/w342/gO8Fo47KV1opiutRDdBS5jclTQB.jpg",
       "trailer_key": null
@@ -9660,7 +9838,7 @@
         "Drama"
       ],
       "rating": 7.273,
-      "popularity": 322.6975,
+      "popularity": 348.6986,
       "overview": "In cases ripped from the headlines, police investigate serious and often deadly crimes, weighing the evidence and questioning the suspects until someone is taken into custody. The district attorney's office then builds a case to convict the perpetrator by proving the person guilty beyond a reasonable doubt. Working together, these expert teams navigate all sides of the complex criminal justice system to make New York a safer place.",
       "poster": "https://image.tmdb.org/t/p/w342/hmd2tEtjolLWpNLCTvXS2PO5VCi.jpg",
       "trailer_key": "RzN8cPlcMTU"
@@ -9679,7 +9857,7 @@
         "Mystery"
       ],
       "rating": 7.961,
-      "popularity": 355.2958,
+      "popularity": 384.632,
       "overview": "In the criminal justice system, sexually-based offenses are considered especially heinous. In New York City, the dedicated detectives who investigate these vicious felonies are members of an elite squad known as the Special Victims Unit. These are their stories.",
       "poster": "https://image.tmdb.org/t/p/w342/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
       "trailer_key": "O53wYUc_fA4"
@@ -9785,7 +9963,7 @@
         "Drama"
       ],
       "rating": 0.0,
-      "popularity": 7.7711,
+      "popularity": 8.403,
       "overview": "",
       "poster": "https://image.tmdb.org/t/p/w342/21PXQxzSYy3LgEBvIVkQZK5budv.jpg",
       "trailer_key": null
@@ -10201,8 +10379,8 @@
         "Drama",
         "Action & Adventure"
       ],
-      "rating": 7.602,
-      "popularity": 468.7888,
+      "rating": 7.601,
+      "popularity": 417.4169,
       "overview": "From murder and espionage to terrorism and stolen submarines, a team of special agents investigates any crime that has any connection to Navy and Marine Corps personnel, regardless of rank or position.",
       "poster": "https://image.tmdb.org/t/p/w342/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
       "trailer_key": "BhtDgn31XZo"
@@ -10306,7 +10484,7 @@
       "episode_info": "S01E01 — Episode 1",
       "genres": [],
       "rating": 0.0,
-      "popularity": 5.9725,
+      "popularity": 5.1874,
       "overview": "Shinbi Apartment",
       "poster": "https://placehold.co/342x513/18181b/a1a1aa?text=No+Poster",
       "trailer_key": null
@@ -10960,7 +11138,7 @@
         "Action & Adventure"
       ],
       "rating": 0.0,
-      "popularity": 12.2818,
+      "popularity": 11.006,
       "overview": "",
       "poster": "https://placehold.co/342x513/18181b/a1a1aa?text=No+Poster",
       "trailer_key": null
