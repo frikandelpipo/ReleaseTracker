@@ -416,7 +416,6 @@
       let score = item.popularity || 0;
       const likes = getLikeCount(item);
       if (item.type === "VOD") {
-        // VOD-titels krijgen een eerlijkere weging omdat TMDB ze lager scoort dan bioscoopfilms
         if (isMajorPlatform(item.platform)) {
           score += 30;
         } else {
@@ -424,8 +423,8 @@
         }
       }
       if (likes > 0) {
-        // Elke gedeelde like geeft een stevige boost zodat geliefde titels snel omhoog schuiven
-        score += likes * 80;
+        // Likes geven een zeer duidelijke boost zodat geliefde titels bovenaan komen
+        score += likes * 250;
       }
       return score;
     }
@@ -653,7 +652,11 @@
         });
 
       const uniqueList = Array.from(uniqueMap.values());
-      const byHype = (a, b) => (getEffectivePopularity(b) || b.rating * 10 || 0) - (getEffectivePopularity(a) || a.rating * 10 || 0);
+      const byHype = (a, b) => {
+        const likeDiff = getLikeCount(b) - getLikeCount(a);
+        if (likeDiff !== 0) return likeDiff;
+        return (getEffectivePopularity(b) || b.rating * 10 || 0) - (getEffectivePopularity(a) || a.rating * 10 || 0);
+      };
 
       const hotMovies = uniqueList.filter(x => x.media_type === "movie").sort(byHype).slice(0, 12);
       const hotSeries = uniqueList.filter(x => x.media_type === "tv").sort(byHype).slice(0, 12);
