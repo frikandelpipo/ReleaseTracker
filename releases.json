@@ -58,6 +58,24 @@
       "trailer_key": null
     },
     {
+      "tmdb_id": 248361,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "Beyond the Gates",
+      "type": "TV",
+      "platform": "CBS",
+      "episode_info": "S02E232 — Thursday, December 17, 2026",
+      "genres": [
+        "Soap",
+        "Drama"
+      ],
+      "rating": 5.895,
+      "popularity": 68.0306,
+      "overview": "A powerful and prestigious family reigns over a posh gated community with juicy secrets and scandals waiting to be uncovered.",
+      "poster": "https://image.tmdb.org/t/p/w342/ah7Flh6FSq8WWxMkzRlazSFp2AX.jpg",
+      "trailer_key": "c5y10wllcnU"
+    },
+    {
       "tmdb_id": 206559,
       "media_type": "tv",
       "date": "2026-12-17",
@@ -89,6 +107,24 @@
       "popularity": 228.9326,
       "overview": "Claire is surprised when she gets arrested for the murder of her childhood friend after she returns to Montpellier.",
       "poster": "https://image.tmdb.org/t/p/w342/t6jVlbPMtZOJoAOfeoR4yQmnjXM.jpg",
+      "trailer_key": null
+    },
+    {
+      "tmdb_id": 260609,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "Com si fos ahir",
+      "type": "TV",
+      "platform": "TV3",
+      "episode_info": "S10E69 — Episode 69",
+      "genres": [
+        "Drama",
+        "Soap"
+      ],
+      "rating": 6.0,
+      "popularity": 89.1686,
+      "overview": "A group of high school friends meet again after 25 years to attend the funeral of a mutual friend, and from that point on they try to recover their friendship.",
+      "poster": "https://image.tmdb.org/t/p/w342/fCc6tIeV0yOCZq1DoWmFGQX2tOM.jpg",
       "trailer_key": null
     },
     {
@@ -255,6 +291,23 @@
       "trailer_key": null
     },
     {
+      "tmdb_id": 2370,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "Hell's Kitchen",
+      "type": "TV",
+      "platform": "FOX",
+      "episode_info": "S25E12 — Episode 12",
+      "genres": [
+        "Reality"
+      ],
+      "rating": 6.847,
+      "popularity": 69.7175,
+      "overview": "Aspiring restaurateurs brave Ramsay and his fiery command of the kitchen as he puts the competitors through an intense culinary academy to prove they possess the right combination of ingredients to win a life-changing grand prize.",
+      "poster": "https://image.tmdb.org/t/p/w342/shOVFku8daIGRpgjTdMZBxUAvsV.jpg",
+      "trailer_key": null
+    },
+    {
       "tmdb_id": 320759,
       "media_type": "tv",
       "date": "2026-12-17",
@@ -266,10 +319,10 @@
         "Drama",
         "Crime"
       ],
-      "rating": 0.0,
+      "rating": 7.0,
       "popularity": 3.8762,
       "overview": "When a murder lands on a fearless journalist's desk, a sleepy small town's tangled bonds and buried secrets come undone, one devastating truth at a time.",
-      "poster": "https://image.tmdb.org/t/p/w342/k9SMusl7aw4yLe4n4s58c9pYmTO.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
       "trailer_key": null
     },
     {
@@ -325,6 +378,23 @@
       "overview": "Jimmy Kimmel Live! is an American late-night talk show, created and hosted by Jimmy Kimmel and broadcast on ABC.",
       "poster": "https://image.tmdb.org/t/p/w342/y7jTnhfIWXgrD4fc7DLOjwOO8nM.jpg",
       "trailer_key": "2kqZi3RoA5I"
+    },
+    {
+      "tmdb_id": 16807,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "Jornal Nacional",
+      "type": "TV",
+      "platform": "TV Globo",
+      "episode_info": "S58E301 — Episode 301",
+      "genres": [
+        "News"
+      ],
+      "rating": 7.0,
+      "popularity": 89.5258,
+      "overview": "Jornal Nacional is a Brazilian Emmy-winning primetime news program aired by Rede Globo since September 1, 1969. It was the first news program broadcast live by a television network throughout Brazil.",
+      "poster": "https://image.tmdb.org/t/p/w342/g0x9tcHp8SV8UH4yq40g5zu6phu.jpg",
+      "trailer_key": null
     },
     {
       "tmdb_id": 1900,
@@ -393,7 +463,7 @@
       ],
       "rating": 0.0,
       "popularity": 4.5715,
-      "overview": "Sold into the care of an unreadable, powerful man to clear a massive debt, Talay navigates a blurring line between duty and dangerous desire.",
+      "overview": "Traded to settle his father's huge casino debt, Talay braces for cruelty from his powerful new keeper, Akin—but finds unexpected care instead.",
       "poster": "https://image.tmdb.org/t/p/w342/4givOVTIWLdTZEYXE93YSkNr040.jpg",
       "trailer_key": null
     },
@@ -427,7 +497,7 @@
         "Drama",
         "Mystery"
       ],
-      "rating": 7.609,
+      "rating": 7.57,
       "popularity": 48.1448,
       "overview": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
       "poster": "https://image.tmdb.org/t/p/w342/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
@@ -481,10 +551,10 @@
         "Action & Adventure",
         "Drama"
       ],
-      "rating": 0.0,
+      "rating": 6.0,
       "popularity": 5.8938,
       "overview": "In an alternate Japan, a charismatic host runs a deadly quiz where winners get any wish and losers pay dearly. His world unravels when rebels target him.",
-      "poster": "https://image.tmdb.org/t/p/w342/3L8El6VH4CL1pdz9JgnGsHXeGra.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/bxXkZhCj5CVLgkEP1Mh4mdy8wM6.jpg",
       "trailer_key": null
     },
     {
@@ -503,6 +573,25 @@
       "overview": "Quotidien (nicknamed \"The French Show with the Good Lighting\" abroad) is a French daily infotainment television program broadcast in the early evening on TMC since September 12, 2016. The show is hosted by Yann Barthès and produced by Bangumi. It consists of segments and reports produced by the team of commentators and journalists surrounding Yann Barthès and features daily guests including newsmakers, intellectuals, politicians, and French and international celebrities.",
       "poster": "https://image.tmdb.org/t/p/w342/xhnbC13om5cMjt9niELHcZE1FEx.jpg",
       "trailer_key": "5AZhWu8hS8M"
+    },
+    {
+      "tmdb_id": 55216,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "Scènes de ménages",
+      "type": "TV",
+      "platform": "M6",
+      "episode_info": "S18E84 — Episode 84",
+      "genres": [
+        "Comedy",
+        "Family",
+        "Talk"
+      ],
+      "rating": 5.8,
+      "popularity": 108.9448,
+      "overview": "Scènes de ménages depicts the daily lives of several couples from different generations, illustrating with humor their arguments, tender moments and little idiosyncrasies. Each episode is made up of short sketches, in which the characters exchange scathing retorts and funny situations.",
+      "poster": "https://image.tmdb.org/t/p/w342/3pWAyqQWXqIFrwrnrRCg0CkBIH5.jpg",
+      "trailer_key": null
     },
     {
       "tmdb_id": 235484,
@@ -610,6 +699,43 @@
       "trailer_key": null
     },
     {
+      "tmdb_id": 72879,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "Tomorrow Is Ours",
+      "type": "TV",
+      "platform": "TF1",
+      "episode_info": "S03E79 — Episode 79",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Soap"
+      ],
+      "rating": 6.089,
+      "popularity": 247.7119,
+      "overview": "The story revolves around the people of Sète, France. Their lives are punctuated by family rivalries, romance and scenes from daily life, but also by plots involving police investigations, secrets and betrayals.",
+      "poster": "https://image.tmdb.org/t/p/w342/n6LIjlzlTFbowOik0EghVJUTysA.jpg",
+      "trailer_key": null
+    },
+    {
+      "tmdb_id": 254364,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "True Love in Disguise",
+      "type": "TV",
+      "platform": "Youku",
+      "episode_info": "S01E01 — Episode 1",
+      "genres": [
+        "Drama",
+        "Mystery"
+      ],
+      "rating": 9.0,
+      "popularity": 2.1608,
+      "overview": "Du Xian appears to be a devoted husband and loving father, but his seemingly ordinary life hides a dark secret. When a new investigation reopens a series of murders from 17 years ago, his past threatens to reveal a truth that could change everything.",
+      "poster": "https://image.tmdb.org/t/p/w342/yCzSqgdbywVeSYTkv3Q1frb5jMC.jpg",
+      "trailer_key": null
+    },
+    {
       "tmdb_id": 36361,
       "media_type": "tv",
       "date": "2026-12-17",
@@ -636,14 +762,14 @@
       "title": "Unaccustomed Earth",
       "type": "TV",
       "platform": "Netflix",
-      "episode_info": "S01E01 — Episode 1",
+      "episode_info": "S01E01 — Once in a Lifetime",
       "genres": [
         "Drama"
       ],
-      "rating": 0.0,
+      "rating": 6.0,
       "popularity": 4.1953,
       "overview": "When a health crisis forces a devoted mother and her family to return to the US, she confronts buried desires that upend her Indian American community.",
-      "poster": "https://image.tmdb.org/t/p/w342/woKoBzADQDl6roxcCERAnGLgYf9.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
       "trailer_key": "2UUB54kGsKM"
     },
     {
@@ -666,6 +792,24 @@
       "trailer_key": null
     },
     {
+      "tmdb_id": 297921,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "Warriors Brisk in Snow",
+      "type": "TV",
+      "platform": "Tencent Video",
+      "episode_info": "S01E01 — Episode 1",
+      "genres": [
+        "Animation",
+        "Action & Adventure"
+      ],
+      "rating": 0.0,
+      "popularity": 1.8312,
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w342/nR95vtYD7qiJQViDdBlAQ6HFHX4.jpg",
+      "trailer_key": null
+    },
+    {
       "tmdb_id": 22980,
       "media_type": "tv",
       "date": "2026-12-17",
@@ -684,20 +828,21 @@
       "trailer_key": null
     },
     {
-      "tmdb_id": 63613,
+      "tmdb_id": 63452,
       "media_type": "tv",
       "date": "2026-12-17",
-      "title": "Young Doctors",
+      "title": "Wer weiß denn sowas?",
       "type": "TV",
       "platform": "Das Erste",
-      "episode_info": "S12E22 — Episode 22",
+      "episode_info": "S12E34 — Episode 34",
       "genres": [
-        "Drama"
+        "Reality",
+        "Family"
       ],
-      "rating": 6.778,
-      "popularity": 60.1473,
-      "overview": "The spin-off to the original series 'In aller Freundschaft' focuses on the young doctors in a fictional clinic in Erfurt. In this emotional drama series, hospital staffers and patients navigate life's challenges.",
-      "poster": "https://image.tmdb.org/t/p/w342/mNGHuwsxs6KlwymfgOdPKisfBBe.jpg",
+      "rating": 7.4,
+      "popularity": 76.3492,
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w342/abKjah96esLWObidBcWmvKJv61E.jpg",
       "trailer_key": null
     },
     {
@@ -711,7 +856,7 @@
       "genres": [
         "Drama"
       ],
-      "rating": 7.6,
+      "rating": 7.5,
       "popularity": 78.7512,
       "overview": "After being betrayed and killed in her first life, noblewoman Yun Chu is given a second chance and returns with a cold, calculated resolve. Using wit and subtle manipulation, she moves through the treacherous royal court to exact revenge on those who ruined her, while fighting to seize control of her own destiny in a world ruled by power and betrayal.",
       "poster": "https://image.tmdb.org/t/p/w342/w7ESXIZRr53e09X9uJ6QugUk6it.jpg",
@@ -747,7 +892,7 @@
         "Action",
         "Adventure"
       ],
-      "rating": 6.951,
+      "rating": 6.782,
       "popularity": 1326.3147,
       "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
       "poster": "https://image.tmdb.org/t/p/w342/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
@@ -783,7 +928,7 @@
       ],
       "rating": 0.0,
       "popularity": 0.8967,
-      "overview": "",
+      "overview": "Megastar Chiranjeevi hosts icons across generations for candid conversations, then rewinds with AI companion Siru to the stories behind the headlines.",
       "poster": "https://image.tmdb.org/t/p/w342/lFflaQ1IRzf4nmHrp6M6voqFXQt.jpg",
       "trailer_key": null
     },
@@ -834,10 +979,10 @@
         "Science Fiction",
         "Adventure"
       ],
-      "rating": 7.1,
+      "rating": 7.2,
       "popularity": 358.3777,
       "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
-      "poster": "https://image.tmdb.org/t/p/w342/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/glt0v4I89rMWstDNCaFXc5SNyO1.jpg",
       "trailer_key": "uJqaGLmZpGo"
     },
     {
@@ -1052,23 +1197,6 @@
       "trailer_key": "RcmHsuZ9v1Y"
     },
     {
-      "tmdb_id": 69303,
-      "media_type": "tv",
-      "date": "2026-12-18",
-      "title": "MasterChef Junior",
-      "type": "TV",
-      "platform": "La 1",
-      "episode_info": "S12E01 — Episode 1",
-      "genres": [
-        "Reality"
-      ],
-      "rating": 6.6,
-      "popularity": 5.7725,
-      "overview": "A Spanish competitive reality television cooking show based on the British television cooking game show of the same title.",
-      "poster": "https://image.tmdb.org/t/p/w342/qW0l2WCnd9AgyxgqMSHa7T3VPf0.jpg",
-      "trailer_key": null
-    },
-    {
       "tmdb_id": 344510,
       "media_type": "tv",
       "date": "2026-12-18",
@@ -1172,7 +1300,7 @@
         "Mystery"
       ],
       "rating": 9.0,
-      "popularity": 2.3954,
+      "popularity": 2.757,
       "overview": "Prosecutor Xu Rulin faces off against his former apprentice, Luo Xun, now a lawyer. As their rivalry unfolds, they come to understand each other’s intentions, finding common ground in their shared pursuit of justice.",
       "poster": "https://image.tmdb.org/t/p/w342/t4OXPn833JqUpmOrin4H7M6WD7s.jpg",
       "trailer_key": null
@@ -1193,6 +1321,26 @@
       "popularity": 80.8679,
       "overview": "An action-packed preschool series about an adorable jet plane named Jett who travels the world delivering packages to children. On every delivery, Jett encounters a new problem that the he and his friends the Super Wings must work together to solve!",
       "poster": "https://image.tmdb.org/t/p/w342/lu2DNsIQgn1Jb6djHvrqJSUQXXl.jpg",
+      "trailer_key": null
+    },
+    {
+      "tmdb_id": 107116,
+      "media_type": "tv",
+      "date": "2026-12-18",
+      "title": "Supreme God Emperor",
+      "type": "TV",
+      "platform": "Tencent Video",
+      "episode_info": "S01E667 — Episode 667",
+      "genres": [
+        "Animation",
+        "Sci-Fi & Fantasy",
+        "Drama",
+        "Action & Adventure"
+      ],
+      "rating": 7.2,
+      "popularity": 63.911,
+      "overview": "Ten thousand years after his betrayal, Immortal King Mu Yun awakens in the body of a \"useless\" young man. With hidden alchemy skills and the Slaughter Immortal Diagram, he cures Qin Mengyao, uncovering her Ice Phoenix spirit. As their bond grows, jealous rival Dongfang Yu seeks revenge. Mu Yun embarks on a training journey—unaware assassins await their chance to strike.",
+      "poster": "https://image.tmdb.org/t/p/w342/jRVxGrTpUY1dOM1Yf5gt86YjQ46.jpg",
       "trailer_key": null
     },
     {
@@ -1250,23 +1398,6 @@
       "trailer_key": null
     },
     {
-      "tmdb_id": 63706,
-      "media_type": "tv",
-      "date": "2026-12-18",
-      "title": "The Last Leg",
-      "type": "TV",
-      "platform": "Channel 4",
-      "episode_info": "S35E10 — Episode 10",
-      "genres": [
-        "Talk"
-      ],
-      "rating": 5.667,
-      "popularity": 60.0477,
-      "overview": "Adam Hills and co-hosts Josh Widdicombe and Alex Brooker provide some offbeat commentary on the significant moments of the past seven days.",
-      "poster": "https://image.tmdb.org/t/p/w342/4euDsPzadRhz0m5CZhQlKcgbZGI.jpg",
-      "trailer_key": null
-    },
-    {
       "tmdb_id": 153312,
       "media_type": "tv",
       "date": "2026-12-18",
@@ -1314,7 +1445,7 @@
         "Animation",
         "Action & Adventure"
       ],
-      "rating": 8.572,
+      "rating": 8.6,
       "popularity": 61.8127,
       "overview": "A poor and ordinary boy from a village joins a minor sect in Jiang Hu and becomes an Unofficial Disciple by chance. How will Han Li, a commoner by birth, establish a foothold for himself in his sect? With his mediocre aptitude, he must successfully traverse the treacherous path of cultivation and avoid the notice of those who may do him harm. This is a story of an ordinary mortal who, against all odds, clashes with devilish demons and ancient celestials in order to find his own path towards immortality.",
       "poster": "https://image.tmdb.org/t/p/w342/rXX12X3Lx7jmlvfUc3glIwJVLCH.jpg",
@@ -1429,7 +1560,7 @@
         "Action & Adventure"
       ],
       "rating": 0.0,
-      "popularity": 2.3125,
+      "popularity": 2.2847,
       "overview": "After witnessing a celebrity's murder, a young musician goes undercover to expose the killer while falling for the officer protecting him.",
       "poster": "https://image.tmdb.org/t/p/w342/kFWMoeTYbUtv7gxjrQKuPYCgjLd.jpg",
       "trailer_key": null
@@ -1471,6 +1602,24 @@
       "trailer_key": null
     },
     {
+      "tmdb_id": 231620,
+      "media_type": "tv",
+      "date": "2026-12-19",
+      "title": "Natural High",
+      "type": "TV",
+      "platform": "Tencent Video",
+      "episode_info": "S04E50 — Episode 50",
+      "genres": [
+        "Reality",
+        "Comedy"
+      ],
+      "rating": 6.7,
+      "popularity": 64.7575,
+      "overview": "Come and join Shen Teng and his friends as they step away from the bustling crowded cities and reconnect with the beautiful wild nature.",
+      "poster": "https://image.tmdb.org/t/p/w342/oC2MuEWxnLVTyYw70XoK2HFf7nW.jpg",
+      "trailer_key": null
+    },
+    {
       "tmdb_id": 343332,
       "media_type": "tv",
       "date": "2026-12-19",
@@ -1480,7 +1629,7 @@
       "episode_info": "S01E01 — Episode 1",
       "genres": [],
       "rating": 0.0,
-      "popularity": 2.4038,
+      "popularity": 2.2464,
       "overview": "“Saturday Night Live” is getting a French makeover, titled “SNL France,” the new French adaptation airs on pay-TV channel Canal+, which has broadcast the original American “SNL” for more than a decade. The 52-minute episodes air live in front of a studio audience, featuring a 10-member comedy ensemble, topical sketches, pre-recorded segments and live musical performances.",
       "poster": "https://image.tmdb.org/t/p/w342/897str3Wa2fi2266zxxoNyVL4FO.jpg",
       "trailer_key": null
@@ -1501,23 +1650,6 @@
       "popularity": 167.4146,
       "overview": "A late-night live television sketch comedy and variety show created by Lorne Michaels. The show's comedy sketches, which parody contemporary culture and politics, are performed by a large and varying cast of repertory and newer cast members. Each episode is hosted by a celebrity guest, who usually delivers an opening monologue and performs in sketches with the cast, and features performances by a musical guest.",
       "poster": "https://image.tmdb.org/t/p/w342/s1cZBqbMwAF3w8S3Yo0j5nr2Yuo.jpg",
-      "trailer_key": null
-    },
-    {
-      "tmdb_id": 1711,
-      "media_type": "tv",
-      "date": "2026-12-19",
-      "title": "Strictly Come Dancing",
-      "type": "TV",
-      "platform": "BBC One",
-      "episode_info": "S24E25 — The Final",
-      "genres": [
-        "Reality"
-      ],
-      "rating": 6.0,
-      "popularity": 60.8017,
-      "overview": "A dance competition where celebrities compete to be crowned the winner. Who is kicked out of the competition each week is decided by the judges scores and viewer votes. Are today's celebrities fleet of foot or do they have two left feet?",
-      "poster": "https://image.tmdb.org/t/p/w342/b9Ki18BAlZqtU28THIgUkSfnq8T.jpg",
       "trailer_key": null
     },
     {
@@ -1673,7 +1805,7 @@
         "Drama",
         "Mystery"
       ],
-      "rating": 8.547,
+      "rating": 8.546,
       "popularity": 89.2821,
       "overview": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
       "poster": "https://image.tmdb.org/t/p/w342/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
@@ -1841,6 +1973,24 @@
       "popularity": 160.6062,
       "overview": "Tatort is a long-running German/Austrian/Swiss crime television series set in various parts of these countries. The show is broadcast on the channels of ARD in Germany, ORF in Austria and SF1 in Switzerland.",
       "poster": "https://image.tmdb.org/t/p/w342/yh43TKi9himQWhzrlWBxV8WjsFn.jpg",
+      "trailer_key": null
+    },
+    {
+      "tmdb_id": 64369,
+      "media_type": "tv",
+      "date": "2026-12-20",
+      "title": "TV Animal Farm",
+      "type": "TV",
+      "platform": "SBS",
+      "episode_info": "S01E1301 — Episode 1301",
+      "genres": [
+        "Family",
+        "Reality"
+      ],
+      "rating": 7.6,
+      "popularity": 128.2085,
+      "overview": "A variety show where touching true stories of human-animal relationship are introduced.",
+      "poster": "https://image.tmdb.org/t/p/w342/1KlFhfN7PEWXHo70w8XejLyNdam.jpg",
       "trailer_key": null
     },
     {
@@ -2021,6 +2171,25 @@
       "trailer_key": null
     },
     {
+      "tmdb_id": 327273,
+      "media_type": "tv",
+      "date": "2026-12-21",
+      "title": "The Four of Us",
+      "type": "TV",
+      "platform": "Netflix",
+      "episode_info": "S01E44 — Episode 44",
+      "genres": [
+        "Soap",
+        "Drama",
+        "Family"
+      ],
+      "rating": 9.5,
+      "popularity": 6.3085,
+      "overview": "The Four of Us is a South African telenovela which is a family drama centred on the influential Dhlomo family in which old wounds, power struggles and long-held resentments threaten to tear the family apart. After their father's death, siblings Bobbi and Busani Dhlomo battle for wealth, power and control of their family legacy.",
+      "poster": "https://image.tmdb.org/t/p/w342/xW8iMCoNwj6EfwuSqWrWZzJTaCw.jpg",
+      "trailer_key": "lO1lMPzh4Zs"
+    },
+    {
       "tmdb_id": 7967,
       "media_type": "tv",
       "date": "2026-12-21",
@@ -2085,7 +2254,7 @@
       "genres": [
         "Drama"
       ],
-      "rating": 8.9,
+      "rating": 8.7,
       "popularity": 1997.0737,
       "overview": "Fleeing a bloody incident in Cyprus with his friend Kadir, Eşref Tek opens Istanbul's highest-stakes secret casino to buy a $1M classic car, the last memory of his childhood love, Rüya. Crossing paths with The Orphans and facing a tough test when gambling baron Tayfun's daughter, Derin, falls in love with him, Eşref enters a major war against Istanbul's dark underworld.",
       "poster": "https://image.tmdb.org/t/p/w342/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
@@ -2139,7 +2308,7 @@
         "Mystery",
         "Crime"
       ],
-      "rating": 8.387,
+      "rating": 8.4,
       "popularity": 209.881,
       "overview": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
       "poster": "https://image.tmdb.org/t/p/w342/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
@@ -2174,7 +2343,7 @@
         "Comedy",
         "Drama"
       ],
-      "rating": 7.4,
+      "rating": 7.378,
       "popularity": 45.1384,
       "overview": "Pryce Cahill was headed for golf greatness when an on-course meltdown derailed his career. Now struggling to stay afloat, he goes all in to mentor Santi—a teenage phenom with immense potential—and maybe save himself.",
       "poster": "https://image.tmdb.org/t/p/w342/3zkHz1s4PpukMJRs3npzbGK10iV.jpg",
@@ -2282,7 +2451,7 @@
       "genres": [
         "Reality"
       ],
-      "rating": 7.314,
+      "rating": 7.3,
       "popularity": 31.6002,
       "overview": "I gathered 1,000 people to fight for $5,000,000, the LARGEST cash prize in TV history! We're also giving away a private island, Lamborghinis, and millions more in cash throughout the competition! Go watch to see the greatest show ever made!",
       "poster": "https://image.tmdb.org/t/p/w342/pxuXTR0iyBm2bMVzP5U9W9JA1JF.jpg",
@@ -2500,7 +2669,7 @@
       "rating": 0.0,
       "popularity": 16.6213,
       "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
-      "poster": "https://image.tmdb.org/t/p/w342/74fHULlTBMGGLusfFBVAkMAZbce.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/ig2wp3Z937gFbfW5UjKaazsZwXE.jpg",
       "trailer_key": null
     },
     {
@@ -2540,24 +2709,6 @@
       "trailer_key": "kHU6xA3l_Fw"
     },
     {
-      "tmdb_id": 334919,
-      "media_type": "tv",
-      "date": "2026-12-25",
-      "title": "Call the Midwife: Sisters in Arms",
-      "type": "TV",
-      "platform": "BBC One",
-      "episode_info": "S01E01 — Episode 1",
-      "genres": [
-        "Drama",
-        "War & Politics"
-      ],
-      "rating": 0.0,
-      "popularity": 2.7984,
-      "overview": "In September 1939, Nonnatus House is the beating heart of the East End community of Poplar. The nurses and nuns dedicate their lives to mothers, babies and the poor. But there is no gas and air, no penicillin, no cure for TB, and no welfare state. Then war is declared — and life gets even harder. While bombs rain from the sky, women give birth underground, families are shattered and whole streets are reduced to ruins. But courage and resilience triumphs as the community unites to survive.",
-      "poster": "https://image.tmdb.org/t/p/w342/YCH3NPIVeJW9eK2JSnIwv5KEjY.jpg",
-      "trailer_key": null
-    },
-    {
       "tmdb_id": 328208,
       "media_type": "tv",
       "date": "2026-12-25",
@@ -2569,7 +2720,7 @@
         "Drama"
       ],
       "rating": 0.0,
-      "popularity": 2.1581,
+      "popularity": 2.4219,
       "overview": "Carl is hired to work in a new, authoritarian regime alongside many different co-workers where they are required to complete \"forms\" to keep their jobs. But the job comes with a lot of pressure, and Carl doesn't know how long he can last.",
       "poster": "https://placehold.co/342x513/18181b/a1a1aa?text=No+Poster",
       "trailer_key": null
@@ -2692,7 +2843,7 @@
       ],
       "rating": 0.0,
       "popularity": 22.3152,
-      "overview": "A harrowing tale of devotion, damnation and the devil within.",
+      "overview": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
       "poster": "https://image.tmdb.org/t/p/w342/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
       "trailer_key": "CL1EFACsWag"
     },
@@ -2741,26 +2892,9 @@
         "Reality"
       ],
       "rating": 0.0,
-      "popularity": 2.1087,
+      "popularity": 2.0402,
       "overview": "",
       "poster": "https://image.tmdb.org/t/p/w342/1EIoNGqTyYcaoyupIEmqF4XUz86.jpg",
-      "trailer_key": null
-    },
-    {
-      "tmdb_id": 335072,
-      "media_type": "tv",
-      "date": "2026-12-26",
-      "title": "ヒマチの嬢王",
-      "type": "TV",
-      "platform": "DMM TV",
-      "episode_info": "S01E01 — Episode 1",
-      "genres": [
-        "Drama"
-      ],
-      "rating": 0.0,
-      "popularity": 2.687,
-      "overview": "",
-      "poster": "https://image.tmdb.org/t/p/w342/tUnpu5YKZsUH6noOZv2fQoboH2Y.jpg",
       "trailer_key": null
     },
     {
@@ -2850,7 +2984,7 @@
         "Reality"
       ],
       "rating": 0.0,
-      "popularity": 2.1044,
+      "popularity": 2.3436,
       "overview": "",
       "poster": "https://placehold.co/342x513/18181b/a1a1aa?text=No+Poster",
       "trailer_key": null
@@ -2873,23 +3007,6 @@
       "trailer_key": null
     },
     {
-      "tmdb_id": 304929,
-      "media_type": "tv",
-      "date": "2026-12-31",
-      "title": "Monarch of the Glen",
-      "type": "TV",
-      "platform": "5",
-      "episode_info": "S01E01 — Episode 1",
-      "genres": [
-        "Drama"
-      ],
-      "rating": 0.0,
-      "popularity": 1.7128,
-      "overview": "When high-flying London lawyer Isla Campbell finds herself back at her family's crumbling Highland estate for her estranged father's funeral, she expects to be gone in days. Instead, she discovers she has inherited a million-pound debt, a bank closing in, and a brother who refuses to let go of their ancestral home.",
-      "poster": "https://placehold.co/342x513/18181b/a1a1aa?text=No+Poster",
-      "trailer_key": null
-    },
-    {
       "tmdb_id": 46195,
       "media_type": "tv",
       "date": "2026-12-31",
@@ -2908,6 +3025,24 @@
       "overview": "Koyomi Araragi, a high school student, finds himself constantly encountering girls afflicted by supernatural \"oddities.\" He dedicates himself to helping them, often with the aid of the eccentric specialist Meme Oshino. Each arc talks about a different girl's unique struggle and the mysterious cause of their affliction. The series explores themes of adolescence, personal growth, and the complexities of human relationships. It's known for its witty dialogue, stylistic animation, and unique narrative structure.",
       "poster": "https://image.tmdb.org/t/p/w342/zCEjjb1NH3LLsWeZx47wOeqkezf.jpg",
       "trailer_key": "PugZi9QKL64"
+    },
+    {
+      "tmdb_id": 124003,
+      "media_type": "tv",
+      "date": "2026-12-31",
+      "title": "Perfect World",
+      "type": "TV",
+      "platform": "Tencent Video",
+      "episode_info": "S01E289 — Episode 289",
+      "genres": [
+        "Animation",
+        "Action & Adventure"
+      ],
+      "rating": 8.0,
+      "popularity": 63.02,
+      "overview": "Born into a unique world where villages fight to gain power and control, the main character, Shi Hao, is a genius blessed by the heavens born under the poorest of conditions. His clan, however, has a mysterious past. To rise up and become the genius he is meant to be, the clan goes through every effort to aid his cultivation as they battle through fanatical monsters and engage in power struggles with other clans. His journey will bring him through unknown lands until he is able to become a person that can truly shake the world.",
+      "poster": "https://image.tmdb.org/t/p/w342/qy60bm9admmgpkmcPeW4BvRjjVm.jpg",
+      "trailer_key": "RanmBoFg7o8"
     },
     {
       "tmdb_id": 339650,
@@ -3165,7 +3300,7 @@
         "Sci-Fi & Fantasy"
       ],
       "rating": 0.0,
-      "popularity": 2.7279,
+      "popularity": 2.9922,
       "overview": "In Gray Neighbor, Arwin fights through a lawless city and its vast dungeon to reclaim her homeland. Known as the Crimson Princess Knight, she stands worlds apart from Matthew, the kept man who lives off her wealth and wastes his days on booze and women. But their strange bond conceals a secret. Will it lead them towards a brighter future, or drag them toward tragedy?",
       "poster": "https://image.tmdb.org/t/p/w342/q8BqS13o5Pl28k7gcrJyY4gzxTz.jpg",
       "trailer_key": "aolsK2CNTE0"
@@ -3257,7 +3392,7 @@
         "Sci-Fi & Fantasy"
       ],
       "rating": 0.0,
-      "popularity": 2.2208,
+      "popularity": 2.2382,
       "overview": "Ten years after the hero's victory over the demon lord, the once-bustling village of Beginnerville has fallen quiet. Villager works to keep The Nest, his late father's legendary item shop, afloat by picking up odd jobs. Then one day a mysterious girl with golden eyes appears before Villager, kicking off a dramatic new chapter in his otherwise ordinary life!",
       "poster": "https://image.tmdb.org/t/p/w342/7eniNBOYZSJC7JvRngPAA7UncZr.jpg",
       "trailer_key": null
@@ -3319,23 +3454,6 @@
       "trailer_key": "t0Ruh2QBpqg"
     },
     {
-      "tmdb_id": 210078,
-      "media_type": "tv",
-      "date": "2027-01-05",
-      "title": "STAT",
-      "type": "TV",
-      "platform": "ICI Radio-Canada Télé",
-      "episode_info": "S05E13 — Episode 13",
-      "genres": [
-        "Drama"
-      ],
-      "rating": 6.9,
-      "popularity": 61.2952,
-      "overview": "The daily lives of the personnel of the St-Vincent hospital in Montréal.",
-      "poster": "https://image.tmdb.org/t/p/w342/i8t2DQVBv7rfJeUerVSIWGyMLqw.jpg",
-      "trailer_key": null
-    },
-    {
       "tmdb_id": 337071,
       "media_type": "tv",
       "date": "2027-01-05",
@@ -3348,27 +3466,9 @@
         "Drama"
       ],
       "rating": 0.0,
-      "popularity": 2.83,
+      "popularity": 2.7015,
       "overview": "",
       "poster": "https://image.tmdb.org/t/p/w342/27Jk3tV05o0uZMQ3N8ACURx5Ore.jpg",
-      "trailer_key": null
-    },
-    {
-      "tmdb_id": 324599,
-      "media_type": "tv",
-      "date": "2027-01-05",
-      "title": "Tales of Matsurika: The Girl Who Never Forgets",
-      "type": "TV",
-      "platform": "TV / Streaming",
-      "episode_info": "S01E01 — 1",
-      "genres": [
-        "Animation",
-        "Drama"
-      ],
-      "rating": 0.0,
-      "popularity": 2.9035,
-      "overview": "Ko Matsurika remembers everything. She can recall the contents of any book and knows exactly where everything in the palace belongs. She's happy keeping to herself, but when Emperor Hakuyo takes an interest in her extraordinary memory, her quiet life takes an unexpected turn. The palace attendant who's always stayed behind the scenes may soon become the Bai Lou Empire's greatest hope.",
-      "poster": "https://image.tmdb.org/t/p/w342/uVtHZTdRxFJ7fSeyh5Eeu015boy.jpg",
       "trailer_key": null
     },
     {
@@ -3490,7 +3590,7 @@
         "Reality"
       ],
       "rating": 0.0,
-      "popularity": 2.2868,
+      "popularity": 2.0963,
       "overview": "",
       "poster": "https://image.tmdb.org/t/p/w342/d5wudjaHGvbjhaUXG9lY2scJxx2.jpg",
       "trailer_key": null
@@ -3709,7 +3809,7 @@
       "rating": 0.0,
       "popularity": 2.1204,
       "overview": "Inspector Rinna, who is respected by everyone as a hard-working and serious policewoman, seems to be having trouble with her work lately. The reason for this is because she loses focus. It only happens when Meishi, the detective she works with, is around... So, she makes a choice...?",
-      "poster": "https://image.tmdb.org/t/p/w342/w6OCx3CBgHVHXiVfM5VV9pCeuEa.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/m8udAf0dd85r86mPjK7mdhcgnzR.jpg",
       "trailer_key": null
     },
     {
@@ -3796,30 +3896,11 @@
       "genres": [
         "Drama"
       ],
-      "rating": 8.706,
+      "rating": 8.7,
       "popularity": 62.1472,
       "overview": "The staff of Pittsburgh's Trauma Medical Center work around the clock to save lives in an overcrowded and underfunded emergency department.",
       "poster": "https://image.tmdb.org/t/p/w342/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
       "trailer_key": "ufR_08V38sQ"
-    },
-    {
-      "tmdb_id": 306120,
-      "media_type": "tv",
-      "date": "2027-01-07",
-      "title": "The Reincarnated Elf Left on a Journey to Master His Magic and with His Extra Lifespan Became a Living Legend",
-      "type": "TV",
-      "platform": "TOKYO MX",
-      "episode_info": "S01E01 — Episode 1",
-      "genres": [
-        "Animation",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy"
-      ],
-      "rating": 0.0,
-      "popularity": 2.7631,
-      "overview": "After his ordinary life is cut short, Liese is reborn as an elf with a 1,000-year lifespan. Determined to make every minute count, he sets out on a journey of heroic feats, chance encounters, inevitable goodbyes, and a reunion with a girl he once saved. Mastering magic along the way, Liese begins to shape an everlasting legacy.",
-      "poster": "https://image.tmdb.org/t/p/w342/ihAYPRXRfIrK9x5McdssJM4NhFh.jpg",
-      "trailer_key": "B-F4BU0CzzI"
     },
     {
       "tmdb_id": 342826,
@@ -3871,7 +3952,7 @@
         "Drama"
       ],
       "rating": 0.0,
-      "popularity": 2.5654,
+      "popularity": 2.6008,
       "overview": "At a young age, Aia Utagawa was scouted as a model, but his real ambition is to become a makeup artist. One day, he meets Jun, a quiet classmate who hunches because she's ashamed of her face, covered in freckles. He convinces her to enter a school runway fashion contest together—with him doing her makeup. They make an incredible team, with Jun discovering a confidence she never knew she could show and Aia finally learning that, while it may be tough to open yourself up to failing at the one thing you care about, the difficulties can be worth facing.",
       "poster": "https://image.tmdb.org/t/p/w342/zyi6zg00ySV4bm85YVG5iG8kC2x.jpg",
       "trailer_key": null
@@ -3926,7 +4007,7 @@
         "Comedy"
       ],
       "rating": 0.0,
-      "popularity": 2.3633,
+      "popularity": 3.0868,
       "overview": "Douglas, once known as a legendary enhancement spellcaster, is now little more than your average, weak old man. On top of that, he was kicked out of the hero party, and eventually had his adventurer's license revoked... And that's how he ended up a vagabond, wandering aimlessly. After an encounter with Rabi, a cursed little girl, a new adventure begins...",
       "poster": "https://image.tmdb.org/t/p/w342/9Rt4RdY7dIr5i7MFlHRomJNRwoH.jpg",
       "trailer_key": null
@@ -4051,7 +4132,7 @@
         "Comedy"
       ],
       "rating": 0.0,
-      "popularity": 2.4526,
+      "popularity": 2.3835,
       "overview": "After orphan Teru Kurebayashi loses her beloved older brother, she finds solace in the messages she exchanges with DAISY, an enigmatic figure who can only be reached through the cell phone her brother left her. Meanwhile, mysterious Tasuku Kurosaki always seems to be around whenever Teru needs help… Could DAISY be a lot closer than Teru thinks?",
       "poster": "https://image.tmdb.org/t/p/w342/KvsPsS75ajEZuUIja0sUfkxjYO.jpg",
       "trailer_key": null
@@ -4106,7 +4187,7 @@
         "Comedy"
       ],
       "rating": 0.0,
-      "popularity": 2.66,
+      "popularity": 2.789,
       "overview": "Aspiring manga artist Uehara spirals when a publisher rejects his rom-com for its unconvincing romance. Just as he's set to quit, fellow classmate and aspiring manga artist Miyamoto confides that her work received similar feedback. Inexperienced at love, Miyamoto concocts a wild solution: fake-date to learn about real romance. Will their relationship inspire a bestseller or land in the slush pile?",
       "poster": "https://image.tmdb.org/t/p/w342/xZilnGgV97ZS7GcpOJQBX4eNAnG.jpg",
       "trailer_key": null
@@ -4124,27 +4205,9 @@
         "Comedy"
       ],
       "rating": 0.0,
-      "popularity": 2.953,
+      "popularity": 2.9343,
       "overview": "Gō Kiritani, the vice-leader of the Kurotorikai yakuza group, is assigned to look after Riyo Washizu, the daughter of the Washizugumi organization's chairman. Expecting her to be an obedient young lady, Kiritani soon discovers that Riyo has an unusual fetish, called \"Yowaraa\", seeing strong or tough people become weak and helpless. Their unexpected dynamic leads to a romantic comedy between the young heiress and her caretaker.",
       "poster": "https://image.tmdb.org/t/p/w342/mbU7JEQWGI1waT63pTltZ8nQ5wU.jpg",
-      "trailer_key": null
-    },
-    {
-      "tmdb_id": 342820,
-      "media_type": "tv",
-      "date": "2027-01-10",
-      "title": "A pen, Handcuffs, and a Common-Law Marriage",
-      "type": "TV",
-      "platform": "TOKYO MX",
-      "episode_info": "S01E01 — Episode 1",
-      "genres": [
-        "Animation",
-        "Drama"
-      ],
-      "rating": 0.0,
-      "popularity": 3.7778,
-      "overview": "",
-      "poster": "https://image.tmdb.org/t/p/w342/yqHpRCO21fHKKkMWs69GXoE6t0W.jpg",
       "trailer_key": null
     },
     {
@@ -4232,7 +4295,7 @@
         "Comedy"
       ],
       "rating": 0.0,
-      "popularity": 2.9696,
+      "popularity": 2.6565,
       "overview": "Oriko Fujido, heiress of Fujido Zaibatsu, the world's largest beverage and vending machine company, was given a town as a present for her 4th birthday. Ever since, Oriko has worked hard to help the town grow with the help of her butler and researcher, Dr. Sebastian. Now, a little over 10 years later, the town is suddenly invaded by an enormous kaiju and the ever boastful Oriko declares she must protect it! To aid her, Dr Sebastian creates an experimental energy drink. Upon drinking it, Oriko grows almost instantly into a skyscraper-sized giant. However, in her zeal to protect the town and battle the kaiju invader, Oriko also unintentionally creates havoc!",
       "poster": "https://image.tmdb.org/t/p/w342/vz62XxCwIzB0ZeB1QTuXIMkYQHu.jpg",
       "trailer_key": "VgtnNPMtSe0"
@@ -4486,23 +4549,6 @@
       "trailer_key": "P3rqVPKOKfQ"
     },
     {
-      "tmdb_id": 1473784,
-      "media_type": "movie",
-      "date": "2027-01-15",
-      "title": "Bunker",
-      "type": "CINEMA",
-      "platform": "In Theaters",
-      "genres": [
-        "Drama",
-        "Thriller"
-      ],
-      "rating": 7.5,
-      "popularity": 4.7987,
-      "overview": "When an architect accepts a morally ambiguous project — building a survivalist bunker for a tech billionaire — his wife of 17 years begins to question their relationship.",
-      "poster": "https://image.tmdb.org/t/p/w342/gPo96q7vKzoCiZlLH4T78FYStk0.jpg",
-      "trailer_key": "6Z-78xNh2KI"
-    },
-    {
       "tmdb_id": 621304,
       "media_type": "movie",
       "date": "2027-01-15",
@@ -4533,7 +4579,7 @@
         "Mystery"
       ],
       "rating": 0.0,
-      "popularity": 2.4777,
+      "popularity": 2.6838,
       "overview": "In Daechi-dong, a prestigious neighborhood fueled by academic obsession, desperate students turn to a forbidden stimulant to boost their exam scores. Instead of academic success, the drug unlocks a terrifying side effect, forcing the children to hear the whispers of vengeful spirits. As the community transforms into a hunting ground for evil forces, an exorcist priest named Antonio must risk his soul to save the possessed students.",
       "poster": "https://image.tmdb.org/t/p/w342/le0pRBLnNniyYSFNNTMd5mQELTk.jpg",
       "trailer_key": null
@@ -4593,6 +4639,40 @@
       "trailer_key": "5HK3wimDxBI"
     },
     {
+      "tmdb_id": 701244,
+      "media_type": "movie",
+      "date": "2027-01-15",
+      "title": "The Take",
+      "type": "CINEMA",
+      "platform": "In Theaters",
+      "genres": [
+        "Thriller",
+        "Crime"
+      ],
+      "rating": 0.0,
+      "popularity": 4.9614,
+      "overview": "A bank guard, a teller and a master thief play a deadly game of cons and double-crosses.",
+      "poster": "https://image.tmdb.org/t/p/w342/vxmYx1ehoLIf6E8KiY3xlXTezce.jpg",
+      "trailer_key": null
+    },
+    {
+      "tmdb_id": 701244,
+      "media_type": "movie",
+      "date": "2027-01-15",
+      "title": "The Take",
+      "type": "VOD",
+      "platform": "Netflix",
+      "genres": [
+        "Thriller",
+        "Crime"
+      ],
+      "rating": 0.0,
+      "popularity": 4.9614,
+      "overview": "A bank guard, a teller and a master thief play a deadly game of cons and double-crosses.",
+      "poster": "https://image.tmdb.org/t/p/w342/vxmYx1ehoLIf6E8KiY3xlXTezce.jpg",
+      "trailer_key": null
+    },
+    {
       "tmdb_id": 344593,
       "media_type": "tv",
       "date": "2027-01-15",
@@ -4637,7 +4717,7 @@
         "Sci-Fi & Fantasy"
       ],
       "rating": 0.0,
-      "popularity": 2.2681,
+      "popularity": 2.1453,
       "overview": "A disgraced six-term congressman dies and returns as a ghost ten years in the past, where he schemes to use the only person who can see him, a low-level civil servant, to return to power in the National Assembly.",
       "poster": "https://image.tmdb.org/t/p/w342/mhbznNyj1tIOKCLtB0cF5P3UnWu.jpg",
       "trailer_key": null
@@ -4711,7 +4791,7 @@
         "Drama",
         "War & Politics"
       ],
-      "rating": 7.374,
+      "rating": 7.373,
       "popularity": 17.9501,
       "overview": "Former Jedi Knight Ahsoka Tano investigates an emerging threat to a vulnerable galaxy.",
       "poster": "https://image.tmdb.org/t/p/w342/eiJeWeCAEZAmRppnXHiTWDcCd3Q.jpg",
@@ -4785,6 +4865,24 @@
       "overview": "Kanta Kakuhata has spent eight years as a shut-in with zero romantic experience, living under his mother's care. When she falls seriously ill, she tells him she once dreamed of him marrying a woman as beautiful as Mami Hamamiya, the pop idol on the billboard outside her hospital window. Kanta declares he will marry her, and sets out on a mission everyone calls impossible.",
       "poster": "https://image.tmdb.org/t/p/w342/xjEP00Y4ZPhujKj7LTXlzFTwQcb.jpg",
       "trailer_key": "jf5X8BDJLw4"
+    },
+    {
+      "tmdb_id": 126027,
+      "media_type": "tv",
+      "date": "2027-01-21",
+      "title": "Ghosts",
+      "type": "TV",
+      "platform": "CBS",
+      "episode_info": "S06E05 — Woodstoned",
+      "genres": [
+        "Comedy",
+        "Sci-Fi & Fantasy"
+      ],
+      "rating": 8.121,
+      "popularity": 71.1678,
+      "overview": "Samantha and Jay throw caution to the wind when they convert their recently inherited country estate into a bed-and-breakfast. Call it mislaid plans. Not only is the place falling apart, but it’s also inhabited by spirits of previous residents -- whom only Samantha can see and hear.",
+      "poster": "https://image.tmdb.org/t/p/w342/8yBQYa6AdvMY5H9CiAv0HkvF3UE.jpg",
+      "trailer_key": "kaOCCmwAhGc"
     },
     {
       "tmdb_id": 117581,
@@ -4869,7 +4967,7 @@
         "Drama"
       ],
       "rating": 0.0,
-      "popularity": 2.5949,
+      "popularity": 2.5148,
       "overview": "",
       "poster": "https://image.tmdb.org/t/p/w342/ka1gQP8dOxJyjmTfVmq083OOi2A.jpg",
       "trailer_key": null
@@ -4962,23 +5060,6 @@
       "overview": "After a man reports his wife's murder, irrefutable recordings turn against him. Can he prove his innocence despite not fully knowing his own past?",
       "poster": "https://placehold.co/342x513/18181b/a1a1aa?text=No+Poster",
       "trailer_key": "GJSG6BbZ_3I"
-    },
-    {
-      "tmdb_id": 307534,
-      "media_type": "tv",
-      "date": "2027-01-28",
-      "title": "Free Bert",
-      "type": "TV",
-      "platform": "Netflix",
-      "episode_info": "S02E01 — Episode 1",
-      "genres": [
-        "Comedy"
-      ],
-      "rating": 7.438,
-      "popularity": 5.4789,
-      "overview": "A gloriously messy dad and his equally unfiltered family cause chaos when they try to fit in with the snobby crowd at their elite new school.",
-      "poster": "https://image.tmdb.org/t/p/w342/18jsL1sUIDL3ice67KoNkq22K6m.jpg",
-      "trailer_key": "Ei-bNnwnvB0"
     },
     {
       "tmdb_id": 306888,
@@ -5272,7 +5353,7 @@
         "Drama"
       ],
       "rating": 0.0,
-      "popularity": 2.2198,
+      "popularity": 1.7875,
       "overview": "",
       "poster": "https://placehold.co/342x513/18181b/a1a1aa?text=No+Poster",
       "trailer_key": null
@@ -5289,7 +5370,7 @@
         "Drama"
       ],
       "rating": 0.0,
-      "popularity": 2.4173,
+      "popularity": 2.4328,
       "overview": "",
       "poster": "https://placehold.co/342x513/18181b/a1a1aa?text=No+Poster",
       "trailer_key": null
@@ -5306,7 +5387,7 @@
         "Drama"
       ],
       "rating": 0.0,
-      "popularity": 2.9631,
+      "popularity": 2.8922,
       "overview": "",
       "poster": "https://placehold.co/342x513/18181b/a1a1aa?text=No+Poster",
       "trailer_key": null
@@ -5327,24 +5408,6 @@
       "overview": "",
       "poster": "https://placehold.co/342x513/18181b/a1a1aa?text=No+Poster",
       "trailer_key": null
-    },
-    {
-      "tmdb_id": 336125,
-      "media_type": "tv",
-      "date": "2027-02-09",
-      "title": "The Interrogator",
-      "type": "TV",
-      "platform": "FOX",
-      "episode_info": "S01E01 — Episode 1",
-      "genres": [
-        "Mystery",
-        "Action & Adventure"
-      ],
-      "rating": 0.0,
-      "popularity": 2.8605,
-      "overview": "Follows former MI6 agent Conrad Henry and his elite team. When conventional methods fail, his quirky charm, intellect, and behavioral tactics lockpick the minds of dangerous criminals.",
-      "poster": "https://placehold.co/342x513/18181b/a1a1aa?text=No+Poster",
-      "trailer_key": "xc3g8szJsSc"
     },
     {
       "tmdb_id": 291377,
@@ -5460,8 +5523,8 @@
       "type": "CINEMA",
       "platform": "In Theaters",
       "genres": [
+        "Action",
         "Fantasy",
-        "Adventure",
         "Family"
       ],
       "rating": 0.0,
@@ -5482,7 +5545,7 @@
         "Family"
       ],
       "rating": 0.0,
-      "popularity": 2.369,
+      "popularity": 2.2124,
       "overview": "The story of a nosy mother who belatedly enrolls in college and redesigns the second act of her life.",
       "poster": "https://placehold.co/342x513/18181b/a1a1aa?text=No+Poster",
       "trailer_key": null
@@ -5534,7 +5597,7 @@
         "Sci-Fi & Fantasy",
         "Action & Adventure"
       ],
-      "rating": 8.621,
+      "rating": 8.6,
       "popularity": 55.4687,
       "overview": "Mark Grayson is a normal teenager except for the fact that his father is the most powerful superhero on the planet. Shortly after his seventeenth birthday, Mark begins to develop powers of his own and enters into his father's tutelage.",
       "poster": "https://image.tmdb.org/t/p/w342/4tblBrslcKSifMVZ3TmtT2ukMor.jpg",
@@ -5588,7 +5651,7 @@
         "Drama",
         "Mystery"
       ],
-      "rating": 7.815,
+      "rating": 7.81,
       "popularity": 18.5188,
       "overview": "A horrific murder upends the Chicago Prosecuting Attorney's Office when one of its own is suspected of the crime—leaving the accused fighting to keep his family together.",
       "poster": "https://image.tmdb.org/t/p/w342/7MXg0BxuSRWz2yKc03M40du2mrc.jpg",
@@ -5624,7 +5687,7 @@
         "Sci-Fi & Fantasy",
         "Action & Adventure"
       ],
-      "rating": 8.4,
+      "rating": 8.403,
       "popularity": 29.5563,
       "overview": "A century before the events of Game of Thrones, two unlikely heroes wandered Westeros: a young, naive but courageous knight, Ser Duncan the Tall, and his diminutive squire, Egg. Set in an age when the Targaryen line still holds the Iron Throne and the last dragon has not yet passed from living memory, great destinies, powerful foes, and dangerous exploits await these improbable and incomparable friends.",
       "poster": "https://image.tmdb.org/t/p/w342/k8yARbD9iYn2nRX2HvsopfKDN2r.jpg",
@@ -5647,6 +5710,23 @@
       "overview": "Detective Renée Ballard plunges into a web of murder and corruption as she hunts a ruthless serial killer and uncovers a sinister police conspiracy that threatens everything she stands for. With her own demons nipping at her heels, Ballard must outwit both criminals and colleagues to bring long-overdue justice to the victims and their families.",
       "poster": "https://image.tmdb.org/t/p/w342/vHQGu6ducKC7JcDU6lqWyx7tWW5.jpg",
       "trailer_key": "9nKRJGXgK0Q"
+    },
+    {
+      "tmdb_id": 1517333,
+      "media_type": "movie",
+      "date": "2027-02-26",
+      "title": "K-POP: The Debut",
+      "type": "CINEMA",
+      "platform": "In Theaters",
+      "genres": [
+        "Music",
+        "Comedy"
+      ],
+      "rating": 0.0,
+      "popularity": 5.2646,
+      "overview": "Lizzy Lee, a young Korean-American woman, has spent her life following the path her family chose for her, but when she earns a spot in a globally televised competition to form the next K-pop girl group, she travels to Seoul, South Korea, to pursue the dream she must still keep hidden.",
+      "poster": "https://image.tmdb.org/t/p/w342/9MED2GFhwsMJvYKEc9Wt7aB0S2a.jpg",
+      "trailer_key": "_eco9F8FXK0"
     },
     {
       "tmdb_id": 27562,
@@ -5762,7 +5842,7 @@
         "Comedy",
         "Drama"
       ],
-      "rating": 7.785,
+      "rating": 7.777,
       "popularity": 18.784,
       "overview": "Desperate for celebrity approval, the newly appointed head of a movie studio and his executive team at Continental Studios must juggle corporate demands with creative ambitions as they try to keep movies alive and relevant.",
       "poster": "https://image.tmdb.org/t/p/w342/2c6ofLTa5CRfeQjVA1bWiYBdxQN.jpg",
@@ -5797,7 +5877,7 @@
       "episode_info": "S01E01 — 1",
       "genres": [],
       "rating": 0.0,
-      "popularity": 2.0483,
+      "popularity": 2.1405,
       "overview": "",
       "poster": "https://placehold.co/342x513/18181b/a1a1aa?text=No+Poster",
       "trailer_key": null
@@ -5887,7 +5967,7 @@
         "Drama",
         "Mystery"
       ],
-      "rating": 0.5,
+      "rating": 4.8,
       "popularity": 13.8715,
       "overview": "The emperor gives Jinshi an order: He must grant the final wish of a concubine who passed away five years ago by returning her to her homeland. In order to return her to her family, Jinshi examines the remains, only to discover that they're in pristine condition. To solve the mystery of the remains, Jinshi drags Maomao along on a journey to Binan-shu, the southern province ruled by the Bi clan. Maomao is excited to see herbs and medicines she has never seen before, but tensions are high in the area, as pirates are viciously trying to find the treasure their late leader hid away. On the day of the concubine's funeral, a huge incident occurs, triggering a chain of events that nobody could see coming.",
       "poster": "https://image.tmdb.org/t/p/w342/2EqHHvFwcJLG1cxJTTLwefO3dfT.jpg",
@@ -5918,8 +5998,8 @@
       "type": "VOD",
       "platform": "Netflix",
       "genres": [
+        "Action",
         "Fantasy",
-        "Adventure",
         "Family"
       ],
       "rating": 0.0,
@@ -5942,27 +6022,10 @@
         "Sci-Fi & Fantasy"
       ],
       "rating": 0.0,
-      "popularity": 2.4707,
+      "popularity": 2.5591,
       "overview": "Chihiro Rokuhira is a boy who aspires to become a swordsmith, and took daily training under his father Kunishige, a renowned swordsmith. Their days, once filled with laughter, are brutally torn apart by an attack from the mysterious sorcerer organization, the Hishaku. What is stolen from them are the six Enchanted Blades—swords of immense power capable of shaping the fate of the nation—and the gentle, warm life they once shared. From that day on, everything changed. In a world engulfed in darkness, Chihiro takes up Enten, the seventh Enchanted Blade left behind by his father, and sets out on a blood-soaked path of revenge.",
       "poster": "https://image.tmdb.org/t/p/w342/lCK1VFDcbY5FJ7OXBsjtcrQEyLA.jpg",
       "trailer_key": null
-    },
-    {
-      "tmdb_id": 1397972,
-      "media_type": "movie",
-      "date": "2027-04-09",
-      "title": "Panic Carefully",
-      "type": "CINEMA",
-      "platform": "In Theaters",
-      "genres": [
-        "Crime",
-        "Thriller"
-      ],
-      "rating": 0.0,
-      "popularity": 4.677,
-      "overview": "Investigators and the FBI race to stop a horse-masked cyberterrorist who threatens the world population, ordering the system to be purged of elites who refuse to help the vulnerable.",
-      "poster": "https://image.tmdb.org/t/p/w342/lDUakE6o8tIjWfuu7QkqGGZNBi4.jpg",
-      "trailer_key": "sjLK-uc_axg"
     },
     {
       "tmdb_id": 291368,
@@ -6036,7 +6099,7 @@
       "rating": 0.0,
       "popularity": 8.1248,
       "overview": "Forty years after the events of the first Spaceballs, the galaxy is once again under threat. A threat so evil, so unstoppable, so completely lacking in any original ideas, that it has vowed to bring back the past... every last bit of it. With Lone Starr in hiding, Queen Vespa on the throne, and the Schwartz stretched thinner than a franchise releasing TV episodes theatrically, the only hope for the galaxy is Vespa's undisciplined son, Prince Starburst, and a mysterious Palace advisor named Destiny. Together, they must find Lone Starr, Yogurt, and any other iconic legacy characters fans are demanding before they discover the hard way that, while some threats you can fight, the reboot is not one of them.",
-      "poster": "https://image.tmdb.org/t/p/w342/xwwWL9qkjeTuxF3CfFtwY5UStIv.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/2Aexrr55eKl75kf4SHzx0mYFEli.jpg",
       "trailer_key": "ykEF7XkoZUY"
     },
     {
@@ -6073,6 +6136,24 @@
       "overview": "Hannah Wells tutors hockey captain Garrett Graham to win over her crush. Their deal becomes real connection as they face their pasts. Friends Logan, Dean, Tucker, and Allie navigate college life and love.",
       "poster": "https://image.tmdb.org/t/p/w342/tcPc5ZMBO4y2BtCJMe3o2nwZb2B.jpg",
       "trailer_key": "wAozjf2frxw"
+    },
+    {
+      "tmdb_id": 1177369,
+      "media_type": "movie",
+      "date": "2027-04-30",
+      "title": "The Legend of Zelda",
+      "type": "CINEMA",
+      "platform": "In Theaters",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "rating": 0.0,
+      "popularity": 4.958,
+      "overview": "A live-action adaptation of Nintendo's Legend of Zelda video game series.",
+      "poster": "https://image.tmdb.org/t/p/w342/4XuaHHQ5eR9czPZPHcaaUjekx5w.jpg",
+      "trailer_key": null
     },
     {
       "tmdb_id": 284833,
@@ -6145,7 +6226,7 @@
       "rating": 0.0,
       "popularity": 8.8805,
       "overview": "When cynical rogue Kade Auberon is confronted by his mysterious past, he is hurled into a dangerous adventure across the galaxy that puts him on a crash course with destiny.",
-      "poster": "https://image.tmdb.org/t/p/w342/1YgSWj8f6URLs3gcAV1ThmvHMgt.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/rUK3Q0MvGoUHmqh2ARsmyEWJGZZ.jpg",
       "trailer_key": "-2--8j4JRcI"
     },
     {
@@ -6225,6 +6306,24 @@
       "trailer_key": null
     },
     {
+      "tmdb_id": 248361,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "Beyond the Gates",
+      "type": "TV",
+      "platform": "CBS",
+      "episode_info": "S02E232 — Thursday, December 17, 2026",
+      "genres": [
+        "Soap",
+        "Drama"
+      ],
+      "rating": 5.895,
+      "popularity": 68.0306,
+      "overview": "A powerful and prestigious family reigns over a posh gated community with juicy secrets and scandals waiting to be uncovered.",
+      "poster": "https://image.tmdb.org/t/p/w342/ah7Flh6FSq8WWxMkzRlazSFp2AX.jpg",
+      "trailer_key": "c5y10wllcnU"
+    },
+    {
       "tmdb_id": 206559,
       "media_type": "tv",
       "date": "2026-12-17",
@@ -6256,6 +6355,24 @@
       "popularity": 228.9326,
       "overview": "Claire is surprised when she gets arrested for the murder of her childhood friend after she returns to Montpellier.",
       "poster": "https://image.tmdb.org/t/p/w342/t6jVlbPMtZOJoAOfeoR4yQmnjXM.jpg",
+      "trailer_key": null
+    },
+    {
+      "tmdb_id": 260609,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "Com si fos ahir",
+      "type": "TV",
+      "platform": "TV3",
+      "episode_info": "S10E69 — Episode 69",
+      "genres": [
+        "Drama",
+        "Soap"
+      ],
+      "rating": 6.0,
+      "popularity": 89.1686,
+      "overview": "A group of high school friends meet again after 25 years to attend the funeral of a mutual friend, and from that point on they try to recover their friendship.",
+      "poster": "https://image.tmdb.org/t/p/w342/fCc6tIeV0yOCZq1DoWmFGQX2tOM.jpg",
       "trailer_key": null
     },
     {
@@ -6422,6 +6539,23 @@
       "trailer_key": null
     },
     {
+      "tmdb_id": 2370,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "Hell's Kitchen",
+      "type": "TV",
+      "platform": "FOX",
+      "episode_info": "S25E12 — Episode 12",
+      "genres": [
+        "Reality"
+      ],
+      "rating": 6.847,
+      "popularity": 69.7175,
+      "overview": "Aspiring restaurateurs brave Ramsay and his fiery command of the kitchen as he puts the competitors through an intense culinary academy to prove they possess the right combination of ingredients to win a life-changing grand prize.",
+      "poster": "https://image.tmdb.org/t/p/w342/shOVFku8daIGRpgjTdMZBxUAvsV.jpg",
+      "trailer_key": null
+    },
+    {
       "tmdb_id": 320759,
       "media_type": "tv",
       "date": "2026-12-17",
@@ -6433,10 +6567,10 @@
         "Drama",
         "Crime"
       ],
-      "rating": 0.0,
+      "rating": 7.0,
       "popularity": 3.8762,
       "overview": "When a murder lands on a fearless journalist's desk, a sleepy small town's tangled bonds and buried secrets come undone, one devastating truth at a time.",
-      "poster": "https://image.tmdb.org/t/p/w342/k9SMusl7aw4yLe4n4s58c9pYmTO.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
       "trailer_key": null
     },
     {
@@ -6492,6 +6626,23 @@
       "overview": "Jimmy Kimmel Live! is an American late-night talk show, created and hosted by Jimmy Kimmel and broadcast on ABC.",
       "poster": "https://image.tmdb.org/t/p/w342/y7jTnhfIWXgrD4fc7DLOjwOO8nM.jpg",
       "trailer_key": "2kqZi3RoA5I"
+    },
+    {
+      "tmdb_id": 16807,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "Jornal Nacional",
+      "type": "TV",
+      "platform": "TV Globo",
+      "episode_info": "S58E301 — Episode 301",
+      "genres": [
+        "News"
+      ],
+      "rating": 7.0,
+      "popularity": 89.5258,
+      "overview": "Jornal Nacional is a Brazilian Emmy-winning primetime news program aired by Rede Globo since September 1, 1969. It was the first news program broadcast live by a television network throughout Brazil.",
+      "poster": "https://image.tmdb.org/t/p/w342/g0x9tcHp8SV8UH4yq40g5zu6phu.jpg",
+      "trailer_key": null
     },
     {
       "tmdb_id": 1900,
@@ -6560,7 +6711,7 @@
       ],
       "rating": 0.0,
       "popularity": 4.5715,
-      "overview": "Sold into the care of an unreadable, powerful man to clear a massive debt, Talay navigates a blurring line between duty and dangerous desire.",
+      "overview": "Traded to settle his father's huge casino debt, Talay braces for cruelty from his powerful new keeper, Akin—but finds unexpected care instead.",
       "poster": "https://image.tmdb.org/t/p/w342/4givOVTIWLdTZEYXE93YSkNr040.jpg",
       "trailer_key": null
     },
@@ -6611,7 +6762,7 @@
         "Drama",
         "Mystery"
       ],
-      "rating": 7.609,
+      "rating": 7.57,
       "popularity": 48.1448,
       "overview": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
       "poster": "https://image.tmdb.org/t/p/w342/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
@@ -6665,10 +6816,10 @@
         "Action & Adventure",
         "Drama"
       ],
-      "rating": 0.0,
+      "rating": 6.0,
       "popularity": 5.8938,
       "overview": "In an alternate Japan, a charismatic host runs a deadly quiz where winners get any wish and losers pay dearly. His world unravels when rebels target him.",
-      "poster": "https://image.tmdb.org/t/p/w342/3L8El6VH4CL1pdz9JgnGsHXeGra.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/bxXkZhCj5CVLgkEP1Mh4mdy8wM6.jpg",
       "trailer_key": null
     },
     {
@@ -6687,6 +6838,25 @@
       "overview": "Quotidien (nicknamed \"The French Show with the Good Lighting\" abroad) is a French daily infotainment television program broadcast in the early evening on TMC since September 12, 2016. The show is hosted by Yann Barthès and produced by Bangumi. It consists of segments and reports produced by the team of commentators and journalists surrounding Yann Barthès and features daily guests including newsmakers, intellectuals, politicians, and French and international celebrities.",
       "poster": "https://image.tmdb.org/t/p/w342/xhnbC13om5cMjt9niELHcZE1FEx.jpg",
       "trailer_key": "5AZhWu8hS8M"
+    },
+    {
+      "tmdb_id": 55216,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "Scènes de ménages",
+      "type": "TV",
+      "platform": "M6",
+      "episode_info": "S18E84 — Episode 84",
+      "genres": [
+        "Comedy",
+        "Family",
+        "Talk"
+      ],
+      "rating": 5.8,
+      "popularity": 108.9448,
+      "overview": "Scènes de ménages depicts the daily lives of several couples from different generations, illustrating with humor their arguments, tender moments and little idiosyncrasies. Each episode is made up of short sketches, in which the characters exchange scathing retorts and funny situations.",
+      "poster": "https://image.tmdb.org/t/p/w342/3pWAyqQWXqIFrwrnrRCg0CkBIH5.jpg",
+      "trailer_key": null
     },
     {
       "tmdb_id": 235484,
@@ -6794,6 +6964,43 @@
       "trailer_key": null
     },
     {
+      "tmdb_id": 72879,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "Tomorrow Is Ours",
+      "type": "TV",
+      "platform": "TF1",
+      "episode_info": "S03E79 — Episode 79",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Soap"
+      ],
+      "rating": 6.089,
+      "popularity": 247.7119,
+      "overview": "The story revolves around the people of Sète, France. Their lives are punctuated by family rivalries, romance and scenes from daily life, but also by plots involving police investigations, secrets and betrayals.",
+      "poster": "https://image.tmdb.org/t/p/w342/n6LIjlzlTFbowOik0EghVJUTysA.jpg",
+      "trailer_key": null
+    },
+    {
+      "tmdb_id": 254364,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "True Love in Disguise",
+      "type": "TV",
+      "platform": "Youku",
+      "episode_info": "S01E01 — Episode 1",
+      "genres": [
+        "Drama",
+        "Mystery"
+      ],
+      "rating": 9.0,
+      "popularity": 2.1608,
+      "overview": "Du Xian appears to be a devoted husband and loving father, but his seemingly ordinary life hides a dark secret. When a new investigation reopens a series of murders from 17 years ago, his past threatens to reveal a truth that could change everything.",
+      "poster": "https://image.tmdb.org/t/p/w342/yCzSqgdbywVeSYTkv3Q1frb5jMC.jpg",
+      "trailer_key": null
+    },
+    {
       "tmdb_id": 36361,
       "media_type": "tv",
       "date": "2026-12-17",
@@ -6820,14 +7027,14 @@
       "title": "Unaccustomed Earth",
       "type": "TV",
       "platform": "Netflix",
-      "episode_info": "S01E01 — Episode 1",
+      "episode_info": "S01E01 — Once in a Lifetime",
       "genres": [
         "Drama"
       ],
-      "rating": 0.0,
+      "rating": 6.0,
       "popularity": 4.1953,
       "overview": "When a health crisis forces a devoted mother and her family to return to the US, she confronts buried desires that upend her Indian American community.",
-      "poster": "https://image.tmdb.org/t/p/w342/woKoBzADQDl6roxcCERAnGLgYf9.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
       "trailer_key": "2UUB54kGsKM"
     },
     {
@@ -6850,6 +7057,24 @@
       "trailer_key": null
     },
     {
+      "tmdb_id": 297921,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "Warriors Brisk in Snow",
+      "type": "TV",
+      "platform": "Tencent Video",
+      "episode_info": "S01E01 — Episode 1",
+      "genres": [
+        "Animation",
+        "Action & Adventure"
+      ],
+      "rating": 0.0,
+      "popularity": 1.8312,
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w342/nR95vtYD7qiJQViDdBlAQ6HFHX4.jpg",
+      "trailer_key": null
+    },
+    {
       "tmdb_id": 22980,
       "media_type": "tv",
       "date": "2026-12-17",
@@ -6868,20 +7093,21 @@
       "trailer_key": null
     },
     {
-      "tmdb_id": 63613,
+      "tmdb_id": 63452,
       "media_type": "tv",
       "date": "2026-12-17",
-      "title": "Young Doctors",
+      "title": "Wer weiß denn sowas?",
       "type": "TV",
       "platform": "Das Erste",
-      "episode_info": "S12E22 — Episode 22",
+      "episode_info": "S12E34 — Episode 34",
       "genres": [
-        "Drama"
+        "Reality",
+        "Family"
       ],
-      "rating": 6.778,
-      "popularity": 60.1473,
-      "overview": "The spin-off to the original series 'In aller Freundschaft' focuses on the young doctors in a fictional clinic in Erfurt. In this emotional drama series, hospital staffers and patients navigate life's challenges.",
-      "poster": "https://image.tmdb.org/t/p/w342/mNGHuwsxs6KlwymfgOdPKisfBBe.jpg",
+      "rating": 7.4,
+      "popularity": 76.3492,
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w342/abKjah96esLWObidBcWmvKJv61E.jpg",
       "trailer_key": null
     },
     {
@@ -6895,7 +7121,7 @@
       "genres": [
         "Drama"
       ],
-      "rating": 7.6,
+      "rating": 7.5,
       "popularity": 78.7512,
       "overview": "After being betrayed and killed in her first life, noblewoman Yun Chu is given a second chance and returns with a cold, calculated resolve. Using wit and subtle manipulation, she moves through the treacherous royal court to exact revenge on those who ruined her, while fighting to seize control of her own destiny in a world ruled by power and betrayal.",
       "poster": "https://image.tmdb.org/t/p/w342/w7ESXIZRr53e09X9uJ6QugUk6it.jpg",
@@ -6949,7 +7175,7 @@
       ],
       "rating": 0.0,
       "popularity": 0.8967,
-      "overview": "",
+      "overview": "Megastar Chiranjeevi hosts icons across generations for candid conversations, then rewinds with AI companion Siru to the stories behind the headlines.",
       "poster": "https://image.tmdb.org/t/p/w342/lFflaQ1IRzf4nmHrp6M6voqFXQt.jpg",
       "trailer_key": null
     },
@@ -7201,23 +7427,6 @@
       "trailer_key": "RcmHsuZ9v1Y"
     },
     {
-      "tmdb_id": 69303,
-      "media_type": "tv",
-      "date": "2026-12-18",
-      "title": "MasterChef Junior",
-      "type": "TV",
-      "platform": "La 1",
-      "episode_info": "S12E01 — Episode 1",
-      "genres": [
-        "Reality"
-      ],
-      "rating": 6.6,
-      "popularity": 5.7725,
-      "overview": "A Spanish competitive reality television cooking show based on the British television cooking game show of the same title.",
-      "poster": "https://image.tmdb.org/t/p/w342/qW0l2WCnd9AgyxgqMSHa7T3VPf0.jpg",
-      "trailer_key": null
-    },
-    {
       "tmdb_id": 344510,
       "media_type": "tv",
       "date": "2026-12-18",
@@ -7321,7 +7530,7 @@
         "Mystery"
       ],
       "rating": 9.0,
-      "popularity": 2.3954,
+      "popularity": 2.757,
       "overview": "Prosecutor Xu Rulin faces off against his former apprentice, Luo Xun, now a lawyer. As their rivalry unfolds, they come to understand each other’s intentions, finding common ground in their shared pursuit of justice.",
       "poster": "https://image.tmdb.org/t/p/w342/t4OXPn833JqUpmOrin4H7M6WD7s.jpg",
       "trailer_key": null
@@ -7342,6 +7551,26 @@
       "popularity": 80.8679,
       "overview": "An action-packed preschool series about an adorable jet plane named Jett who travels the world delivering packages to children. On every delivery, Jett encounters a new problem that the he and his friends the Super Wings must work together to solve!",
       "poster": "https://image.tmdb.org/t/p/w342/lu2DNsIQgn1Jb6djHvrqJSUQXXl.jpg",
+      "trailer_key": null
+    },
+    {
+      "tmdb_id": 107116,
+      "media_type": "tv",
+      "date": "2026-12-18",
+      "title": "Supreme God Emperor",
+      "type": "TV",
+      "platform": "Tencent Video",
+      "episode_info": "S01E667 — Episode 667",
+      "genres": [
+        "Animation",
+        "Sci-Fi & Fantasy",
+        "Drama",
+        "Action & Adventure"
+      ],
+      "rating": 7.2,
+      "popularity": 63.911,
+      "overview": "Ten thousand years after his betrayal, Immortal King Mu Yun awakens in the body of a \"useless\" young man. With hidden alchemy skills and the Slaughter Immortal Diagram, he cures Qin Mengyao, uncovering her Ice Phoenix spirit. As their bond grows, jealous rival Dongfang Yu seeks revenge. Mu Yun embarks on a training journey—unaware assassins await their chance to strike.",
+      "poster": "https://image.tmdb.org/t/p/w342/jRVxGrTpUY1dOM1Yf5gt86YjQ46.jpg",
       "trailer_key": null
     },
     {
@@ -7399,23 +7628,6 @@
       "trailer_key": null
     },
     {
-      "tmdb_id": 63706,
-      "media_type": "tv",
-      "date": "2026-12-18",
-      "title": "The Last Leg",
-      "type": "TV",
-      "platform": "Channel 4",
-      "episode_info": "S35E10 — Episode 10",
-      "genres": [
-        "Talk"
-      ],
-      "rating": 5.667,
-      "popularity": 60.0477,
-      "overview": "Adam Hills and co-hosts Josh Widdicombe and Alex Brooker provide some offbeat commentary on the significant moments of the past seven days.",
-      "poster": "https://image.tmdb.org/t/p/w342/4euDsPzadRhz0m5CZhQlKcgbZGI.jpg",
-      "trailer_key": null
-    },
-    {
       "tmdb_id": 153312,
       "media_type": "tv",
       "date": "2026-12-18",
@@ -7463,7 +7675,7 @@
         "Animation",
         "Action & Adventure"
       ],
-      "rating": 8.572,
+      "rating": 8.6,
       "popularity": 61.8127,
       "overview": "A poor and ordinary boy from a village joins a minor sect in Jiang Hu and becomes an Unofficial Disciple by chance. How will Han Li, a commoner by birth, establish a foothold for himself in his sect? With his mediocre aptitude, he must successfully traverse the treacherous path of cultivation and avoid the notice of those who may do him harm. This is a story of an ordinary mortal who, against all odds, clashes with devilish demons and ancient celestials in order to find his own path towards immortality.",
       "poster": "https://image.tmdb.org/t/p/w342/rXX12X3Lx7jmlvfUc3glIwJVLCH.jpg",
@@ -7578,7 +7790,7 @@
         "Action & Adventure"
       ],
       "rating": 0.0,
-      "popularity": 2.3125,
+      "popularity": 2.2847,
       "overview": "After witnessing a celebrity's murder, a young musician goes undercover to expose the killer while falling for the officer protecting him.",
       "poster": "https://image.tmdb.org/t/p/w342/kFWMoeTYbUtv7gxjrQKuPYCgjLd.jpg",
       "trailer_key": null
@@ -7620,6 +7832,24 @@
       "trailer_key": null
     },
     {
+      "tmdb_id": 231620,
+      "media_type": "tv",
+      "date": "2026-12-19",
+      "title": "Natural High",
+      "type": "TV",
+      "platform": "Tencent Video",
+      "episode_info": "S04E50 — Episode 50",
+      "genres": [
+        "Reality",
+        "Comedy"
+      ],
+      "rating": 6.7,
+      "popularity": 64.7575,
+      "overview": "Come and join Shen Teng and his friends as they step away from the bustling crowded cities and reconnect with the beautiful wild nature.",
+      "poster": "https://image.tmdb.org/t/p/w342/oC2MuEWxnLVTyYw70XoK2HFf7nW.jpg",
+      "trailer_key": null
+    },
+    {
       "tmdb_id": 343332,
       "media_type": "tv",
       "date": "2026-12-19",
@@ -7629,7 +7859,7 @@
       "episode_info": "S01E01 — Episode 1",
       "genres": [],
       "rating": 0.0,
-      "popularity": 2.4038,
+      "popularity": 2.2464,
       "overview": "“Saturday Night Live” is getting a French makeover, titled “SNL France,” the new French adaptation airs on pay-TV channel Canal+, which has broadcast the original American “SNL” for more than a decade. The 52-minute episodes air live in front of a studio audience, featuring a 10-member comedy ensemble, topical sketches, pre-recorded segments and live musical performances.",
       "poster": "https://image.tmdb.org/t/p/w342/897str3Wa2fi2266zxxoNyVL4FO.jpg",
       "trailer_key": null
@@ -7650,23 +7880,6 @@
       "popularity": 167.4146,
       "overview": "A late-night live television sketch comedy and variety show created by Lorne Michaels. The show's comedy sketches, which parody contemporary culture and politics, are performed by a large and varying cast of repertory and newer cast members. Each episode is hosted by a celebrity guest, who usually delivers an opening monologue and performs in sketches with the cast, and features performances by a musical guest.",
       "poster": "https://image.tmdb.org/t/p/w342/s1cZBqbMwAF3w8S3Yo0j5nr2Yuo.jpg",
-      "trailer_key": null
-    },
-    {
-      "tmdb_id": 1711,
-      "media_type": "tv",
-      "date": "2026-12-19",
-      "title": "Strictly Come Dancing",
-      "type": "TV",
-      "platform": "BBC One",
-      "episode_info": "S24E25 — The Final",
-      "genres": [
-        "Reality"
-      ],
-      "rating": 6.0,
-      "popularity": 60.8017,
-      "overview": "A dance competition where celebrities compete to be crowned the winner. Who is kicked out of the competition each week is decided by the judges scores and viewer votes. Are today's celebrities fleet of foot or do they have two left feet?",
-      "poster": "https://image.tmdb.org/t/p/w342/b9Ki18BAlZqtU28THIgUkSfnq8T.jpg",
       "trailer_key": null
     },
     {
@@ -7822,7 +8035,7 @@
         "Drama",
         "Mystery"
       ],
-      "rating": 8.547,
+      "rating": 8.546,
       "popularity": 89.2821,
       "overview": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
       "poster": "https://image.tmdb.org/t/p/w342/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
@@ -7990,6 +8203,24 @@
       "popularity": 160.6062,
       "overview": "Tatort is a long-running German/Austrian/Swiss crime television series set in various parts of these countries. The show is broadcast on the channels of ARD in Germany, ORF in Austria and SF1 in Switzerland.",
       "poster": "https://image.tmdb.org/t/p/w342/yh43TKi9himQWhzrlWBxV8WjsFn.jpg",
+      "trailer_key": null
+    },
+    {
+      "tmdb_id": 64369,
+      "media_type": "tv",
+      "date": "2026-12-20",
+      "title": "TV Animal Farm",
+      "type": "TV",
+      "platform": "SBS",
+      "episode_info": "S01E1301 — Episode 1301",
+      "genres": [
+        "Family",
+        "Reality"
+      ],
+      "rating": 7.6,
+      "popularity": 128.2085,
+      "overview": "A variety show where touching true stories of human-animal relationship are introduced.",
+      "poster": "https://image.tmdb.org/t/p/w342/1KlFhfN7PEWXHo70w8XejLyNdam.jpg",
       "trailer_key": null
     },
     {
@@ -8170,6 +8401,25 @@
       "trailer_key": null
     },
     {
+      "tmdb_id": 327273,
+      "media_type": "tv",
+      "date": "2026-12-21",
+      "title": "The Four of Us",
+      "type": "TV",
+      "platform": "Netflix",
+      "episode_info": "S01E44 — Episode 44",
+      "genres": [
+        "Soap",
+        "Drama",
+        "Family"
+      ],
+      "rating": 9.5,
+      "popularity": 6.3085,
+      "overview": "The Four of Us is a South African telenovela which is a family drama centred on the influential Dhlomo family in which old wounds, power struggles and long-held resentments threaten to tear the family apart. After their father's death, siblings Bobbi and Busani Dhlomo battle for wealth, power and control of their family legacy.",
+      "poster": "https://image.tmdb.org/t/p/w342/xW8iMCoNwj6EfwuSqWrWZzJTaCw.jpg",
+      "trailer_key": "lO1lMPzh4Zs"
+    },
+    {
       "tmdb_id": 7967,
       "media_type": "tv",
       "date": "2026-12-21",
@@ -8234,7 +8484,7 @@
       "genres": [
         "Drama"
       ],
-      "rating": 8.9,
+      "rating": 8.7,
       "popularity": 1997.0737,
       "overview": "Fleeing a bloody incident in Cyprus with his friend Kadir, Eşref Tek opens Istanbul's highest-stakes secret casino to buy a $1M classic car, the last memory of his childhood love, Rüya. Crossing paths with The Orphans and facing a tough test when gambling baron Tayfun's daughter, Derin, falls in love with him, Eşref enters a major war against Istanbul's dark underworld.",
       "poster": "https://image.tmdb.org/t/p/w342/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
@@ -8288,7 +8538,7 @@
         "Mystery",
         "Crime"
       ],
-      "rating": 8.387,
+      "rating": 8.4,
       "popularity": 209.881,
       "overview": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
       "poster": "https://image.tmdb.org/t/p/w342/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
@@ -8323,7 +8573,7 @@
         "Comedy",
         "Drama"
       ],
-      "rating": 7.4,
+      "rating": 7.378,
       "popularity": 45.1384,
       "overview": "Pryce Cahill was headed for golf greatness when an on-course meltdown derailed his career. Now struggling to stay afloat, he goes all in to mentor Santi—a teenage phenom with immense potential—and maybe save himself.",
       "poster": "https://image.tmdb.org/t/p/w342/3zkHz1s4PpukMJRs3npzbGK10iV.jpg",
@@ -8431,7 +8681,7 @@
       "genres": [
         "Reality"
       ],
-      "rating": 7.314,
+      "rating": 7.3,
       "popularity": 31.6002,
       "overview": "I gathered 1,000 people to fight for $5,000,000, the LARGEST cash prize in TV history! We're also giving away a private island, Lamborghinis, and millions more in cash throughout the competition! Go watch to see the greatest show ever made!",
       "poster": "https://image.tmdb.org/t/p/w342/pxuXTR0iyBm2bMVzP5U9W9JA1JF.jpg",
@@ -8647,7 +8897,7 @@
       "rating": 0.0,
       "popularity": 16.6213,
       "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
-      "poster": "https://image.tmdb.org/t/p/w342/74fHULlTBMGGLusfFBVAkMAZbce.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/ig2wp3Z937gFbfW5UjKaazsZwXE.jpg",
       "trailer_key": null
     },
     {
@@ -8707,24 +8957,6 @@
       "trailer_key": "kHU6xA3l_Fw"
     },
     {
-      "tmdb_id": 334919,
-      "media_type": "tv",
-      "date": "2026-12-25",
-      "title": "Call the Midwife: Sisters in Arms",
-      "type": "TV",
-      "platform": "BBC One",
-      "episode_info": "S01E01 — Episode 1",
-      "genres": [
-        "Drama",
-        "War & Politics"
-      ],
-      "rating": 0.0,
-      "popularity": 2.7984,
-      "overview": "In September 1939, Nonnatus House is the beating heart of the East End community of Poplar. The nurses and nuns dedicate their lives to mothers, babies and the poor. But there is no gas and air, no penicillin, no cure for TB, and no welfare state. Then war is declared — and life gets even harder. While bombs rain from the sky, women give birth underground, families are shattered and whole streets are reduced to ruins. But courage and resilience triumphs as the community unites to survive.",
-      "poster": "https://image.tmdb.org/t/p/w342/YCH3NPIVeJW9eK2JSnIwv5KEjY.jpg",
-      "trailer_key": null
-    },
-    {
       "tmdb_id": 328208,
       "media_type": "tv",
       "date": "2026-12-25",
@@ -8736,7 +8968,7 @@
         "Drama"
       ],
       "rating": 0.0,
-      "popularity": 2.1581,
+      "popularity": 2.4219,
       "overview": "Carl is hired to work in a new, authoritarian regime alongside many different co-workers where they are required to complete \"forms\" to keep their jobs. But the job comes with a lot of pressure, and Carl doesn't know how long he can last.",
       "poster": "https://placehold.co/342x513/18181b/a1a1aa?text=No+Poster",
       "trailer_key": null
@@ -8837,26 +9069,9 @@
         "Reality"
       ],
       "rating": 0.0,
-      "popularity": 2.1087,
+      "popularity": 2.0402,
       "overview": "",
       "poster": "https://image.tmdb.org/t/p/w342/1EIoNGqTyYcaoyupIEmqF4XUz86.jpg",
-      "trailer_key": null
-    },
-    {
-      "tmdb_id": 335072,
-      "media_type": "tv",
-      "date": "2026-12-26",
-      "title": "ヒマチの嬢王",
-      "type": "TV",
-      "platform": "DMM TV",
-      "episode_info": "S01E01 — Episode 1",
-      "genres": [
-        "Drama"
-      ],
-      "rating": 0.0,
-      "popularity": 2.687,
-      "overview": "",
-      "poster": "https://image.tmdb.org/t/p/w342/tUnpu5YKZsUH6noOZv2fQoboH2Y.jpg",
       "trailer_key": null
     },
     {
@@ -8946,7 +9161,7 @@
         "Reality"
       ],
       "rating": 0.0,
-      "popularity": 2.1044,
+      "popularity": 2.3436,
       "overview": "",
       "poster": "https://placehold.co/342x513/18181b/a1a1aa?text=No+Poster",
       "trailer_key": null
@@ -8969,23 +9184,6 @@
       "trailer_key": null
     },
     {
-      "tmdb_id": 304929,
-      "media_type": "tv",
-      "date": "2026-12-31",
-      "title": "Monarch of the Glen",
-      "type": "TV",
-      "platform": "5",
-      "episode_info": "S01E01 — Episode 1",
-      "genres": [
-        "Drama"
-      ],
-      "rating": 0.0,
-      "popularity": 1.7128,
-      "overview": "When high-flying London lawyer Isla Campbell finds herself back at her family's crumbling Highland estate for her estranged father's funeral, she expects to be gone in days. Instead, she discovers she has inherited a million-pound debt, a bank closing in, and a brother who refuses to let go of their ancestral home.",
-      "poster": "https://placehold.co/342x513/18181b/a1a1aa?text=No+Poster",
-      "trailer_key": null
-    },
-    {
       "tmdb_id": 46195,
       "media_type": "tv",
       "date": "2026-12-31",
@@ -9004,6 +9202,24 @@
       "overview": "Koyomi Araragi, a high school student, finds himself constantly encountering girls afflicted by supernatural \"oddities.\" He dedicates himself to helping them, often with the aid of the eccentric specialist Meme Oshino. Each arc talks about a different girl's unique struggle and the mysterious cause of their affliction. The series explores themes of adolescence, personal growth, and the complexities of human relationships. It's known for its witty dialogue, stylistic animation, and unique narrative structure.",
       "poster": "https://image.tmdb.org/t/p/w342/zCEjjb1NH3LLsWeZx47wOeqkezf.jpg",
       "trailer_key": "PugZi9QKL64"
+    },
+    {
+      "tmdb_id": 124003,
+      "media_type": "tv",
+      "date": "2026-12-31",
+      "title": "Perfect World",
+      "type": "TV",
+      "platform": "Tencent Video",
+      "episode_info": "S01E289 — Episode 289",
+      "genres": [
+        "Animation",
+        "Action & Adventure"
+      ],
+      "rating": 8.0,
+      "popularity": 63.02,
+      "overview": "Born into a unique world where villages fight to gain power and control, the main character, Shi Hao, is a genius blessed by the heavens born under the poorest of conditions. His clan, however, has a mysterious past. To rise up and become the genius he is meant to be, the clan goes through every effort to aid his cultivation as they battle through fanatical monsters and engage in power struggles with other clans. His journey will bring him through unknown lands until he is able to become a person that can truly shake the world.",
+      "poster": "https://image.tmdb.org/t/p/w342/qy60bm9admmgpkmcPeW4BvRjjVm.jpg",
+      "trailer_key": "RanmBoFg7o8"
     },
     {
       "tmdb_id": 339650,
@@ -9261,7 +9477,7 @@
         "Sci-Fi & Fantasy"
       ],
       "rating": 0.0,
-      "popularity": 2.7279,
+      "popularity": 2.9922,
       "overview": "In Gray Neighbor, Arwin fights through a lawless city and its vast dungeon to reclaim her homeland. Known as the Crimson Princess Knight, she stands worlds apart from Matthew, the kept man who lives off her wealth and wastes his days on booze and women. But their strange bond conceals a secret. Will it lead them towards a brighter future, or drag them toward tragedy?",
       "poster": "https://image.tmdb.org/t/p/w342/q8BqS13o5Pl28k7gcrJyY4gzxTz.jpg",
       "trailer_key": "aolsK2CNTE0"
@@ -9353,7 +9569,7 @@
         "Sci-Fi & Fantasy"
       ],
       "rating": 0.0,
-      "popularity": 2.2208,
+      "popularity": 2.2382,
       "overview": "Ten years after the hero's victory over the demon lord, the once-bustling village of Beginnerville has fallen quiet. Villager works to keep The Nest, his late father's legendary item shop, afloat by picking up odd jobs. Then one day a mysterious girl with golden eyes appears before Villager, kicking off a dramatic new chapter in his otherwise ordinary life!",
       "poster": "https://image.tmdb.org/t/p/w342/7eniNBOYZSJC7JvRngPAA7UncZr.jpg",
       "trailer_key": null
@@ -9415,23 +9631,6 @@
       "trailer_key": "t0Ruh2QBpqg"
     },
     {
-      "tmdb_id": 210078,
-      "media_type": "tv",
-      "date": "2027-01-05",
-      "title": "STAT",
-      "type": "TV",
-      "platform": "ICI Radio-Canada Télé",
-      "episode_info": "S05E13 — Episode 13",
-      "genres": [
-        "Drama"
-      ],
-      "rating": 6.9,
-      "popularity": 61.2952,
-      "overview": "The daily lives of the personnel of the St-Vincent hospital in Montréal.",
-      "poster": "https://image.tmdb.org/t/p/w342/i8t2DQVBv7rfJeUerVSIWGyMLqw.jpg",
-      "trailer_key": null
-    },
-    {
       "tmdb_id": 337071,
       "media_type": "tv",
       "date": "2027-01-05",
@@ -9444,27 +9643,9 @@
         "Drama"
       ],
       "rating": 0.0,
-      "popularity": 2.83,
+      "popularity": 2.7015,
       "overview": "",
       "poster": "https://image.tmdb.org/t/p/w342/27Jk3tV05o0uZMQ3N8ACURx5Ore.jpg",
-      "trailer_key": null
-    },
-    {
-      "tmdb_id": 324599,
-      "media_type": "tv",
-      "date": "2027-01-05",
-      "title": "Tales of Matsurika: The Girl Who Never Forgets",
-      "type": "TV",
-      "platform": "TV / Streaming",
-      "episode_info": "S01E01 — 1",
-      "genres": [
-        "Animation",
-        "Drama"
-      ],
-      "rating": 0.0,
-      "popularity": 2.9035,
-      "overview": "Ko Matsurika remembers everything. She can recall the contents of any book and knows exactly where everything in the palace belongs. She's happy keeping to herself, but when Emperor Hakuyo takes an interest in her extraordinary memory, her quiet life takes an unexpected turn. The palace attendant who's always stayed behind the scenes may soon become the Bai Lou Empire's greatest hope.",
-      "poster": "https://image.tmdb.org/t/p/w342/uVtHZTdRxFJ7fSeyh5Eeu015boy.jpg",
       "trailer_key": null
     },
     {
@@ -9586,7 +9767,7 @@
         "Reality"
       ],
       "rating": 0.0,
-      "popularity": 2.2868,
+      "popularity": 2.0963,
       "overview": "",
       "poster": "https://image.tmdb.org/t/p/w342/d5wudjaHGvbjhaUXG9lY2scJxx2.jpg",
       "trailer_key": null
@@ -9822,7 +10003,7 @@
       "rating": 0.0,
       "popularity": 2.1204,
       "overview": "Inspector Rinna, who is respected by everyone as a hard-working and serious policewoman, seems to be having trouble with her work lately. The reason for this is because she loses focus. It only happens when Meishi, the detective she works with, is around... So, she makes a choice...?",
-      "poster": "https://image.tmdb.org/t/p/w342/w6OCx3CBgHVHXiVfM5VV9pCeuEa.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/m8udAf0dd85r86mPjK7mdhcgnzR.jpg",
       "trailer_key": null
     },
     {
@@ -9909,30 +10090,11 @@
       "genres": [
         "Drama"
       ],
-      "rating": 8.706,
+      "rating": 8.7,
       "popularity": 62.1472,
       "overview": "The staff of Pittsburgh's Trauma Medical Center work around the clock to save lives in an overcrowded and underfunded emergency department.",
       "poster": "https://image.tmdb.org/t/p/w342/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
       "trailer_key": "ufR_08V38sQ"
-    },
-    {
-      "tmdb_id": 306120,
-      "media_type": "tv",
-      "date": "2027-01-07",
-      "title": "The Reincarnated Elf Left on a Journey to Master His Magic and with His Extra Lifespan Became a Living Legend",
-      "type": "TV",
-      "platform": "TOKYO MX",
-      "episode_info": "S01E01 — Episode 1",
-      "genres": [
-        "Animation",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy"
-      ],
-      "rating": 0.0,
-      "popularity": 2.7631,
-      "overview": "After his ordinary life is cut short, Liese is reborn as an elf with a 1,000-year lifespan. Determined to make every minute count, he sets out on a journey of heroic feats, chance encounters, inevitable goodbyes, and a reunion with a girl he once saved. Mastering magic along the way, Liese begins to shape an everlasting legacy.",
-      "poster": "https://image.tmdb.org/t/p/w342/ihAYPRXRfIrK9x5McdssJM4NhFh.jpg",
-      "trailer_key": "B-F4BU0CzzI"
     },
     {
       "tmdb_id": 1421903,
@@ -9946,7 +10108,7 @@
       ],
       "rating": 0.0,
       "popularity": 22.3152,
-      "overview": "A harrowing tale of devotion, damnation and the devil within.",
+      "overview": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
       "poster": "https://image.tmdb.org/t/p/w342/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
       "trailer_key": "CL1EFACsWag"
     },
@@ -10000,7 +10162,7 @@
         "Drama"
       ],
       "rating": 0.0,
-      "popularity": 2.5654,
+      "popularity": 2.6008,
       "overview": "At a young age, Aia Utagawa was scouted as a model, but his real ambition is to become a makeup artist. One day, he meets Jun, a quiet classmate who hunches because she's ashamed of her face, covered in freckles. He convinces her to enter a school runway fashion contest together—with him doing her makeup. They make an incredible team, with Jun discovering a confidence she never knew she could show and Aia finally learning that, while it may be tough to open yourself up to failing at the one thing you care about, the difficulties can be worth facing.",
       "poster": "https://image.tmdb.org/t/p/w342/zyi6zg00ySV4bm85YVG5iG8kC2x.jpg",
       "trailer_key": null
@@ -10055,7 +10217,7 @@
         "Comedy"
       ],
       "rating": 0.0,
-      "popularity": 2.3633,
+      "popularity": 3.0868,
       "overview": "Douglas, once known as a legendary enhancement spellcaster, is now little more than your average, weak old man. On top of that, he was kicked out of the hero party, and eventually had his adventurer's license revoked... And that's how he ended up a vagabond, wandering aimlessly. After an encounter with Rabi, a cursed little girl, a new adventure begins...",
       "poster": "https://image.tmdb.org/t/p/w342/9Rt4RdY7dIr5i7MFlHRomJNRwoH.jpg",
       "trailer_key": null
@@ -10163,7 +10325,7 @@
         "Comedy"
       ],
       "rating": 0.0,
-      "popularity": 2.4526,
+      "popularity": 2.3835,
       "overview": "After orphan Teru Kurebayashi loses her beloved older brother, she finds solace in the messages she exchanges with DAISY, an enigmatic figure who can only be reached through the cell phone her brother left her. Meanwhile, mysterious Tasuku Kurosaki always seems to be around whenever Teru needs help… Could DAISY be a lot closer than Teru thinks?",
       "poster": "https://image.tmdb.org/t/p/w342/KvsPsS75ajEZuUIja0sUfkxjYO.jpg",
       "trailer_key": null
@@ -10218,7 +10380,7 @@
         "Comedy"
       ],
       "rating": 0.0,
-      "popularity": 2.66,
+      "popularity": 2.789,
       "overview": "Aspiring manga artist Uehara spirals when a publisher rejects his rom-com for its unconvincing romance. Just as he's set to quit, fellow classmate and aspiring manga artist Miyamoto confides that her work received similar feedback. Inexperienced at love, Miyamoto concocts a wild solution: fake-date to learn about real romance. Will their relationship inspire a bestseller or land in the slush pile?",
       "poster": "https://image.tmdb.org/t/p/w342/xZilnGgV97ZS7GcpOJQBX4eNAnG.jpg",
       "trailer_key": null
@@ -10236,27 +10398,9 @@
         "Comedy"
       ],
       "rating": 0.0,
-      "popularity": 2.953,
+      "popularity": 2.9343,
       "overview": "Gō Kiritani, the vice-leader of the Kurotorikai yakuza group, is assigned to look after Riyo Washizu, the daughter of the Washizugumi organization's chairman. Expecting her to be an obedient young lady, Kiritani soon discovers that Riyo has an unusual fetish, called \"Yowaraa\", seeing strong or tough people become weak and helpless. Their unexpected dynamic leads to a romantic comedy between the young heiress and her caretaker.",
       "poster": "https://image.tmdb.org/t/p/w342/mbU7JEQWGI1waT63pTltZ8nQ5wU.jpg",
-      "trailer_key": null
-    },
-    {
-      "tmdb_id": 342820,
-      "media_type": "tv",
-      "date": "2027-01-10",
-      "title": "A pen, Handcuffs, and a Common-Law Marriage",
-      "type": "TV",
-      "platform": "TOKYO MX",
-      "episode_info": "S01E01 — Episode 1",
-      "genres": [
-        "Animation",
-        "Drama"
-      ],
-      "rating": 0.0,
-      "popularity": 3.7778,
-      "overview": "",
-      "poster": "https://image.tmdb.org/t/p/w342/yqHpRCO21fHKKkMWs69GXoE6t0W.jpg",
       "trailer_key": null
     },
     {
@@ -10344,7 +10488,7 @@
         "Comedy"
       ],
       "rating": 0.0,
-      "popularity": 2.9696,
+      "popularity": 2.6565,
       "overview": "Oriko Fujido, heiress of Fujido Zaibatsu, the world's largest beverage and vending machine company, was given a town as a present for her 4th birthday. Ever since, Oriko has worked hard to help the town grow with the help of her butler and researcher, Dr. Sebastian. Now, a little over 10 years later, the town is suddenly invaded by an enormous kaiju and the ever boastful Oriko declares she must protect it! To aid her, Dr Sebastian creates an experimental energy drink. Upon drinking it, Oriko grows almost instantly into a skyscraper-sized giant. However, in her zeal to protect the town and battle the kaiju invader, Oriko also unintentionally creates havoc!",
       "poster": "https://image.tmdb.org/t/p/w342/vz62XxCwIzB0ZeB1QTuXIMkYQHu.jpg",
       "trailer_key": "VgtnNPMtSe0"
@@ -10615,23 +10759,6 @@
       "trailer_key": "P3rqVPKOKfQ"
     },
     {
-      "tmdb_id": 1473784,
-      "media_type": "movie",
-      "date": "2027-01-15",
-      "title": "Bunker",
-      "type": "CINEMA",
-      "platform": "In Theaters",
-      "genres": [
-        "Drama",
-        "Thriller"
-      ],
-      "rating": 7.5,
-      "popularity": 4.7987,
-      "overview": "When an architect accepts a morally ambiguous project — building a survivalist bunker for a tech billionaire — his wife of 17 years begins to question their relationship.",
-      "poster": "https://image.tmdb.org/t/p/w342/gPo96q7vKzoCiZlLH4T78FYStk0.jpg",
-      "trailer_key": "6Z-78xNh2KI"
-    },
-    {
       "tmdb_id": 621304,
       "media_type": "movie",
       "date": "2027-01-15",
@@ -10662,7 +10789,7 @@
         "Mystery"
       ],
       "rating": 0.0,
-      "popularity": 2.4777,
+      "popularity": 2.6838,
       "overview": "In Daechi-dong, a prestigious neighborhood fueled by academic obsession, desperate students turn to a forbidden stimulant to boost their exam scores. Instead of academic success, the drug unlocks a terrifying side effect, forcing the children to hear the whispers of vengeful spirits. As the community transforms into a hunting ground for evil forces, an exorcist priest named Antonio must risk his soul to save the possessed students.",
       "poster": "https://image.tmdb.org/t/p/w342/le0pRBLnNniyYSFNNTMd5mQELTk.jpg",
       "trailer_key": null
@@ -10722,6 +10849,40 @@
       "trailer_key": "5HK3wimDxBI"
     },
     {
+      "tmdb_id": 701244,
+      "media_type": "movie",
+      "date": "2027-01-15",
+      "title": "The Take",
+      "type": "CINEMA",
+      "platform": "In Theaters",
+      "genres": [
+        "Thriller",
+        "Crime"
+      ],
+      "rating": 0.0,
+      "popularity": 4.9614,
+      "overview": "A bank guard, a teller and a master thief play a deadly game of cons and double-crosses.",
+      "poster": "https://image.tmdb.org/t/p/w342/vxmYx1ehoLIf6E8KiY3xlXTezce.jpg",
+      "trailer_key": null
+    },
+    {
+      "tmdb_id": 701244,
+      "media_type": "movie",
+      "date": "2027-01-15",
+      "title": "The Take",
+      "type": "VOD",
+      "platform": "Netflix",
+      "genres": [
+        "Thriller",
+        "Crime"
+      ],
+      "rating": 0.0,
+      "popularity": 4.9614,
+      "overview": "A bank guard, a teller and a master thief play a deadly game of cons and double-crosses.",
+      "poster": "https://image.tmdb.org/t/p/w342/vxmYx1ehoLIf6E8KiY3xlXTezce.jpg",
+      "trailer_key": null
+    },
+    {
       "tmdb_id": 344593,
       "media_type": "tv",
       "date": "2027-01-15",
@@ -10766,7 +10927,7 @@
         "Sci-Fi & Fantasy"
       ],
       "rating": 0.0,
-      "popularity": 2.2681,
+      "popularity": 2.1453,
       "overview": "A disgraced six-term congressman dies and returns as a ghost ten years in the past, where he schemes to use the only person who can see him, a low-level civil servant, to return to power in the National Assembly.",
       "poster": "https://image.tmdb.org/t/p/w342/mhbznNyj1tIOKCLtB0cF5P3UnWu.jpg",
       "trailer_key": null
@@ -10840,7 +11001,7 @@
         "Drama",
         "War & Politics"
       ],
-      "rating": 7.374,
+      "rating": 7.373,
       "popularity": 17.9501,
       "overview": "Former Jedi Knight Ahsoka Tano investigates an emerging threat to a vulnerable galaxy.",
       "poster": "https://image.tmdb.org/t/p/w342/eiJeWeCAEZAmRppnXHiTWDcCd3Q.jpg",
@@ -10914,6 +11075,24 @@
       "overview": "Kanta Kakuhata has spent eight years as a shut-in with zero romantic experience, living under his mother's care. When she falls seriously ill, she tells him she once dreamed of him marrying a woman as beautiful as Mami Hamamiya, the pop idol on the billboard outside her hospital window. Kanta declares he will marry her, and sets out on a mission everyone calls impossible.",
       "poster": "https://image.tmdb.org/t/p/w342/xjEP00Y4ZPhujKj7LTXlzFTwQcb.jpg",
       "trailer_key": "jf5X8BDJLw4"
+    },
+    {
+      "tmdb_id": 126027,
+      "media_type": "tv",
+      "date": "2027-01-21",
+      "title": "Ghosts",
+      "type": "TV",
+      "platform": "CBS",
+      "episode_info": "S06E05 — Woodstoned",
+      "genres": [
+        "Comedy",
+        "Sci-Fi & Fantasy"
+      ],
+      "rating": 8.121,
+      "popularity": 71.1678,
+      "overview": "Samantha and Jay throw caution to the wind when they convert their recently inherited country estate into a bed-and-breakfast. Call it mislaid plans. Not only is the place falling apart, but it’s also inhabited by spirits of previous residents -- whom only Samantha can see and hear.",
+      "poster": "https://image.tmdb.org/t/p/w342/8yBQYa6AdvMY5H9CiAv0HkvF3UE.jpg",
+      "trailer_key": "kaOCCmwAhGc"
     },
     {
       "tmdb_id": 117581,
@@ -10998,7 +11177,7 @@
         "Drama"
       ],
       "rating": 0.0,
-      "popularity": 2.5949,
+      "popularity": 2.5148,
       "overview": "",
       "poster": "https://image.tmdb.org/t/p/w342/ka1gQP8dOxJyjmTfVmq083OOi2A.jpg",
       "trailer_key": null
@@ -11091,23 +11270,6 @@
       "overview": "After a man reports his wife's murder, irrefutable recordings turn against him. Can he prove his innocence despite not fully knowing his own past?",
       "poster": "https://placehold.co/342x513/18181b/a1a1aa?text=No+Poster",
       "trailer_key": "GJSG6BbZ_3I"
-    },
-    {
-      "tmdb_id": 307534,
-      "media_type": "tv",
-      "date": "2027-01-28",
-      "title": "Free Bert",
-      "type": "TV",
-      "platform": "Netflix",
-      "episode_info": "S02E01 — Episode 1",
-      "genres": [
-        "Comedy"
-      ],
-      "rating": 7.438,
-      "popularity": 5.4789,
-      "overview": "A gloriously messy dad and his equally unfiltered family cause chaos when they try to fit in with the snobby crowd at their elite new school.",
-      "poster": "https://image.tmdb.org/t/p/w342/18jsL1sUIDL3ice67KoNkq22K6m.jpg",
-      "trailer_key": "Ei-bNnwnvB0"
     },
     {
       "tmdb_id": 306888,
@@ -11401,7 +11563,7 @@
         "Drama"
       ],
       "rating": 0.0,
-      "popularity": 2.2198,
+      "popularity": 1.7875,
       "overview": "",
       "poster": "https://placehold.co/342x513/18181b/a1a1aa?text=No+Poster",
       "trailer_key": null
@@ -11418,7 +11580,7 @@
         "Drama"
       ],
       "rating": 0.0,
-      "popularity": 2.4173,
+      "popularity": 2.4328,
       "overview": "",
       "poster": "https://placehold.co/342x513/18181b/a1a1aa?text=No+Poster",
       "trailer_key": null
@@ -11435,7 +11597,7 @@
         "Drama"
       ],
       "rating": 0.0,
-      "popularity": 2.9631,
+      "popularity": 2.8922,
       "overview": "",
       "poster": "https://placehold.co/342x513/18181b/a1a1aa?text=No+Poster",
       "trailer_key": null
@@ -11456,24 +11618,6 @@
       "overview": "",
       "poster": "https://placehold.co/342x513/18181b/a1a1aa?text=No+Poster",
       "trailer_key": null
-    },
-    {
-      "tmdb_id": 336125,
-      "media_type": "tv",
-      "date": "2027-02-09",
-      "title": "The Interrogator",
-      "type": "TV",
-      "platform": "FOX",
-      "episode_info": "S01E01 — Episode 1",
-      "genres": [
-        "Mystery",
-        "Action & Adventure"
-      ],
-      "rating": 0.0,
-      "popularity": 2.8605,
-      "overview": "Follows former MI6 agent Conrad Henry and his elite team. When conventional methods fail, his quirky charm, intellect, and behavioral tactics lockpick the minds of dangerous criminals.",
-      "poster": "https://placehold.co/342x513/18181b/a1a1aa?text=No+Poster",
-      "trailer_key": "xc3g8szJsSc"
     },
     {
       "tmdb_id": 291377,
@@ -11518,8 +11662,8 @@
       "type": "CINEMA",
       "platform": "In Theaters",
       "genres": [
+        "Action",
         "Fantasy",
-        "Adventure",
         "Family"
       ],
       "rating": 0.0,
@@ -11611,7 +11755,7 @@
         "Family"
       ],
       "rating": 0.0,
-      "popularity": 2.369,
+      "popularity": 2.2124,
       "overview": "The story of a nosy mother who belatedly enrolls in college and redesigns the second act of her life.",
       "poster": "https://placehold.co/342x513/18181b/a1a1aa?text=No+Poster",
       "trailer_key": null
@@ -11663,7 +11807,7 @@
         "Sci-Fi & Fantasy",
         "Action & Adventure"
       ],
-      "rating": 8.621,
+      "rating": 8.6,
       "popularity": 55.4687,
       "overview": "Mark Grayson is a normal teenager except for the fact that his father is the most powerful superhero on the planet. Shortly after his seventeenth birthday, Mark begins to develop powers of his own and enters into his father's tutelage.",
       "poster": "https://image.tmdb.org/t/p/w342/4tblBrslcKSifMVZ3TmtT2ukMor.jpg",
@@ -11716,7 +11860,7 @@
         "Drama",
         "Crime"
       ],
-      "rating": 8.639,
+      "rating": 8.6,
       "popularity": 7.8266,
       "overview": "After an eight-year-old girl witnesses a brutal assault, her trauma manifests in violent behaviour, straining her parents' relationship as they struggle to seek justice and restore a sense of safety.",
       "poster": "https://image.tmdb.org/t/p/w342/6pUSCeInGp4Ut3rqgPNWUrmKBUi.jpg",
@@ -11734,7 +11878,7 @@
         "Drama",
         "Mystery"
       ],
-      "rating": 7.815,
+      "rating": 7.81,
       "popularity": 18.5188,
       "overview": "A horrific murder upends the Chicago Prosecuting Attorney's Office when one of its own is suspected of the crime—leaving the accused fighting to keep his family together.",
       "poster": "https://image.tmdb.org/t/p/w342/7MXg0BxuSRWz2yKc03M40du2mrc.jpg",
@@ -11770,7 +11914,7 @@
         "Sci-Fi & Fantasy",
         "Action & Adventure"
       ],
-      "rating": 8.4,
+      "rating": 8.403,
       "popularity": 29.5563,
       "overview": "A century before the events of Game of Thrones, two unlikely heroes wandered Westeros: a young, naive but courageous knight, Ser Duncan the Tall, and his diminutive squire, Egg. Set in an age when the Targaryen line still holds the Iron Throne and the last dragon has not yet passed from living memory, great destinies, powerful foes, and dangerous exploits await these improbable and incomparable friends.",
       "poster": "https://image.tmdb.org/t/p/w342/k8yARbD9iYn2nRX2HvsopfKDN2r.jpg",
@@ -11793,6 +11937,23 @@
       "overview": "Detective Renée Ballard plunges into a web of murder and corruption as she hunts a ruthless serial killer and uncovers a sinister police conspiracy that threatens everything she stands for. With her own demons nipping at her heels, Ballard must outwit both criminals and colleagues to bring long-overdue justice to the victims and their families.",
       "poster": "https://image.tmdb.org/t/p/w342/vHQGu6ducKC7JcDU6lqWyx7tWW5.jpg",
       "trailer_key": "9nKRJGXgK0Q"
+    },
+    {
+      "tmdb_id": 1517333,
+      "media_type": "movie",
+      "date": "2027-02-26",
+      "title": "K-POP: The Debut",
+      "type": "CINEMA",
+      "platform": "In Theaters",
+      "genres": [
+        "Music",
+        "Comedy"
+      ],
+      "rating": 0.0,
+      "popularity": 5.2646,
+      "overview": "Lizzy Lee, a young Korean-American woman, has spent her life following the path her family chose for her, but when she earns a spot in a globally televised competition to form the next K-pop girl group, she travels to Seoul, South Korea, to pursue the dream she must still keep hidden.",
+      "poster": "https://image.tmdb.org/t/p/w342/9MED2GFhwsMJvYKEc9Wt7aB0S2a.jpg",
+      "trailer_key": "_eco9F8FXK0"
     },
     {
       "tmdb_id": 27562,
@@ -11908,7 +12069,7 @@
         "Comedy",
         "Drama"
       ],
-      "rating": 7.785,
+      "rating": 7.777,
       "popularity": 18.784,
       "overview": "Desperate for celebrity approval, the newly appointed head of a movie studio and his executive team at Continental Studios must juggle corporate demands with creative ambitions as they try to keep movies alive and relevant.",
       "poster": "https://image.tmdb.org/t/p/w342/2c6ofLTa5CRfeQjVA1bWiYBdxQN.jpg",
@@ -11943,7 +12104,7 @@
       "episode_info": "S01E01 — 1",
       "genres": [],
       "rating": 0.0,
-      "popularity": 2.0483,
+      "popularity": 2.1405,
       "overview": "",
       "poster": "https://placehold.co/342x513/18181b/a1a1aa?text=No+Poster",
       "trailer_key": null
@@ -12033,7 +12194,7 @@
         "Drama",
         "Mystery"
       ],
-      "rating": 0.5,
+      "rating": 4.8,
       "popularity": 13.8715,
       "overview": "The emperor gives Jinshi an order: He must grant the final wish of a concubine who passed away five years ago by returning her to her homeland. In order to return her to her family, Jinshi examines the remains, only to discover that they're in pristine condition. To solve the mystery of the remains, Jinshi drags Maomao along on a journey to Binan-shu, the southern province ruled by the Bi clan. Maomao is excited to see herbs and medicines she has never seen before, but tensions are high in the area, as pirates are viciously trying to find the treasure their late leader hid away. On the day of the concubine's funeral, a huge incident occurs, triggering a chain of events that nobody could see coming.",
       "poster": "https://image.tmdb.org/t/p/w342/2EqHHvFwcJLG1cxJTTLwefO3dfT.jpg",
@@ -12070,27 +12231,10 @@
         "Sci-Fi & Fantasy"
       ],
       "rating": 0.0,
-      "popularity": 2.4707,
+      "popularity": 2.5591,
       "overview": "Chihiro Rokuhira is a boy who aspires to become a swordsmith, and took daily training under his father Kunishige, a renowned swordsmith. Their days, once filled with laughter, are brutally torn apart by an attack from the mysterious sorcerer organization, the Hishaku. What is stolen from them are the six Enchanted Blades—swords of immense power capable of shaping the fate of the nation—and the gentle, warm life they once shared. From that day on, everything changed. In a world engulfed in darkness, Chihiro takes up Enten, the seventh Enchanted Blade left behind by his father, and sets out on a blood-soaked path of revenge.",
       "poster": "https://image.tmdb.org/t/p/w342/lCK1VFDcbY5FJ7OXBsjtcrQEyLA.jpg",
       "trailer_key": null
-    },
-    {
-      "tmdb_id": 1397972,
-      "media_type": "movie",
-      "date": "2027-04-08",
-      "title": "Panic Carefully",
-      "type": "CINEMA",
-      "platform": "In Theaters",
-      "genres": [
-        "Crime",
-        "Thriller"
-      ],
-      "rating": 0.0,
-      "popularity": 4.677,
-      "overview": "Investigators and the FBI race to stop a horse-masked cyberterrorist who threatens the world population, ordering the system to be purged of elites who refuse to help the vulnerable.",
-      "poster": "https://image.tmdb.org/t/p/w342/lDUakE6o8tIjWfuu7QkqGGZNBi4.jpg",
-      "trailer_key": "sjLK-uc_axg"
     },
     {
       "tmdb_id": 1718699,
@@ -12164,7 +12308,7 @@
       "rating": 0.0,
       "popularity": 8.1248,
       "overview": "Forty years after the events of the first Spaceballs, the galaxy is once again under threat. A threat so evil, so unstoppable, so completely lacking in any original ideas, that it has vowed to bring back the past... every last bit of it. With Lone Starr in hiding, Queen Vespa on the throne, and the Schwartz stretched thinner than a franchise releasing TV episodes theatrically, the only hope for the galaxy is Vespa's undisciplined son, Prince Starburst, and a mysterious Palace advisor named Destiny. Together, they must find Lone Starr, Yogurt, and any other iconic legacy characters fans are demanding before they discover the hard way that, while some threats you can fight, the reboot is not one of them.",
-      "poster": "https://image.tmdb.org/t/p/w342/xwwWL9qkjeTuxF3CfFtwY5UStIv.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/2Aexrr55eKl75kf4SHzx0mYFEli.jpg",
       "trailer_key": "ykEF7XkoZUY"
     },
     {
@@ -12201,6 +12345,24 @@
       "overview": "Hannah Wells tutors hockey captain Garrett Graham to win over her crush. Their deal becomes real connection as they face their pasts. Friends Logan, Dean, Tucker, and Allie navigate college life and love.",
       "poster": "https://image.tmdb.org/t/p/w342/tcPc5ZMBO4y2BtCJMe3o2nwZb2B.jpg",
       "trailer_key": "wAozjf2frxw"
+    },
+    {
+      "tmdb_id": 1177369,
+      "media_type": "movie",
+      "date": "2027-04-30",
+      "title": "The Legend of Zelda",
+      "type": "CINEMA",
+      "platform": "In Theaters",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "rating": 0.0,
+      "popularity": 4.958,
+      "overview": "A live-action adaptation of Nintendo's Legend of Zelda video game series.",
+      "poster": "https://image.tmdb.org/t/p/w342/4XuaHHQ5eR9czPZPHcaaUjekx5w.jpg",
+      "trailer_key": null
     },
     {
       "tmdb_id": 284833,
@@ -12254,7 +12416,7 @@
       "rating": 0.0,
       "popularity": 8.8805,
       "overview": "When cynical rogue Kade Auberon is confronted by his mysterious past, he is hurled into a dangerous adventure across the galaxy that puts him on a crash course with destiny.",
-      "poster": "https://image.tmdb.org/t/p/w342/1YgSWj8f6URLs3gcAV1ThmvHMgt.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/rUK3Q0MvGoUHmqh2ARsmyEWJGZZ.jpg",
       "trailer_key": "-2--8j4JRcI"
     },
     {
