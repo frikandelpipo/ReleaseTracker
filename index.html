@@ -19,13 +19,11 @@
   <!-- Bovenbalk -->
   <header class="sticky top-0 z-30 border-b border-zinc-800/80 bg-[#0b0d12]/95 backdrop-blur-md">
     <div class="mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-4 px-4 sm:px-6 py-3">
-      <!-- Logo tekst -->
       <a href="/" class="flex items-center gap-2.5 shrink-0">
         <span class="flex h-9 w-9 items-center justify-center rounded-xl bg-purple-600 text-base font-black text-white">▶</span>
         <span class="text-xl font-black tracking-tight text-white">Release<span class="text-sky-400">Tracker</span>.com</span>
       </a>
 
-      <!-- Weergave schakelaar -->
       <div class="flex items-center rounded-xl border border-zinc-800 bg-zinc-900/90 p-1 text-xs font-semibold shrink-0" id="viewModeSwitch">
         <button data-view="HOME" class="view-btn flex items-center gap-1.5 rounded-lg bg-purple-600 px-3.5 py-2 text-white shadow">
           <span>🏠</span> <span>Home</span>
@@ -39,7 +37,6 @@
         </button>
       </div>
 
-      <!-- Zoekbalk -->
       <div class="relative w-full sm:w-64 lg:w-72 order-4 sm:order-3">
         <span class="pointer-events-none absolute inset-y-0 left-3 flex items-center text-zinc-500 text-xs">🔍</span>
         <input
@@ -50,7 +47,6 @@
         />
       </div>
 
-      <!-- Regio + Account knop -->
       <div class="flex items-center gap-2 order-3 sm:order-4 shrink-0">
         <div class="flex items-center rounded-lg border border-zinc-800 bg-zinc-900 p-0.5 text-xs font-semibold" id="regionSwitch">
           <button data-region="US" class="region-btn rounded-md bg-zinc-700 px-2.5 py-1.5 text-white">🇺🇸 US</button>
@@ -62,7 +58,6 @@
       </div>
     </div>
 
-    <!-- Categorie knoppen -->
     <div class="border-t border-zinc-900/90 bg-zinc-950/60">
       <div class="mx-auto flex max-w-[1440px] items-center justify-between gap-3 px-4 sm:px-6 py-2 overflow-x-auto no-scrollbar">
         <div class="flex items-center gap-1.5 text-xs font-medium" id="topTypePills">
@@ -156,7 +151,7 @@
         <h2 class="text-lg font-bold text-white">Your Favorites &amp; Watchlist</h2>
       </div>
       <p class="text-xs leading-relaxed text-zinc-300">
-        Every title you heart (<strong>❤️</strong>) is saved in your browser and also boosts its popularity score on ReleaseTracker.com.
+        Every title you heart (<strong>❤️</strong>) is saved in your browser and boosts its hype ranking on ReleaseTracker.com.
       </p>
       <button id="closeAccountDoneBtn" class="w-full rounded-lg bg-purple-600 py-2 text-xs font-semibold text-white hover:bg-purple-500">
         Got it
@@ -205,7 +200,6 @@
       render();
     }
 
-    // 1 dag marge terug zodat tijdzoneverschillen bij Blu-ray/VOD geen items verstoppen
     function getCutoffDateISO() {
       const dt = new Date();
       dt.setDate(dt.getDate() - 1);
@@ -216,7 +210,7 @@
     }
 
     function getHypeScore(item) {
-      const favBonus = favorites.has(getFavKey(item)) ? 120 : 0;
+      const favBonus = favorites.has(getFavKey(item)) ? 250 : 0;
       const basePop = Number(item.popularity || 0);
       const ratingBonus = Number(item.rating || 0) * 10;
       return basePop + ratingBonus + favBonus;
@@ -305,7 +299,6 @@
         : `<p class="text-[11px] text-zinc-500">No genres in feed yet</p>`;
     }
 
-    // Grote kaart voor de meest gehypete/favoriete titel, kleinere kaarten voor de rest
     function createHypeCard(item, size = "small") {
       const b = badgeInfo(item.type);
       const isFav = favorites.has(getFavKey(item));
@@ -315,12 +308,16 @@
       const isHero = size === "hero";
       const isMedium = size === "medium";
 
+      const imgClass = isHero
+        ? "h-64 sm:h-72 w-full"
+        : (isMedium ? "h-28 sm:h-32 w-full" : "h-36 sm:h-40 w-full");
+
       const card = document.createElement("article");
       card.className = `group flex flex-col overflow-hidden rounded-xl border border-zinc-800/90 bg-zinc-900/60 transition hover:border-purple-500/60 hover:bg-zinc-900 cursor-pointer ${isHero ? "h-full" : ""}`;
 
       card.innerHTML = `
-        <div class="relative w-full overflow-hidden bg-zinc-800 ${isHero ? "aspect-[16/10] sm:aspect-[4/3]" : (isMedium ? "aspect-[16/9]" : "aspect-[2/3]")}">
-          <img src="${item.poster || ""}" alt="${item.title}" loading="lazy" class="h-full w-full object-cover transition duration-300 group-hover:scale-105" />
+        <div class="relative overflow-hidden bg-zinc-800 ${imgClass}">
+          <img src="${item.poster || ""}" alt="${item.title}" loading="lazy" class="h-full w-full object-cover object-center transition duration-300 group-hover:scale-105" />
           <span class="absolute left-2 top-2 rounded border px-1.5 py-0.5 text-[10px] font-bold backdrop-blur-md ${b.cls}">
             ${b.label}
           </span>
@@ -337,7 +334,7 @@
         </div>
         <div class="flex flex-1 flex-col justify-between ${isHero ? "p-3.5" : "p-2"}">
           <div>
-            <h3 class="line-clamp-1 font-bold text-white group-hover:text-sky-400 ${isHero ? "text-base" : (isMedium ? "text-xs" : "text-[11px]")}" title="${item.title}">
+            <h3 class="line-clamp-1 font-bold text-white group-hover:text-sky-400 ${isHero ? "text-base" : "text-xs"}" title="${item.title}">
               ${item.title}
             </h3>
             <p class="mt-0.5 line-clamp-1 text-[11px] text-zinc-400">${item.platform || b.label}</p>
@@ -359,16 +356,13 @@
       return card;
     }
 
-    function renderSideBySideColumn(title, subtitle, items) {
+    function renderSideBySideColumn(title, items) {
       const col = document.createElement("section");
       col.className = "space-y-3 min-w-0";
 
       col.innerHTML = `
         <div class="flex items-baseline justify-between border-b border-zinc-800 pb-2">
-          <div>
-            <h2 class="text-base font-extrabold text-white">${title}</h2>
-            <p class="text-[11px] text-zinc-400">${subtitle}</p>
-          </div>
+          <h2 class="text-base font-extrabold text-white">${title}</h2>
           <span class="text-xs text-zinc-500">${items.length}</span>
         </div>
       `;
@@ -383,22 +377,23 @@
       const mediumItems = sorted.slice(1, 3);
       const smallItems = sorted.slice(3, 9);
 
-      // Bovenste rij: links de allergrootste kaart, rechts 2 middelgrote kaarten
+      // Links een grote hero-kaart, rechts 2 compactere kaarten
       const topRow = document.createElement("div");
-      topRow.className = "grid grid-cols-1 sm:grid-cols-2 gap-3";
+      topRow.className = "grid grid-cols-1 sm:grid-cols-12 gap-3 items-stretch";
 
       const heroWrap = document.createElement("div");
+      heroWrap.className = "sm:col-span-7";
       heroWrap.appendChild(createHypeCard(heroItem, "hero"));
       topRow.appendChild(heroWrap);
 
       const midCol = document.createElement("div");
-      midCol.className = "flex flex-col gap-3";
+      midCol.className = "sm:col-span-5 flex flex-col gap-3";
       mediumItems.forEach(m => midCol.appendChild(createHypeCard(m, "medium")));
       topRow.appendChild(midCol);
 
       col.appendChild(topRow);
 
-      // Onderste rij: kleinere kaarten voor minder gehypete titels
+      // Daaronder kleinere kaarten voor lagere hype
       if (smallItems.length > 0) {
         const smallGrid = document.createElement("div");
         smallGrid.className = "grid grid-cols-3 gap-2.5";
@@ -415,10 +410,7 @@
 
       sec.innerHTML = `
         <div class="flex items-baseline justify-between border-b border-zinc-800 pb-2">
-          <div>
-            <h2 class="text-base font-extrabold text-white">🎮 Games</h2>
-            <p class="text-[11px] text-zinc-400">Most anticipated upcoming games — bigger cards for higher hype</p>
-          </div>
+          <h2 class="text-base font-extrabold text-white">🎮 Games</h2>
           <span class="text-xs text-zinc-500">${games.length}</span>
         </div>
       `;
@@ -436,15 +428,15 @@
       const rest = sorted.slice(1, 9);
 
       const wrap = document.createElement("div");
-      wrap.className = "grid grid-cols-1 md:grid-cols-3 gap-3.5";
+      wrap.className = "grid grid-cols-1 md:grid-cols-12 gap-3.5 items-stretch";
 
       const heroBox = document.createElement("div");
-      heroBox.className = "md:col-span-1";
+      heroBox.className = "md:col-span-5";
       heroBox.appendChild(createHypeCard(hero, "hero"));
       wrap.appendChild(heroBox);
 
       const gridBox = document.createElement("div");
-      gridBox.className = "md:col-span-2 grid grid-cols-2 sm:grid-cols-4 gap-3";
+      gridBox.className = "md:col-span-7 grid grid-cols-2 sm:grid-cols-4 gap-2.5";
       rest.forEach(g => gridBox.appendChild(createHypeCard(g, "small")));
       wrap.appendChild(gridBox);
 
@@ -507,7 +499,6 @@
       timelineEl.innerHTML = "";
       statusBannerEl.textContent = `[${currentRegion}] ${filtered.length} releases`;
 
-      // Unieke titels op basis van sleutel
       const uniqueMap = new Map();
       filtered.forEach(item => {
         const key = getFavKey(item);
@@ -518,23 +509,20 @@
       const uniqueItems = Array.from(uniqueMap.values());
 
       if (currentView === "HOME") {
-        // 1. Movies en TV Series naast elkaar (links naar rechts)
         const movies = uniqueItems.filter(x => x.type === "CINEMA" || x.type === "VOD" || x.type === "BLURAY" || x.media_type === "movie");
         const series = uniqueItems.filter(x => x.type === "TV" || x.media_type === "tv");
         const games = uniqueItems.filter(x => x.type === "GAME" || x.media_type === "game");
 
         const sideBySide = document.createElement("div");
         sideBySide.className = "grid grid-cols-1 xl:grid-cols-2 gap-8";
-        sideBySide.appendChild(renderSideBySideColumn("🎬 Movies", "Biggest hype first — smaller cards for lower hype", movies));
-        sideBySide.appendChild(renderSideBySideColumn("📺 TV Series", "Biggest hype first — smaller cards for lower hype", series));
+        sideBySide.appendChild(renderSideBySideColumn("🎬 Movies", movies));
+        sideBySide.appendChild(renderSideBySideColumn("📺 TV Series", series));
         timelineEl.appendChild(sideBySide);
 
-        // 2. Daaronder Games als je omlaag scrollt
         timelineEl.appendChild(renderGamesSection(games));
         return;
       }
 
-      // Calendar of Favorites weergave
       const sorted = uniqueItems.sort((a, b) => (a.date || "").localeCompare(b.date || ""));
       if (sorted.length === 0) {
         timelineEl.innerHTML = `<div class="rounded-xl border border-zinc-800 bg-zinc-900/40 p-10 text-center text-sm text-zinc-400">No releases match your current filters.</div>`;
