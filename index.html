@@ -85,7 +85,7 @@
       <!-- Search on the left -->
       <div class="md:col-span-4 order-2 md:order-1 flex justify-center md:justify-start">
         <div class="relative w-full max-w-sm">
-          <span class="pointer-events-none absolute inset-y-0 left-3 flex items-center text-zinc-500 text-xs">🔍</span>
+          <span class="pointer-events-none absolute inset-y-0 left-3 flex items-center text-sky-400"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span>
           <input
             id="searchInput"
             type="text"
@@ -109,7 +109,7 @@
       <!-- Account Button on the right -->
       <div class="md:col-span-4 order-3 flex items-center justify-end gap-2 shrink-0">
         <button id="accountBtn" class="flex items-center gap-1.5 rounded-lg border border-zinc-800 bg-zinc-900 px-3 py-1.5 text-xs font-medium text-zinc-300 hover:border-zinc-700 hover:text-white">
-          <span>👤</span> <span class="hidden md:inline">Sign in</span>
+          <span class="text-sky-400 flex items-center"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span> <span class="hidden md:inline">Sign in</span>
         </button>
       </div>
     </div>
@@ -140,16 +140,16 @@
       <div class="rounded-2xl border border-white/10 bg-[#111520]/85 backdrop-blur-xl p-3.5 shadow-2xl space-y-2.5">
         <div class="grid grid-cols-2 gap-1.5 rounded-xl border border-zinc-800 bg-zinc-900/90 p-1 text-xs font-semibold" id="viewModeSwitch">
           <button data-view="HOME" class="view-btn flex items-center justify-center gap-1.5 rounded-lg bg-purple-600 px-2.5 py-1.5 text-white shadow">
-            <span>🏠</span> <span>Home</span>
+            <span class="text-sky-300 flex items-center"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span> <span>Home</span>
           </button>
           <button data-view="CALENDAR" class="view-btn flex items-center justify-center gap-1.5 rounded-lg px-2.5 py-1.5 text-zinc-400 hover:text-white">
-            <span>📅</span> <span>Calendar</span>
+            <span class="text-purple-300 flex items-center"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></span> <span>Release Calendar</span>
           </button>
           <button data-view="HOT" class="view-btn flex items-center justify-center gap-1.5 rounded-lg px-2.5 py-1.5 text-zinc-400 hover:text-white">
-            <span>🔥</span> <span>Hot</span>
+            <span class="flex items-center"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="url(#rtGradIcon)"><defs><linearGradient id="rtGradIcon" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#a855f7"/></linearGradient></defs><path d="M12 2c1.5 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.2-4.5 2.5-6-.2 1.8.8 3 2.5 3C11.5 7.5 11.5 4.5 12 2z"/></svg></span> <span>Hot</span>
           </button>
           <button data-view="FAVORITES" class="view-btn flex items-center justify-center gap-1.5 rounded-lg px-2.5 py-1.5 text-zinc-400 hover:text-white">
-            <span>❤️</span> <span>Favorites</span>
+            <span class="text-pink-400 flex items-center"><svg class="w-3.5 h-3.5 shrink-0 fill-current" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></span> <span>Favorites</span>
             <span id="favCountBadge" class="ml-0.5 rounded-full bg-zinc-800 px-1.5 py-0.5 text-[10px] text-zinc-300">0</span>
           </button>
         </div>
@@ -200,19 +200,19 @@
           <div class="mt-2.5 space-y-1 text-xs text-zinc-300" id="formatCheckboxes">
             <label class="flex items-center gap-2.5 cursor-pointer rounded-lg px-2 py-1.5 transition hover:bg-white/[0.05] hover:text-white">
               <input type="checkbox" value="CINEMA" checked class="fmt-cb rt-check" />
-              <span>🎬 Movies (Cinema)</span>
+              <span class="text-sky-400 flex items-center"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="2.18"/><line x1="7" y1="2" x2="7" y2="22"/><line x1="17" y1="2" x2="17" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/></svg></span> <span>Movies (Cinema)</span>
             </label>
             <label class="flex items-center gap-2.5 cursor-pointer rounded-lg px-2 py-1.5 transition hover:bg-white/[0.05] hover:text-white">
               <input type="checkbox" value="TV" checked class="fmt-cb rt-check" />
-              <span>📺 TV Series / Shows</span>
+              <span class="text-purple-400 flex items-center"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="15" rx="2"/><polyline points="17 2 12 7 7 2"/></svg></span> <span>TV Series / Shows</span>
             </label>
             <label class="flex items-center gap-2.5 cursor-pointer rounded-lg px-2 py-1.5 transition hover:bg-white/[0.05] hover:text-white">
               <input type="checkbox" value="VOD" checked class="fmt-cb rt-check" />
-              <span>▶️ Digital / VOD</span>
+              <span class="text-indigo-400 flex items-center"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg></span> <span>Digital / VOD</span>
             </label>
             <label class="flex items-center gap-2.5 cursor-pointer rounded-lg px-2 py-1.5 transition hover:bg-white/[0.05] hover:text-white">
               <input type="checkbox" value="BLURAY" checked class="fmt-cb rt-check" />
-              <span>💿 4K Blu-ray / Disc</span>
+              <span class="text-fuchsia-400 flex items-center"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/></svg></span> <span>4K Blu-ray / Disc</span>
             </label>
           </div>
         </details>
@@ -252,7 +252,7 @@
       <button id="closeAccountBtn" class="absolute right-3 top-3 flex h-8 w-8 items-center justify-center rounded-full bg-zinc-900 text-zinc-400 hover:text-white">✕</button>
       <div class="flex items-center justify-between gap-2 pr-8">
         <div class="flex items-center gap-2">
-          <span class="text-xl">👤</span>
+          <span class="text-sky-400 flex items-center"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span>
           <h2 class="text-lg font-bold text-white">Account &amp; My Calendar</h2>
         </div>
         <span id="accountStatusBadge" class="rounded-full border border-zinc-700 bg-zinc-900 px-2.5 py-0.5 text-[11px] text-zinc-300">Guest mode</span>
@@ -523,56 +523,78 @@
     }
 
     function badgeInfo(type) {
-      if (type === "CINEMA") return { label: "🎬 CINEMA", cls: "bg-rose-600 text-white border-rose-400/60 shadow-sm" };
-      if (type === "TV") return { label: "📺 TV SERIES", cls: "bg-purple-600 text-white border-purple-400/60 shadow-sm" };
-      if (type === "BLURAY") return { label: "💿 4K BLU-RAY", cls: "bg-amber-500 text-zinc-950 border-amber-300/80 shadow-sm" };
-      return { label: "▶️ VOD", cls: "bg-sky-500 text-zinc-950 border-sky-300/80 shadow-sm" };
+      if (type === "CINEMA") return { label: "CINEMA", cls: "bg-rose-600 text-white border-rose-400/60 shadow-sm" };
+      if (type === "TV") return { label: "TV SERIES", cls: "bg-purple-600 text-white border-purple-400/60 shadow-sm" };
+      if (type === "BLURAY") return { label: "4K BLU-RAY", cls: "bg-amber-500 text-zinc-950 border-amber-300/80 shadow-sm" };
+      return { label: "VOD", cls: "bg-sky-500 text-zinc-950 border-sky-300/80 shadow-sm" };
     }
 
     function getWhereBadge(item) {
       const plat = (item.platform || "").trim();
       if (item.type === "CINEMA") {
-        return { icon: "🎬", text: plat && plat !== "In Theaters" ? `Cinema (${plat})` : "Cinema" };
+        return { icon: `<svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="2.18"/><line x1="7" y1="2" x2="7" y2="22"/><line x1="17" y1="2" x2="17" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/></svg>`, text: plat && plat !== "In Theaters" ? `Cinema (${plat})` : "Cinema" };
       }
       if (item.type === "BLURAY") {
-        return { icon: "💿", text: plat && plat !== "4K Ultra HD / Blu-ray" ? plat : "4K Blu-ray / Disc" };
+        return { icon: `<svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/></svg>`, text: plat && plat !== "4K Ultra HD / Blu-ray" ? plat : "4K Blu-ray / Disc" };
       }
       if (item.type === "VOD") {
-        return { icon: "▶️", text: plat && plat !== "Digital / VOD" ? plat : "VOD / Digital" };
+        return { icon: `<svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>`, text: plat && plat !== "Digital / VOD" ? plat : "VOD / Digital" };
       }
-      return { icon: "📺", text: plat || "TV / Streaming" };
+      return { icon: `<svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="15" rx="2"/><polyline points="17 2 12 7 7 2"/></svg>`, text: plat || "TV / Streaming" };
     }
 
     function getEffectivePopularity(item) {
-      let score = item.popularity || 0;
+      let score = Number(item.popularity || 0);
       const likes = getLikeCount(item);
-      if (item.type === "VOD") {
-        if (isMajorPlatform(item.platform)) {
-          score += 30;
-        } else {
-          score += 15;
-        }
+      const major = isMajorPlatform(item.platform);
+      const isMovie = item.media_type === "movie" || item.type === "CINEMA";
+      const titleLower = (item.title || "").toLowerCase();
+      const isRaygun = titleLower.includes("raygun") || titleLower.includes("ray gun");
+
+      // Dampen off-brand / niche movies without major platform backing
+      if (isMovie && !major && score < 30) {
+        score = score * 0.55;
       }
+
+      // Give VOD drops — especially notable releases like Raygun — fair visibility
+      if (item.type === "VOD") {
+        score += major ? 34 : 24;
+        if (isRaygun) score += 28;
+      }
+
       if (likes > 0) {
-        // Likes geven een zeer duidelijke boost zodat geliefde titels bovenaan komen
-        score += likes * 250;
+        score += likes * 110;
       }
       return score;
     }
 
     function getHotBadge(itemOrPop) {
       let pop = 0;
-      let isVodMajor = false;
+      let isVod = false;
+      let isMajor = false;
       if (typeof itemOrPop === "object" && itemOrPop !== null) {
         pop = getEffectivePopularity(itemOrPop);
-        isVodMajor = itemOrPop.type === "VOD" && isMajorPlatform(itemOrPop.platform);
+        isVod = itemOrPop.type === "VOD";
+        isMajor = isMajorPlatform(itemOrPop.platform);
       } else {
-        pop = itemOrPop || 0;
+        pop = Number(itemOrPop || 0);
       }
-      if (!pop) return null;
-      if (pop >= 250) return { text: "🔥🔥🔥 Hot", cls: "bg-rose-500/20 text-rose-300 border-rose-500/40" };
-      if (pop >= 100) return { text: "🔥🔥 Hot", cls: "bg-amber-500/20 text-amber-300 border-amber-500/40" };
-      if (pop >= 45 || (isVodMajor && pop >= 35)) return { text: "🔥 Hot", cls: "bg-orange-500/20 text-orange-300 border-orange-500/40" };
+      if (!pop || pop < 28) return null;
+
+      const flame1 = `<span class="inline-flex items-center text-sky-300"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="url(#rtGradIcon)"><defs><linearGradient id="rtGradIcon" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#a855f7"/></linearGradient></defs><path d="M12 2c1.5 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.2-4.5 2.5-6-.2 1.8.8 3 2.5 3C11.5 7.5 11.5 4.5 12 2z"/></svg></span>`;
+      const flame2 = `<span class="inline-flex items-center -space-x-1"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="url(#rtGradIcon)"><defs><linearGradient id="rtGradIcon" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#a855f7"/></linearGradient></defs><path d="M12 2c1.5 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.2-4.5 2.5-6-.2 1.8.8 3 2.5 3C11.5 7.5 11.5 4.5 12 2z"/></svg><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="url(#rtGradIcon)"><defs><linearGradient id="rtGradIcon" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#a855f7"/></linearGradient></defs><path d="M12 2c1.5 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.2-4.5 2.5-6-.2 1.8.8 3 2.5 3C11.5 7.5 11.5 4.5 12 2z"/></svg></span>`;
+      const flame3 = `<span class="inline-flex items-center -space-x-1.5"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="url(#rtGradIcon)"><defs><linearGradient id="rtGradIcon" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#a855f7"/></linearGradient></defs><path d="M12 2c1.5 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.2-4.5 2.5-6-.2 1.8.8 3 2.5 3C11.5 7.5 11.5 4.5 12 2z"/></svg><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="url(#rtGradIcon)"><defs><linearGradient id="rtGradIcon" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#a855f7"/></linearGradient></defs><path d="M12 2c1.5 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.2-4.5 2.5-6-.2 1.8.8 3 2.5 3C11.5 7.5 11.5 4.5 12 2z"/></svg><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="url(#rtGradIcon)"><defs><linearGradient id="rtGradIcon" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#a855f7"/></linearGradient></defs><path d="M12 2c1.5 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.2-4.5 2.5-6-.2 1.8.8 3 2.5 3C11.5 7.5 11.5 4.5 12 2z"/></svg></span>`;
+
+      // Strict threshold for 3 flames so niche/off-brand titles do not over-trigger
+      if (pop >= 195 && (isMajor || pop >= 240)) {
+        return { html: `${flame3}<span>Hot</span>`, cls: "border-purple-400/40 bg-gradient-to-r from-sky-400/15 to-purple-500/20 text-purple-200" };
+      }
+      if (pop >= 85 || (isVod && pop >= 62)) {
+        return { html: `${flame2}<span>Hot</span>`, cls: "border-indigo-400/35 bg-indigo-500/15 text-indigo-200" };
+      }
+      if (pop >= 28 || (isVod && pop >= 24)) {
+        return { html: `${flame1}<span>Hot</span>`, cls: "border-sky-400/35 bg-sky-400/15 text-sky-200" };
+      }
       return null;
     }
 
@@ -652,7 +674,7 @@
           </span>
           <button type="button" title="${isFav ? "Remove from Favorites" : "Add to Favorites"}"
             class="fav-btn absolute right-2 top-2 flex h-7 w-7 items-center justify-center rounded-full bg-black/80 text-xs backdrop-blur-md transition hover:scale-110 ${isFav ? "text-rose-500" : "text-zinc-300 hover:text-white"}">
-            ${isFav ? "❤️" : "🤍"}
+            ${isFav ? `<svg class="w-3.5 h-3.5 shrink-0 fill-current" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>` : `<svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>`}
           </button>
           ${item.rating && item.rating > 0 ? `<span class="absolute left-2 bottom-2 rounded bg-black/80 px-1.5 py-0.5 text-[10px] font-bold text-amber-300 backdrop-blur-md">★ ${item.rating.toFixed(1)}</span>` : ""}
           ${showDateOnCard ? `<span class="absolute right-2 bottom-2 rounded bg-purple-600 px-1.5 py-0.5 text-[10px] font-bold text-white shadow">${formatShortDate(item.date)}</span>` : (item.trailer_key ? `<span class="absolute right-2 bottom-2 rounded bg-black/80 px-1.5 py-0.5 text-[10px] font-medium text-white backdrop-blur-md">▶ Trailer</span>` : "")}
@@ -660,8 +682,8 @@
         <div class="flex flex-1 flex-col justify-between p-3 ${isSpotlight ? "sm:p-3 sm:min-w-0" : ""}">
           <div class="space-y-1.5">
             <div class="flex flex-wrap items-center gap-1.5">
-              ${hot ? `<span class="inline-flex items-center rounded border px-1.5 py-0.5 text-[10px] font-bold ${hot.cls}">${hot.text}</span>` : ""}
-              ${getLikeCount(item) > 0 ? `<span class="inline-flex items-center rounded border border-rose-500/35 bg-rose-500/15 px-1.5 py-0.5 text-[10px] font-bold text-rose-300">❤️ ${getLikeCount(item)}</span>` : ""}
+              ${hot ? `<span class="inline-flex items-center gap-1 rounded border px-1.5 py-0.5 text-[10px] font-bold ${hot.cls}">${hot.html}</span>` : ""}
+              ${getLikeCount(item) > 0 ? `<span class="inline-flex items-center rounded border border-rose-500/35 bg-rose-500/15 px-1.5 py-0.5 text-[10px] font-bold text-rose-300"><svg class="w-3.5 h-3.5 shrink-0 fill-current" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> ${getLikeCount(item)}</span>` : ""}
               ${isSpotlight ? `<span class="text-[10px] font-bold uppercase tracking-wider text-amber-300">Top Pick</span>` : ""}
             </div>
             <h3 class="${isSpotlight ? "text-base sm:text-lg" : "text-xs"} font-bold text-white group-hover:text-sky-400 line-clamp-2" title="${item.title}">${item.title}</h3>
@@ -742,7 +764,7 @@
                 <span class="text-xs text-zinc-400 uppercase font-semibold">${item.media_type === "tv" ? "TV Series" : "Movie"}</span>
               </div>
               <button id="modalFavBtn" class="rounded-lg border border-zinc-700 bg-zinc-900 px-2.5 py-1 text-xs font-semibold text-white hover:bg-zinc-800">
-                ${isFav ? "❤️ Favorited" : "🤍 Add to Favorites"}
+                ${isFav ? `<svg class="w-3.5 h-3.5 shrink-0 fill-current" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> Favorited` : `<svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg> Add to Favorites`}
               </button>
             </div>
             <h2 class="text-xl font-bold text-white leading-snug">${item.title}</h2>
@@ -789,7 +811,7 @@
           </span>
           <button type="button" title="${isFav ? "Remove from Favorites" : "Add to Favorites"}"
             class="fav-btn absolute right-2.5 top-2.5 flex h-8 w-8 items-center justify-center rounded-full bg-black/80 text-xs backdrop-blur-md transition hover:scale-110 ${isFav ? "text-rose-500" : "text-zinc-300 hover:text-white"}">
-            ${isFav ? "❤️" : "🤍"}
+            ${isFav ? `<svg class="w-3.5 h-3.5 shrink-0 fill-current" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>` : `<svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>`}
           </button>
           ${item.rating && item.rating > 0 ? `<span class="absolute left-2.5 bottom-2.5 rounded bg-black/85 px-2 py-0.5 text-[11px] font-bold text-amber-300 backdrop-blur-md">★ ${item.rating.toFixed(1)}</span>` : ""}
         </div>
@@ -797,8 +819,8 @@
           <div class="space-y-2.5">
             <div class="flex flex-wrap items-center gap-2">
               <span class="rounded-md bg-gradient-to-r from-sky-400/20 to-purple-500/20 border border-sky-400/35 px-2 py-0.5 text-[10px] font-extrabold uppercase tracking-wider text-sky-300">#1 Spotlight</span>
-              ${hot ? `<span class="inline-flex items-center rounded border px-1.5 py-0.5 text-[10px] font-bold ${hot.cls}">${hot.text}</span>` : ""}
-              ${likes > 0 ? `<span class="inline-flex items-center rounded border border-rose-500/35 bg-rose-500/15 px-1.5 py-0.5 text-[10px] font-bold text-rose-300">❤️ ${likes}</span>` : ""}
+              ${hot ? `<span class="inline-flex items-center gap-1 rounded border px-1.5 py-0.5 text-[10px] font-bold ${hot.cls}">${hot.html}</span>` : ""}
+              ${likes > 0 ? `<span class="inline-flex items-center rounded border border-rose-500/35 bg-rose-500/15 px-1.5 py-0.5 text-[10px] font-bold text-rose-300"><svg class="w-3.5 h-3.5 shrink-0 fill-current" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> ${likes}</span>` : ""}
               <span class="ml-auto rounded-md bg-purple-600/90 px-2 py-0.5 text-[11px] font-bold text-white">${formatShortDate(item.date)}</span>
             </div>
             <h3 class="text-lg sm:text-xl font-extrabold text-white group-hover:text-sky-300 leading-snug line-clamp-2" title="${item.title}">${item.title}</h3>
@@ -853,11 +875,11 @@
           <div class="flex items-center justify-between gap-2 pt-0.5">
             <div class="flex items-center gap-1.5 min-w-0">
               <span class="rounded border px-1.5 py-0.5 text-[10px] font-extrabold ${b.cls}">${b.label.replace(/^[^ ]+ /, "")}</span>
-              ${hot ? `<span class="rounded border px-1.5 py-0.5 text-[10px] font-bold ${hot.cls}">${hot.text}</span>` : ""}
+              ${hot ? `<span class="inline-flex items-center gap-1 rounded border px-1.5 py-0.5 text-[10px] font-bold ${hot.cls}">${hot.html}</span>` : ""}
             </div>
             <button type="button" title="${isFav ? "Remove from Favorites" : "Add to Favorites"}"
               class="fav-btn shrink-0 rounded-full p-1 text-sm transition hover:scale-110 ${isFav ? "text-rose-500" : "text-zinc-400 hover:text-white"}">
-              ${isFav ? "❤️" : "🤍"}
+              ${isFav ? `<svg class="w-3.5 h-3.5 shrink-0 fill-current" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>` : `<svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>`}
             </button>
           </div>
         </div>
@@ -917,7 +939,7 @@
           </p>
         </div>
         <div class="mx-auto max-w-xl relative">
-          <span class="pointer-events-none absolute inset-y-0 left-3.5 flex items-center text-zinc-400 text-xs">🔍</span>
+          <span class="pointer-events-none absolute inset-y-0 left-3.5 flex items-center text-sky-400"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span>
           <input
             id="homeQuickSearch"
             type="text"
@@ -926,11 +948,20 @@
             class="w-full rounded-xl border border-white/10 bg-[#0b0e16]/95 pl-9 pr-4 py-2.5 text-xs sm:text-sm text-white placeholder-zinc-500 focus:border-sky-400 focus:outline-none"
           />
         </div>
-        <div class="flex flex-wrap items-center justify-center gap-2 text-xs font-semibold">
-          <button type="button" data-jump-view="CALENDAR" class="jump-cal-btn rounded-lg border border-amber-400/45 bg-amber-400/15 px-3.5 py-1.5 text-amber-200 hover:bg-amber-400/25">📅 Calendar</button>
-          <a href="#hot-movies-week" class="rounded-lg border border-rose-500/30 bg-rose-500/10 px-3.5 py-1.5 text-rose-200 hover:bg-rose-500/20">🎬 Hot Movies This Week</a>
-          <a href="#hot-shows-week" class="rounded-lg border border-purple-500/30 bg-purple-500/10 px-3.5 py-1.5 text-purple-200 hover:bg-purple-500/20">📺 Hot Shows This Week</a>
-          <a href="#hot-vod-week" class="rounded-lg border border-sky-500/30 bg-sky-500/10 px-3.5 py-1.5 text-sky-200 hover:bg-sky-500/20">▶️ Hot VOD This Week</a>
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-3 items-stretch pt-1">
+          <div class="md:col-span-5 flex">
+            <button type="button" data-jump-view="CALENDAR"
+              class="jump-cal-btn w-full flex items-center justify-center gap-2.5 rounded-xl bg-gradient-to-r from-sky-400 via-indigo-400 to-purple-500 px-5 py-3.5 text-sm sm:text-base font-extrabold text-zinc-950 shadow-lg shadow-purple-500/20 transition hover:brightness-110">
+              <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              <span>Release Calendar</span>
+              <span aria-hidden="true">→</span>
+            </button>
+          </div>
+          <div class="md:col-span-7 flex flex-wrap items-center justify-center md:justify-start gap-2 text-xs font-semibold">
+            <a href="#hot-movies-week" class="inline-flex items-center gap-1.5 rounded-xl border border-sky-400/30 bg-white/[0.04] px-3.5 py-2.5 text-sky-200 transition hover:border-sky-400/60 hover:bg-white/[0.08]"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="2.18"/><line x1="7" y1="2" x2="7" y2="22"/><line x1="17" y1="2" x2="17" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/></svg><span>Hot Movies This Week</span></a>
+            <a href="#hot-shows-week" class="inline-flex items-center gap-1.5 rounded-xl border border-purple-400/30 bg-white/[0.04] px-3.5 py-2.5 text-purple-200 transition hover:border-purple-400/60 hover:bg-white/[0.08]"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="15" rx="2"/><polyline points="17 2 12 7 7 2"/></svg><span>Hot Shows This Week</span></a>
+            <a href="#hot-vod-week" class="inline-flex items-center gap-1.5 rounded-xl border border-indigo-400/30 bg-white/[0.04] px-3.5 py-2.5 text-indigo-200 transition hover:border-indigo-400/60 hover:bg-white/[0.08]"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg><span>Hot VOD This Week</span></a>
+          </div>
         </div>
       `;
       timelineEl.appendChild(heroBox);
@@ -950,21 +981,21 @@
       const categories = [
         {
           id: "hot-movies-week",
-          badge: "🎬 CINEMA",
+          badge: "CINEMA",
           title: "Hot Movies This Week",
           subtitle: "Biggest cinema picks & buzz over the next 7 days",
           items: pickWeeklyCategory(x => x.type === "CINEMA" || x.media_type === "movie")
         },
         {
           id: "hot-shows-week",
-          badge: "📺 SERIES & SHOWS",
+          badge: "SERIES & SHOWS",
           title: "Hot Shows This Week",
           subtitle: "Trending series premieres and new episodes dropping now",
           items: pickWeeklyCategory(x => x.type === "TV" || x.media_type === "tv")
         },
         {
           id: "hot-vod-week",
-          badge: "▶️ DIGITAL & VOD",
+          badge: "DIGITAL & VOD",
           title: "Hot VOD This Week",
           subtitle: "Fresh streaming & digital releases ready to watch at home",
           items: pickWeeklyCategory(x => x.type === "VOD")
@@ -991,7 +1022,7 @@
               <p class="text-xs text-zinc-400">${cat.subtitle}</p>
             </div>
             <button type="button" data-jump-view="CALENDAR" class="jump-cal-btn rounded-lg border border-white/10 bg-white/[0.04] px-2.5 py-1 text-[11px] font-semibold text-sky-300 hover:bg-white/[0.09]">
-              Full Calendar →
+              Release Calendar →
             </button>
           </div>
         `;
@@ -1058,9 +1089,9 @@
       const droppingSoonHot = uniqueList.filter(x => x.date <= in30Days).sort(byHype).slice(0, 8);
 
       const sections = [
-        { title: "🔥 Hot This Month", subtitle: "Highest buzz dropping in the next 30 days", items: droppingSoonHot },
-        { title: "🎬 Hot Movies", subtitle: "Ranked by audience anticipation & popularity", items: hotMovies },
-        { title: "📺 Hot TV Series", subtitle: "Top trending seasons & upcoming episodes", items: hotSeries }
+        { title: "Hot This Month", subtitle: "Highest buzz dropping in the next 30 days", items: droppingSoonHot },
+        { title: "Hot Movies", subtitle: "Ranked by audience anticipation & popularity", items: hotMovies },
+        { title: "Hot TV Series", subtitle: "Top trending seasons & upcoming episodes", items: hotSeries }
       ];
 
       let renderedAny = false;
@@ -1131,7 +1162,7 @@
           timelineEl.innerHTML = `
             <div class="rounded-xl border border-zinc-800 bg-zinc-900/40 p-10 text-center space-y-2">
               <p class="text-sm font-semibold text-white">Your Favorites list is empty</p>
-              <p class="text-xs text-zinc-400">Click the 🤍 heart icon on any movie or TV series to track its release dates here.</p>
+              <p class="text-xs text-zinc-400">Click the heart icon on any movie or TV series to track its release dates here.</p>
             </div>`;
           return;
         }
@@ -1395,7 +1426,7 @@
         .sort((a, b) => a.date.localeCompare(b.date));
 
       if (favItems.length === 0) {
-        listEl.innerHTML = `<p class="rounded-lg border border-zinc-800 bg-zinc-900/60 p-3 text-xs text-zinc-400">You haven't saved any favorites yet. Click the heart icon (🤍) on any title to add it to your calendar.</p>`;
+        listEl.innerHTML = `<p class="rounded-lg border border-zinc-800 bg-zinc-900/60 p-3 text-xs text-zinc-400">You haven't saved any favorites yet. Click the heart icon on any title to add it to your calendar.</p>`;
         return;
       }
 
