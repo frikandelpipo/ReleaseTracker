@@ -25,32 +25,18 @@
 
   <!-- Sticky Top Bar -->
   <header class="sticky top-0 z-30 border-b border-zinc-800/80 bg-[#0b0d12]/95 backdrop-blur-md">
-    <div class="mx-auto flex max-w-[1400px] flex-wrap items-center justify-between gap-4 px-4 sm:px-6 py-3">
-      <!-- Brand Logo -->
+    <div class="mx-auto flex max-w-[1400px] flex-wrap items-center justify-between gap-4 px-4 sm:px-6 py-3.5">
+      <!-- Brand Logo (Extra ruimte voor groter / hogere resolutie logo) -->
       <a href="/" class="flex items-center shrink-0 focus:outline-none py-0.5">
         <img
           src="/ReleasesTracker.com-Glossy-Media-Logo.png"
           alt="ReleasesTracker.com — Film, Serie, Show, VOD Releases"
-          class="h-14 sm:h-16 md:h-[68px] w-auto object-contain transition-transform duration-150 hover:scale-[1.02]"
+          class="h-16 sm:h-20 md:h-[88px] w-auto max-w-[280px] sm:max-w-[340px] md:max-w-[380px] object-contain transition-transform duration-150 hover:scale-[1.02]"
         />
       </a>
 
-      <!-- Calendar / Hot / Favorites View Switcher -->
-      <div class="flex items-center rounded-xl border border-zinc-800 bg-zinc-900/90 p-1 text-xs font-semibold shrink-0" id="viewModeSwitch">
-        <button data-view="CALENDAR" class="view-btn flex items-center gap-1.5 rounded-lg bg-purple-600 px-3.5 py-2 text-white shadow">
-          <span>📅</span> <span>Calendar</span>
-        </button>
-        <button data-view="HOT" class="view-btn flex items-center gap-1.5 rounded-lg px-3.5 py-2 text-zinc-400 hover:text-white">
-          <span>🔥</span> <span>Hot</span>
-        </button>
-        <button data-view="FAVORITES" class="view-btn flex items-center gap-1.5 rounded-lg px-3.5 py-2 text-zinc-400 hover:text-white">
-          <span>❤️</span> <span>Favorites</span>
-          <span id="favCountBadge" class="ml-0.5 rounded-full bg-zinc-800 px-1.5 py-0.5 text-[10px] text-zinc-300">0</span>
-        </button>
-      </div>
-
       <!-- Search -->
-      <div class="relative w-full sm:w-64 lg:w-80 order-4 sm:order-3">
+      <div class="relative w-full sm:w-72 lg:w-96 flex-1 max-w-md order-3 sm:order-2">
         <span class="pointer-events-none absolute inset-y-0 left-3 flex items-center text-zinc-500 text-xs">🔍</span>
         <input
           id="searchInput"
@@ -61,7 +47,7 @@
       </div>
 
       <!-- Region Switcher + Future Account Button -->
-      <div class="flex items-center gap-2 order-3 sm:order-4 shrink-0">
+      <div class="flex items-center gap-2 order-2 sm:order-3 shrink-0">
         <div class="flex items-center rounded-lg border border-zinc-800 bg-zinc-900 p-0.5 text-xs font-semibold" id="regionSwitch">
           <button data-region="US" class="region-btn rounded-md bg-zinc-700 px-2.5 py-1.5 text-white">🇺🇸 US</button>
           <button data-region="NL" class="region-btn rounded-md px-2.5 py-1.5 text-zinc-400 hover:text-white">🇳🇱 NL</button>
@@ -73,17 +59,34 @@
       </div>
     </div>
 
-    <!-- Sub-bar: Format Category Pills -->
+    <!-- Sub-bar: Calendar / Hot / Favorites boven de Format Category Pills -->
     <div class="border-t border-zinc-900/90 bg-zinc-950/60">
-      <div class="mx-auto flex max-w-[1400px] items-center justify-between gap-3 px-4 sm:px-6 py-2 overflow-x-auto no-scrollbar">
-        <div class="flex items-center gap-1.5 text-xs font-medium" id="topTypePills">
+      <div class="mx-auto max-w-[1400px] px-4 sm:px-6 py-2.5 space-y-2">
+        <!-- Row 1: Calendar / Hot / Favorites View Switcher -->
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="flex items-center rounded-xl border border-zinc-800 bg-zinc-900/90 p-1 text-xs font-semibold shrink-0" id="viewModeSwitch">
+            <button data-view="CALENDAR" class="view-btn flex items-center gap-1.5 rounded-lg bg-purple-600 px-3.5 py-1.5 text-white shadow">
+              <span>📅</span> <span>Calendar</span>
+            </button>
+            <button data-view="HOT" class="view-btn flex items-center gap-1.5 rounded-lg px-3.5 py-1.5 text-zinc-400 hover:text-white">
+              <span>🔥</span> <span>Hot</span>
+            </button>
+            <button data-view="FAVORITES" class="view-btn flex items-center gap-1.5 rounded-lg px-3.5 py-1.5 text-zinc-400 hover:text-white">
+              <span>❤️</span> <span>Favorites</span>
+              <span id="favCountBadge" class="ml-0.5 rounded-full bg-zinc-800 px-1.5 py-0.5 text-[10px] text-zinc-300">0</span>
+            </button>
+          </div>
+          <span id="statusBanner" class="text-[11px] text-zinc-400 shrink-0">Loading releases...</span>
+        </div>
+
+        <!-- Row 2: Format Category Pills -->
+        <div class="flex items-center gap-1.5 text-xs font-medium overflow-x-auto no-scrollbar" id="topTypePills">
           <button data-type="ALL" class="top-type-btn rounded-full bg-sky-400 px-3 py-1 text-zinc-950 font-semibold">All</button>
           <button data-type="CINEMA" class="top-type-btn rounded-full bg-zinc-800/90 px-3 py-1 text-zinc-300 hover:bg-zinc-700">Movies</button>
           <button data-type="TV" class="top-type-btn rounded-full bg-zinc-800/90 px-3 py-1 text-zinc-300 hover:bg-zinc-700">TV Series</button>
           <button data-type="VOD" class="top-type-btn rounded-full bg-zinc-800/90 px-3 py-1 text-zinc-300 hover:bg-zinc-700">VOD / Digital</button>
           <button data-type="BLURAY" class="top-type-btn rounded-full bg-zinc-800/90 px-3 py-1 text-zinc-300 hover:bg-zinc-700">4K Blu-ray</button>
         </div>
-        <span id="statusBanner" class="text-[11px] text-zinc-400 shrink-0">Loading releases...</span>
       </div>
     </div>
   </header>
