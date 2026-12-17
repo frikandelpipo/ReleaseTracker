@@ -81,30 +81,33 @@
 
   <!-- Sticky Top Bar -->
   <header class="sticky top-0 z-30 border-b border-zinc-800/80 bg-[#0b0d12]/95 backdrop-blur-md">
-    <div class="mx-auto flex max-w-[1720px] flex-wrap items-center justify-between gap-4 px-4 sm:px-6 py-3.5">
-      <!-- Brand Logo (Extra ruimte voor groter / hogere resolutie logo) -->
-      <a href="/" class="flex items-center shrink-0 focus:outline-none py-0.5">
-        <img
-          src="/ReleasesTracker.com-Glossy-Media-Logo.png"
-          alt="ReleasesTracker.com — Film, Serie, Show, VOD Releases"
-          class="h-16 sm:h-20 md:h-[88px] w-auto max-w-[280px] sm:max-w-[340px] md:max-w-[380px] object-contain transition-transform duration-150 hover:scale-[1.02]"
-        />
-      </a>
-
-      <!-- Search -->
-      <div class="relative w-full sm:w-72 lg:w-96 flex-1 max-w-md order-3 sm:order-2">
-        <span class="pointer-events-none absolute inset-y-0 left-3 flex items-center text-zinc-500 text-xs">🔍</span>
-        <input
-          id="searchInput"
-          type="text"
-          placeholder="Search movies, TV series, networks..."
-          class="w-full rounded-lg border border-zinc-800 bg-zinc-900/90 pl-8 pr-3 py-2 text-sm text-white placeholder-zinc-500 focus:border-sky-400 focus:outline-none"
-        />
+    <div class="mx-auto grid max-w-[1720px] grid-cols-1 md:grid-cols-12 items-center gap-3 sm:gap-4 px-4 sm:px-6 py-3.5">
+      <!-- Search on the left -->
+      <div class="md:col-span-4 order-2 md:order-1 flex justify-center md:justify-start">
+        <div class="relative w-full max-w-sm">
+          <span class="pointer-events-none absolute inset-y-0 left-3 flex items-center text-zinc-500 text-xs">🔍</span>
+          <input
+            id="searchInput"
+            type="text"
+            placeholder="Search movies, TV series, networks..."
+            class="w-full rounded-lg border border-zinc-800 bg-zinc-900/90 pl-8 pr-3 py-2 text-sm text-white placeholder-zinc-500 focus:border-sky-400 focus:outline-none"
+          />
+        </div>
       </div>
 
-      <!-- Region Switcher + Future Account Button -->
-      <div class="flex items-center gap-2 order-2 sm:order-3 shrink-0">
+      <!-- Brand Logo centered -->
+      <div class="md:col-span-4 order-1 md:order-2 flex justify-center items-center">
+        <a href="/" class="flex items-center justify-center shrink-0 focus:outline-none py-0.5">
+          <img
+            src="/ReleasesTracker.com-Glossy-Media-Logo.png"
+            alt="ReleasesTracker.com — Film, Serie, Show, VOD Releases"
+            class="h-16 sm:h-20 md:h-[88px] w-auto max-w-[280px] sm:max-w-[340px] md:max-w-[380px] object-contain transition-transform duration-150 hover:scale-[1.02]"
+          />
+        </a>
+      </div>
 
+      <!-- Account Button on the right -->
+      <div class="md:col-span-4 order-3 flex items-center justify-end gap-2 shrink-0">
         <button id="accountBtn" class="flex items-center gap-1.5 rounded-lg border border-zinc-800 bg-zinc-900 px-3 py-1.5 text-xs font-medium text-zinc-300 hover:border-zinc-700 hover:text-white">
           <span>👤</span> <span class="hidden md:inline">Sign in</span>
         </button>
@@ -838,26 +841,26 @@
       const hot = getHotBadge(item);
 
       const row = document.createElement("article");
-      row.className = "group flex items-center gap-3 rounded-xl border border-white/[0.07] bg-[#111520]/80 p-2.5 transition hover:border-sky-400/40 hover:bg-[#161c2c] cursor-pointer";
+      row.className = "group flex items-center gap-3.5 rounded-xl border border-white/10 bg-[#121724]/90 p-3 transition hover:border-sky-400/50 hover:bg-[#171d2e] cursor-pointer";
 
       row.innerHTML = `
-        <div class="relative h-20 w-14 shrink-0 overflow-hidden rounded-lg bg-zinc-800">
+        <div class="relative h-24 w-16 shrink-0 overflow-hidden rounded-lg bg-zinc-800">
           <img src="${item.poster}" alt="${item.title}" loading="lazy" class="h-full w-full object-cover transition duration-300 group-hover:scale-105" />
-          ${item.rating && item.rating > 0 ? `<span class="absolute bottom-1 left-1 rounded bg-black/85 px-1 py-0.2 text-[9px] font-bold text-amber-300">★ ${item.rating.toFixed(1)}</span>` : ""}
+          ${item.rating && item.rating > 0 ? `<span class="absolute bottom-1 left-1 rounded bg-black/85 px-1.5 py-0.5 text-[10px] font-bold text-amber-300">★ ${item.rating.toFixed(1)}</span>` : ""}
         </div>
-        <div class="min-w-0 flex-1 space-y-1">
-          <div class="flex items-center justify-between gap-1.5">
-            <span class="truncate text-[10px] font-bold uppercase tracking-wider text-sky-300">${where.icon} ${where.text}</span>
-            <span class="shrink-0 rounded bg-white/[0.06] px-1.5 py-0.5 text-[10px] font-semibold text-zinc-300">${formatShortDate(item.date)}</span>
-          </div>
-          <h4 class="text-xs sm:text-[13px] font-bold text-white group-hover:text-sky-300 truncate" title="${item.title}">${item.title}</h4>
+        <div class="min-w-0 flex-1 space-y-1.5">
           <div class="flex items-center justify-between gap-2">
-            <div class="flex items-center gap-1 min-w-0">
-              <span class="rounded border px-1.5 py-0.2 text-[9px] font-extrabold ${b.cls}">${b.label.replace(/^[^ ]+ /, "")}</span>
-              ${hot ? `<span class="rounded border px-1 py-0.2 text-[9px] font-bold ${hot.cls}">${hot.text}</span>` : ""}
+            <span class="truncate text-[11px] font-semibold text-sky-300">${where.icon} ${where.text}</span>
+            <span class="shrink-0 rounded-md bg-purple-600/80 px-2 py-0.5 text-[10px] font-bold text-white">${formatShortDate(item.date)}</span>
+          </div>
+          <h4 class="text-sm font-bold text-white group-hover:text-sky-300 line-clamp-1" title="${item.title}">${item.title}</h4>
+          <div class="flex items-center justify-between gap-2 pt-0.5">
+            <div class="flex items-center gap-1.5 min-w-0">
+              <span class="rounded border px-1.5 py-0.5 text-[10px] font-extrabold ${b.cls}">${b.label.replace(/^[^ ]+ /, "")}</span>
+              ${hot ? `<span class="rounded border px-1.5 py-0.5 text-[10px] font-bold ${hot.cls}">${hot.text}</span>` : ""}
             </div>
             <button type="button" title="${isFav ? "Remove from Favorites" : "Add to Favorites"}"
-              class="fav-btn shrink-0 rounded-full p-1 text-xs transition hover:scale-110 ${isFav ? "text-rose-500" : "text-zinc-400 hover:text-white"}">
+              class="fav-btn shrink-0 rounded-full p-1 text-sm transition hover:scale-110 ${isFav ? "text-rose-500" : "text-zinc-400 hover:text-white"}">
               ${isFav ? "❤️" : "🤍"}
             </button>
           </div>
@@ -927,10 +930,11 @@
             class="w-full rounded-xl border border-white/10 bg-[#0b0e16]/95 pl-9 pr-4 py-2.5 text-xs sm:text-sm text-white placeholder-zinc-500 focus:border-sky-400 focus:outline-none"
           />
         </div>
-        <div class="flex flex-wrap items-center justify-center gap-2 text-[11px] font-semibold">
-          <a href="#hot-movies-week" class="rounded-lg border border-rose-500/30 bg-rose-500/10 px-3 py-1 text-rose-200 hover:bg-rose-500/20">🎬 Hot Movies This Week</a>
-          <a href="#hot-shows-week" class="rounded-lg border border-purple-500/30 bg-purple-500/10 px-3 py-1 text-purple-200 hover:bg-purple-500/20">📺 Hot Shows This Week</a>
-          <a href="#hot-vod-week" class="rounded-lg border border-sky-500/30 bg-sky-500/10 px-3 py-1 text-sky-200 hover:bg-sky-500/20">▶️ Hot VOD This Week</a>
+        <div class="flex flex-wrap items-center justify-center gap-2 text-xs font-semibold">
+          <button type="button" data-jump-view="CALENDAR" class="jump-cal-btn rounded-lg border border-amber-400/45 bg-amber-400/15 px-3.5 py-1.5 text-amber-200 hover:bg-amber-400/25">📅 Calendar</button>
+          <a href="#hot-movies-week" class="rounded-lg border border-rose-500/30 bg-rose-500/10 px-3.5 py-1.5 text-rose-200 hover:bg-rose-500/20">🎬 Hot Movies This Week</a>
+          <a href="#hot-shows-week" class="rounded-lg border border-purple-500/30 bg-purple-500/10 px-3.5 py-1.5 text-purple-200 hover:bg-purple-500/20">📺 Hot Shows This Week</a>
+          <a href="#hot-vod-week" class="rounded-lg border border-sky-500/30 bg-sky-500/10 px-3.5 py-1.5 text-sky-200 hover:bg-sky-500/20">▶️ Hot VOD This Week</a>
         </div>
       `;
       timelineEl.appendChild(heroBox);
@@ -1007,7 +1011,7 @@
         layoutGrid.appendChild(leadCol);
 
         const sideCol = document.createElement("div");
-        sideCol.className = "xl:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-2.5 content-between";
+        sideCol.className = "xl:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-3 auto-rows-fr";
         rest.forEach(item => sideCol.appendChild(createCompactRowCard(item)));
         layoutGrid.appendChild(sideCol);
 
@@ -1084,7 +1088,7 @@
           grid.appendChild(createCardElement(item, { showDateOnCard: true, isSpotlight: idx === 0 && getEffectivePopularity(item) >= 55 }));
         });
         sectionEl.appendChild(grid);
-        timelineEl.appendChild(sectionEl);
+        timelineEl.appendChild(section);
       });
 
       if (!renderedAny) {
