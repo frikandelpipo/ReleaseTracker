@@ -1004,7 +1004,7 @@
 
     function updateAccountHeaderLabel() {
       const btn = document.getElementById("accountBtn");
-      const labelSpan = btn.querySelector("span.hidden.md\:inline");
+      const labelSpan = btn.querySelector("span.hidden.md\\:inline");
       if (labelSpan) {
         labelSpan.textContent = currentUserEmail ? currentUserEmail.split("@")[0] : "Sign in";
       }
