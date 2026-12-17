@@ -45,7 +45,7 @@
         </button>
         <button data-view="FAVORITES" class="view-btn flex items-center gap-1.5 rounded-lg px-3.5 py-2 text-zinc-400 hover:text-white">
           <span>❤️</span> <span>Favorites</span>
-          <span id="favCountBadge" class="ml-0.5 rounded-full bg-zinc-800 px-1.5 py-0.2 text-[10px] text-zinc-300">0</span>
+          <span id="favCountBadge" class="ml-0.5 rounded-full bg-zinc-800 px-1.5 py-0.5 text-[10px] text-zinc-300">0</span>
         </button>
       </div>
 
@@ -113,8 +113,17 @@
           <button id="resetFiltersBtn" class="text-xs font-medium text-sky-400 hover:underline">Reset all</button>
         </div>
 
-        <!-- Format & Type Checkboxes -->
+        <!-- Major Names / Curated Mode -->
         <div>
+          <h3 class="mb-2 text-[11px] font-bold uppercase tracking-wider text-zinc-400">Curation</h3>
+          <label class="flex items-center gap-2 cursor-pointer text-xs text-zinc-200 hover:text-white">
+            <input type="checkbox" id="majorOnlyToggle" checked class="rounded border-zinc-700 bg-zinc-800 text-sky-400 focus:ring-0" />
+            <span>Major networks &amp; streamers only</span>
+          </label>
+        </div>
+
+        <!-- Format & Type Checkboxes -->
+        <div class="border-t border-zinc-800/80 pt-4">
           <h3 class="mb-2 text-[11px] font-bold uppercase tracking-wider text-zinc-400">Format &amp; Type</h3>
           <div class="space-y-1.5 text-xs text-zinc-300" id="formatCheckboxes">
             <label class="flex items-center gap-2 cursor-pointer hover:text-white">
@@ -190,9 +199,40 @@
     const AMAZON_TAG_NL = "dropdated-21";
     const FAV_STORAGE_KEY = "releasestracker_favorites_v1";
 
+    // Grote internationale streamers en netwerken (case-insensitive match)
+    const MAJOR_PLATFORMS = [
+      "netflix",
+      "hbo",
+      "max",
+      "hbo max",
+      "amazon prime video",
+      "prime video",
+      "apple tv+",
+      "apple tv",
+      "peacock",
+      "disney+",
+      "disney plus",
+      "hulu",
+      "paramount+",
+      "paramount plus",
+      "skyshowtime",
+      "nbc",
+      "cbs",
+      "abc",
+      "fox",
+      "fx",
+      "amc",
+      "showtime",
+      "starz",
+      "britbox"
+    ];
+
+    const MIN_POPULARITY = 8;
+
     let rawData = { US: [], NL: [] };
     let currentRegion = "US";
     let currentView = "CALENDAR";
+    let majorOnly = true;
     let searchQuery = "";
     let selectedFormats = new Set(["CINEMA", "TV", "VOD", "BLURAY"]);
     let selectedPlatforms = new Set();
@@ -203,6 +243,25 @@
     const statusBannerEl = document.getElementById("statusBanner");
     const sentinelEl = document.getElementById("sentinel");
     document.getElementById("footerYear").textContent = new Date().getFullYear();
+
+    function isMajorPlatform(platformName) {
+      if (!platformName) return false;
+      const lower = platformName.toLowerCase().trim();
+      return MAJOR_PLATFORMS.some(p => lower === p || lower.includes(p));
+    }
+
+    function isCuratedRelease(item) {
+      if (!majorOnly) return true;
+      const popOk = (item.popularity || 0) >= MIN_POPULARITY;
+      if (item.type === "TV") {
+        return isMajorPlatform(item.platform) && (item.popularity || 0) >= 4;
+      }
+      if (item.type === "VOD") {
+        return isMajorPlatform(item.platform) || popOk;
+      }
+      // CINEMA en BLURAY: houd grote titels op populariteit (of groot platform)
+      return isMajorPlatform(item.platform) || popOk;
+    }
 
     function saveFavorites() {
       localStorage.setItem(FAV_STORAGE_KEY, JSON.stringify([...favorites]));
@@ -301,7 +360,7 @@
       const list = rawData[currentRegion] && rawData[currentRegion].length > 0
         ? rawData[currentRegion]
         : (rawData.US || []);
-      return list.filter(item => item.date >= today);
+      return list.filter(item => item.date >= today && isCuratedRelease(item));
     }
 
     function buildSidebarFilters() {
@@ -623,6 +682,14 @@
       }
     }
 
+    document.getElementById("majorOnlyToggle").addEventListener("change", (e) => {
+      majorOnly = e.target.checked;
+      selectedPlatforms.clear();
+      selectedGenres.clear();
+      buildSidebarFilters();
+      render();
+    });
+
     document.getElementById("viewModeSwitch").addEventListener("click", (e) => {
       const btn = e.target.closest(".view-btn");
       if (!btn) return;
@@ -693,6 +760,8 @@
     });
 
     document.getElementById("resetFiltersBtn").addEventListener("click", () => {
+      majorOnly = true;
+      document.getElementById("majorOnlyToggle").checked = true;
       selectedFormats = new Set(["CINEMA", "TV", "VOD", "BLURAY"]);
       selectedPlatforms.clear();
       selectedGenres.clear();
@@ -746,5 +815,3 @@
   </script>
 </body>
 </html>
-```[cite: 1, 5, 6]
-
