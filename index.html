@@ -187,24 +187,80 @@
     </div>
   </div>
 
-  <!-- Account / Sync Info Modal -->
+  <!-- Account / Sign In & Personal Calendar Modal -->
   <div id="accountModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 p-4 backdrop-blur-sm">
-    <div class="relative w-full max-w-md rounded-2xl border border-zinc-800 bg-[#11141c] p-6 shadow-2xl space-y-4">
+    <div class="relative w-full max-w-lg rounded-2xl border border-zinc-800 bg-[#11141c] p-6 shadow-2xl space-y-4 max-h-[90vh] overflow-y-auto custom-scroll">
       <button id="closeAccountBtn" class="absolute right-3 top-3 flex h-8 w-8 items-center justify-center rounded-full bg-zinc-900 text-zinc-400 hover:text-white">✕</button>
-      <div class="flex items-center gap-2">
-        <span class="text-xl">❤️</span>
-        <h2 class="text-lg font-bold text-white">Your Favorites &amp; Watchlist</h2>
+      <div class="flex items-center justify-between gap-2 pr-8">
+        <div class="flex items-center gap-2">
+          <span class="text-xl">👤</span>
+          <h2 class="text-lg font-bold text-white">Account &amp; Mijn Kalender</h2>
+        </div>
+        <span id="accountStatusBadge" class="rounded-full border border-zinc-700 bg-zinc-900 px-2.5 py-0.5 text-[11px] text-zinc-300">Gastmodus</span>
       </div>
-      <p class="text-xs leading-relaxed text-zinc-300">
-        Right now, every title you heart (<strong>❤️</strong>) is saved instantly in your browser so you can track your personal release list with zero sign-up required.
-      </p>
-      <div class="rounded-xl border border-zinc-800 bg-zinc-900/80 p-3.5 text-xs text-zinc-400 space-y-1.5">
-        <p class="font-semibold text-white">Cloud Account Sync (Coming Soon)</p>
-        <p>Soon you'll be able to sign in with Google or Email to sync your favorites across phone &amp; desktop and get release alerts.</p>
+
+      <div id="signedOutView" class="space-y-3">
+        <p class="text-xs leading-relaxed text-zinc-300">
+          Log in met je e-mailadres om een persoonlijk profiel te activeren en je opgeslagen favorieten als persoonlijke kalender/watchlist te bekijken en te exporteren (.ics). Je hartjes werken ook direct zonder inloggen.
+        </p>
+        <form id="signInForm" class="flex flex-col sm:flex-row gap-2">
+          <input id="signInEmailInput" type="email" required placeholder="jij@voorbeeld.nl"
+            class="flex-1 rounded-lg border border-zinc-700 bg-zinc-900 px-3 py-2 text-xs text-white placeholder-zinc-500 focus:border-sky-400 focus:outline-none" />
+          <button type="submit" class="rounded-lg bg-purple-600 px-4 py-2 text-xs font-semibold text-white hover:bg-purple-500 shrink-0">
+            Sign in
+          </button>
+        </form>
       </div>
-      <button id="closeAccountDoneBtn" class="w-full rounded-lg bg-purple-600 py-2 text-xs font-semibold text-white hover:bg-purple-500">
-        Got it
+
+      <div id="signedInView" class="hidden space-y-3">
+        <div class="flex items-center justify-between rounded-xl border border-zinc-800 bg-zinc-900/80 px-3.5 py-2.5 text-xs">
+          <div>
+            <p class="text-[11px] text-zinc-400">Ingelogd als</p>
+            <p id="activeUserEmail" class="font-semibold text-white"></p>
+          </div>
+          <button type="button" id="signOutBtn" class="rounded-lg border border-zinc-700 bg-zinc-800 px-2.5 py-1 text-[11px] font-medium text-zinc-200 hover:bg-zinc-700">
+            Uitloggen
+          </button>
+        </div>
+
+        <div class="space-y-2">
+          <div class="flex items-center justify-between">
+            <h3 class="text-xs font-bold uppercase tracking-wider text-sky-400">Jouw opgeslagen releasekalender</h3>
+            <button type="button" id="exportCalendarBtn" class="rounded-md bg-sky-400/15 border border-sky-400/40 px-2.5 py-1 text-[11px] font-semibold text-sky-300 hover:bg-sky-400/25">
+              Download .ics kalender
+            </button>
+          </div>
+          <div id="personalCalendarList" class="space-y-1.5 max-h-52 overflow-y-auto custom-scroll pr-1"></div>
+        </div>
+      </div>
+
+      <div class="rounded-xl border border-zinc-800 bg-zinc-900/60 p-3 text-[11px] text-zinc-400">
+        Voor echte synchronisatie over meerdere apparaten en e-mailmeldingen kun je dit later koppelen aan een cloud-database (zoals Cloudflare D1) en auth-provider.
+      </div>
+
+      <button id="closeAccountDoneBtn" class="w-full rounded-lg bg-zinc-800 py-2 text-xs font-semibold text-white hover:bg-zinc-700">
+        Sluiten
       </button>
+    </div>
+  </div>
+
+  <!-- AVG / Cookie Consent Banner -->
+  <div id="cookieBanner" class="fixed bottom-4 left-4 right-4 z-40 mx-auto max-w-2xl hidden rounded-2xl border border-zinc-700/90 bg-[#121620]/95 p-4 shadow-2xl backdrop-blur-md">
+    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+      <div class="space-y-1">
+        <p class="text-xs font-bold text-white">Privacy &amp; Cookies (AVG)</p>
+        <p class="text-[11px] leading-relaxed text-zinc-300">
+          We gebruiken functionele browseropslag voor je favorieten en kalenderkeuzes. Daarnaast kunnen affiliate-links en toekomstige advertenties (zoals AdSense) tracking-cookies plaatsen als je daarvoor toestemming geeft.
+        </p>
+      </div>
+      <div class="flex items-center gap-2 shrink-0">
+        <button id="cookieRejectBtn" class="rounded-lg border border-zinc-700 bg-zinc-900 px-3 py-1.5 text-xs font-medium text-zinc-300 hover:bg-zinc-800 hover:text-white">
+          Alleen functioneel
+        </button>
+        <button id="cookieAcceptBtn" class="rounded-lg bg-sky-400 px-3 py-1.5 text-xs font-semibold text-zinc-950 hover:bg-sky-300">
+          Alles accepteren
+        </button>
+      </div>
     </div>
   </div>
 
@@ -212,7 +268,8 @@
   <footer class="border-t border-zinc-900 py-6 px-4 text-center text-xs text-zinc-500 space-y-1.5">
     <p>&copy; <span id="footerYear"></span> ReleasesTracker.com — Film, Serie, Show &amp; VOD Releases. Powered by TMDB.</p>
     <p class="text-[11px] text-zinc-500/90">
-      Affiliate disclosure: As an Amazon Associate, ReleasesTracker.com may earn from qualifying purchases made through Amazon US &amp; NL links.
+      Affiliate disclosure: As an Amazon Associate, ReleasesTracker.com may earn from qualifying purchases made through Amazon US &amp; NL links. ·
+      <button type="button" id="openCookieSettingsBtn" class="underline hover:text-zinc-300">Cookie-instellingen</button>
     </p>
   </footer>
 
@@ -935,10 +992,141 @@
     });
 
     document.getElementById("accountBtn").addEventListener("click", () => {
+      renderAccountModal();
       const modal = document.getElementById("accountModal");
       modal.classList.remove("hidden");
       modal.classList.add("flex");
     });
+
+    const CONSENT_STORAGE_KEY = "releasestracker_cookie_consent_v1";
+    const USER_STORAGE_KEY = "releasestracker_user_email_v1";
+    let cookieConsent = localStorage.getItem(CONSENT_STORAGE_KEY);
+    let currentUserEmail = localStorage.getItem(USER_STORAGE_KEY) || "";
+
+    function applyConsentState(mode) {
+      cookieConsent = mode;
+      localStorage.setItem(CONSENT_STORAGE_KEY, mode);
+      document.getElementById("cookieBanner").classList.add("hidden");
+      window.releasestrackerTrackingAllowed = (mode === "all");
+    }
+
+    function initCookieBanner() {
+      const banner = document.getElementById("cookieBanner");
+      window.releasestrackerTrackingAllowed = (cookieConsent === "all");
+      if (!cookieConsent) {
+        banner.classList.remove("hidden");
+      }
+    }
+
+    function updateAccountHeaderLabel() {
+      const btn = document.getElementById("accountBtn");
+      const labelSpan = btn.querySelector("span.hidden.md\:inline");
+      if (labelSpan) {
+        labelSpan.textContent = currentUserEmail ? currentUserEmail.split("@")[0] : "Sign in";
+      }
+    }
+
+    function renderAccountModal() {
+      const signedOutEl = document.getElementById("signedOutView");
+      const signedInEl = document.getElementById("signedInView");
+      const badgeEl = document.getElementById("accountStatusBadge");
+      const listEl = document.getElementById("personalCalendarList");
+
+      updateAccountHeaderLabel();
+
+      if (!currentUserEmail) {
+        signedOutEl.classList.remove("hidden");
+        signedInEl.classList.add("hidden");
+        badgeEl.textContent = "Gastmodus";
+        return;
+      }
+
+      signedOutEl.classList.add("hidden");
+      signedInEl.classList.remove("hidden");
+      badgeEl.textContent = "Actief profiel";
+      document.getElementById("activeUserEmail").textContent = currentUserEmail;
+
+      const favItems = getActiveItems()
+        .filter(item => favorites.has(getFavKey(item)))
+        .sort((a, b) => a.date.localeCompare(b.date));
+
+      if (favItems.length === 0) {
+        listEl.innerHTML = `<p class="rounded-lg border border-zinc-800 bg-zinc-900/60 p-3 text-xs text-zinc-400">Je hebt nog geen favorieten opgeslagen. Klik op een hartje (🤍) bij een titel om deze aan je kalender toe te voegen.</p>`;
+        return;
+      }
+
+      listEl.innerHTML = favItems.map(item => `
+        <div class="flex items-center justify-between gap-2 rounded-lg border border-zinc-800 bg-zinc-900/80 px-3 py-2 text-xs">
+          <div class="min-w-0">
+            <p class="font-semibold text-white truncate">${item.title}</p>
+            <p class="text-[11px] text-sky-300">${formatDateHeader(item.date)} · ${item.platform || item.type}</p>
+          </div>
+          <span class="shrink-0 rounded bg-purple-600/25 border border-purple-500/40 px-2 py-0.5 text-[10px] font-semibold text-purple-200">${item.type}</span>
+        </div>
+      `).join("");
+    }
+
+    function exportFavoritesToIcs() {
+      const favItems = getActiveItems()
+        .filter(item => favorites.has(getFavKey(item)))
+        .sort((a, b) => a.date.localeCompare(b.date));
+
+      if (favItems.length === 0) return;
+
+      const lines = [
+        "BEGIN:VCALENDAR",
+        "VERSION:2.0",
+        "PRODID:-//ReleasesTracker.com//Personal Calendar//EN"
+      ];
+
+      favItems.forEach((item, idx) => {
+        const dtStart = (item.date || "").replace(/-/g, "");
+        if (!dtStart) return;
+        const safeSummary = (item.title || "Release").replace(/[,;\n]/g, " ");
+        const safeDesc = `${item.type} - ${item.platform || ""}`.replace(/[,;\n]/g, " ");
+        lines.push("BEGIN:VEVENT");
+        lines.push(`UID:${getFavKey(item)}-${idx}@releasestracker.com`);
+        lines.push(`DTSTART;VALUE=DATE:${dtStart}`);
+        lines.push(`SUMMARY:${safeSummary}`);
+        lines.push(`DESCRIPTION:${safeDesc}`);
+        lines.push("END:VEVENT");
+      });
+
+      lines.push("END:VCALENDAR");
+      const blob = new Blob([lines.join("\r\n")], { type: "text/calendar;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "releasestracker-kalender.ics";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    }
+
+    document.getElementById("cookieAcceptBtn").addEventListener("click", () => applyConsentState("all"));
+    document.getElementById("cookieRejectBtn").addEventListener("click", () => applyConsentState("functional"));
+    document.getElementById("openCookieSettingsBtn").addEventListener("click", () => {
+      document.getElementById("cookieBanner").classList.remove("hidden");
+    });
+
+    document.getElementById("signInForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const val = document.getElementById("signInEmailInput").value.trim();
+      if (!val) return;
+      currentUserEmail = val;
+      localStorage.setItem(USER_STORAGE_KEY, currentUserEmail);
+      renderAccountModal();
+    });
+
+    document.getElementById("signOutBtn").addEventListener("click", () => {
+      currentUserEmail = "";
+      localStorage.removeItem(USER_STORAGE_KEY);
+      renderAccountModal();
+    });
+
+    document.getElementById("exportCalendarBtn").addEventListener("click", exportFavoritesToIcs);
+
 
     ["closeAccountBtn", "closeAccountDoneBtn"].forEach(id => {
       document.getElementById(id).addEventListener("click", () => {
@@ -948,6 +1136,8 @@
       });
     });
 
+    initCookieBanner();
+    updateAccountHeaderLabel();
     init();
   </script>
 </body>
