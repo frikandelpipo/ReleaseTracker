@@ -59,7 +59,6 @@ jobs:
               "BritBox",
           }
 
-          # Genres die we nooit op de frontpage willen (soaps, talkshows, nieuws)
           BLOCKED_TV_GENRES = {"Soap", "Talk", "News"}
 
           def tmdb_get(path, params=None):
@@ -132,7 +131,6 @@ jobs:
               for m in data.get("results", []):
                   movies_map[m["id"]] = m
 
-          # Extra discovery specifiek gericht op fysieke / 4K Blu-ray releases (release type 5)
           for page in range(1, 5):
               data = tmdb_get("/discover/movie", {
                   "sort_by": "popularity.desc",
@@ -145,7 +143,6 @@ jobs:
                   movies_map[m["id"]] = m
 
           tv_map = {}
-
           for page in range(1, 6):
               data = tmdb_get("/discover/tv", {
                   "sort_by": "popularity.desc",
@@ -275,15 +272,12 @@ jobs:
               genres = [tv_genres.get(gid) for gid in t.get("genre_ids", []) if tv_genres.get(gid)]
               popularity = float(t.get("popularity") or 0)
 
-              # 1. Blokkeer soaps, talkshows en nieuws altijd
               if any(g in BLOCKED_TV_GENRES for g in genres):
                   continue
 
-              # 2. Filter op minimale populariteit (voorkomt onbekende vulling)
               if popularity < 15:
                   continue
 
-              # 3. Filter dagelijkse shows met enorme afleveringsnummers (> 50 per seizoen)
               if next_ep and air_date == next_ep_date:
                   ep_num = next_ep.get("episode_number", 1) or 1
                   if ep_num > 50 and popularity < 60:
@@ -313,7 +307,6 @@ jobs:
                   flatrate = [normalize_platform(p.get("provider_name")) for p in region_wp.get("flatrate", []) if p.get("provider_name")]
                   major_plats = [p for p in (networks + flatrate) if p in MAJOR_PLATFORM_CANONICAL]
 
-                  # Behoud alleen grote netwerken/streamers (tenzij heel populair)
                   if major_plats:
                       plat = major_plats[0]
                   elif popularity >= 40:
@@ -354,9 +347,13 @@ jobs:
           </urlset>
           '''
           with open("sitemap.xml", "w", encoding="utf-8") as f:
-              f.write(sitemap.strip() + "\n")
+              f.write(sitemap.strip() + "
+")
 
-          robots = "User-agent: *\nAllow: /\nSitemap: https://releasestracker.com/sitemap.xml\n"
+          robots = "User-agent: *
+Allow: /
+Sitemap: https://releasestracker.com/sitemap.xml
+"
           with open("robots.txt", "w", encoding="utf-8") as f:
               f.write(robots)
 
