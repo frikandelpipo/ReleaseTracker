@@ -841,12 +841,12 @@
       const hot = getHotBadge(item);
 
       const row = document.createElement("article");
-      row.className = "group flex items-center gap-3.5 rounded-xl border border-white/10 bg-[#121724]/90 p-3 transition hover:border-sky-400/50 hover:bg-[#171d2e] cursor-pointer";
+      row.className = "group flex items-stretch gap-3.5 rounded-xl border border-white/10 bg-[#121724]/90 p-2.5 transition hover:border-sky-400/50 hover:bg-[#171d2e] cursor-pointer overflow-hidden";
 
       row.innerHTML = `
-        <div class="relative h-24 w-16 shrink-0 overflow-hidden rounded-lg bg-zinc-800">
+        <div class="relative w-24 sm:w-28 shrink-0 self-stretch min-h-[118px] overflow-hidden rounded-lg bg-zinc-800">
           <img src="${item.poster}" alt="${item.title}" loading="lazy" class="h-full w-full object-cover transition duration-300 group-hover:scale-105" />
-          ${item.rating && item.rating > 0 ? `<span class="absolute bottom-1 left-1 rounded bg-black/85 px-1.5 py-0.5 text-[10px] font-bold text-amber-300">★ ${item.rating.toFixed(1)}</span>` : ""}
+          ${item.rating && item.rating > 0 ? `<span class="absolute bottom-1.5 left-1.5 rounded bg-black/85 px-1.5 py-0.5 text-[10px] font-bold text-amber-300">★ ${item.rating.toFixed(1)}</span>` : ""}
         </div>
         <div class="min-w-0 flex-1 space-y-1.5">
           <div class="flex items-center justify-between gap-2">
@@ -1088,7 +1088,7 @@
           grid.appendChild(createCardElement(item, { showDateOnCard: true, isSpotlight: idx === 0 && getEffectivePopularity(item) >= 55 }));
         });
         sectionEl.appendChild(grid);
-        timelineEl.appendChild(section);
+        timelineEl.appendChild(sectionEl);
       });
 
       if (!renderedAny) {
