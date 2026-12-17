@@ -1825,6 +1825,23 @@
       "trailer_key": "9BAs4nDhJH8"
     },
     {
+      "tmdb_id": 966,
+      "media_type": "tv",
+      "date": "2026-12-21",
+      "title": "Hollyoaks",
+      "type": "TV",
+      "platform": "Channel 4",
+      "episode_info": "S32E151 — Mon 21 Dec 2026",
+      "genres": [
+        "Soap"
+      ],
+      "rating": 5.2,
+      "popularity": 66.937,
+      "overview": "The daily soap that follows the loves, lives and misdemeanours of a group of people living in the Chester village of Hollyoaks where anything could, and frequently does, happen...",
+      "poster": "https://image.tmdb.org/t/p/w342/5sbMgcbpzZn8aKETeanrKDANzdM.jpg",
+      "trailer_key": null
+    },
+    {
       "tmdb_id": 35338,
       "media_type": "tv",
       "date": "2026-12-21",
@@ -2216,6 +2233,23 @@
       "popularity": 74.0519,
       "overview": "Comedy quiz show full of quirky facts, in which contestants are rewarded more if their answers are 'quite interesting'.",
       "poster": "https://image.tmdb.org/t/p/w342/9zWVsauqP7GM9E1N9WDYVf9CWe3.jpg",
+      "trailer_key": null
+    },
+    {
+      "tmdb_id": 65270,
+      "media_type": "tv",
+      "date": "2026-12-23",
+      "title": "Radio Star",
+      "type": "TV",
+      "platform": "MBC",
+      "episode_info": "S01E995 — Episode 995",
+      "genres": [
+        "Talk"
+      ],
+      "rating": 5.3,
+      "popularity": 248.0583,
+      "overview": "“Radio Star” is a South Korean music talk show where the guests and hosts talk openly and intimately about their lives, their pasts and their work. It is part of Munhwa Broadcasting Corporation's \"Golden Fishery\" programming block.",
+      "poster": "https://image.tmdb.org/t/p/w342/uRUZDsvUfIP3JUEgOC8ReBlQQUU.jpg",
       "trailer_key": null
     },
     {
@@ -7780,6 +7814,23 @@
       "trailer_key": "9BAs4nDhJH8"
     },
     {
+      "tmdb_id": 966,
+      "media_type": "tv",
+      "date": "2026-12-21",
+      "title": "Hollyoaks",
+      "type": "TV",
+      "platform": "Channel 4",
+      "episode_info": "S32E151 — Mon 21 Dec 2026",
+      "genres": [
+        "Soap"
+      ],
+      "rating": 5.2,
+      "popularity": 66.937,
+      "overview": "The daily soap that follows the loves, lives and misdemeanours of a group of people living in the Chester village of Hollyoaks where anything could, and frequently does, happen...",
+      "poster": "https://image.tmdb.org/t/p/w342/5sbMgcbpzZn8aKETeanrKDANzdM.jpg",
+      "trailer_key": null
+    },
+    {
       "tmdb_id": 35338,
       "media_type": "tv",
       "date": "2026-12-21",
@@ -8171,6 +8222,23 @@
       "popularity": 74.0519,
       "overview": "Comedy quiz show full of quirky facts, in which contestants are rewarded more if their answers are 'quite interesting'.",
       "poster": "https://image.tmdb.org/t/p/w342/9zWVsauqP7GM9E1N9WDYVf9CWe3.jpg",
+      "trailer_key": null
+    },
+    {
+      "tmdb_id": 65270,
+      "media_type": "tv",
+      "date": "2026-12-23",
+      "title": "Radio Star",
+      "type": "TV",
+      "platform": "MBC",
+      "episode_info": "S01E995 — Episode 995",
+      "genres": [
+        "Talk"
+      ],
+      "rating": 5.3,
+      "popularity": 248.0583,
+      "overview": "“Radio Star” is a South Korean music talk show where the guests and hosts talk openly and intimately about their lives, their pasts and their work. It is part of Munhwa Broadcasting Corporation's \"Golden Fishery\" programming block.",
+      "poster": "https://image.tmdb.org/t/p/w342/uRUZDsvUfIP3JUEgOC8ReBlQQUU.jpg",
       "trailer_key": null
     },
     {
