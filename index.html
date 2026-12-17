@@ -4,7 +4,6 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>ReleaseTracker.com — Movies, TV Series, Games &amp; Releases</title>
-  <meta name="description" content="Track upcoming movies, TV series, games, streaming/VOD drops, and 4K Blu-ray releases in the US and Netherlands." />
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     body { background-color: #0b0d12; color: #e5e7eb; font-family: system-ui, -apple-system, sans-serif; }
@@ -16,7 +15,6 @@
 </head>
 <body class="min-h-screen antialiased flex flex-col">
 
-  <!-- Bovenbalk -->
   <header class="sticky top-0 z-30 border-b border-zinc-800/80 bg-[#0b0d12]/95 backdrop-blur-md">
     <div class="mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-4 px-4 sm:px-6 py-3">
       <a href="/" class="flex items-center gap-2.5 shrink-0">
@@ -73,7 +71,6 @@
     </div>
   </header>
 
-  <!-- Hoofdinhoud + Filters -->
   <div class="mx-auto flex w-full max-w-[1440px] flex-1 flex-col lg:flex-row gap-6 px-4 sm:px-6 py-6">
     <main class="min-w-0 flex-1">
       <div class="mb-4 flex items-center justify-between lg:hidden">
@@ -82,12 +79,10 @@
           Filters ▾
         </button>
       </div>
-
       <div id="timeline" class="space-y-10"></div>
       <div id="sentinel" class="py-8 text-center text-xs text-zinc-500"></div>
     </main>
 
-    <!-- Zijbalk filters -->
     <aside id="filterSidebar" class="hidden lg:block w-full lg:w-72 shrink-0">
       <div class="sticky top-32 rounded-xl border border-zinc-800/90 bg-zinc-900/60 p-4 space-y-5 max-h-[calc(100vh-9rem)] overflow-y-auto custom-scroll">
         <div class="flex items-center justify-between border-b border-zinc-800 pb-2.5">
@@ -134,73 +129,4 @@
     </aside>
   </div>
 
-  <!-- Detail pop-up -->
-  <div id="detailModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 p-4 backdrop-blur-sm">
-    <div class="relative w-full max-w-2xl overflow-hidden rounded-2xl border border-zinc-800 bg-[#11141c] shadow-2xl max-h-[90vh] flex flex-col">
-      <button id="closeModalBtn" class="absolute right-3 top-3 z-10 flex h-8 w-8 items-center justify-center rounded-full bg-zinc-900/90 text-zinc-300 hover:bg-zinc-800 hover:text-white">✕</button>
-      <div id="modalBody" class="overflow-y-auto custom-scroll p-5 sm:p-6 space-y-5"></div>
-    </div>
-  </div>
-
-  <!-- Account pop-up -->
-  <div id="accountModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 p-4 backdrop-blur-sm">
-    <div class="relative w-full max-w-md rounded-2xl border border-zinc-800 bg-[#11141c] p-6 shadow-2xl space-y-4">
-      <button id="closeAccountBtn" class="absolute right-3 top-3 flex h-8 w-8 items-center justify-center rounded-full bg-zinc-900 text-zinc-400 hover:text-white">✕</button>
-      <div class="flex items-center gap-2">
-        <span class="text-xl">❤️</span>
-        <h2 class="text-lg font-bold text-white">Your Favorites &amp; Watchlist</h2>
-      </div>
-      <p class="text-xs leading-relaxed text-zinc-300">
-        Every title you heart (<strong>❤️</strong>) is saved in your browser and boosts its hype ranking on ReleaseTracker.com.
-      </p>
-      <button id="closeAccountDoneBtn" class="w-full rounded-lg bg-purple-600 py-2 text-xs font-semibold text-white hover:bg-purple-500">
-        Got it
-      </button>
-    </div>
-  </div>
-
-  <!-- Footer -->
-  <footer class="border-t border-zinc-900 py-6 text-center text-xs text-zinc-500">
-    <p>&copy; <span id="footerYear"></span> ReleaseTracker.com — Movies, TV Series, Games &amp; VOD Releases.</p>
-  </footer>
-
-  <script>
-    const AMAZON_TAG_US = "dropdated-20";
-    const AMAZON_TAG_NL = "dropdated-21";
-    const FAV_STORAGE_KEY = "releasetracker_favorites_v1";
-
-    let rawData = { US: [], NL: [] };
-    let currentRegion = "US";
-    let currentView = "HOME";
-    let searchQuery = "";
-    let selectedFormats = new Set(["CINEMA", "TV", "GAME", "VOD", "BLURAY"]);
-    let selectedPlatforms = new Set();
-    let selectedGenres = new Set();
-    let favorites = new Set(JSON.parse(localStorage.getItem(FAV_STORAGE_KEY) || "[]"));
-
-    const timelineEl = document.getElementById("timeline");
-    const statusBannerEl = document.getElementById("statusBanner");
-    const sentinelEl = document.getElementById("sentinel");
-    document.getElementById("footerYear").textContent = new Date().getFullYear();
-
-    function saveFavorites() {
-      localStorage.setItem(FAV_STORAGE_KEY, JSON.stringify([...favorites]));
-      document.getElementById("favCountBadge").textContent = favorites.size;
-    }
-
-    function getFavKey(item) {
-      return `${item.media_type || item.type}_${item.tmdb_id || item.title}`;
-    }
-
-    function toggleFavorite(item) {
-      const k = getFavKey(item);
-      if (favorites.has(k)) favorites.delete(k);
-      else favorites.add(k);
-      saveFavorites();
-      render();
-    }
-
-    function getCutoffDateISO() {
-      const dt = new Date();
-      dt.setDate(dt.getDate() - 1);
-      const y = dt.getFullYear();
+  <div id="detailModal"
