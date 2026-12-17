@@ -362,11 +362,32 @@
       return { icon: "📺", text: plat || "TV / Streaming" };
     }
 
-    function getHotBadge(pop) {
+    function getEffectivePopularity(item) {
+      let score = item.popularity || 0;
+      if (item.type === "VOD") {
+        // VOD-titels krijgen een eerlijkere weging omdat TMDB ze lager scoort dan bioscoopfilms
+        if (isMajorPlatform(item.platform)) {
+          score += 30;
+        } else {
+          score += 15;
+        }
+      }
+      return score;
+    }
+
+    function getHotBadge(itemOrPop) {
+      let pop = 0;
+      let isVodMajor = false;
+      if (typeof itemOrPop === "object" && itemOrPop !== null) {
+        pop = getEffectivePopularity(itemOrPop);
+        isVodMajor = itemOrPop.type === "VOD" && isMajorPlatform(itemOrPop.platform);
+      } else {
+        pop = itemOrPop || 0;
+      }
       if (!pop) return null;
       if (pop >= 250) return { text: "🔥🔥🔥 Hot", cls: "bg-rose-500/20 text-rose-300 border-rose-500/40" };
       if (pop >= 100) return { text: "🔥🔥 Hot", cls: "bg-amber-500/20 text-amber-300 border-amber-500/40" };
-      if (pop >= 45) return { text: "🔥 Hot", cls: "bg-orange-500/20 text-orange-300 border-orange-500/40" };
+      if (pop >= 45 || (isVodMajor && pop >= 35)) return { text: "🔥 Hot", cls: "bg-orange-500/20 text-orange-300 border-orange-500/40" };
       return null;
     }
 
@@ -427,7 +448,7 @@
       const affUrl = getAmazonUrl(item.title, item.type);
       const ctaText = item.type === "BLURAY" ? "Pre-order 4K" : "Check on Amazon";
       const isFav = favorites.has(getFavKey(item));
-      const hot = getHotBadge(item.popularity);
+      const hot = getHotBadge(item);
 
       const card = document.createElement("article");
       card.className = isSpotlight
@@ -576,7 +597,7 @@
         });
 
       const uniqueList = Array.from(uniqueMap.values());
-      const byHype = (a, b) => (b.popularity || b.rating * 10 || 0) - (a.popularity || a.rating * 10 || 0);
+      const byHype = (a, b) => (getEffectivePopularity(b) || b.rating * 10 || 0) - (getEffectivePopularity(a) || a.rating * 10 || 0);
 
       const hotMovies = uniqueList.filter(x => x.media_type === "movie").sort(byHype).slice(0, 12);
       const hotSeries = uniqueList.filter(x => x.media_type === "tv").sort(byHype).slice(0, 12);
@@ -606,7 +627,7 @@
         const grid = document.createElement("div");
         grid.className = "grid grid-cols-2 gap-3.5 sm:grid-cols-3 md:grid-cols-4";
         sec.items.forEach((item, idx) => {
-          grid.appendChild(createCardElement(item, { showDateOnCard: true, isSpotlight: idx === 0 && (item.popularity || 0) >= 60 }));
+          grid.appendChild(createCardElement(item, { showDateOnCard: true, isSpotlight: idx === 0 && getEffectivePopularity(item) >= 55 }));
         });
         sectionEl.appendChild(grid);
         timelineEl.appendChild(sectionEl);
@@ -660,7 +681,7 @@
       // Sorteer binnen elke dag de grootste titels eerst, en daarop de datums chronologisch
       const sorted = filtered.sort((a, b) => {
         if (a.date !== b.date) return a.date.localeCompare(b.date);
-        const popDiff = (b.popularity || 0) - (a.popularity || 0);
+        const popDiff = getEffectivePopularity(b) - getEffectivePopularity(a);
         if (popDiff !== 0) return popDiff;
         return a.title.localeCompare(b.title);
       });
@@ -693,7 +714,7 @@
         grid.className = "grid grid-cols-2 gap-3.5 sm:grid-cols-3 md:grid-cols-4";
         const dayItems = grouped[date];
         dayItems.forEach((item, idx) => {
-          const spotlight = idx === 0 && (item.popularity || 0) >= 60 && dayItems.length >= 2;
+          const spotlight = idx === 0 && getEffectivePopularity(item) >= 55 && dayItems.length >= 2;
           grid.appendChild(createCardElement(item, { showDateOnCard: false, isSpotlight: spotlight }));
         });
 
