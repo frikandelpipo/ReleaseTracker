@@ -40,6 +40,23 @@
       "trailer_key": null
     },
     {
+      "tmdb_id": 206559,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "Binnelanders",
+      "type": "TV",
+      "platform": "M-Net",
+      "episode_info": "S22E144 — Episode 144",
+      "genres": [
+        "Soap"
+      ],
+      "rating": 5.443,
+      "popularity": 392.4092,
+      "overview": "A South African Afrikaans soap opera. It is set in and around the fictional private hospital, Binneland Kliniek, in Pretoria, and the storyline follows the trials, trauma and tribulations of the staff and patients of the hospital.",
+      "poster": "https://image.tmdb.org/t/p/w342/3bzECfllho8PphdYujLUIuhncJD.jpg",
+      "trailer_key": null
+    },
+    {
       "tmdb_id": 81329,
       "media_type": "tv",
       "date": "2026-12-17",
@@ -74,6 +91,24 @@
       "popularity": 99.7564,
       "overview": "Critical Role is a weekly actual play series that uses tabletop role-playing game mechanics as a means to explore and develop stories from the vast fantasy worlds of Exandria, Aramán, and beyond, with sweeping narratives intricately woven through collaboration between Game Masters and players.",
       "poster": "https://image.tmdb.org/t/p/w342/keSNwdzmSgQzluKmqTI6kwDOFa7.jpg",
+      "trailer_key": null
+    },
+    {
+      "tmdb_id": 55546,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "De Slimste Mens ter Wereld",
+      "type": "TV",
+      "platform": "VRT 1",
+      "episode_info": "S24E44 — Episode 44",
+      "genres": [
+        "Family",
+        "Comedy"
+      ],
+      "rating": 7.7,
+      "popularity": 83.4708,
+      "overview": "Do we still sing the praises of folly like Erasmus, or is it trendy again to be smart? And if so, who is the smartest? Who can talk about the medals won at the Olympic Games in London, but at the same time knows who Captain Haddock is? Who knows whether Lacan was a hair growth product or a psychoanalyst and can also program their own digital television? Who has déjà vu when leafing through the Encyclopedia Britannica and when reading the interviews with the new Miss Waregem Koerse?  Who, oh who, is the smartest person in Flanders, Belgium, Europe, and by extension, the world? That is determined by a fierce battle between three fellow human beings. Every day, someone is eliminated, someone who may not be the smartest, but who is perhaps cherished in their family circle because of their many other talents. The others advance and are joined by a new challenger every day.",
+      "poster": "https://image.tmdb.org/t/p/w342/7UdVk8oKB3TbBDGRlB0dSzVyf8F.jpg",
       "trailer_key": null
     },
     {
@@ -112,6 +147,43 @@
       "trailer_key": null
     },
     {
+      "tmdb_id": 1871,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "EastEnders",
+      "type": "TV",
+      "platform": "BBC One",
+      "episode_info": "S42E201 — 17/12/2026",
+      "genres": [
+        "Soap",
+        "Drama",
+        "Crime"
+      ],
+      "rating": 4.377,
+      "popularity": 234.2475,
+      "overview": "The everyday lives of working-class residents of Albert Square, a traditional Victorian square of terrace houses surrounding a park in the East End of London's Walford borough.",
+      "poster": "https://image.tmdb.org/t/p/w342/ETFWCToRFx45vNAsNexh31ufSE.jpg",
+      "trailer_key": null
+    },
+    {
+      "tmdb_id": 6809,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "El hormiguero",
+      "type": "TV",
+      "platform": "Cuatro",
+      "episode_info": "S21E57 — Episode 57",
+      "genres": [
+        "Comedy",
+        "Talk"
+      ],
+      "rating": 4.4,
+      "popularity": 155.5766,
+      "overview": "El Hormiguero is a Spanish television program with a live audience focusing on comedy, science, and politics running since September 2006. It is hosted and produced by screenwriter Pablo Motos. The show aired on Spain's Cuatro channel from launch until June 2011 and is now broadcast on Antena 3. Recurring guests on the show include Luis Piedrahita, Raquel Martos, Marron & \"The Man in Black\", and puppet ants Trancas and Barrancas. It has proved a ratings success, and has expanded from a weekly 120-minute show to a daily 40-minute show in its third season, which began on September 17, 2007. The show won the Entertainment prize at the 2009 Rose d'Or ceremony.",
+      "poster": "https://image.tmdb.org/t/p/w342/b24KGOkBrKgM6Blr4rw0jdn3zw5.jpg",
+      "trailer_key": null
+    },
+    {
       "tmdb_id": 340693,
       "media_type": "tv",
       "date": "2026-12-17",
@@ -127,6 +199,23 @@
       "popularity": 1.6846,
       "overview": "At sixteen, Fikriye Dural is forced to marry powerful landowner Kadir Maranoğlu to settle her family’s debts. After a failed escape, her father orders her death, but her brother secretly saves her. Fikriye flees to Istanbul, adopting a new identity: Ferda Ateşer. Twelve years later, an unexpected inheritance brings Ferda back to Karakuyu, where everyone believes she is dead. Her return threatens Kadir’s power, and discovering her sisters remain trapped in the oppressive world she escaped, she decides to fight for their freedom. Along the way, Ferda crosses paths with Kahraman Maranoğlu, Kadir’s nephew and the last man she should love. Their alliance against a common enemy sparks an irresistible attraction, leading to a strategic marriage that develops into a complicated romance. As secrets, betrayals, and crimes emerge, Ferda must confront her past and fight for a future where she finally controls her own destiny.",
       "poster": "https://image.tmdb.org/t/p/w342/bH5jjLmWj0fr1whP7RN6Pw3stiA.jpg",
+      "trailer_key": null
+    },
+    {
+      "tmdb_id": 11890,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "Goede Tijden, Slechte Tijden",
+      "type": "TV",
+      "platform": "RTL 4",
+      "episode_info": "S37E64 — Episode 64",
+      "genres": [
+        "Soap"
+      ],
+      "rating": 4.75,
+      "popularity": 348.5306,
+      "overview": "Goede tijden, slechte tijden, also known as GTST, is the longest-running Dutch soap opera,  revolving around the lives of the families Alberts, Sanders, De Jong, Van Houten and Bouwhuis. It all takes place in the fictional town of Meerdijk.",
+      "poster": "https://image.tmdb.org/t/p/w342/p1oXgtJ0q0wAcEp3tHA5DpiynxL.jpg",
       "trailer_key": null
     },
     {
@@ -183,6 +272,59 @@
       "trailer_key": null
     },
     {
+      "tmdb_id": 1489,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "Jimmy Kimmel Live!",
+      "type": "TV",
+      "platform": "ABC",
+      "episode_info": "S25E53 — Viola Davis; Simu Liu; Wale; Sara Niemietz",
+      "genres": [
+        "Talk",
+        "Comedy"
+      ],
+      "rating": 5.2,
+      "popularity": 140.9364,
+      "overview": "Jimmy Kimmel Live! is an American late-night talk show, created and hosted by Jimmy Kimmel and broadcast on ABC.",
+      "poster": "https://image.tmdb.org/t/p/w342/y7jTnhfIWXgrD4fc7DLOjwOO8nM.jpg",
+      "trailer_key": "2kqZi3RoA5I"
+    },
+    {
+      "tmdb_id": 1900,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "LIVE with Kelly and Mark",
+      "type": "TV",
+      "platform": "Syndication",
+      "episode_info": "S39E73 — Lily Collins",
+      "genres": [
+        "Talk"
+      ],
+      "rating": 5.644,
+      "popularity": 140.367,
+      "overview": "A morning talk show with A-list celebrity guests, top-notch performances and one-of-a-kind segments that are unrivaled on daytime television, plus spontaneous, hilarious and unpredictable talk.",
+      "poster": "https://image.tmdb.org/t/p/w342/8eXDNLIhOGSoKCaIw9JJFNbnZ5x.jpg",
+      "trailer_key": null
+    },
+    {
+      "tmdb_id": 61818,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "Late Night with Seth Meyers",
+      "type": "TV",
+      "platform": "NBC",
+      "episode_info": "S14E42 — Andrew Garfield, Justine Lupe",
+      "genres": [
+        "Talk",
+        "Comedy"
+      ],
+      "rating": 5.1,
+      "popularity": 327.6768,
+      "overview": "Seth Meyers, who is \"Saturday Night Live's\" longest serving anchor on the show's wildly popular \"Weekend Update,\" takes over as host of NBC's \"Late Night\" — home to A-list celebrity guests, memorable comedy and the best in musical talent. As the Emmy Award-winning head writer for \"SNL,\" Meyers has established a reputation for sharp wit and perfectly timed comedy, and has gained fame for his spot-on jokes and satire. Meyers takes his departure from \"SNL\" to his new post at \"Late Night,\" as Jimmy Fallon moves to \"The Tonight Show\".",
+      "poster": "https://image.tmdb.org/t/p/w342/hZYQjSo7mHZ06w52mzfN8izFTwZ.jpg",
+      "trailer_key": "rLwbzGyC6t4"
+    },
+    {
       "tmdb_id": 305156,
       "media_type": "tv",
       "date": "2026-12-17",
@@ -194,9 +336,26 @@
         "Drama"
       ],
       "rating": 0.0,
-      "popularity": 4.3815,
+      "popularity": 4.5715,
       "overview": "Sold into the care of an unreadable, powerful man to clear a massive debt, Talay navigates a blurring line between duty and dangerous desire.",
       "poster": "https://image.tmdb.org/t/p/w342/4givOVTIWLdTZEYXE93YSkNr040.jpg",
+      "trailer_key": null
+    },
+    {
+      "tmdb_id": 23915,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "Markus Lanz",
+      "type": "TV",
+      "platform": "ZDF",
+      "episode_info": "S19E141 — Episode 141",
+      "genres": [
+        "Talk"
+      ],
+      "rating": 5.156,
+      "popularity": 198.7167,
+      "overview": "TV presenter Markus Lanz invites prominent guests and experts from all areas of public life to his colourful talk show. As a rule, there are four guests, introduced individually to contribute their personal experiences to the topics.",
+      "poster": "https://image.tmdb.org/t/p/w342/tr4cLn4ecRASV0SPM9FRv0AJOQF.jpg",
       "trailer_key": null
     },
     {
@@ -237,6 +396,23 @@
       "trailer_key": null
     },
     {
+      "tmdb_id": 301376,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "Páginas da Vida",
+      "type": "TV",
+      "platform": "SIC",
+      "episode_info": "S03E49 — Episode 214",
+      "genres": [
+        "Drama"
+      ],
+      "rating": 0.0,
+      "popularity": 17.5304,
+      "overview": "Nanda dies after giving birth to twins, Francisco and Clara. Marta, the maternal grandmother, agrees to keep the boy, but gives the girl, who has Down syndrome, up for adoption. Helena, the doctor who delivers the baby, becomes attached to the child and secretly adopts her. Years later, Leo returns to Portugal and discovers he is a father. In an attempt to regain custody of the children, he relies on Marta's opportunistic support. But Helena is determined to fight him for Clara's guardianship.\n\nRemake of the Brazilian telenovela of the same name.",
+      "poster": "https://image.tmdb.org/t/p/w342/3oUZgvok5DDQEjY92ckvS9mJ52K.jpg",
+      "trailer_key": null
+    },
+    {
       "tmdb_id": 283220,
       "media_type": "tv",
       "date": "2026-12-17",
@@ -254,6 +430,23 @@
       "overview": "In an alternate Japan, a charismatic host runs a deadly quiz where winners get any wish and losers pay dearly. His world unravels when rebels target him.",
       "poster": "https://image.tmdb.org/t/p/w342/3L8El6VH4CL1pdz9JgnGsHXeGra.jpg",
       "trailer_key": null
+    },
+    {
+      "tmdb_id": 67824,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "Quotidien",
+      "type": "TV",
+      "platform": "TMC",
+      "episode_info": "S11E79 — Episode 79",
+      "genres": [
+        "Talk"
+      ],
+      "rating": 5.1,
+      "popularity": 137.782,
+      "overview": "Quotidien (nicknamed \"The French Show with the Good Lighting\" abroad) is a French daily infotainment television program broadcast in the early evening on TMC since September 12, 2016. The show is hosted by Yann Barthès and produced by Bangumi. It consists of segments and reports produced by the team of commentators and journalists surrounding Yann Barthès and features daily guests including newsmakers, intellectuals, politicians, and French and international celebrities.",
+      "poster": "https://image.tmdb.org/t/p/w342/xhnbC13om5cMjt9niELHcZE1FEx.jpg",
+      "trailer_key": "5AZhWu8hS8M"
     },
     {
       "tmdb_id": 235484,
@@ -305,6 +498,43 @@
       "overview": "After 30 years of unparalleled success and relentless scrutiny, Justin Timberlake looks at his life today and reckons with the drama, the headlines, and the cost of never slowing down.",
       "poster": "https://image.tmdb.org/t/p/w342/AiiQODMn4rRUOCrIYEABnKyqbnD.jpg",
       "trailer_key": "sDMNuKvCXOc"
+    },
+    {
+      "tmdb_id": 73362,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "The Ladies' Paradise",
+      "type": "TV",
+      "platform": "Rai 1",
+      "episode_info": "S11E73 — Episode 73",
+      "genres": [
+        "Comedy",
+        "Soap",
+        "Drama"
+      ],
+      "rating": 7.7,
+      "popularity": 93.9734,
+      "overview": "Follow Teresa Iorio, a young woman who leaves her rural Sicilian hometown for Milan to find work--and much more--at a newly opened department store: The Ladies' Paradise.",
+      "poster": "https://image.tmdb.org/t/p/w342/1XKjPCtprWqjKhTiyYORVwgWePA.jpg",
+      "trailer_key": null
+    },
+    {
+      "tmdb_id": 93449,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "The Tamron Hall Show",
+      "type": "TV",
+      "platform": "Syndication",
+      "episode_info": "S08E65 — Tamron's Holiday Heroes",
+      "genres": [
+        "Talk",
+        "News"
+      ],
+      "rating": 4.7,
+      "popularity": 96.7158,
+      "overview": "Former news host and journalist Tamron Hall discusses all things topical and engages those she interviews in thorough meaningful and entertaining conversations.",
+      "poster": "https://image.tmdb.org/t/p/w342/5KQ9UvKcT3dtJqu06Vxc20k7JeA.jpg",
+      "trailer_key": null
     },
     {
       "tmdb_id": 36361,
@@ -495,7 +725,7 @@
         "Drama"
       ],
       "rating": 0.0,
-      "popularity": 3.9954,
+      "popularity": 3.653,
       "overview": "During a sweltering Montreal summer, two childhood friends reunite after a trip fraught with ambiguity. Between festive evenings at the skatepark, shocking revelations, and unsettling intimacy, Oli and Malik search for balance and meaning in their lives. Dégage encapsulates the exuberance of early twenties, the burning desire of first love, and the inevitable collision between the queer community and the heteronormative world of sports.",
       "poster": "https://image.tmdb.org/t/p/w342/5NKLXNjgyeVDnHflwwN6ZE4qpcV.jpg",
       "trailer_key": null
@@ -1855,7 +2085,7 @@
         "Drama"
       ],
       "rating": 0.0,
-      "popularity": 4.1268,
+      "popularity": 4.2655,
       "overview": "It’s New Year’s Day 1981 and teenage Adrian Mole starts his uniquely funny diary about family life and being a teenager before the advent of mobile phones and social media.",
       "poster": "https://image.tmdb.org/t/p/w342/rbTCNqVgjANoFfsDjDawEwewfJO.jpg",
       "trailer_key": "KmLapqHV80c"
@@ -1878,6 +2108,24 @@
       "overview": "Wrestlers will portray heroes or villains as they follow a series of events that build tension and culminate in a wrestling match or series of matches.",
       "poster": "https://image.tmdb.org/t/p/w342/9nLBX5Bf7PW4FAaWJLXpFFdeTlV.jpg",
       "trailer_key": null
+    },
+    {
+      "tmdb_id": 91555,
+      "media_type": "tv",
+      "date": "2026-12-23",
+      "title": "All Elite Wrestling: Dynamite",
+      "type": "TV",
+      "platform": "TNT",
+      "episode_info": "S08E51 — December 23, 2026: Holiday Bash 2026",
+      "genres": [
+        "Action & Adventure",
+        "Drama"
+      ],
+      "rating": 7.823,
+      "popularity": 105.753,
+      "overview": "A world-class roster of diverse male and female wrestlers give fans a new wrestling experience for the first time in 20 years.",
+      "poster": "https://image.tmdb.org/t/p/w342/uXst536FXtszhbUJzFikifRKvrK.jpg",
+      "trailer_key": "1Dm7VOhNQK8"
     },
     {
       "tmdb_id": 136915,
@@ -1933,6 +2181,23 @@
       "popularity": 4.1655,
       "overview": "With Night Raven College buzzing with excitement about the upcoming Interdorm Spelldrive Tournament, and Leona Kingscholar, housewarden of Savanaclaw House, fiercely determined to win, a series of mysterious accidents begin to plague the students. At the headmage's request, Yu and Grim begin to investigate, only to uncover a shocking truth.",
       "poster": "https://image.tmdb.org/t/p/w342/62yzhQbEABzWWXeXitW0ZQBr1UV.jpg",
+      "trailer_key": null
+    },
+    {
+      "tmdb_id": 250670,
+      "media_type": "tv",
+      "date": "2026-12-23",
+      "title": "Maxton Hall – The World Between Us",
+      "type": "TV",
+      "platform": "Amazon Prime Video",
+      "episode_info": "S03E05 — A Village for Lydia",
+      "genres": [
+        "Drama"
+      ],
+      "rating": 8.3,
+      "popularity": 44.8683,
+      "overview": "When Ruby unwittingly witnesses an explosive secret at Maxton Hall private school, the arrogant millionaire heir James Beaufort has to deal with the quick-witted scholarship student for better or worse: He is determined to silence Ruby. Their passionate exchange of words unexpectedly ignites a spark...",
+      "poster": "https://image.tmdb.org/t/p/w342/slKAbvY2CjAIyJFqoLSh1WICzg6.jpg",
       "trailer_key": null
     },
     {
@@ -2003,7 +2268,7 @@
         "Action & Adventure"
       ],
       "rating": 0.0,
-      "popularity": 4.3081,
+      "popularity": 4.181,
       "overview": "The story revolves around the rivalry between two motorcycle gangs: Wolviper, led by Agaskar, and Walerus, led by Wave. Their rivalry is fierce—it’s not just about survival and power, but it takes a turn for the worse when Agaskar is set up on a blind date with Arazey, Wave’s girlfriend.",
       "poster": "https://image.tmdb.org/t/p/w342/htGorWLLwVPwtQtPDQK22padI25.jpg",
       "trailer_key": null
@@ -2055,7 +2320,7 @@
         "Drama"
       ],
       "rating": 0.0,
-      "popularity": 4.6598,
+      "popularity": 4.9101,
       "overview": "Bound by childhood trauma and an unspoken pact of loyalty, three close friends enter university believing their bond is unbreakable. As past pain, adult anxieties, and colliding dreams surface, hidden sides of each other come to light, forcing Naru, Kazunari, and Sora to confront the shifting lines between friendship, love, and the future they want to build.",
       "poster": "https://image.tmdb.org/t/p/w342/y5Au2td2XqEQo5nC3ratemNQUvY.jpg",
       "trailer_key": null
@@ -2197,7 +2462,7 @@
         "Drama"
       ],
       "rating": 0.0,
-      "popularity": 4.0483,
+      "popularity": 3.8828,
       "overview": "An ace baseball pitcher struggles to return after an accident – can a lawyer who had a crush on him in school help him find his spark again?",
       "poster": "https://image.tmdb.org/t/p/w342/vpkVcAiesX8EPMnxfTKVeKDQ8aw.jpg",
       "trailer_key": null
@@ -2264,7 +2529,7 @@
         "Crime"
       ],
       "rating": 0.0,
-      "popularity": 4.6131,
+      "popularity": 4.1608,
       "overview": "Are love and hatred both consequences of our own actions? Arrogant rich kid Zhou Liao relentlessly bullies Qin Zhan, a brilliant student from a poor family. Pushed beyond his limits, Qin Zhan secretly plots revenge and imprisons his former bully. As their roles reverse, Zhou Liao develops an unsettling dependence on Qin Zhan, whose hatred gradually turns into obsessive possessiveness. What begins as revenge draws them into a dangerous relationship, sinking deeper between love and hatred.",
       "poster": "https://image.tmdb.org/t/p/w342/dvEAL63B7ypbxJGWf5nio20fE2O.jpg",
       "trailer_key": null
@@ -2318,7 +2583,7 @@
         "Sci-Fi & Fantasy"
       ],
       "rating": 0.0,
-      "popularity": 3.415,
+      "popularity": 4.171,
       "overview": "Confronted with a grave sin committed by his own soul... Fuuta Okeya is a middle school student who can see spirits. His life is turned upside down when he meets Kouko Ishigami, a mysterious transfer student. Kouko reveals that the two share a fateful connection stretching back to their previous lives. Why is Kouko after his life? And why must he fight her? Determined to uncover the truth, Fuuta embarks on an extraordinary journey through his past lives, traveling across time and space—from the distant ancient past to the far future. When all the secrets are finally revealed, will their intertwined destinies lead to destruction... or salvation?",
       "poster": "https://image.tmdb.org/t/p/w342/4xzrAtYo1RJtQFum3j8fnbfeHtX.jpg",
       "trailer_key": null
@@ -2614,7 +2879,7 @@
       "episode_info": "S01E01 — manichitrathazhu",
       "genres": [],
       "rating": 0.0,
-      "popularity": 3.0966,
+      "popularity": 3.1022,
       "overview": "",
       "poster": "https://image.tmdb.org/t/p/w342/w8J7SgQ1vVV1XfLFDwAQHACVVA9.jpg",
       "trailer_key": null
@@ -2633,7 +2898,7 @@
         "Action & Adventure"
       ],
       "rating": 0.0,
-      "popularity": 4.2649,
+      "popularity": 3.8426,
       "overview": "Newly paroled after doing time for a crime he didn’t commit, James Rockford returns to his life as a private investigator using his charm and wit to solve cases around Los Angeles. It doesn't take long for his quest for legitimacy to land him squarely in the crosshairs of both local police and organized crime.",
       "poster": "https://image.tmdb.org/t/p/w342/65aJu6Su1qIqcDc204suFPsrEBQ.jpg",
       "trailer_key": "oDIRMsrnAEU"
@@ -2686,7 +2951,7 @@
         "Mystery"
       ],
       "rating": 0.0,
-      "popularity": 4.0909,
+      "popularity": 3.8217,
       "overview": "A victim-support officer solves mysteries by empathizing with people rather than suspecting them, even though each episode reveals the culprit from the start.",
       "poster": "https://placehold.co/342x513/18181b/a1a1aa?text=No+Poster",
       "trailer_key": null
@@ -2741,7 +3006,7 @@
         "Crime"
       ],
       "rating": 0.0,
-      "popularity": 3.4426,
+      "popularity": 3.0621,
       "overview": "It follows an X-Gen retired agent and a Z-Gen super ace as they hunt down an insider who's been operating behind a criminal organization for over 25 years.",
       "poster": "https://image.tmdb.org/t/p/w342/35Z5juExxGCC3Bi2dPDOmyAGgsr.jpg",
       "trailer_key": null
@@ -2817,7 +3082,7 @@
         "Drama"
       ],
       "rating": 0.0,
-      "popularity": 3.0136,
+      "popularity": 2.7254,
       "overview": "In this brand-new spinoff, Iruma is a dirt-poor but kind young boy who grows up in a ruthless city slum. One day, Iruma gives a severely injured old man his last loaf of bread and nurses the stranger back to health—only to find out that the elder gent is none other than Don Sullivan, leader of the Babel Mafia! Soon after, Don Sullivan comes back, whisks Iruma away, and begs the boy to become his grandson. And just like that, the curtains rise on Iruma’s chaotic new life as the next in line to a gigantic gang of—dare we say—demonic mafiosos!",
       "poster": "https://image.tmdb.org/t/p/w342/8J2w0AY2lwJ4hud5R3RItWcqdmJ.jpg",
       "trailer_key": null
@@ -2961,7 +3226,7 @@
         "Sci-Fi & Fantasy"
       ],
       "rating": 0.0,
-      "popularity": 3.7351,
+      "popularity": 3.8288,
       "overview": "Longing for a peaceful life, Hana hides her newly awakened powers. But will a contract marriage with the head of the main family blow her cover? Who is Saku Ichinomiya, and why does he want her as his bride?",
       "poster": "https://image.tmdb.org/t/p/w342/gCVGvgih6DijcPwnViVPhoBi9xV.jpg",
       "trailer_key": "c67T_cUNykc"
@@ -3157,7 +3422,7 @@
         "Drama"
       ],
       "rating": 0.0,
-      "popularity": 3.3831,
+      "popularity": 3.3872,
       "overview": "After a violent home invasion ignites a dormant purpose, Alex Holland battles a lifetime of failed commitments by joining the Pierce County Police Department as a rookie. Policing from the urban coast to the rural forest where backup isn't just five minutes away, Alex must prove to his skeptical training officer, his fellow rookies and himself that he's finally found something worthy of the fight.",
       "poster": "https://image.tmdb.org/t/p/w342/zVwXo8zOZgpnKvHqoGJoxwvozUf.jpg",
       "trailer_key": "B1a1Xe29Mak"
@@ -3212,7 +3477,7 @@
         "Comedy"
       ],
       "rating": 0.0,
-      "popularity": 3.7308,
+      "popularity": 4.5622,
       "overview": "Mai Chihara has quite the reputation around school, but her classmate Kuroki will quickly learn about her sweeter side.",
       "poster": "https://image.tmdb.org/t/p/w342/h6FibxKUyw0S89uDWwLGJ592Yop.jpg",
       "trailer_key": null
@@ -3303,7 +3568,7 @@
         "Sci-Fi & Fantasy"
       ],
       "rating": 0.0,
-      "popularity": 4.0421,
+      "popularity": 4.2806,
       "overview": "16-year-old Yukito Kirihara lives with his 14-year-old sister Sana, who he treasures more than anyone else. But when an ogre shows up outside of his window looking for Sana (a shocking event in its own right), Yukito leaps to save her—and is killed. He's offered the promise of reincarnation by a mysterious woman, who gives him a character sheet in a mysterious book. But when Yukito sees Sana in there, too, he sets off to find her, and save them both—even if he only has 1 hp with which to do it!",
       "poster": "https://image.tmdb.org/t/p/w342/mBwn1yHuENWH5aiqfTeKK3aKdlR.jpg",
       "trailer_key": "Clr6kEIs5co"
@@ -3528,7 +3793,7 @@
       "date": "2027-01-08",
       "title": "Tainted",
       "type": "TV",
-      "platform": "TV / Streaming",
+      "platform": "Netflix",
       "episode_info": "S01E01 — Episode 1",
       "genres": [
         "Drama"
@@ -3553,7 +3818,7 @@
         "Drama"
       ],
       "rating": 0.0,
-      "popularity": 4.3065,
+      "popularity": 4.4559,
       "overview": "Fashionable and upbeat high schooler Aya falls head over heels for an employee at a local CD shop. He's got an air of mystery about him, great style, and an impeccable music taste. Little does she know—this supposedly male employee is actually her female classmate Mitsuki! Mitsuki generally keeps to herself, but since her seat is right next to Aya's, she can't help but be extremely aware of the other's crush. Revealing the truth is out of the question for Mitsuki—but perhaps getting closer to Aya wouldn't be so bad…",
       "poster": "https://image.tmdb.org/t/p/w342/ylaAAp6YaVD9rJBepBZ12VpZugM.jpg",
       "trailer_key": "XXZx-Qpyja4"
@@ -3572,7 +3837,7 @@
         "Mystery"
       ],
       "rating": 0.0,
-      "popularity": 3.5285,
+      "popularity": 3.3813,
       "overview": "After being asked for a divorce by her husband and losing her beloved younger brother, Kaoruko finds herself struggling with grief. She reconnects with Setsuna, her brother's former lover, who works as a cook at a housekeeping service company called Cafuné.  At Setsuna's invitation, Kaoruko joins the company's volunteer activities, helping people who are struggling with everyday life by cleaning their homes and preparing meals.  As the two women work together, they gradually grow closer despite their contrasting personalities. Meanwhile, the truth behind Kaoruko's brother's death and Setsuna's hidden secret begin to emerge.",
       "poster": "https://image.tmdb.org/t/p/w342/32gHXhIj4YLau9dHVVLzVahBmS0.jpg",
       "trailer_key": "9FjqTX3Gd7U"
@@ -3628,7 +3893,7 @@
         "Action & Adventure"
       ],
       "rating": 0.0,
-      "popularity": 3.227,
+      "popularity": 3.1788,
       "overview": "A historical epic set in ancient times, Historie tells the story of Eumenes, a young man with quick wits and a vast destiny to fulfill. In time, he'll become a famed army commander and personal secretary to Alexander the Great—but the road to this glory is fraught with danger…",
       "poster": "https://image.tmdb.org/t/p/w342/lK8EwWlaMLQWH1o8fUvyvX27uZf.jpg",
       "trailer_key": null
@@ -3682,7 +3947,7 @@
         "Drama"
       ],
       "rating": 0.0,
-      "popularity": 2.9837,
+      "popularity": 3.7778,
       "overview": "",
       "poster": "https://image.tmdb.org/t/p/w342/yqHpRCO21fHKKkMWs69GXoE6t0W.jpg",
       "trailer_key": null
@@ -3700,7 +3965,7 @@
         "Drama"
       ],
       "rating": 0.0,
-      "popularity": 3.1543,
+      "popularity": 2.7619,
       "overview": "Follow 26-year-old Harry Bosch during his earliest days as a rookie cop in 1991 Los Angeles, a city on the edge, teeming with racial tension, gang violence, and a fractured LAPD. Amid routine calls and growing unrest, Bosch finds himself drawn into a high-profile heist and a web of criminal corruption that will test his loyalty to the badge and shape his future as the detective who lives by the code, \"Everybody counts or nobody counts.\"",
       "poster": "https://image.tmdb.org/t/p/w342/y9KKzjPiQvKwk1pu2eZMtVJMv4F.jpg",
       "trailer_key": "5-_q2_V5G-M"
@@ -3737,7 +4002,7 @@
         "War & Politics"
       ],
       "rating": 0.0,
-      "popularity": 3.7215,
+      "popularity": 4.1767,
       "overview": "The story takes place in the Bakumatsu era in Kyoto. A solider who has lost his memories is aided by the famous Shinsengumi member Sōji Okita. Sōji Okita names this man \"Junsuke Tachikawa.\" Junsuke's life begins anew amidst the Mibu soldiers.",
       "poster": "https://image.tmdb.org/t/p/w342/xXnRYHSf84PMqi2KYR9m5zJT9MI.jpg",
       "trailer_key": null
@@ -3754,7 +4019,7 @@
         "Drama"
       ],
       "rating": 0.0,
-      "popularity": 4.8291,
+      "popularity": 4.3451,
       "overview": "",
       "poster": "https://image.tmdb.org/t/p/w342/kmHyBGhExMphKM4ziKO9OEKu5Ry.jpg",
       "trailer_key": null
@@ -4745,7 +5010,7 @@
         "Drama"
       ],
       "rating": 0.0,
-      "popularity": 4.5296,
+      "popularity": 4.2348,
       "overview": "When the Embassy in London is attacked, a U.S. diplomat faces an impossible choice: protect the Ambassador or follow orders to extract a high-value asset. As a deeper conspiracy unfolds, she must team up with her ex, a British SAS soldier.",
       "poster": "https://image.tmdb.org/t/p/w342/axnX6UVo3F5LB6KDKz71Vpmvaq3.jpg",
       "trailer_key": null
@@ -4988,7 +5253,7 @@
         "Comedy"
       ],
       "rating": 0.0,
-      "popularity": 3.1473,
+      "popularity": 3.0183,
       "overview": "Brilliant but directionless, the great grandson of Albert Einstein spends his days as a comfortably tenured professor until his bad boy antics land him in trouble with the law and he is pressed into service helping a local police detective solve her most puzzling cases.",
       "poster": "https://image.tmdb.org/t/p/w342/pfCuW0vJi5LtCP8M946Ok7dUkKE.jpg",
       "trailer_key": "NVGCvOpCRdc"
@@ -5218,7 +5483,7 @@
         "Crime"
       ],
       "rating": 0.0,
-      "popularity": 3.6157,
+      "popularity": 3.2711,
       "overview": "Profiler Anja Vogler is sent in to investigate a gruesome murder in her old hometown. As more bodies pile up, Vogler begins to see a connection between the killings and motifs from Struwwelpeter, a sinister German children's book meant to scare kids straight.",
       "poster": "https://image.tmdb.org/t/p/w342/eI84EF48EmbPe50QvjgQ1MIzLyF.jpg",
       "trailer_key": null
@@ -5748,6 +6013,23 @@
       "trailer_key": null
     },
     {
+      "tmdb_id": 206559,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "Binnelanders",
+      "type": "TV",
+      "platform": "M-Net",
+      "episode_info": "S22E144 — Episode 144",
+      "genres": [
+        "Soap"
+      ],
+      "rating": 5.443,
+      "popularity": 392.4092,
+      "overview": "A South African Afrikaans soap opera. It is set in and around the fictional private hospital, Binneland Kliniek, in Pretoria, and the storyline follows the trials, trauma and tribulations of the staff and patients of the hospital.",
+      "poster": "https://image.tmdb.org/t/p/w342/3bzECfllho8PphdYujLUIuhncJD.jpg",
+      "trailer_key": null
+    },
+    {
       "tmdb_id": 81329,
       "media_type": "tv",
       "date": "2026-12-17",
@@ -5782,6 +6064,24 @@
       "popularity": 99.7564,
       "overview": "Critical Role is a weekly actual play series that uses tabletop role-playing game mechanics as a means to explore and develop stories from the vast fantasy worlds of Exandria, Aramán, and beyond, with sweeping narratives intricately woven through collaboration between Game Masters and players.",
       "poster": "https://image.tmdb.org/t/p/w342/keSNwdzmSgQzluKmqTI6kwDOFa7.jpg",
+      "trailer_key": null
+    },
+    {
+      "tmdb_id": 55546,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "De Slimste Mens ter Wereld",
+      "type": "TV",
+      "platform": "VRT 1",
+      "episode_info": "S24E44 — Episode 44",
+      "genres": [
+        "Family",
+        "Comedy"
+      ],
+      "rating": 7.7,
+      "popularity": 83.4708,
+      "overview": "Do we still sing the praises of folly like Erasmus, or is it trendy again to be smart? And if so, who is the smartest? Who can talk about the medals won at the Olympic Games in London, but at the same time knows who Captain Haddock is? Who knows whether Lacan was a hair growth product or a psychoanalyst and can also program their own digital television? Who has déjà vu when leafing through the Encyclopedia Britannica and when reading the interviews with the new Miss Waregem Koerse?  Who, oh who, is the smartest person in Flanders, Belgium, Europe, and by extension, the world? That is determined by a fierce battle between three fellow human beings. Every day, someone is eliminated, someone who may not be the smartest, but who is perhaps cherished in their family circle because of their many other talents. The others advance and are joined by a new challenger every day.",
+      "poster": "https://image.tmdb.org/t/p/w342/7UdVk8oKB3TbBDGRlB0dSzVyf8F.jpg",
       "trailer_key": null
     },
     {
@@ -5820,6 +6120,43 @@
       "trailer_key": null
     },
     {
+      "tmdb_id": 1871,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "EastEnders",
+      "type": "TV",
+      "platform": "BBC One",
+      "episode_info": "S42E201 — 17/12/2026",
+      "genres": [
+        "Soap",
+        "Drama",
+        "Crime"
+      ],
+      "rating": 4.377,
+      "popularity": 234.2475,
+      "overview": "The everyday lives of working-class residents of Albert Square, a traditional Victorian square of terrace houses surrounding a park in the East End of London's Walford borough.",
+      "poster": "https://image.tmdb.org/t/p/w342/ETFWCToRFx45vNAsNexh31ufSE.jpg",
+      "trailer_key": null
+    },
+    {
+      "tmdb_id": 6809,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "El hormiguero",
+      "type": "TV",
+      "platform": "Cuatro",
+      "episode_info": "S21E57 — Episode 57",
+      "genres": [
+        "Comedy",
+        "Talk"
+      ],
+      "rating": 4.4,
+      "popularity": 155.5766,
+      "overview": "El Hormiguero is a Spanish television program with a live audience focusing on comedy, science, and politics running since September 2006. It is hosted and produced by screenwriter Pablo Motos. The show aired on Spain's Cuatro channel from launch until June 2011 and is now broadcast on Antena 3. Recurring guests on the show include Luis Piedrahita, Raquel Martos, Marron & \"The Man in Black\", and puppet ants Trancas and Barrancas. It has proved a ratings success, and has expanded from a weekly 120-minute show to a daily 40-minute show in its third season, which began on September 17, 2007. The show won the Entertainment prize at the 2009 Rose d'Or ceremony.",
+      "poster": "https://image.tmdb.org/t/p/w342/b24KGOkBrKgM6Blr4rw0jdn3zw5.jpg",
+      "trailer_key": null
+    },
+    {
       "tmdb_id": 340693,
       "media_type": "tv",
       "date": "2026-12-17",
@@ -5835,6 +6172,23 @@
       "popularity": 1.6846,
       "overview": "At sixteen, Fikriye Dural is forced to marry powerful landowner Kadir Maranoğlu to settle her family’s debts. After a failed escape, her father orders her death, but her brother secretly saves her. Fikriye flees to Istanbul, adopting a new identity: Ferda Ateşer. Twelve years later, an unexpected inheritance brings Ferda back to Karakuyu, where everyone believes she is dead. Her return threatens Kadir’s power, and discovering her sisters remain trapped in the oppressive world she escaped, she decides to fight for their freedom. Along the way, Ferda crosses paths with Kahraman Maranoğlu, Kadir’s nephew and the last man she should love. Their alliance against a common enemy sparks an irresistible attraction, leading to a strategic marriage that develops into a complicated romance. As secrets, betrayals, and crimes emerge, Ferda must confront her past and fight for a future where she finally controls her own destiny.",
       "poster": "https://image.tmdb.org/t/p/w342/bH5jjLmWj0fr1whP7RN6Pw3stiA.jpg",
+      "trailer_key": null
+    },
+    {
+      "tmdb_id": 11890,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "Goede Tijden, Slechte Tijden",
+      "type": "TV",
+      "platform": "RTL 4",
+      "episode_info": "S37E64 — Episode 64",
+      "genres": [
+        "Soap"
+      ],
+      "rating": 4.75,
+      "popularity": 348.5306,
+      "overview": "Goede tijden, slechte tijden, also known as GTST, is the longest-running Dutch soap opera,  revolving around the lives of the families Alberts, Sanders, De Jong, Van Houten and Bouwhuis. It all takes place in the fictional town of Meerdijk.",
+      "poster": "https://image.tmdb.org/t/p/w342/p1oXgtJ0q0wAcEp3tHA5DpiynxL.jpg",
       "trailer_key": null
     },
     {
@@ -5891,6 +6245,59 @@
       "trailer_key": null
     },
     {
+      "tmdb_id": 1489,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "Jimmy Kimmel Live!",
+      "type": "TV",
+      "platform": "ABC",
+      "episode_info": "S25E53 — Viola Davis; Simu Liu; Wale; Sara Niemietz",
+      "genres": [
+        "Talk",
+        "Comedy"
+      ],
+      "rating": 5.2,
+      "popularity": 140.9364,
+      "overview": "Jimmy Kimmel Live! is an American late-night talk show, created and hosted by Jimmy Kimmel and broadcast on ABC.",
+      "poster": "https://image.tmdb.org/t/p/w342/y7jTnhfIWXgrD4fc7DLOjwOO8nM.jpg",
+      "trailer_key": "2kqZi3RoA5I"
+    },
+    {
+      "tmdb_id": 1900,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "LIVE with Kelly and Mark",
+      "type": "TV",
+      "platform": "Syndication",
+      "episode_info": "S39E73 — Lily Collins",
+      "genres": [
+        "Talk"
+      ],
+      "rating": 5.644,
+      "popularity": 140.367,
+      "overview": "A morning talk show with A-list celebrity guests, top-notch performances and one-of-a-kind segments that are unrivaled on daytime television, plus spontaneous, hilarious and unpredictable talk.",
+      "poster": "https://image.tmdb.org/t/p/w342/8eXDNLIhOGSoKCaIw9JJFNbnZ5x.jpg",
+      "trailer_key": null
+    },
+    {
+      "tmdb_id": 61818,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "Late Night with Seth Meyers",
+      "type": "TV",
+      "platform": "NBC",
+      "episode_info": "S14E42 — Andrew Garfield, Justine Lupe",
+      "genres": [
+        "Talk",
+        "Comedy"
+      ],
+      "rating": 5.1,
+      "popularity": 327.6768,
+      "overview": "Seth Meyers, who is \"Saturday Night Live's\" longest serving anchor on the show's wildly popular \"Weekend Update,\" takes over as host of NBC's \"Late Night\" — home to A-list celebrity guests, memorable comedy and the best in musical talent. As the Emmy Award-winning head writer for \"SNL,\" Meyers has established a reputation for sharp wit and perfectly timed comedy, and has gained fame for his spot-on jokes and satire. Meyers takes his departure from \"SNL\" to his new post at \"Late Night,\" as Jimmy Fallon moves to \"The Tonight Show\".",
+      "poster": "https://image.tmdb.org/t/p/w342/hZYQjSo7mHZ06w52mzfN8izFTwZ.jpg",
+      "trailer_key": "rLwbzGyC6t4"
+    },
+    {
       "tmdb_id": 305156,
       "media_type": "tv",
       "date": "2026-12-17",
@@ -5902,9 +6309,26 @@
         "Drama"
       ],
       "rating": 0.0,
-      "popularity": 4.3815,
+      "popularity": 4.5715,
       "overview": "Sold into the care of an unreadable, powerful man to clear a massive debt, Talay navigates a blurring line between duty and dangerous desire.",
       "poster": "https://image.tmdb.org/t/p/w342/4givOVTIWLdTZEYXE93YSkNr040.jpg",
+      "trailer_key": null
+    },
+    {
+      "tmdb_id": 23915,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "Markus Lanz",
+      "type": "TV",
+      "platform": "ZDF",
+      "episode_info": "S19E141 — Episode 141",
+      "genres": [
+        "Talk"
+      ],
+      "rating": 5.156,
+      "popularity": 198.7167,
+      "overview": "TV presenter Markus Lanz invites prominent guests and experts from all areas of public life to his colourful talk show. As a rule, there are four guests, introduced individually to contribute their personal experiences to the topics.",
+      "poster": "https://image.tmdb.org/t/p/w342/tr4cLn4ecRASV0SPM9FRv0AJOQF.jpg",
       "trailer_key": null
     },
     {
@@ -5962,6 +6386,23 @@
       "trailer_key": null
     },
     {
+      "tmdb_id": 301376,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "Páginas da Vida",
+      "type": "TV",
+      "platform": "SIC",
+      "episode_info": "S03E49 — Episode 214",
+      "genres": [
+        "Drama"
+      ],
+      "rating": 0.0,
+      "popularity": 17.5304,
+      "overview": "Nanda dies after giving birth to twins, Francisco and Clara. Marta, the maternal grandmother, agrees to keep the boy, but gives the girl, who has Down syndrome, up for adoption. Helena, the doctor who delivers the baby, becomes attached to the child and secretly adopts her. Years later, Leo returns to Portugal and discovers he is a father. In an attempt to regain custody of the children, he relies on Marta's opportunistic support. But Helena is determined to fight him for Clara's guardianship.\n\nRemake of the Brazilian telenovela of the same name.",
+      "poster": "https://image.tmdb.org/t/p/w342/3oUZgvok5DDQEjY92ckvS9mJ52K.jpg",
+      "trailer_key": null
+    },
+    {
       "tmdb_id": 283220,
       "media_type": "tv",
       "date": "2026-12-17",
@@ -5979,6 +6420,23 @@
       "overview": "In an alternate Japan, a charismatic host runs a deadly quiz where winners get any wish and losers pay dearly. His world unravels when rebels target him.",
       "poster": "https://image.tmdb.org/t/p/w342/3L8El6VH4CL1pdz9JgnGsHXeGra.jpg",
       "trailer_key": null
+    },
+    {
+      "tmdb_id": 67824,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "Quotidien",
+      "type": "TV",
+      "platform": "TMC",
+      "episode_info": "S11E79 — Episode 79",
+      "genres": [
+        "Talk"
+      ],
+      "rating": 5.1,
+      "popularity": 137.782,
+      "overview": "Quotidien (nicknamed \"The French Show with the Good Lighting\" abroad) is a French daily infotainment television program broadcast in the early evening on TMC since September 12, 2016. The show is hosted by Yann Barthès and produced by Bangumi. It consists of segments and reports produced by the team of commentators and journalists surrounding Yann Barthès and features daily guests including newsmakers, intellectuals, politicians, and French and international celebrities.",
+      "poster": "https://image.tmdb.org/t/p/w342/xhnbC13om5cMjt9niELHcZE1FEx.jpg",
+      "trailer_key": "5AZhWu8hS8M"
     },
     {
       "tmdb_id": 235484,
@@ -6030,6 +6488,43 @@
       "overview": "After 30 years of unparalleled success and relentless scrutiny, Justin Timberlake looks at his life today and reckons with the drama, the headlines, and the cost of never slowing down.",
       "poster": "https://image.tmdb.org/t/p/w342/AiiQODMn4rRUOCrIYEABnKyqbnD.jpg",
       "trailer_key": "sDMNuKvCXOc"
+    },
+    {
+      "tmdb_id": 73362,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "The Ladies' Paradise",
+      "type": "TV",
+      "platform": "Rai 1",
+      "episode_info": "S11E73 — Episode 73",
+      "genres": [
+        "Comedy",
+        "Soap",
+        "Drama"
+      ],
+      "rating": 7.7,
+      "popularity": 93.9734,
+      "overview": "Follow Teresa Iorio, a young woman who leaves her rural Sicilian hometown for Milan to find work--and much more--at a newly opened department store: The Ladies' Paradise.",
+      "poster": "https://image.tmdb.org/t/p/w342/1XKjPCtprWqjKhTiyYORVwgWePA.jpg",
+      "trailer_key": null
+    },
+    {
+      "tmdb_id": 93449,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "The Tamron Hall Show",
+      "type": "TV",
+      "platform": "Syndication",
+      "episode_info": "S08E65 — Tamron's Holiday Heroes",
+      "genres": [
+        "Talk",
+        "News"
+      ],
+      "rating": 4.7,
+      "popularity": 96.7158,
+      "overview": "Former news host and journalist Tamron Hall discusses all things topical and engages those she interviews in thorough meaningful and entertaining conversations.",
+      "poster": "https://image.tmdb.org/t/p/w342/5KQ9UvKcT3dtJqu06Vxc20k7JeA.jpg",
+      "trailer_key": null
     },
     {
       "tmdb_id": 36361,
@@ -6185,7 +6680,7 @@
         "Drama"
       ],
       "rating": 0.0,
-      "popularity": 3.9954,
+      "popularity": 3.653,
       "overview": "During a sweltering Montreal summer, two childhood friends reunite after a trip fraught with ambiguity. Between festive evenings at the skatepark, shocking revelations, and unsettling intimacy, Oli and Malik search for balance and meaning in their lives. Dégage encapsulates the exuberance of early twenties, the burning desire of first love, and the inevitable collision between the queer community and the heteronormative world of sports.",
       "poster": "https://image.tmdb.org/t/p/w342/5NKLXNjgyeVDnHflwwN6ZE4qpcV.jpg",
       "trailer_key": null
@@ -7545,7 +8040,7 @@
         "Drama"
       ],
       "rating": 0.0,
-      "popularity": 4.1268,
+      "popularity": 4.2655,
       "overview": "It’s New Year’s Day 1981 and teenage Adrian Mole starts his uniquely funny diary about family life and being a teenager before the advent of mobile phones and social media.",
       "poster": "https://image.tmdb.org/t/p/w342/rbTCNqVgjANoFfsDjDawEwewfJO.jpg",
       "trailer_key": "KmLapqHV80c"
@@ -7568,6 +8063,24 @@
       "overview": "Wrestlers will portray heroes or villains as they follow a series of events that build tension and culminate in a wrestling match or series of matches.",
       "poster": "https://image.tmdb.org/t/p/w342/9nLBX5Bf7PW4FAaWJLXpFFdeTlV.jpg",
       "trailer_key": null
+    },
+    {
+      "tmdb_id": 91555,
+      "media_type": "tv",
+      "date": "2026-12-23",
+      "title": "All Elite Wrestling: Dynamite",
+      "type": "TV",
+      "platform": "TNT",
+      "episode_info": "S08E51 — December 23, 2026: Holiday Bash 2026",
+      "genres": [
+        "Action & Adventure",
+        "Drama"
+      ],
+      "rating": 7.823,
+      "popularity": 105.753,
+      "overview": "A world-class roster of diverse male and female wrestlers give fans a new wrestling experience for the first time in 20 years.",
+      "poster": "https://image.tmdb.org/t/p/w342/uXst536FXtszhbUJzFikifRKvrK.jpg",
+      "trailer_key": "1Dm7VOhNQK8"
     },
     {
       "tmdb_id": 136915,
@@ -7626,6 +8139,23 @@
       "trailer_key": null
     },
     {
+      "tmdb_id": 250670,
+      "media_type": "tv",
+      "date": "2026-12-23",
+      "title": "Maxton Hall – The World Between Us",
+      "type": "TV",
+      "platform": "Amazon Prime Video",
+      "episode_info": "S03E05 — A Village for Lydia",
+      "genres": [
+        "Drama"
+      ],
+      "rating": 8.3,
+      "popularity": 44.8683,
+      "overview": "When Ruby unwittingly witnesses an explosive secret at Maxton Hall private school, the arrogant millionaire heir James Beaufort has to deal with the quick-witted scholarship student for better or worse: He is determined to silence Ruby. Their passionate exchange of words unexpectedly ignites a spark...",
+      "poster": "https://image.tmdb.org/t/p/w342/slKAbvY2CjAIyJFqoLSh1WICzg6.jpg",
+      "trailer_key": null
+    },
+    {
       "tmdb_id": 1554,
       "media_type": "tv",
       "date": "2026-12-23",
@@ -7673,7 +8203,7 @@
         "Action & Adventure"
       ],
       "rating": 0.0,
-      "popularity": 4.3081,
+      "popularity": 4.181,
       "overview": "The story revolves around the rivalry between two motorcycle gangs: Wolviper, led by Agaskar, and Walerus, led by Wave. Their rivalry is fierce—it’s not just about survival and power, but it takes a turn for the worse when Agaskar is set up on a blind date with Arazey, Wave’s girlfriend.",
       "poster": "https://image.tmdb.org/t/p/w342/htGorWLLwVPwtQtPDQK22padI25.jpg",
       "trailer_key": null
@@ -7763,7 +8293,7 @@
         "Drama"
       ],
       "rating": 0.0,
-      "popularity": 4.6598,
+      "popularity": 4.9101,
       "overview": "Bound by childhood trauma and an unspoken pact of loyalty, three close friends enter university believing their bond is unbreakable. As past pain, adult anxieties, and colliding dreams surface, hidden sides of each other come to light, forcing Naru, Kazunari, and Sora to confront the shifting lines between friendship, love, and the future they want to build.",
       "poster": "https://image.tmdb.org/t/p/w342/y5Au2td2XqEQo5nC3ratemNQUvY.jpg",
       "trailer_key": null
@@ -7868,7 +8398,7 @@
         "Drama"
       ],
       "rating": 0.0,
-      "popularity": 4.0483,
+      "popularity": 3.8828,
       "overview": "An ace baseball pitcher struggles to return after an accident – can a lawyer who had a crush on him in school help him find his spark again?",
       "poster": "https://image.tmdb.org/t/p/w342/vpkVcAiesX8EPMnxfTKVeKDQ8aw.jpg",
       "trailer_key": null
@@ -7901,7 +8431,7 @@
         "Crime"
       ],
       "rating": 0.0,
-      "popularity": 4.6131,
+      "popularity": 4.1608,
       "overview": "Are love and hatred both consequences of our own actions? Arrogant rich kid Zhou Liao relentlessly bullies Qin Zhan, a brilliant student from a poor family. Pushed beyond his limits, Qin Zhan secretly plots revenge and imprisons his former bully. As their roles reverse, Zhou Liao develops an unsettling dependence on Qin Zhan, whose hatred gradually turns into obsessive possessiveness. What begins as revenge draws them into a dangerous relationship, sinking deeper between love and hatred.",
       "poster": "https://image.tmdb.org/t/p/w342/dvEAL63B7ypbxJGWf5nio20fE2O.jpg",
       "trailer_key": null
@@ -7955,7 +8485,7 @@
         "Sci-Fi & Fantasy"
       ],
       "rating": 0.0,
-      "popularity": 3.415,
+      "popularity": 4.171,
       "overview": "Confronted with a grave sin committed by his own soul... Fuuta Okeya is a middle school student who can see spirits. His life is turned upside down when he meets Kouko Ishigami, a mysterious transfer student. Kouko reveals that the two share a fateful connection stretching back to their previous lives. Why is Kouko after his life? And why must he fight her? Determined to uncover the truth, Fuuta embarks on an extraordinary journey through his past lives, traveling across time and space—from the distant ancient past to the far future. When all the secrets are finally revealed, will their intertwined destinies lead to destruction... or salvation?",
       "poster": "https://image.tmdb.org/t/p/w342/4xzrAtYo1RJtQFum3j8fnbfeHtX.jpg",
       "trailer_key": null
@@ -8251,7 +8781,7 @@
       "episode_info": "S01E01 — manichitrathazhu",
       "genres": [],
       "rating": 0.0,
-      "popularity": 3.0966,
+      "popularity": 3.1022,
       "overview": "",
       "poster": "https://image.tmdb.org/t/p/w342/w8J7SgQ1vVV1XfLFDwAQHACVVA9.jpg",
       "trailer_key": null
@@ -8270,7 +8800,7 @@
         "Action & Adventure"
       ],
       "rating": 0.0,
-      "popularity": 4.2649,
+      "popularity": 3.8426,
       "overview": "Newly paroled after doing time for a crime he didn’t commit, James Rockford returns to his life as a private investigator using his charm and wit to solve cases around Los Angeles. It doesn't take long for his quest for legitimacy to land him squarely in the crosshairs of both local police and organized crime.",
       "poster": "https://image.tmdb.org/t/p/w342/65aJu6Su1qIqcDc204suFPsrEBQ.jpg",
       "trailer_key": "oDIRMsrnAEU"
@@ -8323,7 +8853,7 @@
         "Mystery"
       ],
       "rating": 0.0,
-      "popularity": 4.0909,
+      "popularity": 3.8217,
       "overview": "A victim-support officer solves mysteries by empathizing with people rather than suspecting them, even though each episode reveals the culprit from the start.",
       "poster": "https://placehold.co/342x513/18181b/a1a1aa?text=No+Poster",
       "trailer_key": null
@@ -8378,7 +8908,7 @@
         "Crime"
       ],
       "rating": 0.0,
-      "popularity": 3.4426,
+      "popularity": 3.0621,
       "overview": "It follows an X-Gen retired agent and a Z-Gen super ace as they hunt down an insider who's been operating behind a criminal organization for over 25 years.",
       "poster": "https://image.tmdb.org/t/p/w342/35Z5juExxGCC3Bi2dPDOmyAGgsr.jpg",
       "trailer_key": null
@@ -8454,7 +8984,7 @@
         "Drama"
       ],
       "rating": 0.0,
-      "popularity": 3.0136,
+      "popularity": 2.7254,
       "overview": "In this brand-new spinoff, Iruma is a dirt-poor but kind young boy who grows up in a ruthless city slum. One day, Iruma gives a severely injured old man his last loaf of bread and nurses the stranger back to health—only to find out that the elder gent is none other than Don Sullivan, leader of the Babel Mafia! Soon after, Don Sullivan comes back, whisks Iruma away, and begs the boy to become his grandson. And just like that, the curtains rise on Iruma’s chaotic new life as the next in line to a gigantic gang of—dare we say—demonic mafiosos!",
       "poster": "https://image.tmdb.org/t/p/w342/8J2w0AY2lwJ4hud5R3RItWcqdmJ.jpg",
       "trailer_key": null
@@ -8598,7 +9128,7 @@
         "Sci-Fi & Fantasy"
       ],
       "rating": 0.0,
-      "popularity": 3.7351,
+      "popularity": 3.8288,
       "overview": "Longing for a peaceful life, Hana hides her newly awakened powers. But will a contract marriage with the head of the main family blow her cover? Who is Saku Ichinomiya, and why does he want her as his bride?",
       "poster": "https://image.tmdb.org/t/p/w342/gCVGvgih6DijcPwnViVPhoBi9xV.jpg",
       "trailer_key": "c67T_cUNykc"
@@ -8794,7 +9324,7 @@
         "Drama"
       ],
       "rating": 0.0,
-      "popularity": 3.3831,
+      "popularity": 3.3872,
       "overview": "After a violent home invasion ignites a dormant purpose, Alex Holland battles a lifetime of failed commitments by joining the Pierce County Police Department as a rookie. Policing from the urban coast to the rural forest where backup isn't just five minutes away, Alex must prove to his skeptical training officer, his fellow rookies and himself that he's finally found something worthy of the fight.",
       "poster": "https://image.tmdb.org/t/p/w342/zVwXo8zOZgpnKvHqoGJoxwvozUf.jpg",
       "trailer_key": "B1a1Xe29Mak"
@@ -8849,7 +9379,7 @@
         "Comedy"
       ],
       "rating": 0.0,
-      "popularity": 3.7308,
+      "popularity": 4.5622,
       "overview": "Mai Chihara has quite the reputation around school, but her classmate Kuroki will quickly learn about her sweeter side.",
       "poster": "https://image.tmdb.org/t/p/w342/h6FibxKUyw0S89uDWwLGJ592Yop.jpg",
       "trailer_key": null
@@ -8957,7 +9487,7 @@
         "Sci-Fi & Fantasy"
       ],
       "rating": 0.0,
-      "popularity": 4.0421,
+      "popularity": 4.2806,
       "overview": "16-year-old Yukito Kirihara lives with his 14-year-old sister Sana, who he treasures more than anyone else. But when an ogre shows up outside of his window looking for Sana (a shocking event in its own right), Yukito leaps to save her—and is killed. He's offered the promise of reincarnation by a mysterious woman, who gives him a character sheet in a mysterious book. But when Yukito sees Sana in there, too, he sets off to find her, and save them both—even if he only has 1 hp with which to do it!",
       "poster": "https://image.tmdb.org/t/p/w342/mBwn1yHuENWH5aiqfTeKK3aKdlR.jpg",
       "trailer_key": "Clr6kEIs5co"
@@ -9181,7 +9711,7 @@
       "date": "2027-01-08",
       "title": "Tainted",
       "type": "TV",
-      "platform": "TV / Streaming",
+      "platform": "Netflix",
       "episode_info": "S01E01 — Episode 1",
       "genres": [
         "Drama"
@@ -9206,7 +9736,7 @@
         "Drama"
       ],
       "rating": 0.0,
-      "popularity": 4.3065,
+      "popularity": 4.4559,
       "overview": "Fashionable and upbeat high schooler Aya falls head over heels for an employee at a local CD shop. He's got an air of mystery about him, great style, and an impeccable music taste. Little does she know—this supposedly male employee is actually her female classmate Mitsuki! Mitsuki generally keeps to herself, but since her seat is right next to Aya's, she can't help but be extremely aware of the other's crush. Revealing the truth is out of the question for Mitsuki—but perhaps getting closer to Aya wouldn't be so bad…",
       "poster": "https://image.tmdb.org/t/p/w342/ylaAAp6YaVD9rJBepBZ12VpZugM.jpg",
       "trailer_key": "XXZx-Qpyja4"
@@ -9225,7 +9755,7 @@
         "Mystery"
       ],
       "rating": 0.0,
-      "popularity": 3.5285,
+      "popularity": 3.3813,
       "overview": "After being asked for a divorce by her husband and losing her beloved younger brother, Kaoruko finds herself struggling with grief. She reconnects with Setsuna, her brother's former lover, who works as a cook at a housekeeping service company called Cafuné.  At Setsuna's invitation, Kaoruko joins the company's volunteer activities, helping people who are struggling with everyday life by cleaning their homes and preparing meals.  As the two women work together, they gradually grow closer despite their contrasting personalities. Meanwhile, the truth behind Kaoruko's brother's death and Setsuna's hidden secret begin to emerge.",
       "poster": "https://image.tmdb.org/t/p/w342/32gHXhIj4YLau9dHVVLzVahBmS0.jpg",
       "trailer_key": "9FjqTX3Gd7U"
@@ -9281,7 +9811,7 @@
         "Action & Adventure"
       ],
       "rating": 0.0,
-      "popularity": 3.227,
+      "popularity": 3.1788,
       "overview": "A historical epic set in ancient times, Historie tells the story of Eumenes, a young man with quick wits and a vast destiny to fulfill. In time, he'll become a famed army commander and personal secretary to Alexander the Great—but the road to this glory is fraught with danger…",
       "poster": "https://image.tmdb.org/t/p/w342/lK8EwWlaMLQWH1o8fUvyvX27uZf.jpg",
       "trailer_key": null
@@ -9335,7 +9865,7 @@
         "Drama"
       ],
       "rating": 0.0,
-      "popularity": 2.9837,
+      "popularity": 3.7778,
       "overview": "",
       "poster": "https://image.tmdb.org/t/p/w342/yqHpRCO21fHKKkMWs69GXoE6t0W.jpg",
       "trailer_key": null
@@ -9353,7 +9883,7 @@
         "Drama"
       ],
       "rating": 0.0,
-      "popularity": 3.1543,
+      "popularity": 2.7619,
       "overview": "Follow 26-year-old Harry Bosch during his earliest days as a rookie cop in 1991 Los Angeles, a city on the edge, teeming with racial tension, gang violence, and a fractured LAPD. Amid routine calls and growing unrest, Bosch finds himself drawn into a high-profile heist and a web of criminal corruption that will test his loyalty to the badge and shape his future as the detective who lives by the code, \"Everybody counts or nobody counts.\"",
       "poster": "https://image.tmdb.org/t/p/w342/y9KKzjPiQvKwk1pu2eZMtVJMv4F.jpg",
       "trailer_key": "5-_q2_V5G-M"
@@ -9390,7 +9920,7 @@
         "War & Politics"
       ],
       "rating": 0.0,
-      "popularity": 3.7215,
+      "popularity": 4.1767,
       "overview": "The story takes place in the Bakumatsu era in Kyoto. A solider who has lost his memories is aided by the famous Shinsengumi member Sōji Okita. Sōji Okita names this man \"Junsuke Tachikawa.\" Junsuke's life begins anew amidst the Mibu soldiers.",
       "poster": "https://image.tmdb.org/t/p/w342/xXnRYHSf84PMqi2KYR9m5zJT9MI.jpg",
       "trailer_key": null
@@ -9407,7 +9937,7 @@
         "Drama"
       ],
       "rating": 0.0,
-      "popularity": 4.8291,
+      "popularity": 4.3451,
       "overview": "",
       "poster": "https://image.tmdb.org/t/p/w342/kmHyBGhExMphKM4ziKO9OEKu5Ry.jpg",
       "trailer_key": null
@@ -10415,7 +10945,7 @@
         "Drama"
       ],
       "rating": 0.0,
-      "popularity": 4.5296,
+      "popularity": 4.2348,
       "overview": "When the Embassy in London is attacked, a U.S. diplomat faces an impossible choice: protect the Ambassador or follow orders to extract a high-value asset. As a deeper conspiracy unfolds, she must team up with her ex, a British SAS soldier.",
       "poster": "https://image.tmdb.org/t/p/w342/axnX6UVo3F5LB6KDKz71Vpmvaq3.jpg",
       "trailer_key": null
@@ -10676,7 +11206,7 @@
         "Comedy"
       ],
       "rating": 0.0,
-      "popularity": 3.1473,
+      "popularity": 3.0183,
       "overview": "Brilliant but directionless, the great grandson of Albert Einstein spends his days as a comfortably tenured professor until his bad boy antics land him in trouble with the law and he is pressed into service helping a local police detective solve her most puzzling cases.",
       "poster": "https://image.tmdb.org/t/p/w342/pfCuW0vJi5LtCP8M946Ok7dUkKE.jpg",
       "trailer_key": "NVGCvOpCRdc"
@@ -10905,7 +11435,7 @@
         "Crime"
       ],
       "rating": 0.0,
-      "popularity": 3.6157,
+      "popularity": 3.2711,
       "overview": "Profiler Anja Vogler is sent in to investigate a gruesome murder in her old hometown. As more bodies pile up, Vogler begins to see a connection between the killings and motifs from Struwwelpeter, a sinister German children's book meant to scare kids straight.",
       "poster": "https://image.tmdb.org/t/p/w342/eI84EF48EmbPe50QvjgQ1MIzLyF.jpg",
       "trailer_key": null
