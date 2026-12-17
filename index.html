@@ -105,57 +105,73 @@
       <div id="sentinel" class="py-10 text-center text-xs text-zinc-500"></div>
     </main>
 
-    <!-- Right Sidebar Filter Panel -->
+    <!-- Right Sidebar Filter Panel (Inklapbare Dropdowns) -->
     <aside id="filterSidebar" class="hidden lg:block w-full lg:w-72 shrink-0">
-      <div class="sticky top-32 rounded-xl border border-zinc-800/90 bg-zinc-900/60 p-4 space-y-5 max-h-[calc(100vh-9rem)] overflow-y-auto custom-scroll">
+      <div class="sticky top-32 rounded-xl border border-zinc-800/90 bg-zinc-900/60 p-4 space-y-3 max-h-[calc(100vh-9rem)] overflow-y-auto custom-scroll">
         <div class="flex items-center justify-between border-b border-zinc-800 pb-2.5">
-          <h2 class="text-sm font-bold text-white tracking-wide">Filter</h2>
+          <h2 class="text-sm font-bold text-white tracking-wide flex items-center gap-1.5">
+            <span>Filters</span>
+          </h2>
           <button id="resetFiltersBtn" class="text-xs font-medium text-sky-400 hover:underline">Reset all</button>
         </div>
 
-        <!-- Major Names / Curated Mode -->
-        <div>
-          <h3 class="mb-2 text-[11px] font-bold uppercase tracking-wider text-zinc-400">Curation</h3>
-          <label class="flex items-center gap-2 cursor-pointer text-xs text-zinc-200 hover:text-white">
-            <input type="checkbox" id="majorOnlyToggle" checked class="rounded border-zinc-700 bg-zinc-800 text-sky-400 focus:ring-0" />
-            <span>Major networks &amp; streamers only</span>
-          </label>
-        </div>
+        <!-- Dropdown 1: Curation -->
+        <details open class="group border-b border-zinc-800/80 pb-3">
+          <summary class="flex cursor-pointer list-none items-center justify-between text-[11px] font-bold uppercase tracking-wider text-zinc-300 hover:text-white">
+            <span>Curation</span>
+            <span class="text-zinc-500 transition-transform group-open:rotate-180">▾</span>
+          </summary>
+          <div class="mt-2.5">
+            <label class="flex items-center gap-2 cursor-pointer text-xs text-zinc-200 hover:text-white">
+              <input type="checkbox" id="majorOnlyToggle" checked class="rounded border-zinc-700 bg-zinc-800 text-sky-400 focus:ring-0" />
+              <span>Major networks &amp; streamers only</span>
+            </label>
+          </div>
+        </details>
 
-        <!-- Format & Type Checkboxes -->
-        <div class="border-t border-zinc-800/80 pt-4">
-          <h3 class="mb-2 text-[11px] font-bold uppercase tracking-wider text-zinc-400">Format &amp; Type</h3>
-          <div class="space-y-1.5 text-xs text-zinc-300" id="formatCheckboxes">
+        <!-- Dropdown 2: Format & Type -->
+        <details open class="group border-b border-zinc-800/80 pb-3">
+          <summary class="flex cursor-pointer list-none items-center justify-between text-[11px] font-bold uppercase tracking-wider text-zinc-300 hover:text-white">
+            <span>Format &amp; Type</span>
+            <span class="text-zinc-500 transition-transform group-open:rotate-180">▾</span>
+          </summary>
+          <div class="mt-2.5 space-y-1.5 text-xs text-zinc-300" id="formatCheckboxes">
             <label class="flex items-center gap-2 cursor-pointer hover:text-white">
               <input type="checkbox" value="CINEMA" checked class="fmt-cb rounded border-zinc-700 bg-zinc-800 text-sky-400 focus:ring-0" />
-              <span>Movies (Cinema)</span>
+              <span>🎬 Movies (Cinema)</span>
             </label>
             <label class="flex items-center gap-2 cursor-pointer hover:text-white">
               <input type="checkbox" value="TV" checked class="fmt-cb rounded border-zinc-700 bg-zinc-800 text-sky-400 focus:ring-0" />
-              <span>TV Series / Shows</span>
+              <span>📺 TV Series / Shows</span>
             </label>
             <label class="flex items-center gap-2 cursor-pointer hover:text-white">
               <input type="checkbox" value="VOD" checked class="fmt-cb rounded border-zinc-700 bg-zinc-800 text-sky-400 focus:ring-0" />
-              <span>Digital / VOD</span>
+              <span>▶️ Digital / VOD</span>
             </label>
             <label class="flex items-center gap-2 cursor-pointer hover:text-white">
               <input type="checkbox" value="BLURAY" checked class="fmt-cb rounded border-zinc-700 bg-zinc-800 text-sky-400 focus:ring-0" />
-              <span>4K Blu-ray / Disc</span>
+              <span>💿 4K Blu-ray / Disc</span>
             </label>
           </div>
-        </div>
+        </details>
 
-        <!-- Platforms & Networks -->
-        <div class="border-t border-zinc-800/80 pt-4">
-          <h3 class="mb-2 text-[11px] font-bold uppercase tracking-wider text-zinc-400">Platforms &amp; Networks</h3>
-          <div class="space-y-1.5 text-xs text-zinc-300 max-h-44 overflow-y-auto custom-scroll pr-1" id="platformCheckboxes"></div>
-        </div>
+        <!-- Dropdown 3: Platforms & Networks -->
+        <details open class="group border-b border-zinc-800/80 pb-3">
+          <summary class="flex cursor-pointer list-none items-center justify-between text-[11px] font-bold uppercase tracking-wider text-zinc-300 hover:text-white">
+            <span>Platforms &amp; Networks</span>
+            <span class="text-zinc-500 transition-transform group-open:rotate-180">▾</span>
+          </summary>
+          <div class="mt-2.5 space-y-1.5 text-xs text-zinc-300 max-h-48 overflow-y-auto custom-scroll pr-1" id="platformCheckboxes"></div>
+        </details>
 
-        <!-- Genres -->
-        <div class="border-t border-zinc-800/80 pt-4">
-          <h3 class="mb-2 text-[11px] font-bold uppercase tracking-wider text-zinc-400">Genres</h3>
-          <div class="space-y-1.5 text-xs text-zinc-300 max-h-44 overflow-y-auto custom-scroll pr-1" id="genreCheckboxes"></div>
-        </div>
+        <!-- Dropdown 4: Genres -->
+        <details class="group pb-1">
+          <summary class="flex cursor-pointer list-none items-center justify-between text-[11px] font-bold uppercase tracking-wider text-zinc-300 hover:text-white">
+            <span>Genres</span>
+            <span class="text-zinc-500 transition-transform group-open:rotate-180">▾</span>
+          </summary>
+          <div class="mt-2.5 space-y-1.5 text-xs text-zinc-300 max-h-48 overflow-y-auto custom-scroll pr-1" id="genreCheckboxes"></div>
+        </details>
       </div>
     </aside>
   </div>
@@ -199,7 +215,6 @@
     const AMAZON_TAG_NL = "dropdated-21";
     const FAV_STORAGE_KEY = "releasestracker_favorites_v1";
 
-    // Grote internationale streamers en netwerken (case-insensitive match)
     const MAJOR_PLATFORMS = [
       "netflix",
       "hbo",
@@ -252,6 +267,7 @@
 
     function isCuratedRelease(item) {
       if (!majorOnly) return true;
+      if (item.type === "BLURAY") return true;
       const popOk = (item.popularity || 0) >= MIN_POPULARITY;
       if (item.type === "TV") {
         return isMajorPlatform(item.platform) && (item.popularity || 0) >= 4;
@@ -259,7 +275,6 @@
       if (item.type === "VOD") {
         return isMajorPlatform(item.platform) || popOk;
       }
-      // CINEMA en BLURAY: houd grote titels op populariteit (of groot platform)
       return isMajorPlatform(item.platform) || popOk;
     }
 
@@ -815,3 +830,4 @@
   </script>
 </body>
 </html>
+```[cite: 1, 5, 6]
