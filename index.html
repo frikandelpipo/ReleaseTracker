@@ -907,23 +907,45 @@
         });
 
       const uniqueList = Array.from(uniqueMap.values());
+      const getWeeklyHeatScore = (item) => {
+        let score = getEffectivePopularity(item);
+        const rating = Number(item.rating || 0);
+        if (rating >= 7.5) score += 16;
+        else if (rating >= 6.5) score += 6;
+        else if (rating > 0 && rating < 5.5) score -= 12;
+
+        // Dichterbij vandaag = meer actualiteitsgewicht binnen het weekvenster
+        const dayDiff = Math.max(0, Math.round((new Date(item.date + "T00:00:00") - new Date(today + "T00:00:00")) / 86400000));
+        if (dayDiff <= 3) score += 14;
+        else if (dayDiff <= 7) score += 8;
+        else if (dayDiff <= 14) score -= 8;
+        else score -= 22;
+
+        return score;
+      };
+
       const byHype = (a, b) => {
         const likeDiff = getLikeCount(b) - getLikeCount(a);
         if (likeDiff !== 0) return likeDiff;
+        const heatDiff = getWeeklyHeatScore(b) - getWeeklyHeatScore(a);
+        if (heatDiff !== 0) return heatDiff;
         return (getEffectivePopularity(b) || b.rating * 10 || 0) - (getEffectivePopularity(a) || a.rating * 10 || 0);
       };
 
       const pickWeeklyCategory = (predicate) => {
+        const in14Days = addDaysISO(today, 14);
         const weekly = uniqueList.filter(x => x.date <= in7Days && predicate(x)).sort(byHype);
-        if (weekly.length >= 5) return weekly.slice(0, 5);
-        const fallback = uniqueList.filter(predicate).sort(byHype);
+        if (weekly.length >= 5) return weekly.slice(0, 5).sort(byHype);
+
+        // Vul alleen aan met kort daarna verschijnende titels (max 14 dagen) en sorteer de hele lijst op heat/vlammen
+        const nearFallback = uniqueList.filter(x => x.date > in7Days && x.date <= in14Days && predicate(x)).sort(byHype);
         const merged = [...weekly];
-        fallback.forEach(item => {
+        nearFallback.forEach(item => {
           if (merged.length < 5 && !merged.some(m => m.tmdb_id === item.tmdb_id && m.media_type === item.media_type && m.type === item.type)) {
             merged.push(item);
           }
         });
-        return merged;
+        return merged.slice(0, 5).sort(byHype);
       };
 
       // Hero block with gradient tagline + quick search + category jump links (original twist)
