@@ -219,23 +219,6 @@
       "trailer_key": null
     },
     {
-      "tmdb_id": 2370,
-      "media_type": "tv",
-      "date": "2026-12-17",
-      "title": "Hell's Kitchen",
-      "type": "TV",
-      "platform": "FOX",
-      "episode_info": "S25E12 — Episode 12",
-      "genres": [
-        "Reality"
-      ],
-      "rating": 6.847,
-      "popularity": 69.7175,
-      "overview": "Aspiring restaurateurs brave Ramsay and his fiery command of the kitchen as he puts the competitors through an intense culinary academy to prove they possess the right combination of ingredients to win a life-changing grand prize.",
-      "poster": "https://image.tmdb.org/t/p/w342/shOVFku8daIGRpgjTdMZBxUAvsV.jpg",
-      "trailer_key": null
-    },
-    {
       "tmdb_id": 320759,
       "media_type": "tv",
       "date": "2026-12-17",
@@ -304,6 +287,25 @@
       "popularity": 140.367,
       "overview": "A morning talk show with A-list celebrity guests, top-notch performances and one-of-a-kind segments that are unrivaled on daytime television, plus spontaneous, hilarious and unpredictable talk.",
       "poster": "https://image.tmdb.org/t/p/w342/8eXDNLIhOGSoKCaIw9JJFNbnZ5x.jpg",
+      "trailer_key": null
+    },
+    {
+      "tmdb_id": 212907,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "La promesa",
+      "type": "TV",
+      "platform": "Netflix",
+      "episode_info": "S05E231 — Episode 231",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Soap"
+      ],
+      "rating": 8.599,
+      "popularity": 73.0802,
+      "overview": "In 1913 Spain, a woman gets a job at the palace of La Promesa as a reward for saving the marquesses' son - but nobody knows that she has her own plans, which involve avenging her mother's death and finding her missing brother.",
+      "poster": "https://image.tmdb.org/t/p/w342/y656ZhHU2Hh3bmC5vBtMa2vKpUM.jpg",
       "trailer_key": null
     },
     {
@@ -537,6 +539,23 @@
       "trailer_key": null
     },
     {
+      "tmdb_id": 2221,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "The View",
+      "type": "TV",
+      "platform": "ABC",
+      "episode_info": "S30E71 — Episode 71",
+      "genres": [
+        "Talk"
+      ],
+      "rating": 4.275,
+      "popularity": 200.611,
+      "overview": "ABC Daytime's morning chatfest, currently featuring Whoopi Goldberg, Joy Behar, Sunny Hostin, Sara Haines, Alyssa Farah Griffin, and Ana Navarro discussing the most exciting events of the day. Hot topics in the news, the best experts in their field, celebrity interviews and general entertainment are all part of The View.",
+      "poster": "https://image.tmdb.org/t/p/w342/pEUNIxCMh2jFjUj7u09f4O5CcR4.jpg",
+      "trailer_key": null
+    },
+    {
       "tmdb_id": 36361,
       "media_type": "tv",
       "date": "2026-12-17",
@@ -574,6 +593,25 @@
       "trailer_key": "2UUB54kGsKM"
     },
     {
+      "tmdb_id": 46707,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "WWE Main Event",
+      "type": "TV",
+      "platform": "YouTube",
+      "episode_info": "S15E51 — December 17, 2026",
+      "genres": [
+        "Action & Adventure",
+        "Drama",
+        "Reality"
+      ],
+      "rating": 7.713,
+      "popularity": 86.5681,
+      "overview": "WWE Main Event is an American professional wrestling program produced by WWE. Currently, episodes typically consist of two or three prerecorded matches that are filmed before Raw and Smackdown.",
+      "poster": "https://image.tmdb.org/t/p/w342/cy4Ceb9iWPzHn7V0J0F13h1Zhx3.jpg",
+      "trailer_key": null
+    },
+    {
       "tmdb_id": 63613,
       "media_type": "tv",
       "date": "2026-12-17",
@@ -589,6 +627,23 @@
       "overview": "The spin-off to the original series 'In aller Freundschaft' focuses on the young doctors in a fictional clinic in Erfurt. In this emotional drama series, hospital staffers and patients navigate life's challenges.",
       "poster": "https://image.tmdb.org/t/p/w342/mNGHuwsxs6KlwymfgOdPKisfBBe.jpg",
       "trailer_key": null
+    },
+    {
+      "tmdb_id": 310818,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "Yunchu's Vengeance",
+      "type": "TV",
+      "platform": "iQiyi",
+      "episode_info": "S01E20 — Episode 20",
+      "genres": [
+        "Drama"
+      ],
+      "rating": 7.6,
+      "popularity": 78.7512,
+      "overview": "After being betrayed and killed in her first life, noblewoman Yun Chu is given a second chance and returns with a cold, calculated resolve. Using wit and subtle manipulation, she moves through the treacherous royal court to exact revenge on those who ruined her, while fighting to seize control of her own destiny in a world ruled by power and betrayal.",
+      "poster": "https://image.tmdb.org/t/p/w342/w7ESXIZRr53e09X9uJ6QugUk6it.jpg",
+      "trailer_key": "f6c_a5GNQfk"
     },
     {
       "tmdb_id": 291074,
@@ -620,7 +675,7 @@
         "Action",
         "Adventure"
       ],
-      "rating": 6.88,
+      "rating": 6.951,
       "popularity": 1326.3147,
       "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
       "poster": "https://image.tmdb.org/t/p/w342/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
@@ -707,7 +762,7 @@
         "Science Fiction",
         "Adventure"
       ],
-      "rating": 7.0,
+      "rating": 7.1,
       "popularity": 358.3777,
       "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
       "poster": "https://image.tmdb.org/t/p/w342/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
@@ -2143,6 +2198,23 @@
       "overview": "A world-class roster of diverse male and female wrestlers give fans a new wrestling experience for the first time in 20 years.",
       "poster": "https://image.tmdb.org/t/p/w342/uXst536FXtszhbUJzFikifRKvrK.jpg",
       "trailer_key": "1Dm7VOhNQK8"
+    },
+    {
+      "tmdb_id": 249522,
+      "media_type": "tv",
+      "date": "2026-12-23",
+      "title": "Beast Games",
+      "type": "TV",
+      "platform": "Amazon Prime Video",
+      "episode_info": "S03E04 — Episode 4",
+      "genres": [
+        "Reality"
+      ],
+      "rating": 7.314,
+      "popularity": 31.6002,
+      "overview": "I gathered 1,000 people to fight for $5,000,000, the LARGEST cash prize in TV history! We're also giving away a private island, Lamborghinis, and millions more in cash throughout the competition! Go watch to see the greatest show ever made!",
+      "poster": "https://image.tmdb.org/t/p/w342/pxuXTR0iyBm2bMVzP5U9W9JA1JF.jpg",
+      "trailer_key": "37ZG9lddxto"
     },
     {
       "tmdb_id": 136915,
@@ -4574,6 +4646,23 @@
       "trailer_key": "I2jOaPqMZkg"
     },
     {
+      "tmdb_id": 3562,
+      "media_type": "tv",
+      "date": "2027-01-20",
+      "title": "NOVA",
+      "type": "TV",
+      "platform": "PBS",
+      "episode_info": "S54E01 — Ghost Ship Mystery",
+      "genres": [
+        "Documentary"
+      ],
+      "rating": 7.1,
+      "popularity": 88.2834,
+      "overview": "PBS' premier science series helps viewers of all ages explore the science behind the headlines. Along the way, NOVA demystifies science and technology, and highlights the people involved in scientific pursuits.",
+      "poster": "https://image.tmdb.org/t/p/w342/giUBXYnDAaJgNqA6iE3BMVE2EHp.jpg",
+      "trailer_key": null
+    },
+    {
       "tmdb_id": 131013,
       "media_type": "tv",
       "date": "2027-01-20",
@@ -4607,24 +4696,6 @@
       "overview": "Kanta Kakuhata has spent eight years as a shut-in with zero romantic experience, living under his mother's care. When she falls seriously ill, she tells him she once dreamed of him marrying a woman as beautiful as Mami Hamamiya, the pop idol on the billboard outside her hospital window. Kanta declares he will marry her, and sets out on a mission everyone calls impossible.",
       "poster": "https://image.tmdb.org/t/p/w342/xjEP00Y4ZPhujKj7LTXlzFTwQcb.jpg",
       "trailer_key": "jf5X8BDJLw4"
-    },
-    {
-      "tmdb_id": 126027,
-      "media_type": "tv",
-      "date": "2027-01-21",
-      "title": "Ghosts",
-      "type": "TV",
-      "platform": "CBS",
-      "episode_info": "S06E05 — Woodstoned",
-      "genres": [
-        "Comedy",
-        "Sci-Fi & Fantasy"
-      ],
-      "rating": 8.1,
-      "popularity": 71.1678,
-      "overview": "Samantha and Jay throw caution to the wind when they convert their recently inherited country estate into a bed-and-breakfast. Call it mislaid plans. Not only is the place falling apart, but it’s also inhabited by spirits of previous residents -- whom only Samantha can see and hear.",
-      "poster": "https://image.tmdb.org/t/p/w342/8yBQYa6AdvMY5H9CiAv0HkvF3UE.jpg",
-      "trailer_key": "kaOCCmwAhGc"
     },
     {
       "tmdb_id": 117581,
@@ -6226,23 +6297,6 @@
       "trailer_key": null
     },
     {
-      "tmdb_id": 2370,
-      "media_type": "tv",
-      "date": "2026-12-17",
-      "title": "Hell's Kitchen",
-      "type": "TV",
-      "platform": "FOX",
-      "episode_info": "S25E12 — Episode 12",
-      "genres": [
-        "Reality"
-      ],
-      "rating": 6.847,
-      "popularity": 69.7175,
-      "overview": "Aspiring restaurateurs brave Ramsay and his fiery command of the kitchen as he puts the competitors through an intense culinary academy to prove they possess the right combination of ingredients to win a life-changing grand prize.",
-      "poster": "https://image.tmdb.org/t/p/w342/shOVFku8daIGRpgjTdMZBxUAvsV.jpg",
-      "trailer_key": null
-    },
-    {
       "tmdb_id": 320759,
       "media_type": "tv",
       "date": "2026-12-17",
@@ -6311,6 +6365,25 @@
       "popularity": 140.367,
       "overview": "A morning talk show with A-list celebrity guests, top-notch performances and one-of-a-kind segments that are unrivaled on daytime television, plus spontaneous, hilarious and unpredictable talk.",
       "poster": "https://image.tmdb.org/t/p/w342/8eXDNLIhOGSoKCaIw9JJFNbnZ5x.jpg",
+      "trailer_key": null
+    },
+    {
+      "tmdb_id": 212907,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "La promesa",
+      "type": "TV",
+      "platform": "Netflix",
+      "episode_info": "S05E231 — Episode 231",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Soap"
+      ],
+      "rating": 8.599,
+      "popularity": 73.0802,
+      "overview": "In 1913 Spain, a woman gets a job at the palace of La Promesa as a reward for saving the marquesses' son - but nobody knows that she has her own plans, which involve avenging her mother's death and finding her missing brother.",
+      "poster": "https://image.tmdb.org/t/p/w342/y656ZhHU2Hh3bmC5vBtMa2vKpUM.jpg",
       "trailer_key": null
     },
     {
@@ -6561,6 +6634,23 @@
       "trailer_key": null
     },
     {
+      "tmdb_id": 2221,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "The View",
+      "type": "TV",
+      "platform": "ABC",
+      "episode_info": "S30E71 — Episode 71",
+      "genres": [
+        "Talk"
+      ],
+      "rating": 4.275,
+      "popularity": 200.611,
+      "overview": "ABC Daytime's morning chatfest, currently featuring Whoopi Goldberg, Joy Behar, Sunny Hostin, Sara Haines, Alyssa Farah Griffin, and Ana Navarro discussing the most exciting events of the day. Hot topics in the news, the best experts in their field, celebrity interviews and general entertainment are all part of The View.",
+      "poster": "https://image.tmdb.org/t/p/w342/pEUNIxCMh2jFjUj7u09f4O5CcR4.jpg",
+      "trailer_key": null
+    },
+    {
       "tmdb_id": 36361,
       "media_type": "tv",
       "date": "2026-12-17",
@@ -6598,6 +6688,25 @@
       "trailer_key": "2UUB54kGsKM"
     },
     {
+      "tmdb_id": 46707,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "WWE Main Event",
+      "type": "TV",
+      "platform": "YouTube",
+      "episode_info": "S15E51 — December 17, 2026",
+      "genres": [
+        "Action & Adventure",
+        "Drama",
+        "Reality"
+      ],
+      "rating": 7.713,
+      "popularity": 86.5681,
+      "overview": "WWE Main Event is an American professional wrestling program produced by WWE. Currently, episodes typically consist of two or three prerecorded matches that are filmed before Raw and Smackdown.",
+      "poster": "https://image.tmdb.org/t/p/w342/cy4Ceb9iWPzHn7V0J0F13h1Zhx3.jpg",
+      "trailer_key": null
+    },
+    {
       "tmdb_id": 63613,
       "media_type": "tv",
       "date": "2026-12-17",
@@ -6613,6 +6722,23 @@
       "overview": "The spin-off to the original series 'In aller Freundschaft' focuses on the young doctors in a fictional clinic in Erfurt. In this emotional drama series, hospital staffers and patients navigate life's challenges.",
       "poster": "https://image.tmdb.org/t/p/w342/mNGHuwsxs6KlwymfgOdPKisfBBe.jpg",
       "trailer_key": null
+    },
+    {
+      "tmdb_id": 310818,
+      "media_type": "tv",
+      "date": "2026-12-17",
+      "title": "Yunchu's Vengeance",
+      "type": "TV",
+      "platform": "iQiyi",
+      "episode_info": "S01E20 — Episode 20",
+      "genres": [
+        "Drama"
+      ],
+      "rating": 7.6,
+      "popularity": 78.7512,
+      "overview": "After being betrayed and killed in her first life, noblewoman Yun Chu is given a second chance and returns with a cold, calculated resolve. Using wit and subtle manipulation, she moves through the treacherous royal court to exact revenge on those who ruined her, while fighting to seize control of her own destiny in a world ruled by power and betrayal.",
+      "poster": "https://image.tmdb.org/t/p/w342/w7ESXIZRr53e09X9uJ6QugUk6it.jpg",
+      "trailer_key": "f6c_a5GNQfk"
     },
     {
       "tmdb_id": 291074,
@@ -8132,6 +8258,23 @@
       "overview": "A world-class roster of diverse male and female wrestlers give fans a new wrestling experience for the first time in 20 years.",
       "poster": "https://image.tmdb.org/t/p/w342/uXst536FXtszhbUJzFikifRKvrK.jpg",
       "trailer_key": "1Dm7VOhNQK8"
+    },
+    {
+      "tmdb_id": 249522,
+      "media_type": "tv",
+      "date": "2026-12-23",
+      "title": "Beast Games",
+      "type": "TV",
+      "platform": "Amazon Prime Video",
+      "episode_info": "S03E04 — Episode 4",
+      "genres": [
+        "Reality"
+      ],
+      "rating": 7.314,
+      "popularity": 31.6002,
+      "overview": "I gathered 1,000 people to fight for $5,000,000, the LARGEST cash prize in TV history! We're also giving away a private island, Lamborghinis, and millions more in cash throughout the competition! Go watch to see the greatest show ever made!",
+      "poster": "https://image.tmdb.org/t/p/w342/pxuXTR0iyBm2bMVzP5U9W9JA1JF.jpg",
+      "trailer_key": "37ZG9lddxto"
     },
     {
       "tmdb_id": 136915,
@@ -10543,6 +10686,23 @@
       "trailer_key": "I2jOaPqMZkg"
     },
     {
+      "tmdb_id": 3562,
+      "media_type": "tv",
+      "date": "2027-01-20",
+      "title": "NOVA",
+      "type": "TV",
+      "platform": "PBS",
+      "episode_info": "S54E01 — Ghost Ship Mystery",
+      "genres": [
+        "Documentary"
+      ],
+      "rating": 7.1,
+      "popularity": 88.2834,
+      "overview": "PBS' premier science series helps viewers of all ages explore the science behind the headlines. Along the way, NOVA demystifies science and technology, and highlights the people involved in scientific pursuits.",
+      "poster": "https://image.tmdb.org/t/p/w342/giUBXYnDAaJgNqA6iE3BMVE2EHp.jpg",
+      "trailer_key": null
+    },
+    {
       "tmdb_id": 131013,
       "media_type": "tv",
       "date": "2027-01-20",
@@ -10576,24 +10736,6 @@
       "overview": "Kanta Kakuhata has spent eight years as a shut-in with zero romantic experience, living under his mother's care. When she falls seriously ill, she tells him she once dreamed of him marrying a woman as beautiful as Mami Hamamiya, the pop idol on the billboard outside her hospital window. Kanta declares he will marry her, and sets out on a mission everyone calls impossible.",
       "poster": "https://image.tmdb.org/t/p/w342/xjEP00Y4ZPhujKj7LTXlzFTwQcb.jpg",
       "trailer_key": "jf5X8BDJLw4"
-    },
-    {
-      "tmdb_id": 126027,
-      "media_type": "tv",
-      "date": "2027-01-21",
-      "title": "Ghosts",
-      "type": "TV",
-      "platform": "CBS",
-      "episode_info": "S06E05 — Woodstoned",
-      "genres": [
-        "Comedy",
-        "Sci-Fi & Fantasy"
-      ],
-      "rating": 8.1,
-      "popularity": 71.1678,
-      "overview": "Samantha and Jay throw caution to the wind when they convert their recently inherited country estate into a bed-and-breakfast. Call it mislaid plans. Not only is the place falling apart, but it’s also inhabited by spirits of previous residents -- whom only Samantha can see and hear.",
-      "poster": "https://image.tmdb.org/t/p/w342/8yBQYa6AdvMY5H9CiAv0HkvF3UE.jpg",
-      "trailer_key": "kaOCCmwAhGc"
     },
     {
       "tmdb_id": 117581,
