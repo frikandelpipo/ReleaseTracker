@@ -435,7 +435,7 @@
         : "group flex flex-col overflow-hidden rounded-xl border border-zinc-800/80 bg-zinc-900/50 transition hover:border-purple-500/50 hover:bg-zinc-900 cursor-pointer";
 
       const posterWrapperClass = isSpotlight
-        ? "relative aspect-[2/3] w-full sm:w-64 md:w-72 shrink-0 overflow-hidden bg-zinc-800"
+        ? "relative aspect-[2/3] w-full sm:aspect-auto sm:w-[70%] md:w-[72%] shrink-0 overflow-hidden bg-zinc-800"
         : "relative aspect-[2/3] w-full overflow-hidden bg-zinc-800";
 
       card.innerHTML = `
@@ -451,7 +451,7 @@
           ${item.rating && item.rating > 0 ? `<span class="absolute left-2 bottom-2 rounded bg-black/80 px-1.5 py-0.5 text-[10px] font-bold text-amber-300 backdrop-blur-md">★ ${item.rating.toFixed(1)}</span>` : ""}
           ${showDateOnCard ? `<span class="absolute right-2 bottom-2 rounded bg-purple-600 px-1.5 py-0.5 text-[10px] font-bold text-white shadow">${formatShortDate(item.date)}</span>` : (item.trailer_key ? `<span class="absolute right-2 bottom-2 rounded bg-black/80 px-1.5 py-0.5 text-[10px] font-medium text-white backdrop-blur-md">▶ Trailer</span>` : "")}
         </div>
-        <div class="flex flex-1 flex-col justify-between p-3 ${isSpotlight ? "sm:p-3" : ""}">
+        <div class="flex flex-1 flex-col justify-between p-3 ${isSpotlight ? "sm:p-3 sm:min-w-0" : ""}">
           <div class="space-y-1.5">
             <div class="flex flex-wrap items-center gap-1.5">
               ${hot ? `<span class="inline-flex items-center rounded border px-1.5 py-0.5 text-[10px] font-bold ${hot.cls}">${hot.text}</span>` : ""}
