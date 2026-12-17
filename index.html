@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ReleasesTracker.com — Film, Serie, Show &amp; VOD Releases</title>
+  <title>DropDated — Film, Serie, Show &amp; VOD Releases</title>
   <meta name="description" content="Chronological release calendar and trending hot list for upcoming cinema movies, TV series, VOD/streaming drops, and 4K Blu-ray discs in the US and Netherlands." />
-  <link rel="canonical" href="https://releasestracker.com/" />
-  <meta property="og:title" content="ReleasesTracker.com — Film, Serie, Show &amp; VOD Releases" />
-  <meta property="og:description" content="Track upcoming movies, TV series, streaming, and 4K Blu-ray release dates from today onward." />
-  <meta property="og:url" content="https://releasestracker.com/" />
+  <link rel="canonical" href="https://dropdated.frikandel043.workers.dev/" />
+  <meta property="og:title" content="DropDated — Film, Serie, Show &amp; VOD Releases" />
+  <meta property="og:description" content="Track upcoming movies, TV series, VOD/streaming, and 4K Blu-ray release dates from today onward on DropDated." />
+  <meta property="og:url" content="https://dropdated.frikandel043.workers.dev/" />
   <meta property="og:type" content="website" />
   <link rel="icon" type="image/png" href="/favicon.png" />
   <link rel="apple-touch-icon" href="/favicon.png" />
@@ -99,8 +99,8 @@
       <div class="md:col-span-4 order-1 md:order-2 flex justify-center items-center">
         <a href="/" class="flex items-center justify-center shrink-0 focus:outline-none py-0.5">
           <img
-            src="/ReleasesTracker.com-Glossy-Media-Logo.png"
-            alt="ReleasesTracker.com — Film, Serie, Show, VOD Releases"
+            src="/DropDated-Glossy-Media-Logo.png"
+            alt="DropDated — Film, Serie, Show, VOD Releases"
             class="h-16 sm:h-20 md:h-[88px] w-auto max-w-[280px] sm:max-w-[340px] md:max-w-[380px] object-contain transition-transform duration-150 hover:scale-[1.02]"
           />
         </a>
@@ -325,9 +325,9 @@
 
   <!-- Footer -->
   <footer class="border-t border-zinc-900 py-6 px-4 text-center text-xs text-zinc-500 space-y-1.5">
-    <p>&copy; <span id="footerYear"></span> ReleasesTracker.com — Film, Serie, Show &amp; VOD Releases. Powered by TMDB.</p>
+    <p>&copy; <span id="footerYear"></span> DropDated — Film, Serie, Show &amp; VOD Releases. Powered by TMDB.</p>
     <p class="text-[11px] text-zinc-500/90">
-      Affiliate disclosure: As an Amazon Associate, ReleasesTracker.com may earn from qualifying purchases made through Amazon links. ·
+      Affiliate disclosure: As an Amazon Associate, DropDated may earn from qualifying purchases made through Amazon links. ·
       <button type="button" id="openCookieSettingsBtn" class="underline hover:text-zinc-300">Cookie settings</button>
     </p>
   </footer>
@@ -335,7 +335,7 @@
   <script>
     const AMAZON_TAG_US = "dropdated-20";
     const AMAZON_TAG_UK = "dropdated-21";
-    const FAV_STORAGE_KEY = "releasestracker_favorites_v1";
+    const FAV_STORAGE_KEY = "dropdated_favorites_v1";
 
     const MAJOR_PLATFORMS = [
       "netflix",
@@ -444,6 +444,46 @@
     function saveFavorites() {
       localStorage.setItem(FAV_STORAGE_KEY, JSON.stringify([...favorites]));
       document.getElementById("favCountBadge").textContent = favorites.size;
+    }
+
+    function getReleaseVariants(item, pool = null) {
+      const source = Array.isArray(pool) ? pool : getActiveItems();
+      const map = new Map();
+      source.forEach(x => {
+        if (x.tmdb_id === item.tmdb_id && x.media_type === item.media_type) {
+          const key = `${x.type || ""}__${x.platform || ""}__${x.date || ""}`;
+          if (!map.has(key)) map.set(key, x);
+        }
+      });
+      if (map.size === 0 && item) {
+        map.set(`${item.type || ""}__${item.platform || ""}__${item.date || ""}`, item);
+      }
+      return Array.from(map.values()).sort((a, b) => {
+        if (a.date !== b.date) return (a.date || "").localeCompare(b.date || "");
+        return (a.type || "").localeCompare(b.type || "");
+      });
+    }
+
+    function renderMultiReleaseBar(item, pool = null) {
+      const variants = getReleaseVariants(item, pool);
+      if (!variants || variants.length <= 1) return "";
+      const pills = variants.map(v => {
+        const vb = badgeInfo(v.type);
+        const vWhere = getWhereBadge(v);
+        const shortPlat = (v.platform || vWhere.text || v.type || "").replace(/^Cinema \((.*)\)$/, "$1");
+        const sameDay = v.date === item.date;
+        const label = sameDay ? `${vb.label} · ${shortPlat}` : `${vb.label} · ${shortPlat} (${formatShortDate(v.date)})`;
+        return `<span class="inline-flex items-center gap-1 rounded-md border border-sky-400/30 bg-sky-400/10 px-1.5 py-0.5 text-[10px] font-bold text-sky-200" title="${v.title} — ${vb.label} on ${vWhere.text} (${formatDateHeader(v.date)})">${label}</span>`;
+      }).join("");
+      return `
+        <div class="mt-2 rounded-lg border border-sky-400/20 bg-sky-500/[0.06] p-1.5 space-y-1">
+          <div class="flex items-center justify-between text-[9px] font-bold uppercase tracking-wider text-sky-300/90">
+            <span>All Releases (${variants.length})</span>
+            <span class="text-purple-300">Same Date / Formats</span>
+          </div>
+          <div class="flex flex-wrap gap-1">${pills}</div>
+        </div>
+      `;
     }
 
     function getFavKey(item) {
@@ -692,6 +732,7 @@
               <span>${where.icon}</span>
               <span class="truncate">${where.text}</span>
             </div>
+            ${renderMultiReleaseBar(item)}
             ${isSpotlight && item.overview ? `<p class="pt-1 text-xs leading-relaxed text-zinc-400 line-clamp-2">${item.overview}</p>` : ""}
           </div>
           <div class="mt-3 pt-1">
@@ -829,6 +870,7 @@
               <span>${where.icon}</span>
               <span class="truncate">${where.text}</span>
             </div>
+            ${renderMultiReleaseBar(item)}
             ${item.overview ? `<p class="text-xs leading-relaxed text-zinc-400 line-clamp-3">${item.overview}</p>` : ""}
           </div>
           <div class="mt-4 flex flex-wrap items-center gap-2.5 pt-2 border-t border-white/[0.06]">
@@ -872,6 +914,7 @@
             <span class="shrink-0 rounded-md bg-purple-600/80 px-2 py-0.5 text-[10px] font-bold text-white">${formatShortDate(item.date)}</span>
           </div>
           <h4 class="text-sm font-bold text-white group-hover:text-sky-300 line-clamp-1" title="${item.title}">${item.title}</h4>
+          ${renderMultiReleaseBar(item)}
           <div class="flex items-center justify-between gap-2 pt-0.5">
             <div class="flex items-center gap-1.5 min-w-0">
               <span class="rounded border px-1.5 py-0.5 text-[10px] font-extrabold ${b.cls}">${b.label.replace(/^[^ ]+ /, "")}</span>
@@ -1103,7 +1146,9 @@
       const byHype = (a, b) => {
         const likeDiff = getLikeCount(b) - getLikeCount(a);
         if (likeDiff !== 0) return likeDiff;
-        return (getEffectivePopularity(b) || b.rating * 10 || 0) - (getEffectivePopularity(a) || a.rating * 10 || 0);
+        const popDiff = getEffectivePopularity(b) - getEffectivePopularity(a);
+        if (popDiff !== 0) return popDiff;
+        return (b.rating || 0) - (a.rating || 0);
       };
 
       const hotMovies = uniqueList.filter(x => x.media_type === "movie").sort(byHype).slice(0, 12);
@@ -1398,8 +1443,8 @@
       modal.classList.add("flex");
     });
 
-    const CONSENT_STORAGE_KEY = "releasestracker_cookie_consent_v1";
-    const USER_STORAGE_KEY = "releasestracker_user_email_v1";
+    const CONSENT_STORAGE_KEY = "dropdated_cookie_consent_v1";
+    const USER_STORAGE_KEY = "dropdated_user_email_v1";
     let cookieConsent = localStorage.getItem(CONSENT_STORAGE_KEY);
     let currentUserEmail = localStorage.getItem(USER_STORAGE_KEY) || "";
 
@@ -1407,12 +1452,12 @@
       cookieConsent = mode;
       localStorage.setItem(CONSENT_STORAGE_KEY, mode);
       document.getElementById("cookieBanner").classList.add("hidden");
-      window.releasestrackerTrackingAllowed = (mode === "all");
+      window.dropdatedTrackingAllowed = (mode === "all");
     }
 
     function initCookieBanner() {
       const banner = document.getElementById("cookieBanner");
-      window.releasestrackerTrackingAllowed = (cookieConsent === "all");
+      window.dropdatedTrackingAllowed = (cookieConsent === "all");
       if (!cookieConsent) {
         banner.classList.remove("hidden");
       }
@@ -1495,7 +1540,7 @@
         "BEGIN:VCALENDAR",
         "VERSION:2.0",
         "CALSCALE:GREGORIAN",
-        "PRODID:-//ReleasesTracker.com//Personal Calendar//EN"
+        "PRODID:-//DropDated//Personal Calendar//EN"
       ];
 
       favItems.forEach((item, idx) => {
@@ -1504,7 +1549,7 @@
         const safeSummary = escapeIcsText(item.title || "Release");
         const safeDesc = escapeIcsText(`${item.type || "RELEASE"} - ${item.platform || ""}`);
         lines.push("BEGIN:VEVENT");
-        lines.push(foldIcsLine(`UID:${getFavKey(item)}-${idx}@releasestracker.com`));
+        lines.push(foldIcsLine(`UID:${getFavKey(item)}-${idx}@dropdated.frikandel043.workers.dev`));
         lines.push(`DTSTAMP:${dtStamp}`);
         lines.push(`DTSTART;VALUE=DATE:${dtStart}`);
         lines.push(foldIcsLine(`SUMMARY:${safeSummary}`));
@@ -1517,7 +1562,7 @@
       const url = URL.createObjectURL(blob);
       const a = document.createElement("a");
       a.href = url;
-      a.download = "releasestracker-calendar.ics";
+      a.download = "dropdated-calendar.ics";
       document.body.appendChild(a);
       a.click();
       document.body.removeChild(a);
