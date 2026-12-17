@@ -24,7 +24,7 @@
   <!-- Sticky Top Bar -->
   <header class="sticky top-0 z-30 border-b border-zinc-800/80 bg-[#0b0d12]/95 backdrop-blur-md">
     <div class="mx-auto flex max-w-[1400px] flex-wrap items-center justify-between gap-4 px-4 sm:px-6 py-3">
-      <!-- Brand Logo (Enlarged & Auto-trimmed) -->
+      <!-- Brand Logo -->
       <a href="/" class="flex items-center shrink-0 focus:outline-none py-0.5">
         <img
           src="/logo.png"
@@ -54,7 +54,7 @@
           id="searchInput"
           type="text"
           placeholder="Search movies, TV series, networks..."
-          class="w-full rounded-lg border border-zinc-800 bg-zinc-900/90 pl-8 pr-3 py-2 text-sm text-white placeholder-zinc-500 focus:border-purple-500 focus:outline-none"
+          class="w-full rounded-lg border border-zinc-800 bg-zinc-900/90 pl-8 pr-3 py-2 text-sm text-white placeholder-zinc-500 focus:border-sky-400 focus:outline-none"
         />
       </div>
 
@@ -75,7 +75,7 @@
     <div class="border-t border-zinc-900/90 bg-zinc-950/60">
       <div class="mx-auto flex max-w-[1400px] items-center justify-between gap-3 px-4 sm:px-6 py-2 overflow-x-auto no-scrollbar">
         <div class="flex items-center gap-1.5 text-xs font-medium" id="topTypePills">
-          <button data-type="ALL" class="top-type-btn rounded-full bg-emerald-500 px-3 py-1 text-zinc-950 font-semibold">All</button>
+          <button data-type="ALL" class="top-type-btn rounded-full bg-sky-400 px-3 py-1 text-zinc-950 font-semibold">All</button>
           <button data-type="CINEMA" class="top-type-btn rounded-full bg-zinc-800/90 px-3 py-1 text-zinc-300 hover:bg-zinc-700">Movies</button>
           <button data-type="TV" class="top-type-btn rounded-full bg-zinc-800/90 px-3 py-1 text-zinc-300 hover:bg-zinc-700">TV Series</button>
           <button data-type="VOD" class="top-type-btn rounded-full bg-zinc-800/90 px-3 py-1 text-zinc-300 hover:bg-zinc-700">VOD / Digital</button>
@@ -108,7 +108,7 @@
       <div class="sticky top-32 rounded-xl border border-zinc-800/90 bg-zinc-900/60 p-4 space-y-5 max-h-[calc(100vh-9rem)] overflow-y-auto custom-scroll">
         <div class="flex items-center justify-between border-b border-zinc-800 pb-2.5">
           <h2 class="text-sm font-bold text-white tracking-wide">Filter</h2>
-          <button id="resetFiltersBtn" class="text-xs font-medium text-emerald-400 hover:underline">Reset all</button>
+          <button id="resetFiltersBtn" class="text-xs font-medium text-sky-400 hover:underline">Reset all</button>
         </div>
 
         <!-- Format & Type Checkboxes -->
@@ -116,19 +116,19 @@
           <h3 class="mb-2 text-[11px] font-bold uppercase tracking-wider text-zinc-400">Format &amp; Type</h3>
           <div class="space-y-1.5 text-xs text-zinc-300" id="formatCheckboxes">
             <label class="flex items-center gap-2 cursor-pointer hover:text-white">
-              <input type="checkbox" value="CINEMA" checked class="fmt-cb rounded border-zinc-700 bg-zinc-800 text-emerald-500 focus:ring-0" />
+              <input type="checkbox" value="CINEMA" checked class="fmt-cb rounded border-zinc-700 bg-zinc-800 text-sky-400 focus:ring-0" />
               <span>Movies (Cinema)</span>
             </label>
             <label class="flex items-center gap-2 cursor-pointer hover:text-white">
-              <input type="checkbox" value="TV" checked class="fmt-cb rounded border-zinc-700 bg-zinc-800 text-emerald-500 focus:ring-0" />
+              <input type="checkbox" value="TV" checked class="fmt-cb rounded border-zinc-700 bg-zinc-800 text-sky-400 focus:ring-0" />
               <span>TV Series / Shows</span>
             </label>
             <label class="flex items-center gap-2 cursor-pointer hover:text-white">
-              <input type="checkbox" value="VOD" checked class="fmt-cb rounded border-zinc-700 bg-zinc-800 text-emerald-500 focus:ring-0" />
+              <input type="checkbox" value="VOD" checked class="fmt-cb rounded border-zinc-700 bg-zinc-800 text-sky-400 focus:ring-0" />
               <span>Digital / VOD</span>
             </label>
             <label class="flex items-center gap-2 cursor-pointer hover:text-white">
-              <input type="checkbox" value="BLURAY" checked class="fmt-cb rounded border-zinc-700 bg-zinc-800 text-emerald-500 focus:ring-0" />
+              <input type="checkbox" value="BLURAY" checked class="fmt-cb rounded border-zinc-700 bg-zinc-800 text-sky-400 focus:ring-0" />
               <span>4K Blu-ray / Disc</span>
             </label>
           </div>
@@ -272,11 +272,25 @@
       return { label: "VOD", cls: "bg-sky-500/20 text-sky-300 border-sky-500/40" };
     }
 
+    function getWhereBadge(item) {
+      const plat = (item.platform || "").trim();
+      if (item.type === "CINEMA") {
+        return { icon: "🎬", text: plat && plat !== "In Theaters" ? `Cinema (${plat})` : "Cinema" };
+      }
+      if (item.type === "BLURAY") {
+        return { icon: "💿", text: plat && plat !== "4K Ultra HD / Blu-ray" ? plat : "4K Blu-ray / Disc" };
+      }
+      if (item.type === "VOD") {
+        return { icon: "▶️", text: plat && plat !== "Digital / VOD" ? plat : "VOD / Digital" };
+      }
+      return { icon: "📺", text: plat || "TV / Streaming" };
+    }
+
     function getHypeBadge(pop) {
       if (!pop) return null;
       if (pop >= 250) return { text: "🔥 Extremely anticipated", cls: "text-rose-400" };
       if (pop >= 100) return { text: "⚡ Very anticipated", cls: "text-amber-400" };
-      if (pop >= 40) return { text: "✨ Popular", cls: "text-emerald-400" };
+      if (pop >= 40) return { text: "✨ Popular", cls: "text-sky-400" };
       return null;
     }
 
@@ -289,7 +303,7 @@
     }
 
     function buildSidebarFilters() {
-      const items = getActiveItems();
+      const items = getActiveItems().filter(item => selectedFormats.has(item.type));
       const platformCounts = {};
       const genreCounts = {};
 
@@ -303,17 +317,18 @@
       });
 
       const platEl = document.getElementById("platformCheckboxes");
-      platEl.innerHTML = Object.entries(platformCounts)
-        .sort((a, b) => b[1] - a[1])
-        .map(([plat, count]) => `
-          <label class="flex items-center justify-between gap-2 cursor-pointer hover:text-white">
-            <span class="flex items-center gap-2 truncate">
-              <input type="checkbox" value="${plat}" ${selectedPlatforms.has(plat) ? "checked" : ""} class="plat-cb rounded border-zinc-700 bg-zinc-800 text-emerald-500 focus:ring-0" />
-              <span class="truncate">${plat}</span>
-            </span>
-            <span class="text-[10px] text-zinc-500">${count}</span>
-          </label>
-        `).join("");
+      const sortedPlats = Object.entries(platformCounts).sort((a, b) => b[1] - a[1]);
+      platEl.innerHTML = sortedPlats.length > 0
+        ? sortedPlats.map(([plat, count]) => `
+            <label class="flex items-center justify-between gap-2 cursor-pointer hover:text-white">
+              <span class="flex items-center gap-2 truncate">
+                <input type="checkbox" value="${plat}" ${selectedPlatforms.has(plat) ? "checked" : ""} class="plat-cb rounded border-zinc-700 bg-zinc-800 text-sky-400 focus:ring-0" />
+                <span class="truncate">${plat}</span>
+              </span>
+              <span class="text-[10px] text-zinc-500">${count}</span>
+            </label>
+          `).join("")
+        : `<p class="text-[11px] text-zinc-500">No platforms for selected type</p>`;
 
       const genEl = document.getElementById("genreCheckboxes");
       genEl.innerHTML = Object.entries(genreCounts)
@@ -321,7 +336,7 @@
         .map(([gen, count]) => `
           <label class="flex items-center justify-between gap-2 cursor-pointer hover:text-white">
             <span class="flex items-center gap-2 truncate">
-              <input type="checkbox" value="${gen}" ${selectedGenres.has(gen) ? "checked" : ""} class="gen-cb rounded border-zinc-700 bg-zinc-800 text-emerald-500 focus:ring-0" />
+              <input type="checkbox" value="${gen}" ${selectedGenres.has(gen) ? "checked" : ""} class="gen-cb rounded border-zinc-700 bg-zinc-800 text-sky-400 focus:ring-0" />
               <span class="truncate">${gen}</span>
             </span>
             <span class="text-[10px] text-zinc-500">${count}</span>
@@ -331,13 +346,14 @@
 
     function createCardElement(item, showDateOnCard = false) {
       const b = badgeInfo(item.type);
+      const where = getWhereBadge(item);
       const affUrl = getAmazonUrl(item.title, item.type);
       const ctaText = item.type === "BLURAY" ? "Pre-order 4K" : "Check on Amazon";
       const isFav = favorites.has(getFavKey(item));
       const hype = showDateOnCard ? getHypeBadge(item.popularity) : null;
 
       const card = document.createElement("article");
-      card.className = "group flex flex-col overflow-hidden rounded-xl border border-zinc-800/80 bg-zinc-900/50 transition hover:border-zinc-700 hover:bg-zinc-900 cursor-pointer";
+      card.className = "group flex flex-col overflow-hidden rounded-xl border border-zinc-800/80 bg-zinc-900/50 transition hover:border-purple-500/50 hover:bg-zinc-900 cursor-pointer";
       card.innerHTML = `
         <div class="relative aspect-[2/3] w-full overflow-hidden bg-zinc-800">
           <img src="${item.poster}" alt="${item.title}" loading="lazy" class="h-full w-full object-cover transition duration-300 group-hover:scale-105" />
@@ -354,13 +370,17 @@
         <div class="flex flex-1 flex-col justify-between p-2.5">
           <div>
             ${hype ? `<p class="mb-0.5 text-[10px] font-semibold ${hype.cls}">${hype.text}</p>` : ""}
-            <h3 class="line-clamp-1 text-xs font-bold text-white group-hover:text-emerald-400" title="${item.title}">${item.title}</h3>
-            <p class="mt-0.5 line-clamp-1 text-[11px] text-zinc-400">${item.episode_info || item.platform}</p>
+            <h3 class="line-clamp-1 text-xs font-bold text-white group-hover:text-sky-400" title="${item.title}">${item.title}</h3>
+            ${item.episode_info ? `<p class="mt-0.5 line-clamp-1 text-[11px] text-zinc-400">${item.episode_info}</p>` : ""}
+            <div class="mt-1.5 flex items-center gap-1.5 text-[11px] font-medium text-sky-300">
+              <span>${where.icon}</span>
+              <span class="truncate">${where.text}</span>
+            </div>
           </div>
           <div class="mt-2.5 pt-1">
             <a href="${affUrl}" target="_blank" rel="nofollow sponsored noopener"
                onclick="event.stopPropagation()"
-               class="block w-full rounded-md bg-zinc-800 py-1 text-center text-[11px] font-medium text-emerald-400 transition hover:bg-emerald-500 hover:text-zinc-950">
+               class="block w-full rounded-md bg-zinc-800 py-1 text-center text-[11px] font-semibold text-sky-400 transition hover:bg-sky-400 hover:text-zinc-950">
               ${ctaText} →
             </a>
           </div>
@@ -401,15 +421,16 @@
 
       const datesListHtml = relatedReleases.map(rel => {
         const b = badgeInfo(rel.type);
+        const where = getWhereBadge(rel);
         const aff = getAmazonUrl(rel.title, rel.type);
         return `
           <div class="flex flex-wrap items-center justify-between gap-2 rounded-lg border border-zinc-800 bg-zinc-900/70 px-3 py-2 text-xs">
             <div class="flex items-center gap-2">
               <span class="rounded border px-1.5 py-0.5 text-[10px] font-bold ${b.cls}">${b.label}</span>
               <span class="font-semibold text-white">${formatDateHeader(rel.date)}</span>
-              <span class="text-zinc-400">• ${rel.platform}</span>
+              <span class="text-sky-300">• ${where.icon} ${where.text}</span>
             </div>
-            <a href="${aff}" target="_blank" rel="nofollow sponsored noopener" class="font-medium text-emerald-400 hover:underline">
+            <a href="${aff}" target="_blank" rel="nofollow sponsored noopener" class="font-semibold text-sky-400 hover:underline">
               ${rel.type === "BLURAY" ? "Pre-order Disc" : "Check Amazon"} →
             </a>
           </div>
@@ -565,7 +586,7 @@
         const header = document.createElement("div");
         header.className = "sticky top-[116px] z-20 flex items-center gap-3 bg-[#0b0d12]/95 py-2 backdrop-blur";
         header.innerHTML = `
-          <h2 class="text-sm font-bold uppercase tracking-wider text-emerald-400">${formatDateHeader(date)}</h2>
+          <h2 class="text-sm font-bold uppercase tracking-wider text-sky-400">${formatDateHeader(date)}</h2>
           <div class="h-px flex-1 bg-zinc-800/80"></div>
           <span class="text-xs text-zinc-500">${grouped[date].length} title${grouped[date].length > 1 ? "s" : ""}</span>
         `;
@@ -617,7 +638,10 @@
       document.querySelectorAll(".top-type-btn").forEach(btn => {
         btn.className = "top-type-btn rounded-full bg-zinc-800/90 px-3 py-1 text-zinc-300 hover:bg-zinc-700";
       });
-      e.target.className = "top-type-btn rounded-full bg-emerald-500 px-3 py-1 text-zinc-950 font-semibold";
+      e.target.className = "top-type-btn rounded-full bg-sky-400 px-3 py-1 text-zinc-950 font-semibold";
+
+      // Clear stale platform filters when switching top tabs so users never get stuck on 0 results
+      selectedPlatforms.clear();
 
       if (chosen === "ALL") {
         selectedFormats = new Set(["CINEMA", "TV", "VOD", "BLURAY"]);
@@ -627,6 +651,7 @@
       document.querySelectorAll(".fmt-cb").forEach(cb => {
         cb.checked = selectedFormats.has(cb.value);
       });
+      buildSidebarFilters();
       render();
     });
 
@@ -647,6 +672,8 @@
       if (!e.target.matches(".fmt-cb")) return;
       if (e.target.checked) selectedFormats.add(e.target.value);
       else selectedFormats.delete(e.target.value);
+      selectedPlatforms.clear();
+      buildSidebarFilters();
       render();
     });
 
@@ -673,7 +700,7 @@
       document.querySelectorAll(".fmt-cb").forEach(cb => cb.checked = true);
       document.querySelectorAll(".top-type-btn").forEach((btn, idx) => {
         btn.className = idx === 0
-          ? "top-type-btn rounded-full bg-emerald-500 px-3 py-1 text-zinc-950 font-semibold"
+          ? "top-type-btn rounded-full bg-sky-400 px-3 py-1 text-zinc-950 font-semibold"
           : "top-type-btn rounded-full bg-zinc-800/90 px-3 py-1 text-zinc-300 hover:bg-zinc-700";
       });
       buildSidebarFilters();
