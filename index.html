@@ -99,15 +99,19 @@
       <div class="md:col-span-4 order-1 md:order-2 flex justify-center items-center">
         <a href="/" class="flex items-center justify-center shrink-0 focus:outline-none py-0.5">
           <img
-            src="/DropDated-Glossy-Media-Logo.png"
+            src="/ReleasesTracker.com-Glossy-Media-Logo.png"
             alt="DropDated — Film, Serie, Show, VOD Releases"
             class="h-16 sm:h-20 md:h-[88px] w-auto max-w-[280px] sm:max-w-[340px] md:max-w-[380px] object-contain transition-transform duration-150 hover:scale-[1.02]"
           />
         </a>
       </div>
 
-      <!-- Account Button on the right -->
+      <!-- Region Switcher + Account Button on the right -->
       <div class="md:col-span-4 order-3 flex items-center justify-end gap-2 shrink-0">
+        <div id="regionSwitch" class="inline-flex items-center rounded-lg border border-zinc-800 bg-zinc-900 p-0.5 text-xs font-semibold" role="group" aria-label="Region">
+          <button type="button" data-region="US" class="region-btn rounded-md bg-sky-400 px-2.5 py-1 text-zinc-950 font-bold transition">US</button>
+          <button type="button" data-region="UK" class="region-btn rounded-md px-2.5 py-1 text-zinc-300 hover:text-white transition">UK</button>
+        </div>
         <button id="accountBtn" class="flex items-center gap-1.5 rounded-lg border border-zinc-800 bg-zinc-900 px-3 py-1.5 text-xs font-medium text-zinc-300 hover:border-zinc-700 hover:text-white">
           <span class="text-sky-400 flex items-center"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span> <span class="hidden md:inline">Sign in</span>
         </button>
@@ -640,9 +644,9 @@
 
     function getActiveItems() {
       const today = getTodayLocalISO();
-      const list = rawData[currentRegion] && rawData[currentRegion].length > 0
+      const list = (rawData[currentRegion] && rawData[currentRegion].length > 0)
         ? rawData[currentRegion]
-        : (rawData.US || []);
+        : ((rawData.US && rawData.US.length > 0) ? rawData.US : (rawData.NL || []));
       return list.filter(item => item.date >= today && isCuratedRelease(item));
     }
 
@@ -1308,6 +1312,28 @@
       }
     }
 
+    function syncRegionButtons() {
+      document.querySelectorAll(".region-btn").forEach(btn => {
+        const active = btn.dataset.region === currentRegion;
+        btn.className = active
+          ? "region-btn rounded-md bg-sky-400 px-2.5 py-1 text-zinc-950 font-bold transition"
+          : "region-btn rounded-md px-2.5 py-1 text-zinc-300 hover:text-white transition";
+      });
+    }
+
+    document.getElementById("regionSwitch").addEventListener("click", (e) => {
+      const btn = e.target.closest(".region-btn");
+      if (!btn) return;
+      const nextRegion = btn.dataset.region;
+      if (!nextRegion || nextRegion === currentRegion) return;
+      currentRegion = nextRegion;
+      selectedPlatforms.clear();
+      selectedGenres.clear();
+      syncRegionButtons();
+      buildSidebarFilters();
+      render();
+    });
+
     document.getElementById("majorOnlyToggle").addEventListener("change", (e) => {
       majorOnly = e.target.checked;
       selectedPlatforms.clear();
@@ -1377,6 +1403,8 @@
     });
 
     document.getElementById("resetFiltersBtn").addEventListener("click", () => {
+      currentRegion = "US";
+      syncRegionButtons();
       majorOnly = true;
       document.getElementById("majorOnlyToggle").checked = true;
       selectedFormats = new Set(["CINEMA", "TV", "VOD", "BLURAY"]);
