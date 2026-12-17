@@ -209,8 +209,11 @@
   </div>
 
   <!-- Footer -->
-  <footer class="border-t border-zinc-900 py-6 text-center text-xs text-zinc-500">
+  <footer class="border-t border-zinc-900 py-6 px-4 text-center text-xs text-zinc-500 space-y-1.5">
     <p>&copy; <span id="footerYear"></span> ReleasesTracker.com — Film, Serie, Show &amp; VOD Releases. Powered by TMDB.</p>
+    <p class="text-[11px] text-zinc-500/90">
+      Affiliate disclosure: As an Amazon Associate, ReleasesTracker.com may earn from qualifying purchases made through Amazon US &amp; NL links.
+    </p>
   </footer>
 
   <script>
@@ -386,9 +389,21 @@
       const isNL = currentRegion === "NL";
       const domain = isNL ? "https://www.amazon.nl/s" : "https://www.amazon.com/s";
       const tag = isNL ? AMAZON_TAG_NL : AMAZON_TAG_US;
-      const suffix = type === "BLURAY" ? "4K Blu-ray" : (type === "TV" ? "Series" : "Prime Video");
-      const q = encodeURIComponent(`${title} ${suffix}`);
+      const cleanTitle = (title || "").replace(/\s*\(\d{4}\)\s*$/, "").trim();
+      let suffix = "movie";
+      if (type === "BLURAY") suffix = "4K UHD Blu-ray";
+      else if (type === "TV") suffix = "TV series";
+      else if (type === "VOD") suffix = "Prime Video";
+      else if (type === "CINEMA") suffix = isNL ? "film" : "movie";
+      const q = encodeURIComponent(`${cleanTitle} ${suffix}`.trim());
       return `${domain}?k=${q}&tag=${tag}`;
+    }
+
+    function getAffiliateCtaText(type) {
+      if (type === "BLURAY") return "Pre-order 4K";
+      if (type === "VOD") return "Watch / VOD on Amazon";
+      if (type === "TV") return "View Series on Amazon";
+      return "Check on Amazon";
     }
 
     function badgeInfo(type) {
@@ -500,7 +515,7 @@
       const b = badgeInfo(item.type);
       const where = getWhereBadge(item);
       const affUrl = getAmazonUrl(item.title, item.type);
-      const ctaText = item.type === "BLURAY" ? "Pre-order 4K" : "Check on Amazon";
+      const ctaText = getAffiliateCtaText(item.type);
       const isFav = favorites.has(getFavKey(item));
       const hot = getHotBadge(item);
 
