@@ -253,6 +253,50 @@
     let selectedPlatforms = new Set();
     let selectedGenres = new Set();
     let favorites = new Set(JSON.parse(localStorage.getItem(FAV_STORAGE_KEY) || "[]"));
+    let globalLikes = {};
+    let kvAvailable = false;
+
+    function getLikeCount(item) {
+      const k = getFavKey(item);
+      const serverCount = typeof globalLikes[k] === "number" ? globalLikes[k] : 0;
+      return serverCount;
+    }
+
+    async function fetchLikesForItems(itemsList) {
+      if (!itemsList || itemsList.length === 0) return;
+      const uniqueKeys = [...new Set(itemsList.map(getFavKey))].slice(0, 120);
+      if (uniqueKeys.length === 0) return;
+      try {
+        const res = await fetch("/api/likes?keys=" + encodeURIComponent(uniqueKeys.join(",")));
+        if (!res.ok) return;
+        const data = await res.json();
+        kvAvailable = Boolean(data.kvConfigured);
+        if (data.counts && typeof data.counts === "object") {
+          globalLikes = { ...globalLikes, ...data.counts };
+        }
+      } catch (_) {}
+    }
+
+    async function syncLikeDelta(item, delta) {
+      const k = getFavKey(item);
+      const prev = typeof globalLikes[k] === "number" ? globalLikes[k] : 0;
+      globalLikes[k] = Math.max(0, prev + delta);
+      try {
+        const res = await fetch("/api/likes", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ key: k, delta })
+        });
+        if (res.ok) {
+          const data = await res.json();
+          if (data.ok && typeof data.count === "number") {
+            kvAvailable = Boolean(data.kvConfigured);
+            globalLikes[k] = data.count;
+            render();
+          }
+        }
+      } catch (_) {}
+    }
 
     const timelineEl = document.getElementById("timeline");
     const statusBannerEl = document.getElementById("statusBanner");
@@ -289,8 +333,14 @@
 
     function toggleFavorite(item) {
       const k = getFavKey(item);
-      if (favorites.has(k)) favorites.delete(k);
-      else favorites.add(k);
+      const wasFav = favorites.has(k);
+      if (wasFav) {
+        favorites.delete(k);
+        syncLikeDelta(item, -1);
+      } else {
+        favorites.add(k);
+        syncLikeDelta(item, 1);
+      }
       saveFavorites();
       render();
     }
@@ -364,6 +414,7 @@
 
     function getEffectivePopularity(item) {
       let score = item.popularity || 0;
+      const likes = getLikeCount(item);
       if (item.type === "VOD") {
         // VOD-titels krijgen een eerlijkere weging omdat TMDB ze lager scoort dan bioscoopfilms
         if (isMajorPlatform(item.platform)) {
@@ -371,6 +422,10 @@
         } else {
           score += 15;
         }
+      }
+      if (likes > 0) {
+        // Elke gedeelde like geeft een duidelijke boost zodat geliefde titels omhoog schuiven
+        score += likes * 12;
       }
       return score;
     }
@@ -476,6 +531,7 @@
           <div class="space-y-1.5">
             <div class="flex flex-wrap items-center gap-1.5">
               ${hot ? `<span class="inline-flex items-center rounded border px-1.5 py-0.5 text-[10px] font-bold ${hot.cls}">${hot.text}</span>` : ""}
+              ${getLikeCount(item) > 0 ? `<span class="inline-flex items-center rounded border border-rose-500/35 bg-rose-500/15 px-1.5 py-0.5 text-[10px] font-bold text-rose-300">❤️ ${getLikeCount(item)}</span>` : ""}
               ${isSpotlight ? `<span class="text-[10px] font-bold uppercase tracking-wider text-amber-300">Top Pick</span>` : ""}
             </div>
             <h3 class="${isSpotlight ? "text-base sm:text-lg" : "text-xs"} font-bold text-white group-hover:text-sky-400 line-clamp-2" title="${item.title}">${item.title}</h3>
@@ -735,6 +791,8 @@
           rawData = data;
         }
         buildSidebarFilters();
+        const allCombined = [...(rawData.US || []), ...(rawData.NL || [])];
+        await fetchLikesForItems(allCombined);
         render();
         sentinelEl.textContent = "End of scheduled 6-month feed — updated daily.";
       } catch (err) {
