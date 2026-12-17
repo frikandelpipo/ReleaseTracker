@@ -66,6 +66,15 @@
       font-weight: 800;
       letter-spacing: -0.015em;
     }
+    .rt-tagline-gradient {
+      font-family: "Plus Jakarta Sans", Inter, ui-sans-serif, system-ui, sans-serif;
+      background: linear-gradient(90deg, #38bdf8 0%, #818cf8 52%, #a855f7 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
   </style>
 </head>
 <body class="min-h-screen antialiased flex flex-col">
@@ -142,6 +151,12 @@
 
     <!-- Left / Center Chronological Timeline OR Hot View -->
     <main class="min-w-0 flex-1">
+      <div class="mb-5 rounded-2xl border border-white/10 bg-[#111520]/80 px-4 sm:px-6 py-4 text-center shadow-lg backdrop-blur-md">
+        <p class="rt-tagline-gradient text-sm sm:text-base md:text-lg">
+          Tracking website for your favourite releases and products
+        </p>
+      </div>
+
       <div class="mb-4 flex items-center justify-between lg:hidden">
         <span class="text-xs text-zinc-400">Filter by format, platform or genre</span>
         <button id="mobileFilterToggle" class="rounded-lg border border-zinc-800 bg-zinc-900 px-3 py-1.5 text-xs font-medium text-zinc-200 hover:bg-zinc-800">
