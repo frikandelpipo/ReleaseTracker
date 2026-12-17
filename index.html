@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ReleaseTracker.com — Film, Serie, Show &amp; VOD Releases</title>
+  <title>ReleasesTracker.com — Film, Serie, Show &amp; VOD Releases</title>
   <meta name="description" content="Chronological release calendar and trending hot list for upcoming cinema movies, TV series, VOD/streaming drops, and 4K Blu-ray discs in the US and Netherlands." />
-  <link rel="canonical" href="https://releasetracker.com/" />
-  <meta property="og:title" content="ReleaseTracker.com — Film, Serie, Show &amp; VOD Releases" />
+  <link rel="canonical" href="https://releasestracker.com/" />
+  <meta property="og:title" content="ReleasesTracker.com — Film, Serie, Show &amp; VOD Releases" />
   <meta property="og:description" content="Track upcoming movies, TV series, streaming, and 4K Blu-ray release dates from today onward." />
-  <meta property="og:url" content="https://releasetracker.com/" />
+  <meta property="og:url" content="https://releasestracker.com/" />
   <meta property="og:type" content="website" />
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
@@ -27,8 +27,8 @@
       <!-- Brand Logo -->
       <a href="/" class="flex items-center shrink-0 focus:outline-none py-0.5">
         <img
-          src="/logo.png"
-          alt="ReleaseTracker.com — Film, Serie, Show, VOD Releases"
+          src="/ReleasesTracker.com-Glossy-Media-Logo.png"
+          alt="ReleasesTracker.com — Film, Serie, Show, VOD Releases"
           class="h-14 sm:h-16 md:h-[68px] w-auto object-contain transition-transform duration-150 hover:scale-[1.02]"
         />
       </a>
@@ -180,13 +180,13 @@
 
   <!-- Footer -->
   <footer class="border-t border-zinc-900 py-6 text-center text-xs text-zinc-500">
-    <p>&copy; <span id="footerYear"></span> ReleaseTracker.com — Film, Serie, Show &amp; VOD Releases. Powered by TMDB.</p>
+    <p>&copy; <span id="footerYear"></span> ReleasesTracker.com — Film, Serie, Show &amp; VOD Releases. Powered by TMDB.</p>
   </footer>
 
   <script>
     const AMAZON_TAG_US = "dropdated-20";
     const AMAZON_TAG_NL = "dropdated-21";
-    const FAV_STORAGE_KEY = "releasetracker_favorites_v1";
+    const FAV_STORAGE_KEY = "releasestracker_favorites_v1";
 
     let rawData = { US: [], NL: [] };
     let currentRegion = "US";
@@ -744,3 +744,11 @@
   </script>
 </body>
 </html>
+```[cite: 1, 5]
+
+### `robots.txt`
+
+```text
+User-agent: *
+Allow: /
+Sitemap: https://releasestracker.com/sitemap.xml
