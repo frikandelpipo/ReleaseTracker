@@ -787,7 +787,8 @@
       return card;
     }
 
-    function openModal(item) {
+    async function openModal(item) {
+      await fetchLikesForItems([item]);
       const modal = document.getElementById("detailModal");
       const body = document.getElementById("modalBody");
       const allRegionItems = getActiveItems();
@@ -848,7 +849,7 @@
         const buttons = providers.map(provider => {
           const name = escapeProviderText(provider.provider_name);
           const logo = typeof provider.logo_path === "string" && provider.logo_path.startsWith("/")
-            ? `<img src="https://image.tmdb.org/t/p/w185${provider.logo_path}" alt="${name}" loading="lazy" class="h-12 w-12 rounded-xl object-contain bg-white p-1.5 shadow-sm">`
+            ? `<img src="https://image.tmdb.org/t/p/w185${provider.logo_path}" alt="${name}" loading="lazy" class="h-12 w-12 rounded-xl object-contain">`
             : `<span class="flex h-12 w-12 items-center justify-center rounded-xl bg-zinc-800 text-sm font-bold text-zinc-300">${name.slice(0, 1)}</span>`;
           return providerWatchUrl
             ? `<a href="${providerWatchUrl}" target="_blank" rel="noopener noreferrer" aria-label="Find ${name} availability" title="Find on ${name}" class="group flex w-[88px] flex-col items-center gap-2 rounded-xl border border-zinc-800 bg-zinc-900/80 p-2 text-center transition hover:border-sky-400 hover:bg-zinc-800">${logo}<span class="line-clamp-2 text-[10px] font-semibold leading-tight text-zinc-200 group-hover:text-white">${name}</span></a>`
@@ -868,6 +869,10 @@
               <div class="flex items-center gap-2">
                 ${ratingHtml}
                 <span class="text-xs text-zinc-400 uppercase font-semibold">${item.media_type === "tv" ? "TV Series" : "Movie"}</span>
+                <span class="inline-flex items-center gap-1 rounded-md bg-rose-500/10 px-2 py-0.5 text-xs font-semibold text-rose-300" title="Total community favorites">
+                  <svg class="h-3.5 w-3.5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                  ${getLikeCount(item)} favorites
+                </span>
               </div>
               <button id="modalFavBtn" class="rounded-lg border border-zinc-700 bg-zinc-900 px-2.5 py-1 text-xs font-semibold text-white hover:bg-zinc-800">
                 ${isFav ? `<svg class="w-3.5 h-3.5 shrink-0 fill-current" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> Favorited` : `<svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg> Add to Favorites`}
