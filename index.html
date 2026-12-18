@@ -94,10 +94,10 @@
 
   <!-- Sticky Top Bar -->
   <header class="sticky top-0 z-30 border-b border-zinc-800/80 bg-[#0b0d12]/95 backdrop-blur-md">
-    <div class="mx-auto grid max-w-[1720px] grid-cols-1 md:grid-cols-12 items-center gap-3 sm:gap-4 px-4 sm:px-6 py-3.5">
+    <div class="mx-auto flex max-w-[1720px] flex-col md:flex-row items-center justify-between gap-3 sm:gap-4 px-4 sm:px-6 py-3">
       <!-- Search on the left -->
-      <div class="md:col-span-4 order-2 md:order-1 flex justify-center md:justify-start">
-        <div class="relative w-full max-w-sm">
+      <div class="w-full md:w-72 lg:w-80 order-2 md:order-1 flex justify-center md:justify-start shrink-0">
+        <div class="relative w-full">
           <span class="pointer-events-none absolute inset-y-0 left-3 flex items-center text-sky-400"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span>
           <input
             id="searchInput"
@@ -108,30 +108,28 @@
         </div>
       </div>
 
-      <!-- Brand Logo centered -->
-      <div class="md:col-span-4 order-1 md:order-2 flex justify-center items-center">
+      <!-- Brand Logo centered on one line -->
+      <div class="order-1 md:order-2 flex justify-center items-center shrink-0">
         <a href="/" class="flex items-center justify-center shrink-0 focus:outline-none py-0.5">
           <img
             src="/ReleasesTracker.com-Glossy-Media-Logo.png"
             alt="DropDated — Film, Serie, Show, VOD Releases"
-            class="h-16 sm:h-20 md:h-[88px] w-auto max-w-[280px] sm:max-w-[340px] md:max-w-[380px] object-contain transition-transform duration-150 hover:scale-[1.02]"
+            class="h-14 sm:h-16 md:h-16 w-auto max-w-[260px] sm:max-w-[320px] object-contain transition-transform duration-150 hover:scale-[1.02]"
           />
         </a>
       </div>
 
       <!-- Region Switcher + Account Button on the right -->
-      <div class="md:col-span-4 order-3 flex items-center justify-end gap-2 shrink-0">
-        <div id="regionSwitch" class="inline-flex items-center rounded-lg border border-zinc-800 bg-zinc-900 p-0.5 text-xs font-semibold" role="group" aria-label="Region">
+      <div class="order-3 flex items-center justify-end gap-2 shrink-0 whitespace-nowrap">
+        <div id="regionSwitch" class="inline-flex items-center rounded-lg border border-zinc-800 bg-zinc-900 p-0.5 text-xs font-semibold shrink-0" role="group" aria-label="Region">
           <button type="button" data-region="US" class="region-btn rounded-md bg-sky-400 px-2.5 py-1 text-zinc-950 font-bold transition">US</button>
           <button type="button" data-region="UK" class="region-btn rounded-md px-2.5 py-1 text-zinc-300 hover:text-white transition">UK</button>
         </div>
-        <button id="accountBtn" class="flex items-center gap-1.5 rounded-lg border border-zinc-800 bg-zinc-900 px-3 py-1.5 text-xs font-medium text-zinc-300 hover:border-zinc-700 hover:text-white">
-          <span class="text-sky-400 flex items-center"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span> <span class="hidden md:inline">Sign in</span>
+        <button id="accountBtn" class="flex items-center gap-1.5 rounded-lg border border-zinc-800 bg-zinc-900 px-3 py-1.5 text-xs font-medium text-zinc-300 hover:border-zinc-700 hover:text-white shrink-0 whitespace-nowrap">
+          <span class="text-sky-400 flex items-center"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span> <span>Sign in</span>
         </button>
       </div>
     </div>
-
-
   </header>
 
   <!-- Main Content + Right Filter Sidebar -->
@@ -1089,16 +1087,18 @@
         sec.id = cat.id;
         sec.className = "scroll-mt-32 space-y-3.5";
         sec.innerHTML = `
-          <div class="flex flex-col items-center justify-center border-b border-white/10 pb-3.5 text-center space-y-1">
-            <div class="flex flex-wrap items-center justify-center gap-2">
-              <span class="rounded bg-white/[0.06] px-2 py-0.5 text-[10px] font-bold tracking-wider text-sky-300">${cat.badge}</span>
-              <h2 class="rt-date-header text-lg sm:text-xl text-white">${cat.title}</h2>
-            </div>
-            <p class="text-xs text-zinc-400">${cat.subtitle}</p>
-            <div class="pt-0.5">
-              <button type="button" data-jump-view="CALENDAR" class="jump-cal-btn rounded-lg border border-white/10 bg-white/[0.04] px-3 py-1 text-[11px] font-semibold text-sky-300 hover:bg-white/[0.09]">
-                Release Calendar →
-              </button>
+          <div class="border-b border-white/10 pb-3.5 text-center">
+            <div class="flex flex-col items-center justify-center space-y-1 lg:translate-x-[140px] xl:translate-x-[156px]">
+              <div class="flex flex-wrap items-center justify-center gap-2">
+                <span class="rounded bg-white/[0.06] px-2 py-0.5 text-[10px] font-bold tracking-wider text-sky-300">${cat.badge}</span>
+                <h2 class="rt-date-header text-lg sm:text-xl text-white">${cat.title}</h2>
+              </div>
+              <p class="text-xs text-zinc-400">${cat.subtitle}</p>
+              <div class="pt-0.5">
+                <button type="button" data-jump-view="CALENDAR" class="jump-cal-btn rounded-lg border border-white/10 bg-white/[0.04] px-3 py-1 text-[11px] font-semibold text-sky-300 hover:bg-white/[0.09]">
+                  Release Calendar →
+                </button>
+              </div>
             </div>
           </div>
         `;
