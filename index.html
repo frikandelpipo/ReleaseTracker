@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Releasestrackers — Film, Serie, Show &amp; VOD Releases</title>
-  <meta name="description" content="Chronological release calendar and trending hot list for upcoming cinema movies, TV series, VOD/streaming drops, and 4K Blu-ray discs in the US and Netherlands." />
+  <meta name="description" content="Chronological release calendar and trending hot list for upcoming cinema movies, TV series, VOD/streaming drops, and 4K Blu-ray discs in the US and UK." />
   <link rel="canonical" href="https://releasestrackers.com/" />
   <meta property="og:title" content="Releasestrackers — Film, Serie, Show &amp; VOD Releases" />
   <meta property="og:description" content="Track upcoming movies, TV series, VOD/streaming, and 4K Blu-ray release dates from today onward on Releasestrackers." />
@@ -123,7 +123,7 @@
       <div class="md:col-span-4 order-3 flex items-center justify-end gap-2 shrink-0">
         <div id="regionSwitch" class="inline-flex items-center rounded-lg border border-zinc-800 bg-zinc-900 p-0.5 text-xs font-semibold" role="group" aria-label="Region">
           <button type="button" data-region="US" class="region-btn rounded-md bg-sky-400 px-2.5 py-1 text-zinc-950 font-bold transition">US</button>
-          <button type="button" data-region="NL" class="region-btn rounded-md px-2.5 py-1 text-zinc-300 hover:text-white transition">NL</button>
+          <button type="button" data-region="UK" class="region-btn rounded-md px-2.5 py-1 text-zinc-300 hover:text-white transition">UK</button>
         </div>
         <button id="accountBtn" class="flex items-center gap-1.5 rounded-lg border border-zinc-800 bg-zinc-900 px-3 py-1.5 text-xs font-medium text-zinc-300 hover:border-zinc-700 hover:text-white">
           <span class="text-sky-400 flex items-center"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span> <span class="hidden md:inline">Sign in</span>
@@ -352,7 +352,7 @@
 
   <script>
     const AMAZON_TAG_US = "releasestrackers-20";
-    const AMAZON_TAG_NL = "releasestrackers-21";
+    const AMAZON_TAG_UK = "releasestrackers-21"; // Vervang door je echte Amazon UK Associates-tag
     const FAV_STORAGE_KEY = "releasestrackers_favorites_v1";
 
     const MAJOR_PLATFORMS = [
@@ -385,7 +385,7 @@
 
     const MIN_POPULARITY = 8;
 
-    let rawData = { US: [], NL: [] };
+    let rawData = { US: [], UK: [] };
     let currentRegion = "US";
     let currentView = "HOME";
     let majorOnly = true;
@@ -561,9 +561,9 @@
     }
 
     function getAmazonUrl(title, type) {
-      const isNL = currentRegion === "NL";
-      const domain = isNL ? "https://www.amazon.nl/s" : "https://www.amazon.com/s";
-      const tag = isNL ? AMAZON_TAG_NL : AMAZON_TAG_US;
+      const isUK = currentRegion === "UK";
+      const domain = isUK ? "https://www.amazon.co.uk/s" : "https://www.amazon.com/s";
+      const tag = isUK ? AMAZON_TAG_UK : AMAZON_TAG_US;
       const cleanTitle = (title || "").replace(/\s*\(\d{4}\)\s*$/, "").trim();
       let suffix = "movie";
       if (type === "BLURAY") suffix = "4K UHD Blu-ray";
@@ -656,9 +656,10 @@
 
     function getActiveItems() {
       const today = getTodayLocalISO();
-      const list = (rawData[currentRegion] && rawData[currentRegion].length > 0)
-        ? rawData[currentRegion]
-        : ((rawData.US && rawData.US.length > 0) ? rawData.US : (rawData.NL || []));
+      const regionKey = (currentRegion === "UK" && !rawData.UK && rawData.GB) ? "GB" : currentRegion;
+      const list = (rawData[regionKey] && rawData[regionKey].length > 0)
+        ? rawData[regionKey]
+        : ((rawData.US && rawData.US.length > 0) ? rawData.US : (rawData.UK || rawData.GB || []));
       return list.filter(item => item.date >= today && isCuratedRelease(item));
     }
 
@@ -1306,12 +1307,12 @@
         if (!res.ok) throw new Error("Could not load releases.json");
         const data = await res.json();
         if (Array.isArray(data)) {
-          rawData = { US: data, NL: data };
+          rawData = { US: data, UK: data };
         } else {
           rawData = data;
         }
         buildSidebarFilters();
-        const allCombined = [...(rawData.US || []), ...(rawData.NL || [])];
+        const allCombined = [...(rawData.US || []), ...(rawData.UK || rawData.GB || [])];
         await fetchLikesForItems(allCombined);
         render();
         sentinelEl.textContent = "End of scheduled 6-month feed — updated daily.";
