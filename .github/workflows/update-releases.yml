@@ -70,6 +70,29 @@ jobs:
               with urllib.request.urlopen(req, timeout=20) as resp:
                   return json.loads(resp.read().decode("utf-8"))
 
+          def build_watch_provider_data(region_wp):
+              def provider_group(group_name):
+                  providers = []
+                  for p in region_wp.get(group_name, []) or []:
+                      if not p.get("provider_name"):
+                          continue
+                      providers.append({
+                          "provider_id": p.get("provider_id"),
+                          "provider_name": p.get("provider_name"),
+                          "logo_path": p.get("logo_path"),
+                          "display_priority": p.get("display_priority"),
+                          "affiliate_url": None
+                      })
+                  return providers
+
+              return {
+                  "watch_url": region_wp.get("link") or "",
+                  "flatrate": provider_group("flatrate"),
+                  "rent": provider_group("rent"),
+                  "buy": provider_group("buy"),
+                  "free": provider_group("free")
+              }
+
           def normalize_platform(raw_name):
               if not raw_name:
                   return ""
@@ -249,7 +272,8 @@ jobs:
                           "popularity": popularity,
                           "overview": overview,
                           "poster": poster,
-                          "trailer_key": trailer_key
+                          "trailer_key": trailer_key,
+                          "watch_providers": build_watch_provider_data(region_wp)
                       })
 
           for tid, t in tv_map.items():
@@ -327,7 +351,8 @@ jobs:
                       "popularity": popularity,
                       "overview": overview,
                       "poster": poster,
-                      "trailer_key": trailer_key
+                      "trailer_key": trailer_key,
+                      "watch_providers": build_watch_provider_data(region_wp)
                   })
 
           for reg in ["NL", "UK", "US", "DE"]:
