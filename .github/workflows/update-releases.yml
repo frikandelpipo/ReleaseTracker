@@ -302,7 +302,7 @@ jobs:
               elif first_air == air_date:
                   ep_info = "Season 1 — Series Premiere"
 
-              for region in ["US", "NL"]:
+              for region in ["NL", "UK", "US", "DE"]:
                   region_wp = wp_results.get(region, {})
                   flatrate = [normalize_platform(p.get("provider_name")) for p in region_wp.get("flatrate", []) if p.get("provider_name")]
                   major_plats = [p for p in (networks + flatrate) if p in MAJOR_PLATFORM_CANONICAL]
