@@ -976,7 +976,7 @@
         .slice()
         .sort((a, b) => a.date.localeCompare(b.date))
         .forEach(item => {
-          const key = `${item.type}_${item.media_type}_${item.tmdb_id}`;
+          const key = `${item.media_type}_${item.tmdb_id}`;
           if (!uniqueMap.has(key)) uniqueMap.set(key, item);
         });
 
@@ -1070,21 +1070,21 @@
           badge: "CINEMA",
           title: "Hot Movies This Week",
           subtitle: "Biggest cinema picks & buzz over the next 7 days",
-          items: pickWeeklyCategory(x => x.type === "CINEMA" || x.media_type === "movie")
+          items: pickWeeklyCategory(x => x.type === "CINEMA" && x.media_type === "movie")
         },
         {
           id: "hot-shows-week",
           badge: "SERIES & SHOWS",
           title: "Hot Shows This Week",
           subtitle: "Trending series premieres and new episodes dropping now",
-          items: pickWeeklyCategory(x => x.type === "TV" || x.media_type === "tv")
+          items: pickWeeklyCategory(x => x.type === "TV" && x.media_type === "tv")
         },
         {
           id: "hot-vod-week",
           badge: "DIGITAL & VOD",
           title: "Hot VOD This Week",
           subtitle: "Fresh streaming & digital releases ready to watch at home",
-          items: pickWeeklyCategory(x => x.type === "VOD")
+          items: pickWeeklyCategory(x => x.type === "VOD" && x.media_type === "movie")
         }
       ];
 
