@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Releasestrackers — Film, Serie, Show &amp; VOD Releases</title>
+  <title>ReleaseTracker — Film, Serie, Show &amp; VOD Releases</title>
   <meta name="description" content="Chronological release calendar and trending hot list for upcoming cinema movies, TV series, VOD/streaming drops, and 4K Blu-ray discs in the US and UK." />
-  <link rel="canonical" href="https://releasestrackers.com/" />
-  <meta property="og:title" content="Releasestrackers — Film, Serie, Show &amp; VOD Releases" />
-  <meta property="og:description" content="Track upcoming movies, TV series, VOD/streaming, and 4K Blu-ray release dates from today onward on Releasestrackers." />
-  <meta property="og:url" content="https://releasestrackers.com/" />
+  <link rel="canonical" href="https://releasestracker.com/" />
+  <meta property="og:title" content="ReleaseTracker — Film, Serie, Show &amp; VOD Releases" />
+  <meta property="og:description" content="Track upcoming movies, TV series, VOD/streaming, and 4K Blu-ray release dates from today onward on ReleaseTracker." />
+  <meta property="og:url" content="https://releasestracker.com/" />
   <meta property="og:type" content="website" />
   <link rel="icon" type="image/png" href="/favicon.png" />
   <link rel="apple-touch-icon" href="/favicon.png" />
@@ -113,7 +113,7 @@
         <a href="/" class="flex items-center justify-center shrink-0 focus:outline-none py-0.5">
           <img
             src="/ReleasesTracker.com-Glossy-Media-Logo.png"
-            alt="Releasestrackers — Film, Serie, Show, VOD Releases"
+            alt="ReleaseTracker — Film, Serie, Show, VOD Releases"
             class="h-16 sm:h-20 md:h-[88px] w-auto max-w-[280px] sm:max-w-[340px] md:max-w-[380px] object-contain transition-transform duration-150 hover:scale-[1.02]"
           />
         </a>
@@ -343,9 +343,9 @@
 
   <!-- Footer -->
   <footer class="border-t border-zinc-900 py-6 px-4 text-center text-xs text-zinc-500 space-y-1.5">
-    <p>&copy; <span id="footerYear"></span> Releasestrackers — Film, Serie, Show &amp; VOD Releases. Powered by TMDB.</p>
+    <p>&copy; <span id="footerYear"></span> ReleaseTracker — Film, Serie, Show &amp; VOD Releases. Powered by TMDB.</p>
     <p class="text-[11px] text-zinc-500/90">
-      Affiliate disclosure: As an Amazon Associate, Releasestrackers may earn from qualifying purchases made through Amazon links. ·
+      Affiliate disclosure: As an Amazon Associate, ReleaseTracker may earn from qualifying purchases made through Amazon links. ·
       <button type="button" id="openCookieSettingsBtn" class="underline hover:text-zinc-300">Cookie settings</button>
     </p>
   </footer>
@@ -371,7 +371,6 @@
       "paramount+",
       "paramount plus",
       "skyshowtime",
-      "videoland",
       "nbc",
       "cbs",
       "abc",
@@ -656,10 +655,7 @@
 
     function getActiveItems() {
       const today = getTodayLocalISO();
-      const regionKey = (currentRegion === "UK" && !rawData.UK && rawData.GB) ? "GB" : currentRegion;
-      const list = (rawData[regionKey] && rawData[regionKey].length > 0)
-        ? rawData[regionKey]
-        : ((rawData.US && rawData.US.length > 0) ? rawData.US : (rawData.UK || rawData.GB || []));
+      const list = rawData[currentRegion] || [];
       return list.filter(item => item.date >= today && isCuratedRelease(item));
     }
 
@@ -1306,13 +1302,12 @@
         const res = await fetch("/releases.json?v=" + Date.now());
         if (!res.ok) throw new Error("Could not load releases.json");
         const data = await res.json();
-        if (Array.isArray(data)) {
-          rawData = { US: data, UK: data };
-        } else {
-          rawData = data;
-        }
+        rawData = {
+          US: Array.isArray(data.US) ? data.US : [],
+          UK: Array.isArray(data.UK) ? data.UK : []
+        };
         buildSidebarFilters();
-        const allCombined = [...(rawData.US || []), ...(rawData.UK || rawData.GB || [])];
+        const allCombined = [...rawData.US, ...rawData.UK];
         await fetchLikesForItems(allCombined);
         render();
         sentinelEl.textContent = "End of scheduled 6-month feed — updated daily.";
@@ -1581,7 +1576,7 @@
         "BEGIN:VCALENDAR",
         "VERSION:2.0",
         "CALSCALE:GREGORIAN",
-        "PRODID:-//Releasestrackers//Personal Calendar//EN"
+        "PRODID:-//ReleaseTracker//Personal Calendar//EN"
       ];
 
       favItems.forEach((item, idx) => {
@@ -1590,7 +1585,7 @@
         const safeSummary = escapeIcsText(item.title || "Release");
         const safeDesc = escapeIcsText(`${item.type || "RELEASE"} - ${item.platform || ""}`);
         lines.push("BEGIN:VEVENT");
-        lines.push(foldIcsLine(`UID:${getFavKey(item)}-${idx}@releasestrackers.com`));
+        lines.push(foldIcsLine(`UID:${getFavKey(item)}-${idx}@releasestracker.com`));
         lines.push(`DTSTAMP:${dtStamp}`);
         lines.push(`DTSTART;VALUE=DATE:${dtStart}`);
         lines.push(foldIcsLine(`SUMMARY:${safeSummary}`));
@@ -1603,7 +1598,7 @@
       const url = URL.createObjectURL(blob);
       const a = document.createElement("a");
       a.href = url;
-      a.download = "releasestrackers-calendar.ics";
+      a.download = "releasetracker-calendar.ics";
       document.body.appendChild(a);
       a.click();
       document.body.removeChild(a);

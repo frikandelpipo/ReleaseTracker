@@ -1,0 +1,367 @@
+name: Update Releases Daily
+
+on:
+  schedule:
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-json:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Fetch TMDB Movies, TV Series, VOD, Blu-ray & Sitemap
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: |
+          python - << 'EOF'
+          import os, json, urllib.request, urllib.parse
+          from datetime import datetime, timedelta, timezone
+
+          api_key = os.environ.get("TMDB_API_KEY", "").strip()
+          if not api_key:
+              raise RuntimeError("TMDB_API_KEY secret is missing.")
+
+          today_dt = datetime.now(timezone.utc).date()
+          today_str = today_dt.isoformat()
+          end_str = (today_dt + timedelta(days=180)).isoformat()
+
+          MAJOR_PLATFORM_CANONICAL = {
+              "Netflix",
+              "HBO / Max",
+              "Amazon Prime Video",
+              "Disney+",
+              "Apple TV+",
+              "Paramount+",
+              "Hulu",
+              "Peacock",
+              "SkyShowtime",
+              "Crunchyroll",
+              "Starz",
+              "Showtime",
+              "FX",
+              "AMC",
+              "NBC",
+              "CBS",
+              "ABC",
+              "FOX",
+              "BritBox",
+          }
+
+          BLOCKED_TV_GENRES = {"Soap", "Talk", "News"}
+
+          def tmdb_get(path, params=None):
+              params = params or {}
+              params["api_key"] = api_key
+              query = urllib.parse.urlencode(params)
+              url = f"https://api.themoviedb.org/3{path}?{query}"
+              req = urllib.request.Request(url, headers={"Accept": "application/json"})
+              with urllib.request.urlopen(req, timeout=20) as resp:
+                  return json.loads(resp.read().decode("utf-8"))
+
+          def normalize_platform(raw_name):
+              if not raw_name:
+                  return ""
+              n = raw_name.strip()
+              low = n.lower()
+              if "netflix" in low:
+                  return "Netflix"
+              if "hbo" in low or low == "max" or "max originals" in low:
+                  return "HBO / Max"
+              if "amazon" in low or "prime video" in low:
+                  return "Amazon Prime Video"
+              if "disney" in low:
+                  return "Disney+"
+              if "apple tv" in low:
+                  return "Apple TV+"
+              if "paramount" in low:
+                  return "Paramount+"
+              if "hulu" in low:
+                  return "Hulu"
+              if "peacock" in low:
+                  return "Peacock"
+              if "skyshowtime" in low:
+                  return "SkyShowtime"
+              if "crunchyroll" in low:
+                  return "Crunchyroll"
+              if "starz" in low:
+                  return "Starz"
+              if "showtime" in low:
+                  return "Showtime"
+              if low in ("fx", "fxx"):
+                  return "FX"
+              if low == "amc":
+                  return "AMC"
+              if low == "nbc":
+                  return "NBC"
+              if low == "cbs":
+                  return "CBS"
+              if low == "abc":
+                  return "ABC"
+              if low == "fox":
+                  return "FOX"
+              if "britbox" in low:
+                  return "BritBox"
+              return n
+
+          movie_genres = {g["id"]: g["name"] for g in tmdb_get("/genre/movie/list").get("genres", [])}
+          tv_genres = {g["id"]: g["name"] for g in tmdb_get("/genre/tv/list").get("genres", [])}
+
+          movies_map = {}
+          for page in range(1, 8):
+              data = tmdb_get("/discover/movie", {
+                  "sort_by": "popularity.desc",
+                  "primary_release_date.gte": (today_dt - timedelta(days=45)).isoformat(),
+                  "primary_release_date.lte": end_str,
+                  "page": page
+              })
+              for m in data.get("results", []):
+                  movies_map[m["id"]] = m
+
+          for page in range(1, 5):
+              data = tmdb_get("/discover/movie", {
+                  "sort_by": "popularity.desc",
+                  "with_release_type": "5",
+                  "release_date.gte": today_str,
+                  "release_date.lte": end_str,
+                  "page": page
+              })
+              for m in data.get("results", []):
+                  movies_map[m["id"]] = m
+
+          tv_map = {}
+          for page in range(1, 6):
+              data = tmdb_get("/discover/tv", {
+                  "sort_by": "popularity.desc",
+                  "first_air_date.gte": today_str,
+                  "first_air_date.lte": end_str,
+                  "page": page
+              })
+              for t in data.get("results", []):
+                  tv_map[t["id"]] = t
+
+          for page in range(1, 6):
+              data = tmdb_get("/discover/tv", {
+                  "sort_by": "popularity.desc",
+                  "air_date.gte": today_str,
+                  "air_date.lte": end_str,
+                  "page": page
+              })
+              for t in data.get("results", []):
+                  tv_map[t["id"]] = t
+
+          major_network_ids = "213|49|6783|1024|2739|2552|453|4330|3353|6194|1163"
+          for date_filter in ["first_air_date", "air_date"]:
+              for page in range(1, 5):
+                  data = tmdb_get("/discover/tv", {
+                      "sort_by": "popularity.desc",
+                      "with_networks": major_network_ids,
+                      f"{date_filter}.gte": today_str,
+                      f"{date_filter}.lte": end_str,
+                      "page": page
+                  })
+                  for t in data.get("results", []):
+                      tv_map[t["id"]] = t
+
+          # Frontend region labels map to TMDB country codes (United Kingdom = GB).
+          REGION_CODES = {"US": "US", "UK": "GB"}
+          releases = {region: [] for region in REGION_CODES}
+
+          for mid, m in movies_map.items():
+              try:
+                  details = tmdb_get(f"/movie/{mid}", {"append_to_response": "release_dates,videos,watch/providers"})
+              except Exception:
+                  continue
+
+              trailer_key = None
+              for v in details.get("videos", {}).get("results", []):
+                  if v.get("site") == "YouTube" and v.get("type") == "Trailer":
+                      trailer_key = v.get("key")
+                      break
+
+              genres = [movie_genres.get(gid) for gid in m.get("genre_ids", []) if movie_genres.get(gid)]
+              poster = f"https://image.tmdb.org/t/p/w342{m['poster_path']}" if m.get("poster_path") else "https://placehold.co/342x513/18181b/a1a1aa?text=No+Poster"
+              rating = float(m.get("vote_average") or 0)
+              popularity = float(m.get("popularity") or 0)
+              overview = m.get("overview") or ""
+              title = m.get("title") or "Untitled"
+
+              rel_countries = {c["iso_3166_1"]: c["release_dates"] for c in details.get("release_dates", {}).get("results", [])}
+              wp_results = details.get("watch/providers", {}).get("results", {})
+
+              for region, tmdb_region in REGION_CODES.items():
+                  # Do not substitute US dates for the UK: only show confirmed local release dates.
+                  entries = rel_countries.get(tmdb_region, [])
+                  region_wp = wp_results.get(tmdb_region, {})
+                  flatrate_names = [normalize_platform(p.get("provider_name")) for p in region_wp.get("flatrate", []) if p.get("provider_name")]
+
+                  seen_types = set()
+                  for r in entries:
+                      r_date = (r.get("release_date") or "")[:10]
+                      if not r_date or r_date < today_str or r_date > end_str:
+                          continue
+                      r_type_num = r.get("type")
+                      raw_note = r.get("note") or ""
+                      norm_note = normalize_platform(raw_note)
+                      note_low = raw_note.lower()
+
+                      if r_type_num in (2, 3):
+                          fmt = "CINEMA"
+                          plat = norm_note if norm_note else "In Theaters"
+                      elif r_type_num == 4:
+                          fmt = "VOD"
+                          if norm_note:
+                              plat = norm_note
+                          elif flatrate_names:
+                              plat = flatrate_names[0]
+                          else:
+                              plat = "Digital / VOD"
+                      elif r_type_num == 5 or ("4k" in note_low or "blu-ray" in note_low or "bluray" in note_low):
+                          fmt = "BLURAY"
+                          plat = norm_note if norm_note else "4K Ultra HD / Blu-ray"
+                      else:
+                          continue
+
+                      key = (fmt, r_date)
+                      if key in seen_types:
+                          continue
+                      seen_types.add(key)
+
+                      releases[region].append({
+                          "tmdb_id": mid,
+                          "media_type": "movie",
+                          "date": r_date,
+                          "title": title,
+                          "type": fmt,
+                          "platform": plat,
+                          "genres": genres,
+                          "rating": rating,
+                          "popularity": popularity,
+                          "overview": overview,
+                          "poster": poster,
+                          "trailer_key": trailer_key
+                      })
+
+          for tid, t in tv_map.items():
+              try:
+                  details = tmdb_get(f"/tv/{tid}", {"append_to_response": "videos,watch/providers"})
+              except Exception:
+                  continue
+
+              next_ep = details.get("next_episode_to_air")
+              first_air = details.get("first_air_date") or t.get("first_air_date") or ""
+              next_ep_date = next_ep.get("air_date") if next_ep else ""
+
+              if next_ep_date and today_str <= next_ep_date <= end_str:
+                  air_date = next_ep_date
+              elif first_air and today_str <= first_air <= end_str:
+                  air_date = first_air
+              else:
+                  continue
+
+              genres = [tv_genres.get(gid) for gid in t.get("genre_ids", []) if tv_genres.get(gid)]
+              popularity = float(t.get("popularity") or 0)
+
+              if any(g in BLOCKED_TV_GENRES for g in genres):
+                  continue
+
+              if popularity < 15:
+                  continue
+
+              if next_ep and air_date == next_ep_date:
+                  ep_num = next_ep.get("episode_number", 1) or 1
+                  if ep_num > 50 and popularity < 60:
+                      continue
+
+              networks = [normalize_platform(n["name"]) for n in details.get("networks", []) if n.get("name")]
+
+              trailer_key = None
+              for v in details.get("videos", {}).get("results", []):
+                  if v.get("site") == "YouTube" and v.get("type") == "Trailer":
+                      trailer_key = v.get("key")
+                      break
+
+              wp_results = details.get("watch/providers", {}).get("results", {})
+              poster = f"https://image.tmdb.org/t/p/w342{t['poster_path']}" if t.get("poster_path") else "https://placehold.co/342x513/18181b/a1a1aa?text=No+Poster"
+              rating = float(t.get("vote_average") or 0)
+              overview = t.get("overview") or ""
+              title = t.get("name") or "Untitled Series"
+              ep_info = ""
+              if next_ep and air_date == next_ep_date:
+                  ep_info = f"S{next_ep.get('season_number', 1):02d}E{next_ep.get('episode_number', 1):02d} — {next_ep.get('name', '')}".strip(" —")
+              elif first_air == air_date:
+                  ep_info = "Season 1 — Series Premiere"
+
+              for region, tmdb_region in REGION_CODES.items():
+                  region_wp = wp_results.get(tmdb_region, {})
+                  flatrate = [normalize_platform(p.get("provider_name")) for p in region_wp.get("flatrate", []) if p.get("provider_name")]
+                  major_plats = [p for p in (networks + flatrate) if p in MAJOR_PLATFORM_CANONICAL]
+
+                  if major_plats:
+                      plat = major_plats[0]
+                  elif popularity >= 40:
+                      plat = networks[0] if networks else (flatrate[0] if flatrate else "TV / Streaming")
+                  else:
+                      continue
+
+                  releases[region].append({
+                      "tmdb_id": tid,
+                      "media_type": "tv",
+                      "date": air_date,
+                      "title": title,
+                      "type": "TV",
+                      "platform": plat,
+                      "episode_info": ep_info,
+                      "genres": genres,
+                      "rating": rating,
+                      "popularity": popularity,
+                      "overview": overview,
+                      "poster": poster,
+                      "trailer_key": trailer_key
+                  })
+
+          for reg in REGION_CODES:
+              releases[reg].sort(key=lambda x: (x["date"], x["title"]))
+
+          with open("releases.json", "w", encoding="utf-8") as f:
+              json.dump(releases, f, ensure_ascii=False, indent=2)
+
+          sitemap = f"""<?xml version="1.0" encoding="UTF-8"?>
+          <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+            <url>
+              <loc>https://releasestracker.com/</loc>
+              <lastmod>{today_str}</lastmod>
+              <changefreq>daily</changefreq>
+              <priority>1.0</priority>
+            </url>
+          </urlset>
+          """
+          with open("sitemap.xml", "w", encoding="utf-8") as f:
+              f.write("\n".join(line.lstrip() for line in sitemap.strip().splitlines()) + "\n")
+
+          robots = "User-agent: *\nAllow: /\nSitemap: https://releasestracker.com/sitemap.xml\n"
+          with open("robots.txt", "w", encoding="utf-8") as f:
+              f.write(robots)
+
+          bluray_us = sum(1 for x in releases["US"] if x["type"] == "BLURAY")
+          bluray_uk = sum(1 for x in releases["UK"] if x["type"] == "BLURAY")
+          print(f"Saved {len(releases['US'])} US ({bluray_us} BLURAY) and {len(releases['UK'])} UK ({bluray_uk} BLURAY) releases")
+          EOF
+
+      - name: Commit updated releases.json and SEO files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add releases.json sitemap.xml robots.txt
+          git diff --staged --quiet || git commit -m "Update releases.json and SEO files for releasestracker.com"
+          git push
