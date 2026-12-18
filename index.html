@@ -251,7 +251,8 @@
       data: { US: [], UK: [] },
       favorites: new Set(),
       likes: {},
-      usingFallback: false
+      usingFallback: false,
+      loadedEmpty: false
     };
 
     function escapeHtml(val) {
@@ -414,7 +415,10 @@
 
       const notice = document.getElementById('dataNotice');
       if (state.usingFallback) {
-        notice.textContent = 'Using built-in sample data because releases.json was not found next to index.html.';
+        notice.textContent = 'Using built-in sample data because releases.json could not be loaded (check path, JSON syntax, or deploy cache).';
+        notice.classList.remove('hidden');
+      } else if (state.loadedEmpty) {
+        notice.textContent = 'releases.json loaded, but US and UK arrays are empty.';
         notice.classList.remove('hidden');
       } else {
         notice.classList.add('hidden');
@@ -518,11 +522,10 @@
       const lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//ReleasesTrackers//EN'];
       for (const item of items) {
         const dt = String(item.release_date || '20260701').replace(/-/g, '');
-        lines.push('BEGIN:VEVENT', `UID:${item.id}@releasestrackers`, `DTSTART;VALUE=DATE:${dt}`, `SUMMARY:${String(item.title || '').replace(/,/g, '\,')}`, 'END:VEVENT');
+        lines.push('BEGIN:VEVENT', `UID:${item.id}@releasestrackers`, `DTSTART;VALUE=DATE:${dt}`, `SUMMARY:${String(item.title || '').replace(/,/g, '\\,')}`, 'END:VEVENT');
       }
       lines.push('END:VCALENDAR');
-      const blob = new Blob([lines.join('
-')], { type: 'text/calendar;charset=utf-8' });
+      const blob = new Blob([lines.join('\r\n')], { type: 'text/calendar;charset=utf-8' });
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
       a.href = url;
@@ -549,10 +552,15 @@
         const res = await fetch('./releases.json', { cache: 'no-store' });
         if (!res.ok) throw new Error('HTTP ' + res.status);
         const json = await res.json();
-        state.data = {
-          US: Array.isArray(json.US) ? json.US : [],
-          UK: Array.isArray(json.UK) ? json.UK : []
-        };
+        const regionsObj = (json && json.regions && typeof json.regions === 'object') ? json.regions : json;
+        if (Array.isArray(json)) {
+          state.data = { US: json, UK: json };
+        } else {
+          const usList = Array.isArray(regionsObj.US) ? regionsObj.US : (Array.isArray(regionsObj.us) ? regionsObj.us : []);
+          const ukList = Array.isArray(regionsObj.UK) ? regionsObj.UK : (Array.isArray(regionsObj.uk) ? regionsObj.uk : []);
+          state.data = { US: usList, UK: ukList };
+        }
+        state.loadedEmpty = (state.data.US.length + state.data.UK.length) === 0;
         state.usingFallback = false;
       } catch (_) {
         state.data = FALLBACK_DATA;
