@@ -339,7 +339,7 @@ jobs:
           sitemap = f"""<?xml version="1.0" encoding="UTF-8"?>
           <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
             <url>
-              <loc>https://releasestrackers.com/</loc>
+              <loc>https://releasestracker.com/</loc>
               <lastmod>{today_str}</lastmod>
               <changefreq>daily</changefreq>
               <priority>1.0</priority>
@@ -349,7 +349,7 @@ jobs:
           with open("sitemap.xml", "w", encoding="utf-8") as f:
               f.write("\n".join(line.lstrip() for line in sitemap.strip().splitlines()) + "\n")
 
-          robots = "User-agent: *\nAllow: /\nSitemap: https://releasestrackers.com/sitemap.xml\n"
+          robots = "User-agent: *\nAllow: /\nSitemap: https://releasestracker.com/sitemap.xml\n"
           with open("robots.txt", "w", encoding="utf-8") as f:
               f.write(robots)
 
@@ -363,5 +363,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add releases.json sitemap.xml robots.txt
-          git diff --staged --quiet || git commit -m "Update releases.json and SEO files for releasestrackers.com"
+          git diff --staged --quiet || git commit -m "Update releases.json and SEO files for releasestracker.com"
           git push
