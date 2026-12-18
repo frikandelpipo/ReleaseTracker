@@ -656,7 +656,8 @@
     function getActiveItems() {
       const today = getTodayLocalISO();
       const list = rawData[currentRegion] || [];
-      return list.filter(item => item.date >= today && isCuratedRelease(item));
+      const recentCutoff = addDaysISO(today, -7);
+      return list.filter(item => item.date >= recentCutoff && isCuratedRelease(item));
     }
 
     function buildSidebarFilters() {
@@ -1010,7 +1011,7 @@
             Track your favourite movies and products releases
           </h1>
           <p class="text-xs text-zinc-400">
-            Weekly highlights across Movies, TV Series &amp; VOD — with a personal watchlist twist.
+            Weekly highlights across Movies, TV Series &amp; VOD — with a personal watchlist and release calendar.
           </p>
         </div>
         <div class="mx-auto max-w-xl relative">
@@ -1215,6 +1216,10 @@
           ].join(" ").toLowerCase();
           return hay.includes(q);
         });
+
+      if (currentView === "CALENDAR") {
+        filtered = filtered.filter(item => item.date >= today);
+      }
 
       if (currentView === "FAVORITES") {
         filtered = filtered.filter(item => favorites.has(getFavKey(item)));
