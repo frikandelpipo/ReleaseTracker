@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>DropDated — Film, Serie, Show &amp; VOD Releases</title>
+  <title>Releasestrackers — Film, Serie, Show &amp; VOD Releases</title>
   <meta name="description" content="Chronological release calendar and trending hot list for upcoming cinema movies, TV series, VOD/streaming drops, and 4K Blu-ray discs in the US and Netherlands." />
-  <link rel="canonical" href="https://dropdated.frikandel043.workers.dev/" />
-  <meta property="og:title" content="DropDated — Film, Serie, Show &amp; VOD Releases" />
-  <meta property="og:description" content="Track upcoming movies, TV series, VOD/streaming, and 4K Blu-ray release dates from today onward on DropDated." />
-  <meta property="og:url" content="https://dropdated.frikandel043.workers.dev/" />
+  <link rel="canonical" href="https://releasestrackers.com/" />
+  <meta property="og:title" content="Releasestrackers — Film, Serie, Show &amp; VOD Releases" />
+  <meta property="og:description" content="Track upcoming movies, TV series, VOD/streaming, and 4K Blu-ray release dates from today onward on Releasestrackers." />
+  <meta property="og:url" content="https://releasestrackers.com/" />
   <meta property="og:type" content="website" />
   <link rel="icon" type="image/png" href="/favicon.png" />
   <link rel="apple-touch-icon" href="/favicon.png" />
@@ -113,7 +113,7 @@
         <a href="/" class="flex items-center justify-center shrink-0 focus:outline-none py-0.5">
           <img
             src="/ReleasesTracker.com-Glossy-Media-Logo.png"
-            alt="DropDated — Film, Serie, Show, VOD Releases"
+            alt="Releasestrackers — Film, Serie, Show, VOD Releases"
             class="h-16 sm:h-20 md:h-[88px] w-auto max-w-[280px] sm:max-w-[340px] md:max-w-[380px] object-contain transition-transform duration-150 hover:scale-[1.02]"
           />
         </a>
@@ -123,15 +123,13 @@
       <div class="md:col-span-4 order-3 flex items-center justify-end gap-2 shrink-0">
         <div id="regionSwitch" class="inline-flex items-center rounded-lg border border-zinc-800 bg-zinc-900 p-0.5 text-xs font-semibold" role="group" aria-label="Region">
           <button type="button" data-region="US" class="region-btn rounded-md bg-sky-400 px-2.5 py-1 text-zinc-950 font-bold transition">US</button>
-          <button type="button" data-region="UK" class="region-btn rounded-md px-2.5 py-1 text-zinc-300 hover:text-white transition">UK</button>
+          <button type="button" data-region="NL" class="region-btn rounded-md px-2.5 py-1 text-zinc-300 hover:text-white transition">NL</button>
         </div>
         <button id="accountBtn" class="flex items-center gap-1.5 rounded-lg border border-zinc-800 bg-zinc-900 px-3 py-1.5 text-xs font-medium text-zinc-300 hover:border-zinc-700 hover:text-white">
           <span class="text-sky-400 flex items-center"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span> <span class="hidden md:inline">Sign in</span>
         </button>
       </div>
     </div>
-
-
   </header>
 
   <!-- Main Content + Right Filter Sidebar -->
@@ -345,17 +343,17 @@
 
   <!-- Footer -->
   <footer class="border-t border-zinc-900 py-6 px-4 text-center text-xs text-zinc-500 space-y-1.5">
-    <p>&copy; <span id="footerYear"></span> DropDated — Film, Serie, Show &amp; VOD Releases. Powered by TMDB.</p>
+    <p>&copy; <span id="footerYear"></span> Releasestrackers — Film, Serie, Show &amp; VOD Releases. Powered by TMDB.</p>
     <p class="text-[11px] text-zinc-500/90">
-      Affiliate disclosure: As an Amazon Associate, DropDated may earn from qualifying purchases made through Amazon links. ·
+      Affiliate disclosure: As an Amazon Associate, Releasestrackers may earn from qualifying purchases made through Amazon links. ·
       <button type="button" id="openCookieSettingsBtn" class="underline hover:text-zinc-300">Cookie settings</button>
     </p>
   </footer>
 
   <script>
-    const AMAZON_TAG_US = "dropdated-20";
-    const AMAZON_TAG_UK = "dropdated-21";
-    const FAV_STORAGE_KEY = "dropdated_favorites_v1";
+    const AMAZON_TAG_US = "releasestrackers-20";
+    const AMAZON_TAG_NL = "releasestrackers-21";
+    const FAV_STORAGE_KEY = "releasestrackers_favorites_v1";
 
     const MAJOR_PLATFORMS = [
       "netflix",
@@ -373,6 +371,7 @@
       "paramount+",
       "paramount plus",
       "skyshowtime",
+      "videoland",
       "nbc",
       "cbs",
       "abc",
@@ -430,7 +429,7 @@
         if (res.ok) {
           const data = await res.json();
           if (data.ok && typeof data.count === "number") {
-                globalLikes[k] = data.count;
+            globalLikes[k] = data.count;
             render();
           }
         }
@@ -562,9 +561,9 @@
     }
 
     function getAmazonUrl(title, type) {
-      const isUK = currentRegion === "UK";
-      const domain = isUK ? "https://www.amazon.co.uk/s" : "https://www.amazon.com/s";
-      const tag = isUK ? AMAZON_TAG_UK : AMAZON_TAG_US;
+      const isNL = currentRegion === "NL";
+      const domain = isNL ? "https://www.amazon.nl/s" : "https://www.amazon.com/s";
+      const tag = isNL ? AMAZON_TAG_NL : AMAZON_TAG_US;
       const cleanTitle = (title || "").replace(/\s*\(\d{4}\)\s*$/, "").trim();
       let suffix = "movie";
       if (type === "BLURAY") suffix = "4K UHD Blu-ray";
@@ -611,12 +610,10 @@
       const titleLower = (item.title || "").toLowerCase();
       const isRaygun = titleLower.includes("raygun") || titleLower.includes("ray gun");
 
-      // Dampen off-brand / niche movies without major platform backing
       if (isMovie && !major && score < 30) {
         score = score * 0.55;
       }
 
-      // Give VOD drops — especially notable releases like Raygun — fair visibility
       if (item.type === "VOD") {
         score += major ? 34 : 24;
         if (isRaygun) score += 28;
@@ -645,7 +642,6 @@
       const flame2 = `<span class="inline-flex items-center -space-x-1"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="url(#rtGradIcon)"><defs><linearGradient id="rtGradIcon" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#a855f7"/></linearGradient></defs><path d="M12 2c1.5 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.2-4.5 2.5-6-.2 1.8.8 3 2.5 3C11.5 7.5 11.5 4.5 12 2z"/></svg><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="url(#rtGradIcon)"><defs><linearGradient id="rtGradIcon" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#a855f7"/></linearGradient></defs><path d="M12 2c1.5 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.2-4.5 2.5-6-.2 1.8.8 3 2.5 3C11.5 7.5 11.5 4.5 12 2z"/></svg></span>`;
       const flame3 = `<span class="inline-flex items-center -space-x-1.5"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="url(#rtGradIcon)"><defs><linearGradient id="rtGradIcon" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#a855f7"/></linearGradient></defs><path d="M12 2c1.5 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.2-4.5 2.5-6-.2 1.8.8 3 2.5 3C11.5 7.5 11.5 4.5 12 2z"/></svg><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="url(#rtGradIcon)"><defs><linearGradient id="rtGradIcon" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#a855f7"/></linearGradient></defs><path d="M12 2c1.5 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.2-4.5 2.5-6-.2 1.8.8 3 2.5 3C11.5 7.5 11.5 4.5 12 2z"/></svg><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="url(#rtGradIcon)"><defs><linearGradient id="rtGradIcon" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#a855f7"/></linearGradient></defs><path d="M12 2c1.5 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.2-4.5 2.5-6-.2 1.8.8 3 2.5 3C11.5 7.5 11.5 4.5 12 2z"/></svg></span>`;
 
-      // Strict threshold for 3 flames so niche/off-brand titles do not over-trigger
       if (pop >= 195 && (isMajor || pop >= 240)) {
         return { html: `${flame3}<span>Hot</span>`, cls: "border-purple-400/40 bg-gradient-to-r from-sky-400/15 to-purple-500/20 text-purple-200" };
       }
@@ -977,7 +973,6 @@
         else if (rating >= 6.5) score += 6;
         else if (rating > 0 && rating < 5.5) score -= 12;
 
-        // Dichterbij vandaag = meer actualiteitsgewicht binnen het weekvenster
         const dayDiff = Math.max(0, Math.round((new Date(item.date + "T00:00:00") - new Date(today + "T00:00:00")) / 86400000));
         if (dayDiff <= 3) score += 14;
         else if (dayDiff <= 7) score += 8;
@@ -1000,7 +995,6 @@
         const weekly = uniqueList.filter(x => x.date <= in7Days && predicate(x)).sort(byHype);
         if (weekly.length >= 5) return weekly.slice(0, 5).sort(byHype);
 
-        // Vul alleen aan met kort daarna verschijnende titels (max 14 dagen) en sorteer de hele lijst op heat/vlammen
         const nearFallback = uniqueList.filter(x => x.date > in7Days && x.date <= in14Days && predicate(x)).sort(byHype);
         const merged = [...weekly];
         nearFallback.forEach(item => {
@@ -1011,7 +1005,6 @@
         return merged.slice(0, 5).sort(byHype);
       };
 
-      // Hero block with gradient tagline + quick search + centered Release Calendar button
       const heroBox = document.createElement("div");
       heroBox.className = "mx-auto w-full max-w-4xl lg:translate-x-[120px] xl:translate-x-[145px] rounded-2xl border border-white/10 bg-[#111520]/85 p-5 sm:p-6 shadow-2xl backdrop-blur-xl space-y-4 text-center transition-transform";
       heroBox.innerHTML = `
@@ -1258,7 +1251,6 @@
         statusBannerEl.textContent = `[${currentRegion}] Showing ${filtered.length} releases starting from Today (${today})`;
       }
 
-      // Sorteer binnen elke dag de grootste titels eerst, en daarop de datums chronologisch
       const sorted = filtered.sort((a, b) => {
         if (a.date !== b.date) return a.date.localeCompare(b.date);
         const popDiff = getEffectivePopularity(b) - getEffectivePopularity(a);
@@ -1395,7 +1387,6 @@
       render();
     });
 
-
     document.getElementById("formatCheckboxes").addEventListener("change", (e) => {
       if (!e.target.matches(".fmt-cb")) return;
       if (e.target.checked) selectedFormats.add(e.target.value);
@@ -1492,8 +1483,8 @@
       modal.classList.add("flex");
     });
 
-    const CONSENT_STORAGE_KEY = "dropdated_cookie_consent_v1";
-    const USER_STORAGE_KEY = "dropdated_user_email_v1";
+    const CONSENT_STORAGE_KEY = "releasestrackers_cookie_consent_v1";
+    const USER_STORAGE_KEY = "releasestrackers_user_email_v1";
     let cookieConsent = localStorage.getItem(CONSENT_STORAGE_KEY);
     let currentUserEmail = localStorage.getItem(USER_STORAGE_KEY) || "";
 
@@ -1501,12 +1492,12 @@
       cookieConsent = mode;
       localStorage.setItem(CONSENT_STORAGE_KEY, mode);
       document.getElementById("cookieBanner").classList.add("hidden");
-      window.dropdatedTrackingAllowed = (mode === "all");
+      window.releasestrackersTrackingAllowed = (mode === "all");
     }
 
     function initCookieBanner() {
       const banner = document.getElementById("cookieBanner");
-      window.dropdatedTrackingAllowed = (cookieConsent === "all");
+      window.releasestrackersTrackingAllowed = (cookieConsent === "all");
       if (!cookieConsent) {
         banner.classList.remove("hidden");
       }
@@ -1589,7 +1580,7 @@
         "BEGIN:VCALENDAR",
         "VERSION:2.0",
         "CALSCALE:GREGORIAN",
-        "PRODID:-//DropDated//Personal Calendar//EN"
+        "PRODID:-//Releasestrackers//Personal Calendar//EN"
       ];
 
       favItems.forEach((item, idx) => {
@@ -1598,7 +1589,7 @@
         const safeSummary = escapeIcsText(item.title || "Release");
         const safeDesc = escapeIcsText(`${item.type || "RELEASE"} - ${item.platform || ""}`);
         lines.push("BEGIN:VEVENT");
-        lines.push(foldIcsLine(`UID:${getFavKey(item)}-${idx}@dropdated.frikandel043.workers.dev`));
+        lines.push(foldIcsLine(`UID:${getFavKey(item)}-${idx}@releasestrackers.com`));
         lines.push(`DTSTAMP:${dtStamp}`);
         lines.push(`DTSTART;VALUE=DATE:${dtStart}`);
         lines.push(foldIcsLine(`SUMMARY:${safeSummary}`));
@@ -1611,7 +1602,7 @@
       const url = URL.createObjectURL(blob);
       const a = document.createElement("a");
       a.href = url;
-      a.download = "dropdated-calendar.ics";
+      a.download = "releasestrackers-calendar.ics";
       document.body.appendChild(a);
       a.click();
       document.body.removeChild(a);
@@ -1640,7 +1631,6 @@
     });
 
     document.getElementById("exportCalendarBtn").addEventListener("click", exportFavoritesToIcs);
-
 
     ["closeAccountBtn", "closeAccountDoneBtn"].forEach(id => {
       document.getElementById(id).addEventListener("click", () => {
