@@ -656,8 +656,8 @@
     function getActiveItems() {
       const today = getTodayLocalISO();
       const list = rawData[currentRegion] || [];
-      const recentCutoff = addDaysISO(today, -7);
-      return list.filter(item => item.date >= recentCutoff && isCuratedRelease(item));
+      const calendarHistoryCutoff = addDaysISO(today, -90);
+      return list.filter(item => item.date >= calendarHistoryCutoff && isCuratedRelease(item));
     }
 
     function buildSidebarFilters() {
@@ -1217,10 +1217,6 @@
           return hay.includes(q);
         });
 
-      if (currentView === "CALENDAR") {
-        filtered = filtered.filter(item => item.date >= today);
-      }
-
       if (currentView === "FAVORITES") {
         filtered = filtered.filter(item => favorites.has(getFavKey(item)));
       }
@@ -1229,13 +1225,13 @@
 
       if (currentView === "HOME") {
         statusBannerEl.textContent = `[${currentRegion}] Home · Hot This Week (Movies, Shows & VOD)`;
-        renderHomeSections(filtered);
+        renderHomeSections(filtered.filter(item => item.date >= addDaysISO(today, -7)));
         return;
       }
 
       if (currentView === "HOT") {
         statusBannerEl.textContent = `[${currentRegion}] Hot & Most Anticipated Releases`;
-        renderHotSections(filtered);
+        renderHotSections(filtered.filter(item => item.date >= today));
         return;
       }
 
