@@ -124,7 +124,7 @@ jobs:
           for page in range(1, 8):
               data = tmdb_get("/discover/movie", {
                   "sort_by": "popularity.desc",
-                  "primary_release_date.gte": (today_dt - timedelta(days=45)).isoformat(),
+                  "primary_release_date.gte": (today_dt - timedelta(days=90)).isoformat(),
                   "primary_release_date.lte": end_str,
                   "page": page
               })
@@ -208,7 +208,7 @@ jobs:
                   seen_types = set()
                   for r in entries:
                       r_date = (r.get("release_date") or "")[:10]
-                      if not r_date or r_date < (today_dt - timedelta(days=7)).isoformat() or r_date > end_str:
+                      if not r_date or r_date < (today_dt - timedelta(days=90)).isoformat() or r_date > end_str:
                           continue
                       r_type_num = r.get("type")
                       raw_note = r.get("note") or ""
