@@ -1,650 +1,1650 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ReleasesTrackers — International Release Tracker (US &amp; UK)</title>
-  <meta name="description" content="Track cinema, TV, VOD, and Blu-ray/4K UHD releases across US and UK markets with direct Amazon.com and Amazon.co.uk affiliate links." />
+  <title>Releasestrackers — Film, Serie, Show &amp; VOD Releases</title>
+  <meta name="description" content="Chronological release calendar and trending hot list for upcoming cinema movies, TV series, VOD/streaming drops, and 4K Blu-ray discs in the US and UK." />
+  <link rel="canonical" href="https://releasestrackers.com/" />
+  <meta property="og:title" content="Releasestrackers — Film, Serie, Show &amp; VOD Releases" />
+  <meta property="og:description" content="Track upcoming movies, TV series, VOD/streaming, and 4K Blu-ray release dates from today onward on Releasestrackers." />
+  <meta property="og:url" content="https://releasestrackers.com/" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="apple-touch-icon" href="/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
-    :root {
-      --bg: #0b0f17;
-      --panel: #121826;
-      --panel-2: #182133;
-      --border: rgba(148, 163, 184, 0.16);
-      --text: #e2e8f0;
-      --muted: #94a3b8;
-      --accent: #38bdf8;
-      --accent-2: #818cf8;
-    }
-    * { box-sizing: border-box; }
     body {
-      margin: 0;
-      background: radial-gradient(circle at top right, rgba(56, 189, 248, 0.08), transparent 40%), var(--bg);
-      color: var(--text);
-      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+      background-color: #090b10;
+      background-image: radial-gradient(circle at 18% 0%, rgba(147, 51, 234, 0.08), transparent 42%),
+                        radial-gradient(circle at 85% 12%, rgba(56, 189, 248, 0.06), transparent 45%);
+      color: #e5e7eb;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     }
-    .glass {
-      background: rgba(18, 24, 38, 0.86);
-      backdrop-filter: blur(12px);
-      border-color: var(--border);
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .custom-scroll::-webkit-scrollbar { width: 5px; }
+    .custom-scroll::-webkit-scrollbar-track { background: transparent; }
+    .custom-scroll::-webkit-scrollbar-thumb { background: rgba(113, 113, 122, 0.35); border-radius: 9999px; }
+    .custom-scroll::-webkit-scrollbar-thumb:hover { background: rgba(148, 163, 184, 0.55); }
+
+    /* Modern 2026 filter checkboxes */
+    input[type="checkbox"].rt-check {
+      appearance: none;
+      -webkit-appearance: none;
+      width: 1rem;
+      height: 1rem;
+      flex-shrink: 0;
+      border-radius: 0.375rem;
+      border: 1px solid rgba(113, 113, 122, 0.55);
+      background-color: rgba(24, 24, 27, 0.9);
+      display: inline-grid;
+      place-content: center;
+      cursor: pointer;
+      transition: all 140ms ease;
     }
-    .card {
-      background: var(--panel);
-      border: 1px solid var(--border);
-      transition: transform 0.16s ease, border-color 0.16s ease;
+    input[type="checkbox"].rt-check:hover {
+      border-color: rgba(56, 189, 248, 0.75);
+      background-color: rgba(39, 39, 42, 0.95);
     }
-    .card:hover {
-      transform: translateY(-2px);
-      border-color: rgba(56, 189, 248, 0.45);
+    input[type="checkbox"].rt-check:checked {
+      border-color: #38bdf8;
+      background: linear-gradient(135deg, #38bdf8 0%, #818cf8 100%);
     }
-    .btn-primary {
-      background: linear-gradient(135deg, var(--accent), var(--accent-2));
-      color: #06101d;
+    input[type="checkbox"].rt-check:checked::before {
+      content: "";
+      width: 0.55rem;
+      height: 0.55rem;
+      clip-path: polygon(14% 44%, 0 65%, 50% 100%, 100% 16%, 80% 0%, 43% 62%);
+      background-color: #090b10;
+    }
+    .rt-date-header {
+      font-family: "Plus Jakarta Sans", Inter, ui-sans-serif, system-ui, sans-serif;
+      color: #ffffff;
+      font-weight: 800;
+      letter-spacing: -0.015em;
+    }
+    .view-btn {
+      transition: background 180ms ease, color 180ms ease, box-shadow 180ms ease, transform 150ms ease;
+    }
+    .view-btn:hover {
+      background-image: linear-gradient(90deg, #38bdf8 0%, #818cf8 52%, #a855f7 100%);
+      color: #090b10 !important;
+      box-shadow: 0 10px 25px -5px rgba(168, 85, 247, 0.35);
+    }
+    .view-btn:hover svg,
+    .view-btn:hover span {
+      color: #090b10 !important;
+    }
+
+    .rt-tagline-gradient {
+      font-family: "Plus Jakarta Sans", Inter, ui-sans-serif, system-ui, sans-serif;
+      background: linear-gradient(90deg, #38bdf8 0%, #818cf8 52%, #a855f7 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
       font-weight: 700;
-    }
-    .btn-secondary {
-      background: var(--panel-2);
-      border: 1px solid var(--border);
-      color: var(--text);
-    }
-    .chip-active {
-      background: rgba(56, 189, 248, 0.16);
-      border-color: rgba(56, 189, 248, 0.6);
-      color: #e0f2fe;
+      letter-spacing: -0.01em;
     }
   </style>
 </head>
-<body class="min-h-screen flex flex-col">
-  <svg width="0" height="0" class="hidden" aria-hidden="true">
-    <defs>
-      <linearGradient id="rtGradIcon" x1="0%" y1="0%" x2="100%" y2="100%">
-        <stop offset="0%" stop-color="#38bdf8" />
-        <stop offset="100%" stop-color="#818cf8" />
-      </linearGradient>
-    </defs>
-  </svg>
+<body class="min-h-screen antialiased flex flex-col">
 
-  <header class="sticky top-0 z-30 glass border-b">
-    <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
-      <div class="flex items-center gap-3">
-        <div class="w-9 h-9 rounded-xl flex items-center justify-center bg-slate-900 border border-sky-400/40">
-          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none">
-            <rect x="3" y="4" width="18" height="16" rx="3" stroke="url(#rtGradIcon)" stroke-width="2.2" />
-            <path d="M10 9l5 3-5 3V9z" fill="url(#rtGradIcon)" />
-          </svg>
-        </div>
-        <div>
-          <div class="font-bold tracking-tight text-base leading-none">ReleasesTrackers</div>
-          <div class="text-xs text-slate-400 mt-0.5">International US &amp; UK Release Hub</div>
+  <!-- Sticky Top Bar -->
+  <header class="sticky top-0 z-30 border-b border-zinc-800/80 bg-[#0b0d12]/95 backdrop-blur-md">
+    <div class="mx-auto grid max-w-[1720px] grid-cols-1 md:grid-cols-12 items-center gap-3 sm:gap-4 px-4 sm:px-6 py-3.5">
+      <!-- Search on the left -->
+      <div class="md:col-span-4 order-2 md:order-1 flex justify-center md:justify-start">
+        <div class="relative w-full max-w-sm">
+          <span class="pointer-events-none absolute inset-y-0 left-3 flex items-center text-sky-400"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span>
+          <input
+            id="searchInput"
+            type="text"
+            placeholder="Search movies, TV series, networks..."
+            class="w-full rounded-lg border border-zinc-800 bg-zinc-900/90 pl-8 pr-3 py-2 text-sm text-white placeholder-zinc-500 focus:border-sky-400 focus:outline-none"
+          />
         </div>
       </div>
 
-      <nav class="flex items-center gap-1.5" aria-label="Primary views">
-        <button data-view="HOME" class="nav-btn px-3 py-1.5 rounded-lg text-sm font-medium border border-transparent hover:border-slate-700">Home</button>
-        <button data-view="CALENDAR" class="nav-btn px-3 py-1.5 rounded-lg text-sm font-medium border border-transparent hover:border-slate-700">Calendar</button>
-        <button data-view="HOT" class="nav-btn px-3 py-1.5 rounded-lg text-sm font-medium border border-transparent hover:border-slate-700">Hot</button>
-        <button data-view="FAVORITES" class="nav-btn px-3 py-1.5 rounded-lg text-sm font-medium border border-transparent hover:border-slate-700">Favorites <span id="favCount" class="ml-1 text-xs text-sky-400">0</span></button>
-      </nav>
+      <!-- Brand Logo centered -->
+      <div class="md:col-span-4 order-1 md:order-2 flex justify-center items-center">
+        <a href="/" class="flex items-center justify-center shrink-0 focus:outline-none py-0.5">
+          <img
+            src="/ReleasesTracker.com-Glossy-Media-Logo.png"
+            alt="Releasestrackers — Film, Serie, Show, VOD Releases"
+            class="h-16 sm:h-20 md:h-[88px] w-auto max-w-[280px] sm:max-w-[340px] md:max-w-[380px] object-contain transition-transform duration-150 hover:scale-[1.02]"
+          />
+        </a>
+      </div>
 
-      <div class="flex items-center gap-2">
-        <div class="inline-flex rounded-lg p-0.5 bg-slate-900 border border-slate-700/80" role="group" aria-label="Region switcher">
-          <button data-region="US" class="region-btn px-2.5 py-1 rounded-md text-xs font-semibold">US</button>
-          <button data-region="UK" class="region-btn px-2.5 py-1 rounded-md text-xs font-semibold">UK</button>
+      <!-- Region Switcher + Account Button on the right -->
+      <div class="md:col-span-4 order-3 flex items-center justify-end gap-2 shrink-0">
+        <div id="regionSwitch" class="inline-flex items-center rounded-lg border border-zinc-800 bg-zinc-900 p-0.5 text-xs font-semibold" role="group" aria-label="Region">
+          <button type="button" data-region="US" class="region-btn rounded-md bg-sky-400 px-2.5 py-1 text-zinc-950 font-bold transition">US</button>
+          <button type="button" data-region="UK" class="region-btn rounded-md px-2.5 py-1 text-zinc-300 hover:text-white transition">UK</button>
         </div>
-        <button id="openAccountBtn" class="btn-secondary px-3 py-1.5 rounded-lg text-xs font-semibold">Account &amp; ICS</button>
+        <button id="accountBtn" class="flex items-center gap-1.5 rounded-lg border border-zinc-800 bg-zinc-900 px-3 py-1.5 text-xs font-medium text-zinc-300 hover:border-zinc-700 hover:text-white">
+          <span class="text-sky-400 flex items-center"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span> <span class="hidden md:inline">Sign in</span>
+        </button>
       </div>
     </div>
   </header>
 
-  <div class="max-w-7xl w-full mx-auto px-4 py-6 flex-1 grid grid-cols-1 lg:grid-cols-12 gap-6">
-    <aside class="lg:col-span-3 space-y-5">
-      <div class="glass border rounded-2xl p-4 space-y-4">
-        <div>
-          <label for="searchInput" class="block text-xs uppercase tracking-wider text-slate-400 mb-1.5">Search</label>
-          <input id="searchInput" type="search" placeholder="Title, edition, platform..." class="w-full px-3 py-2 rounded-xl bg-slate-950/70 border border-slate-700 text-sm focus:outline-none focus:border-sky-400" />
-        </div>
+  <!-- Main Content + Right Filter Sidebar -->
+  <div class="mx-auto flex w-full max-w-[1720px] flex-1 flex-col lg:flex-row gap-6 px-4 sm:px-6 py-6">
 
-        <div>
-          <div class="text-xs uppercase tracking-wider text-slate-400 mb-2">Format</div>
-          <div id="typeFilters" class="flex flex-wrap gap-1.5"></div>
-        </div>
-
-        <div>
-          <div class="text-xs uppercase tracking-wider text-slate-400 mb-2">Edition / Platform</div>
-          <div id="platformFilters" class="flex flex-wrap gap-1.5"></div>
-        </div>
-
-        <button id="resetFiltersBtn" class="w-full btn-secondary py-2 rounded-xl text-xs font-semibold">Reset Filters</button>
+    <!-- Left / Center Chronological Timeline OR Hot View -->
+    <main class="min-w-0 flex-1">
+      <div class="mb-4 flex items-center justify-between lg:hidden">
+        <span class="text-xs text-zinc-400">Filter by format, platform or genre</span>
+        <button id="mobileFilterToggle" class="rounded-lg border border-zinc-800 bg-zinc-900 px-3 py-1.5 text-xs font-medium text-zinc-200 hover:bg-zinc-800">
+          Filters ▾
+        </button>
       </div>
 
-      <div class="glass border rounded-2xl p-4 text-xs text-slate-400 space-y-2">
-        <div class="font-semibold text-slate-200">Affiliate Disclosure</div>
-        <p>Outbound links may use <strong class="text-slate-200">Amazon.com (US)</strong> and <strong class="text-slate-200">Amazon.co.uk (UK)</strong> affiliate tags at no extra cost to you.</p>
+      <div id="timeline" class="space-y-9"></div>
+
+      <div id="sentinel" class="py-10 text-center text-xs text-zinc-500"></div>
+    </main>
+
+    <!-- Right Sidebar Filter Panel (Modern 2026 Collapsible Panel) -->
+    <aside id="filterSidebar" class="w-full lg:w-64 xl:w-72 shrink-0 space-y-3">
+      <!-- Moved Navigation Tabs: Home / Calendar / Hot / Favorites + Format Pills -->
+      <div class="rounded-2xl border border-white/10 bg-[#111520]/85 backdrop-blur-xl p-3 shadow-2xl space-y-2.5">
+        <div class="grid grid-cols-1 gap-1.5 rounded-xl border border-zinc-800 bg-zinc-900/90 p-1.5 text-sm font-semibold" id="viewModeSwitch">
+          <button data-view="HOME" class="view-btn min-h-[40px] w-full flex items-center justify-start gap-2.5 rounded-xl bg-gradient-to-r from-sky-400 via-indigo-400 to-purple-500 px-3.5 py-2 text-sm font-extrabold text-zinc-950 shadow-lg shadow-purple-500/20">
+            <span class="text-sky-300 flex items-center"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span> <span>Home</span>
+          </button>
+          <button data-view="CALENDAR" class="view-btn min-h-[40px] w-full flex items-center justify-start gap-2.5 rounded-xl px-3.5 py-2 text-sm font-semibold text-zinc-400 hover:text-white">
+            <span class="text-purple-300 flex items-center"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></span> <span>Release Calendar</span>
+          </button>
+          <button data-view="HOT" class="view-btn min-h-[40px] w-full flex items-center justify-start gap-2.5 rounded-xl px-3.5 py-2 text-sm font-semibold text-zinc-400 hover:text-white">
+            <span class="flex items-center"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="url(#rtGradIcon)"><defs><linearGradient id="rtGradIcon" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#a855f7"/></linearGradient></defs><path d="M12 2c1.5 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.2-4.5 2.5-6-.2 1.8.8 3 2.5 3C11.5 7.5 11.5 4.5 12 2z"/></svg></span> <span>Hot</span>
+          </button>
+          <button data-view="FAVORITES" class="view-btn min-h-[40px] w-full flex items-center justify-between gap-2.5 rounded-xl px-3.5 py-2 text-sm font-semibold text-zinc-400 hover:text-white">
+            <span class="flex items-center gap-2.5">
+              <span class="text-pink-400 flex items-center"><svg class="w-4 h-4 shrink-0 fill-current" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></span>
+              <span>Favorites</span>
+            </span>
+            <span id="favCountBadge" class="shrink-0 rounded-full bg-zinc-800 px-2 py-0.5 text-xs font-bold text-zinc-200">0</span>
+          </button>
+        </div>
+
+        <div class="flex flex-col gap-1.5 text-sm font-medium pt-0.5" id="topTypePills">
+          <button data-type="ALL" class="top-type-btn min-h-[38px] w-full inline-flex items-center justify-center rounded-full bg-sky-400 px-4 py-1.5 text-zinc-950 font-semibold">All</button>
+          <button data-type="CINEMA" class="top-type-btn min-h-[38px] w-full inline-flex items-center justify-center rounded-full bg-zinc-800/90 px-4 py-1.5 text-zinc-200 hover:bg-zinc-700">Movies</button>
+          <button data-type="TV" class="top-type-btn min-h-[38px] w-full inline-flex items-center justify-center rounded-full bg-zinc-800/90 px-4 py-1.5 text-zinc-200 hover:bg-zinc-700">TV Series</button>
+          <button data-type="VOD" class="top-type-btn min-h-[38px] w-full inline-flex items-center justify-center rounded-full bg-zinc-800/90 px-4 py-1.5 text-zinc-200 hover:bg-zinc-700">VOD / Digital</button>
+          <button data-type="BLURAY" class="top-type-btn min-h-[38px] w-full inline-flex items-center justify-center rounded-full bg-zinc-800/90 px-4 py-1.5 text-zinc-200 hover:bg-zinc-700">4K Blu-ray</button>
+        </div>
+
+        <div class="border-t border-white/[0.06] pt-2 text-center">
+          <span id="statusBanner" class="text-[11px] text-zinc-400">Loading releases...</span>
+        </div>
+      </div>
+
+      <div class="sticky top-28 rounded-2xl border border-white/10 bg-[#111520]/85 backdrop-blur-xl p-4 shadow-2xl space-y-3 max-h-[calc(100vh-8rem)] overflow-y-auto custom-scroll">
+        <div class="flex items-center justify-between border-b border-white/10 pb-3">
+          <div class="flex items-center">
+            <h2 class="text-lg sm:text-xl font-bold text-white tracking-tight">Filters</h2>
+          </div>
+          <button id="resetFiltersBtn" class="rounded-lg border border-white/10 bg-white/5 px-2.5 py-1 text-[11px] font-medium text-sky-300 transition hover:border-sky-400/40 hover:bg-sky-400/10 hover:text-sky-200">
+            Reset all
+          </button>
+        </div>
+
+        <!-- Dropdown 1: Curation -->
+        <details open class="group rounded-xl border border-white/[0.06] bg-white/[0.02] px-3 py-2.5 transition">
+          <summary class="flex cursor-pointer list-none items-center justify-between text-[11px] font-semibold uppercase tracking-wider text-zinc-300 hover:text-white">
+            <span>Curation</span>
+            <span class="text-zinc-500 transition-transform duration-200 group-open:rotate-180">▾</span>
+          </summary>
+          <div class="mt-2.5 pt-1">
+            <label class="flex items-center gap-2.5 cursor-pointer rounded-lg px-2 py-1.5 text-xs text-zinc-200 transition hover:bg-white/[0.05] hover:text-white">
+              <input type="checkbox" id="majorOnlyToggle" checked class="rt-check" />
+              <span>Major networks &amp; streamers only</span>
+            </label>
+          </div>
+        </details>
+
+        <!-- Dropdown 2: Format & Type -->
+        <details open class="group rounded-xl border border-white/[0.06] bg-white/[0.02] px-3 py-2.5 transition">
+          <summary class="flex cursor-pointer list-none items-center justify-between text-[11px] font-semibold uppercase tracking-wider text-zinc-300 hover:text-white">
+            <span>Format &amp; Type</span>
+            <span class="text-zinc-500 transition-transform duration-200 group-open:rotate-180">▾</span>
+          </summary>
+          <div class="mt-2.5 space-y-1 text-xs text-zinc-300" id="formatCheckboxes">
+            <label class="flex items-center gap-2.5 cursor-pointer rounded-lg px-2 py-1.5 transition hover:bg-white/[0.05] hover:text-white">
+              <input type="checkbox" value="CINEMA" checked class="fmt-cb rt-check" />
+              <span class="text-sky-400 flex items-center"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="2.18"/><line x1="7" y1="2" x2="7" y2="22"/><line x1="17" y1="2" x2="17" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/></svg></span> <span>Movies (Cinema)</span>
+            </label>
+            <label class="flex items-center gap-2.5 cursor-pointer rounded-lg px-2 py-1.5 transition hover:bg-white/[0.05] hover:text-white">
+              <input type="checkbox" value="TV" checked class="fmt-cb rt-check" />
+              <span class="text-purple-400 flex items-center"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="15" rx="2"/><polyline points="17 2 12 7 7 2"/></svg></span> <span>TV Series / Shows</span>
+            </label>
+            <label class="flex items-center gap-2.5 cursor-pointer rounded-lg px-2 py-1.5 transition hover:bg-white/[0.05] hover:text-white">
+              <input type="checkbox" value="VOD" checked class="fmt-cb rt-check" />
+              <span class="text-indigo-400 flex items-center"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg></span> <span>Digital / VOD</span>
+            </label>
+            <label class="flex items-center gap-2.5 cursor-pointer rounded-lg px-2 py-1.5 transition hover:bg-white/[0.05] hover:text-white">
+              <input type="checkbox" value="BLURAY" checked class="fmt-cb rt-check" />
+              <span class="text-fuchsia-400 flex items-center"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/></svg></span> <span>4K Blu-ray / Disc</span>
+            </label>
+          </div>
+        </details>
+
+        <!-- Dropdown 3: Platforms & Networks -->
+        <details open class="group rounded-xl border border-white/[0.06] bg-white/[0.02] px-3 py-2.5 transition">
+          <summary class="flex cursor-pointer list-none items-center justify-between text-[11px] font-semibold uppercase tracking-wider text-zinc-300 hover:text-white">
+            <span>Platforms &amp; Networks</span>
+            <span class="text-zinc-500 transition-transform duration-200 group-open:rotate-180">▾</span>
+          </summary>
+          <div class="mt-2.5 space-y-1 text-xs text-zinc-300 max-h-52 overflow-y-auto custom-scroll pr-1" id="platformCheckboxes"></div>
+        </details>
+
+        <!-- Dropdown 4: Genres -->
+        <details open class="group rounded-xl border border-white/[0.06] bg-white/[0.02] px-3 py-2.5 transition">
+          <summary class="flex cursor-pointer list-none items-center justify-between text-[11px] font-semibold uppercase tracking-wider text-zinc-300 hover:text-white">
+            <span>Genres</span>
+            <span class="text-zinc-500 transition-transform duration-200 group-open:rotate-180">▾</span>
+          </summary>
+          <div class="mt-2.5 space-y-1 text-xs text-zinc-300 max-h-52 overflow-y-auto custom-scroll pr-1" id="genreCheckboxes"></div>
+        </details>
       </div>
     </aside>
+  </div>
 
-    <main class="lg:col-span-9 space-y-5">
-      <div class="flex flex-wrap items-center justify-between gap-3">
-        <div>
-          <h1 id="viewTitle" class="text-2xl font-bold tracking-tight">Latest Releases</h1>
-          <p id="viewSubtitle" class="text-sm text-slate-400">Showing US store schedule with UK import alternatives.</p>
-        </div>
+  <!-- Detail Modal Pop-up -->
+  <div id="detailModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 p-4 backdrop-blur-sm">
+    <div class="relative w-full max-w-2xl overflow-hidden rounded-2xl border border-zinc-800 bg-[#11141c] shadow-2xl max-h-[90vh] flex flex-col">
+      <button id="closeModalBtn" class="absolute right-3 top-3 z-10 flex h-8 w-8 items-center justify-center rounded-full bg-zinc-900/90 text-zinc-300 hover:bg-zinc-800 hover:text-white">✕</button>
+      <div id="modalBody" class="overflow-y-auto custom-scroll p-5 sm:p-6 space-y-5"></div>
+    </div>
+  </div>
+
+  <!-- Account / Sign In & Personal Calendar Modal -->
+  <div id="accountModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 p-4 backdrop-blur-sm">
+    <div class="relative w-full max-w-lg rounded-2xl border border-zinc-800 bg-[#11141c] p-6 shadow-2xl space-y-4 max-h-[90vh] overflow-y-auto custom-scroll">
+      <button id="closeAccountBtn" class="absolute right-3 top-3 flex h-8 w-8 items-center justify-center rounded-full bg-zinc-900 text-zinc-400 hover:text-white">✕</button>
+      <div class="flex items-center justify-between gap-2 pr-8">
         <div class="flex items-center gap-2">
-          <select id="sortSelect" class="px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-sm">
-            <option value="date_asc">Release date (soonest)</option>
-            <option value="date_desc">Release date (latest)</option>
-            <option value="likes_desc">Most liked</option>
-            <option value="title_asc">Title (A–Z)</option>
-          </select>
+          <span class="text-sky-400 flex items-center"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span>
+          <h2 class="text-lg font-bold text-white">Account &amp; My Calendar</h2>
+        </div>
+        <span id="accountStatusBadge" class="rounded-full border border-zinc-700 bg-zinc-900 px-2.5 py-0.5 text-[11px] text-zinc-300">Guest mode</span>
+      </div>
+
+      <div id="signedOutView" class="space-y-3">
+        <p class="text-xs leading-relaxed text-zinc-300">
+          Sign in with your email address to activate a personal profile and view or export (.ics) your saved favorites as a personal calendar/watchlist. Hearts also work right away without signing in.
+        </p>
+        <form id="signInForm" class="flex flex-col sm:flex-row gap-2">
+          <input id="signInEmailInput" type="email" required placeholder="you@example.com"
+            class="flex-1 rounded-lg border border-zinc-700 bg-zinc-900 px-3 py-2 text-xs text-white placeholder-zinc-500 focus:border-sky-400 focus:outline-none" />
+          <button type="submit" class="rounded-lg bg-purple-600 px-4 py-2 text-xs font-semibold text-white hover:bg-purple-500 shrink-0">
+            Sign in
+          </button>
+        </form>
+      </div>
+
+      <div id="signedInView" class="hidden space-y-3">
+        <div class="flex items-center justify-between rounded-xl border border-zinc-800 bg-zinc-900/80 px-3.5 py-2.5 text-xs">
+          <div>
+            <p class="text-[11px] text-zinc-400">Signed in as</p>
+            <p id="activeUserEmail" class="font-semibold text-white"></p>
+          </div>
+          <button type="button" id="signOutBtn" class="rounded-lg border border-zinc-700 bg-zinc-800 px-2.5 py-1 text-[11px] font-medium text-zinc-200 hover:bg-zinc-700">
+            Sign out
+          </button>
+        </div>
+
+        <div class="space-y-2">
+          <div class="flex items-center justify-between">
+            <h3 class="text-xs font-bold uppercase tracking-wider text-sky-400">Your saved release calendar</h3>
+            <button type="button" id="exportCalendarBtn" class="rounded-md bg-sky-400/15 border border-sky-400/40 px-2.5 py-1 text-[11px] font-semibold text-sky-300 hover:bg-sky-400/25">
+              Download .ics calendar
+            </button>
+          </div>
+          <div id="personalCalendarList" class="space-y-1.5 max-h-52 overflow-y-auto custom-scroll pr-1"></div>
         </div>
       </div>
 
-      <div id="dataNotice" class="hidden rounded-xl border border-amber-400/40 bg-amber-500/10 px-4 py-3 text-sm text-amber-200"></div>
-      <div id="contentArea" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-4"></div>
-    </main>
-  </div>
-
-  <!-- Detail Modal -->
-  <div id="detailModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 p-4">
-    <div class="glass border rounded-2xl max-w-2xl w-full overflow-hidden">
-      <div class="flex items-center justify-between px-5 py-3.5 border-b border-slate-700/70">
-        <h2 id="modalTitle" class="font-bold text-lg"></h2>
-        <button id="closeModalBtn" class="text-slate-400 hover:text-white text-xl leading-none">&times;</button>
+      <div class="rounded-xl border border-zinc-800 bg-zinc-900/60 p-3 text-[11px] text-zinc-400">
+        For cross-device sync and email alerts, you can connect this later to a cloud database (such as Cloudflare D1) and an auth provider.
       </div>
-      <div id="modalBody" class="p-5 space-y-4 max-h-[80vh] overflow-y-auto"></div>
+
+      <button id="closeAccountDoneBtn" class="w-full rounded-lg bg-zinc-800 py-2 text-xs font-semibold text-white hover:bg-zinc-700">
+        Close
+      </button>
     </div>
   </div>
 
-  <!-- Account & ICS Modal -->
-  <div id="accountModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 p-4">
-    <div class="glass border rounded-2xl max-w-lg w-full overflow-hidden">
-      <div class="flex items-center justify-between px-5 py-3.5 border-b border-slate-700/70">
-        <h2 class="font-bold text-lg">Account &amp; Calendar Export</h2>
-        <button id="closeAccountBtn" class="text-slate-400 hover:text-white text-xl leading-none">&times;</button>
+  <!-- AVG / Cookie Consent Banner -->
+  <div id="cookieBanner" class="fixed bottom-4 left-4 right-4 z-40 mx-auto max-w-2xl hidden rounded-2xl border border-zinc-700/90 bg-[#121620]/95 p-4 shadow-2xl backdrop-blur-md">
+    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+      <div class="space-y-1">
+        <p class="text-xs font-bold text-white">Privacy &amp; Cookies (GDPR)</p>
+        <p class="text-[11px] leading-relaxed text-zinc-300">
+          We use functional browser storage for your favorites and calendar preferences. Affiliate links and future ads (such as AdSense) may also set tracking cookies if you consent.
+        </p>
       </div>
-      <div id="accountBody" class="p-5 space-y-4 text-sm"></div>
+      <div class="flex items-center gap-2 shrink-0">
+        <button id="cookieRejectBtn" class="rounded-lg border border-zinc-700 bg-zinc-900 px-3 py-1.5 text-xs font-medium text-zinc-300 hover:bg-zinc-800 hover:text-white">
+          Functional only
+        </button>
+        <button id="cookieAcceptBtn" class="rounded-lg bg-sky-400 px-3 py-1.5 text-xs font-semibold text-zinc-950 hover:bg-sky-300">
+          Accept all
+        </button>
+      </div>
     </div>
   </div>
 
-  <!-- Cookie Banner -->
-  <div id="cookieBanner" class="fixed bottom-4 left-4 right-4 z-40 max-w-3xl mx-auto glass border rounded-2xl p-4 flex flex-wrap items-center justify-between gap-3">
-    <p class="text-xs text-slate-300">We use local storage for your US/UK region, favorites, and affiliate preferences.</p>
-    <div class="flex gap-2">
-      <button id="acceptCookiesBtn" class="btn-primary px-3.5 py-1.5 rounded-lg text-xs">Got it</button>
-    </div>
-  </div>
+  <!-- Footer -->
+  <footer class="border-t border-zinc-900 py-6 px-4 text-center text-xs text-zinc-500 space-y-1.5">
+    <p>&copy; <span id="footerYear"></span> Releasestrackers — Film, Serie, Show &amp; VOD Releases. Powered by TMDB.</p>
+    <p class="text-[11px] text-zinc-500/90">
+      Affiliate disclosure: As an Amazon Associate, Releasestrackers may earn from qualifying purchases made through Amazon links. ·
+      <button type="button" id="openCookieSettingsBtn" class="underline hover:text-zinc-300">Cookie settings</button>
+    </p>
+  </footer>
 
   <script>
-    const AFFILIATE_TAGS = Object.freeze({
-      US: 'REPLACE_US_TAG-20',
-      UK: 'REPLACE_UK_TAG-21'
-    });
+    const AMAZON_TAG_US = "releasestrackers-20";
+    const AMAZON_TAG_UK = "releasestrackers-21"; // Vervang door je echte Amazon UK Associates-tag
+    const FAV_STORAGE_KEY = "releasestrackers_favorites_v1";
 
-    const REGION_META = Object.freeze({
-      US: { code: 'US', store: 'Amazon.com', domain: 'www.amazon.com', tag: AFFILIATE_TAGS.US },
-      UK: { code: 'UK', store: 'Amazon.co.uk', domain: 'www.amazon.co.uk', tag: AFFILIATE_TAGS.UK }
-    });
+    const MAJOR_PLATFORMS = [
+      "netflix",
+      "hbo",
+      "max",
+      "hbo max",
+      "amazon prime video",
+      "prime video",
+      "apple tv+",
+      "apple tv",
+      "peacock",
+      "disney+",
+      "disney plus",
+      "hulu",
+      "paramount+",
+      "paramount plus",
+      "skyshowtime",
+      "videoland",
+      "nbc",
+      "cbs",
+      "abc",
+      "fox",
+      "fx",
+      "amc",
+      "showtime",
+      "starz",
+      "britbox"
+    ];
 
-    const FALLBACK_DATA = {
-      US: [
-        {
-          id: 'us-dune-4k',
-          title: 'Dune: Part Two (4K UHD Steelbook)',
-          type: 'BLURAY',
-          platform: '4K UHD',
-          release_date: '2026-07-14',
-          poster_url: 'https://image.tmdb.org/t/p/w500/1pdfLvkbY9ohJlCjQH2CZjjYVvJ.jpg',
-          trailer_key: 'Way9Dexny3w',
-          amazon_us_url: 'https://www.amazon.com/dp/B0CV4L6G7H',
-          amazon_uk_url: 'https://www.amazon.co.uk/dp/B0CV4L6G7H',
-          likes: 42
-        },
-        {
-          id: 'us-severance-s2',
-          title: 'Severance: Season 2',
-          type: 'TV',
-          platform: 'Streaming / VOD',
-          release_date: '2026-08-04',
-          poster_url: 'https://image.tmdb.org/t/p/w500/lFf6LLrQjYldCZn4mFmwhhJLZEo.jpg',
-          trailer_key: 'xj2bOBhPTks',
-          amazon_us_url: 'https://www.amazon.com/s?k=Severance+Season+2',
-          amazon_uk_url: 'https://www.amazon.co.uk/s?k=Severance+Season+2',
-          likes: 31
-        }
-      ],
-      UK: [
-        {
-          id: 'uk-dune-4k',
-          title: 'Dune: Part Two (UK Collector Edition)',
-          type: 'BLURAY',
-          platform: '4K UHD',
-          release_date: '2026-07-20',
-          poster_url: 'https://image.tmdb.org/t/p/w500/1pdfLvkbY9ohJlCjQH2CZjjYVvJ.jpg',
-          trailer_key: 'Way9Dexny3w',
-          amazon_uk_url: 'https://www.amazon.co.uk/dp/B0CV4L6G7H',
-          amazon_us_url: 'https://www.amazon.com/dp/B0CV4L6G7H',
-          likes: 27
-        },
-        {
-          id: 'uk-28-years',
-          title: '28 Years Later (UK Blu-ray)',
-          type: 'CINEMA',
-          platform: 'Blu-ray',
-          release_date: '2026-09-11',
-          poster_url: 'https://image.tmdb.org/t/p/w500/mIg1qCKwRGZexc2dQZ3T6mZ1gMI.jpg',
-          trailer_key: 'mcvqOUtcOD8',
-          amazon_uk_url: 'https://www.amazon.co.uk/s?k=28+Years+Later+Blu-ray',
-          amazon_us_url: 'https://www.amazon.com/s?k=28+Years+Later+Blu-ray',
-          likes: 19
-        }
-      ]
-    };
+    const MIN_POPULARITY = 8;
 
-    const state = {
-      region: 'US',
-      view: 'HOME',
-      type: 'ALL',
-      platform: 'ALL',
-      search: '',
-      sort: 'date_asc',
-      data: { US: [], UK: [] },
-      favorites: new Set(),
-      likes: {},
-      usingFallback: false,
-      loadedEmpty: false
-    };
-
-    function escapeHtml(val) {
-      return String(val ?? '')
-        .replace(/&/g, '&amp;')
-        .replace(/</g, '&lt;')
-        .replace(/>/g, '&gt;')
-        .replace(/"/g, '&quot;')
-        .replace(/'/g, '&#39;');
-    }
-
-    function normalizeRegion(val) {
-      return String(val || '').trim().toUpperCase() === 'UK' ? 'UK' : 'US';
-    }
-
-    function loadStorage() {
-      const params = new URLSearchParams(window.location.search);
-      const urlRegion = params.get('region');
-      try {
-        const savedRegion = localStorage.getItem('rt_region');
-        state.region = normalizeRegion(urlRegion || savedRegion || 'US');
-        const favs = JSON.parse(localStorage.getItem('rt_favorites') || '[]');
-        if (Array.isArray(favs)) state.favorites = new Set(favs);
-        const likes = JSON.parse(localStorage.getItem('rt_likes') || '{}');
-        if (likes && typeof likes === 'object') state.likes = likes;
-        if (localStorage.getItem('rt_cookie_ok') === '1') {
-          document.getElementById('cookieBanner').classList.add('hidden');
-        }
-      } catch (_) {}
-    }
-
-    function saveStorage() {
-      try {
-        localStorage.setItem('rt_region', state.region);
-        localStorage.setItem('rt_favorites', JSON.stringify([...state.favorites]));
-        localStorage.setItem('rt_likes', JSON.stringify(state.likes));
-      } catch (_) {}
-    }
-
-    function buildAmazonUrl(rawUrl, region, title) {
-      const meta = REGION_META[normalizeRegion(region)];
-      const fallbackSearch = `https://${meta.domain}/s?k=${encodeURIComponent(title || '')}`;
-      const target = rawUrl || fallbackSearch;
-      try {
-        const url = new URL(target);
-        if (meta.tag && !meta.tag.startsWith('REPLACE_')) {
-          url.searchParams.set('tag', meta.tag);
-        } else if (meta.tag) {
-          url.searchParams.set('tag', meta.tag);
-        }
-        return url.toString();
-      } catch (_) {
-        return `${fallbackSearch}&tag=${encodeURIComponent(meta.tag)}`;
-      }
-    }
-
-    function getAffiliatePair(item) {
-      const active = normalizeRegion(state.region);
-      const other = active === 'US' ? 'UK' : 'US';
-      const usRaw = item.amazon?.us_url || item.amazon_us_url || '';
-      const ukRaw = item.amazon?.uk_url || item.amazon_uk_url || '';
-
-      const primary = {
-        region: active,
-        label: `${REGION_META[active].store} (${active})`,
-        href: buildAmazonUrl(active === 'US' ? usRaw : ukRaw, active, item.title)
-      };
-      const secondary = {
-        region: other,
-        label: `Also on ${REGION_META[other].store} (${other})`,
-        href: buildAmazonUrl(other === 'US' ? usRaw : ukRaw, other, item.title)
-      };
-      return { primary, secondary };
-    }
+    let rawData = { US: [], UK: [] };
+    let currentRegion = "US";
+    let currentView = "HOME";
+    let majorOnly = true;
+    let searchQuery = "";
+    let selectedFormats = new Set(["CINEMA", "TV", "VOD", "BLURAY"]);
+    let selectedPlatforms = new Set();
+    let selectedGenres = new Set();
+    let favorites = new Set(JSON.parse(localStorage.getItem(FAV_STORAGE_KEY) || "[]"));
+    let globalLikes = {};
 
     function getLikeCount(item) {
-      const base = Number(item.likes || 0);
-      const delta = Number(state.likes[item.id] || 0);
-      return Math.max(0, base + delta);
+      const k = getFavKey(item);
+      const serverCount = typeof globalLikes[k] === "number" ? globalLikes[k] : 0;
+      return serverCount;
+    }
+
+    async function fetchLikesForItems(itemsList) {
+      if (!itemsList || itemsList.length === 0) return;
+      const uniqueKeys = [...new Set(itemsList.map(getFavKey))].slice(0, 120);
+      if (uniqueKeys.length === 0) return;
+      try {
+        const res = await fetch("/api/likes?keys=" + encodeURIComponent(uniqueKeys.join(",")));
+        if (!res.ok) return;
+        const data = await res.json();
+        if (data.counts && typeof data.counts === "object") {
+          globalLikes = { ...globalLikes, ...data.counts };
+        }
+      } catch (_) {}
+    }
+
+    async function syncLikeDelta(item, delta) {
+      const k = getFavKey(item);
+      const prev = typeof globalLikes[k] === "number" ? globalLikes[k] : 0;
+      globalLikes[k] = Math.max(0, prev + delta);
+      try {
+        const res = await fetch("/api/likes", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ key: k, delta })
+        });
+        if (res.ok) {
+          const data = await res.json();
+          if (data.ok && typeof data.count === "number") {
+            globalLikes[k] = data.count;
+            render();
+          }
+        }
+      } catch (_) {}
+    }
+
+    const timelineEl = document.getElementById("timeline");
+    const statusBannerEl = document.getElementById("statusBanner");
+    const sentinelEl = document.getElementById("sentinel");
+    document.getElementById("footerYear").textContent = new Date().getFullYear();
+
+    function isMajorPlatform(platformName) {
+      if (!platformName) return false;
+      const lower = platformName.toLowerCase().trim();
+      return MAJOR_PLATFORMS.some(p => lower === p || lower.includes(p));
+    }
+
+    function isCuratedRelease(item) {
+      if (!majorOnly) return true;
+      if (item.type === "BLURAY") return true;
+      const popOk = (item.popularity || 0) >= MIN_POPULARITY;
+      if (item.type === "TV") {
+        return isMajorPlatform(item.platform) && (item.popularity || 0) >= 4;
+      }
+      if (item.type === "VOD") {
+        return isMajorPlatform(item.platform) || popOk;
+      }
+      return isMajorPlatform(item.platform) || popOk;
+    }
+
+    function saveFavorites() {
+      localStorage.setItem(FAV_STORAGE_KEY, JSON.stringify([...favorites]));
+      document.getElementById("favCountBadge").textContent = favorites.size;
+    }
+
+    function getReleaseVariants(item, pool = null) {
+      const source = Array.isArray(pool) ? pool : getActiveItems();
+      const map = new Map();
+      source.forEach(x => {
+        if (x.tmdb_id === item.tmdb_id && x.media_type === item.media_type) {
+          const key = `${x.type || ""}__${x.platform || ""}__${x.date || ""}`;
+          if (!map.has(key)) map.set(key, x);
+        }
+      });
+      if (map.size === 0 && item) {
+        map.set(`${item.type || ""}__${item.platform || ""}__${item.date || ""}`, item);
+      }
+      return Array.from(map.values()).sort((a, b) => {
+        if (a.date !== b.date) return (a.date || "").localeCompare(b.date || "");
+        return (a.type || "").localeCompare(b.type || "");
+      });
+    }
+
+    function renderMultiReleaseBar(item, pool = null) {
+      const variants = getReleaseVariants(item, pool);
+      if (!variants || variants.length <= 1) return "";
+      const pills = variants.map(v => {
+        const vb = badgeInfo(v.type);
+        const vWhere = getWhereBadge(v);
+        const shortPlat = (v.platform || vWhere.text || v.type || "").replace(/^Cinema \((.*)\)$/, "$1");
+        const sameDay = v.date === item.date;
+        const label = sameDay ? `${vb.label} · ${shortPlat}` : `${vb.label} · ${shortPlat} (${formatShortDate(v.date)})`;
+        return `<span class="inline-flex items-center gap-1 rounded-md border border-sky-400/30 bg-sky-400/10 px-1.5 py-0.5 text-[10px] font-bold text-sky-200" title="${v.title} — ${vb.label} on ${vWhere.text} (${formatDateHeader(v.date)})">${label}</span>`;
+      }).join("");
+      return `
+        <div class="mt-2 rounded-lg border border-sky-400/20 bg-sky-500/[0.06] p-1.5 space-y-1">
+          <div class="flex items-center justify-between text-[9px] font-bold uppercase tracking-wider text-sky-300/90">
+            <span>All Releases (${variants.length})</span>
+            <span class="text-purple-300">Same Date / Formats</span>
+          </div>
+          <div class="flex flex-wrap gap-1">${pills}</div>
+        </div>
+      `;
+    }
+
+    function getFavKey(item) {
+      return `${item.media_type}_${item.tmdb_id}`;
+    }
+
+    function toggleFavorite(item) {
+      const k = getFavKey(item);
+      const wasFav = favorites.has(k);
+      if (wasFav) {
+        favorites.delete(k);
+        syncLikeDelta(item, -1);
+      } else {
+        favorites.add(k);
+        syncLikeDelta(item, 1);
+      }
+      saveFavorites();
+      render();
+    }
+
+    function getTodayLocalISO() {
+      const now = new Date();
+      const y = now.getFullYear();
+      const m = String(now.getMonth() + 1).padStart(2, "0");
+      const d = String(now.getDate()).padStart(2, "0");
+      return `${y}-${m}-${d}`;
+    }
+
+    function addDaysISO(isoDate, days) {
+      const dt = new Date(isoDate + "T00:00:00");
+      dt.setDate(dt.getDate() + days);
+      const y = dt.getFullYear();
+      const m = String(dt.getMonth() + 1).padStart(2, "0");
+      const d = String(dt.getDate()).padStart(2, "0");
+      return `${y}-${m}-${d}`;
+    }
+
+    function formatDateHeader(dateStr) {
+      const today = getTodayLocalISO();
+      const tomorrow = addDaysISO(today, 1);
+      const dateObj = new Date(dateStr + "T00:00:00");
+      const formatted = dateObj.toLocaleDateString("en-US", {
+        weekday: "short",
+        month: "short",
+        day: "numeric",
+        year: "numeric"
+      });
+      if (dateStr === today) return `TODAY — ${formatted}`;
+      if (dateStr === tomorrow) return `TOMORROW — ${formatted}`;
+      return formatted;
+    }
+
+    function formatShortDate(dateStr) {
+      const dateObj = new Date(dateStr + "T00:00:00");
+      return dateObj.toLocaleDateString("en-US", { month: "short", day: "numeric" });
+    }
+
+    function getAmazonUrl(title, type) {
+      const isUK = currentRegion === "UK";
+      const domain = isUK ? "https://www.amazon.co.uk/s" : "https://www.amazon.com/s";
+      const tag = isUK ? AMAZON_TAG_UK : AMAZON_TAG_US;
+      const cleanTitle = (title || "").replace(/\s*\(\d{4}\)\s*$/, "").trim();
+      let suffix = "movie";
+      if (type === "BLURAY") suffix = "4K UHD Blu-ray";
+      else if (type === "TV") suffix = "TV series";
+      else if (type === "VOD") suffix = "Prime Video";
+      else if (type === "CINEMA") suffix = "movie";
+      const q = encodeURIComponent(`${cleanTitle} ${suffix}`.trim());
+      return `${domain}?k=${q}&tag=${tag}`;
+    }
+
+    function getAffiliateCtaText(type) {
+      if (type === "BLURAY") return "Pre-order 4K";
+      if (type === "VOD") return "Watch / VOD on Amazon";
+      if (type === "TV") return "View Series on Amazon";
+      return "Check on Amazon";
+    }
+
+    function badgeInfo(type) {
+      if (type === "CINEMA") return { label: "CINEMA", cls: "bg-rose-600 text-white border-rose-400/60 shadow-sm" };
+      if (type === "TV") return { label: "TV SERIES", cls: "bg-purple-600 text-white border-purple-400/60 shadow-sm" };
+      if (type === "BLURAY") return { label: "4K BLU-RAY", cls: "bg-amber-500 text-zinc-950 border-amber-300/80 shadow-sm" };
+      return { label: "VOD", cls: "bg-sky-500 text-zinc-950 border-sky-300/80 shadow-sm" };
+    }
+
+    function getWhereBadge(item) {
+      const plat = (item.platform || "").trim();
+      if (item.type === "CINEMA") {
+        return { icon: `<svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="2.18"/><line x1="7" y1="2" x2="7" y2="22"/><line x1="17" y1="2" x2="17" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/></svg>`, text: plat && plat !== "In Theaters" ? `Cinema (${plat})` : "Cinema" };
+      }
+      if (item.type === "BLURAY") {
+        return { icon: `<svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/></svg>`, text: plat && plat !== "4K Ultra HD / Blu-ray" ? plat : "4K Blu-ray / Disc" };
+      }
+      if (item.type === "VOD") {
+        return { icon: `<svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>`, text: plat && plat !== "Digital / VOD" ? plat : "VOD / Digital" };
+      }
+      return { icon: `<svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="15" rx="2"/><polyline points="17 2 12 7 7 2"/></svg>`, text: plat || "TV / Streaming" };
+    }
+
+    function getEffectivePopularity(item) {
+      let score = Number(item.popularity || 0);
+      const likes = getLikeCount(item);
+      const major = isMajorPlatform(item.platform);
+      const isMovie = item.media_type === "movie" || item.type === "CINEMA";
+      const titleLower = (item.title || "").toLowerCase();
+      const isRaygun = titleLower.includes("raygun") || titleLower.includes("ray gun");
+
+      if (isMovie && !major && score < 30) {
+        score = score * 0.55;
+      }
+
+      if (item.type === "VOD") {
+        score += major ? 34 : 24;
+        if (isRaygun) score += 28;
+      }
+
+      if (likes > 0) {
+        score += likes * 110;
+      }
+      return score;
+    }
+
+    function getHotBadge(itemOrPop) {
+      let pop = 0;
+      let isVod = false;
+      let isMajor = false;
+      if (typeof itemOrPop === "object" && itemOrPop !== null) {
+        pop = getEffectivePopularity(itemOrPop);
+        isVod = itemOrPop.type === "VOD";
+        isMajor = isMajorPlatform(itemOrPop.platform);
+      } else {
+        pop = Number(itemOrPop || 0);
+      }
+      if (!pop || pop < 28) return null;
+
+      const flame1 = `<span class="inline-flex items-center text-sky-300"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="url(#rtGradIcon)"><defs><linearGradient id="rtGradIcon" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#a855f7"/></linearGradient></defs><path d="M12 2c1.5 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.2-4.5 2.5-6-.2 1.8.8 3 2.5 3C11.5 7.5 11.5 4.5 12 2z"/></svg></span>`;
+      const flame2 = `<span class="inline-flex items-center -space-x-1"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="url(#rtGradIcon)"><defs><linearGradient id="rtGradIcon" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#a855f7"/></linearGradient></defs><path d="M12 2c1.5 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.2-4.5 2.5-6-.2 1.8.8 3 2.5 3C11.5 7.5 11.5 4.5 12 2z"/></svg><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="url(#rtGradIcon)"><defs><linearGradient id="rtGradIcon" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#a855f7"/></linearGradient></defs><path d="M12 2c1.5 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.2-4.5 2.5-6-.2 1.8.8 3 2.5 3C11.5 7.5 11.5 4.5 12 2z"/></svg></span>`;
+      const flame3 = `<span class="inline-flex items-center -space-x-1.5"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="url(#rtGradIcon)"><defs><linearGradient id="rtGradIcon" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#a855f7"/></linearGradient></defs><path d="M12 2c1.5 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.2-4.5 2.5-6-.2 1.8.8 3 2.5 3C11.5 7.5 11.5 4.5 12 2z"/></svg><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="url(#rtGradIcon)"><defs><linearGradient id="rtGradIcon" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#a855f7"/></linearGradient></defs><path d="M12 2c1.5 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.2-4.5 2.5-6-.2 1.8.8 3 2.5 3C11.5 7.5 11.5 4.5 12 2z"/></svg><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="url(#rtGradIcon)"><defs><linearGradient id="rtGradIcon" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#a855f7"/></linearGradient></defs><path d="M12 2c1.5 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.2-4.5 2.5-6-.2 1.8.8 3 2.5 3C11.5 7.5 11.5 4.5 12 2z"/></svg></span>`;
+
+      if (pop >= 195 && (isMajor || pop >= 240)) {
+        return { html: `${flame3}<span>Hot</span>`, cls: "border-purple-400/40 bg-gradient-to-r from-sky-400/15 to-purple-500/20 text-purple-200" };
+      }
+      if (pop >= 85 || (isVod && pop >= 62)) {
+        return { html: `${flame2}<span>Hot</span>`, cls: "border-indigo-400/35 bg-indigo-500/15 text-indigo-200" };
+      }
+      if (pop >= 28 || (isVod && pop >= 24)) {
+        return { html: `${flame1}<span>Hot</span>`, cls: "border-sky-400/35 bg-sky-400/15 text-sky-200" };
+      }
+      return null;
     }
 
     function getActiveItems() {
-      const list = state.data[state.region];
-      if (Array.isArray(list) && list.length > 0) return list;
-      return state.region === 'UK' && Array.isArray(state.data.US) ? state.data.US : [];
-    }
-
-    function getAllItems() {
-      return [...(state.data.US || []), ...(state.data.UK || [])];
-    }
-
-    function getFilteredItems() {
-      let items = state.view === 'FAVORITES' ? getAllItems().filter((i) => state.favorites.has(i.id)) : getActiveItems().slice();
-
-      if (state.type !== 'ALL') {
-        items = items.filter((i) => (i.type || '').toUpperCase() === state.type);
-      }
-      if (state.platform !== 'ALL') {
-        items = items.filter((i) => (i.platform || '') === state.platform);
-      }
-      if (state.search.trim()) {
-        const q = state.search.trim().toLowerCase();
-        items = items.filter((i) =>
-          String(i.title || '').toLowerCase().includes(q) ||
-          String(i.platform || '').toLowerCase().includes(q) ||
-          String(i.type || '').toLowerCase().includes(q)
-        );
-      }
-      if (state.view === 'HOT') {
-        items.sort((a, b) => getLikeCount(b) - getLikeCount(a));
-      } else if (state.sort === 'date_desc') {
-        items.sort((a, b) => String(b.release_date || '').localeCompare(String(a.release_date || '')));
-      } else if (state.sort === 'likes_desc') {
-        items.sort((a, b) => getLikeCount(b) - getLikeCount(a));
-      } else if (state.sort === 'title_asc') {
-        items.sort((a, b) => String(a.title || '').localeCompare(String(b.title || '')));
-      } else {
-        items.sort((a, b) => String(a.release_date || '').localeCompare(String(b.release_date || '')));
-      }
-      return items;
+      const today = getTodayLocalISO();
+      const regionKey = (currentRegion === "UK" && !rawData.UK && rawData.GB) ? "GB" : currentRegion;
+      const list = (rawData[regionKey] && rawData[regionKey].length > 0)
+        ? rawData[regionKey]
+        : ((rawData.US && rawData.US.length > 0) ? rawData.US : (rawData.UK || rawData.GB || []));
+      return list.filter(item => item.date >= today && isCuratedRelease(item));
     }
 
     function buildSidebarFilters() {
-      const items = getActiveItems();
-      const types = ['ALL', ...new Set(items.map((i) => (i.type || '').toUpperCase()).filter(Boolean))];
-      const platforms = ['ALL', ...new Set(items.map((i) => i.platform).filter(Boolean))];
+      const items = getActiveItems().filter(item => selectedFormats.has(item.type));
+      const platformCounts = {};
+      const genreCounts = {};
 
-      if (!types.includes(state.type)) state.type = 'ALL';
-      if (!platforms.includes(state.platform)) state.platform = 'ALL';
+      items.forEach(item => {
+        if (item.platform) {
+          platformCounts[item.platform] = (platformCounts[item.platform] || 0) + 1;
+        }
+        (item.genres || []).forEach(g => {
+          genreCounts[g] = (genreCounts[g] || 0) + 1;
+        });
+      });
 
-      document.getElementById('typeFilters').innerHTML = types.map((t) =>
-        `<button data-type="${escapeHtml(t)}" class="type-btn px-2.5 py-1 rounded-lg text-xs border border-slate-700 ${state.type === t ? 'chip-active' : 'bg-slate-900/70 text-slate-300'}">${escapeHtml(t)}</button>`
-      ).join('');
+      const platEl = document.getElementById("platformCheckboxes");
+      const sortedPlats = Object.entries(platformCounts).sort((a, b) => b[1] - a[1]);
+      platEl.innerHTML = sortedPlats.length > 0
+        ? sortedPlats.map(([plat, count]) => `
+            <label class="flex items-center justify-between gap-2 cursor-pointer rounded-lg px-2 py-1.5 transition hover:bg-white/[0.05] hover:text-white">
+              <span class="flex items-center gap-2.5 truncate">
+                <input type="checkbox" value="${plat}" ${selectedPlatforms.has(plat) ? "checked" : ""} class="plat-cb rt-check" />
+                <span class="truncate">${plat}</span>
+              </span>
+              <span class="rounded-md bg-white/[0.06] px-1.5 py-0.5 text-[10px] font-medium text-zinc-400">${count}</span>
+            </label>
+          `).join("")
+        : `<p class="px-2 py-1 text-[11px] text-zinc-500">No platforms for selected type</p>`;
 
-      document.getElementById('platformFilters').innerHTML = platforms.map((p) =>
-        `<button data-platform="${escapeHtml(p)}" class="plat-btn px-2.5 py-1 rounded-lg text-xs border border-slate-700 ${state.platform === p ? 'chip-active' : 'bg-slate-900/70 text-slate-300'}">${escapeHtml(p)}</button>`
-      ).join('');
+      const genEl = document.getElementById("genreCheckboxes");
+      genEl.innerHTML = Object.entries(genreCounts)
+        .sort((a, b) => b[1] - a[1])
+        .map(([gen, count]) => `
+          <label class="flex items-center justify-between gap-2 cursor-pointer rounded-lg px-2 py-1.5 transition hover:bg-white/[0.05] hover:text-white">
+            <span class="flex items-center gap-2.5 truncate">
+              <input type="checkbox" value="${gen}" ${selectedGenres.has(gen) ? "checked" : ""} class="gen-cb rt-check" />
+              <span class="truncate">${gen}</span>
+            </span>
+            <span class="rounded-md bg-white/[0.06] px-1.5 py-0.5 text-[10px] font-medium text-zinc-400">${count}</span>
+          </label>
+        `).join("");
     }
 
-    function renderHeaderState() {
-      document.querySelectorAll('.region-btn').forEach((btn) => {
-        const active = btn.dataset.region === state.region;
-        btn.className = `region-btn px-2.5 py-1 rounded-md text-xs font-semibold ${active ? 'bg-sky-400 text-slate-950' : 'text-slate-300 hover:text-white'}`;
-      });
-      document.querySelectorAll('.nav-btn').forEach((btn) => {
-        const active = btn.dataset.view === state.view;
-        btn.className = `nav-btn px-3 py-1.5 rounded-lg text-sm font-medium border ${active ? 'chip-active' : 'border-transparent text-slate-300 hover:border-slate-700'}`;
-      });
-      document.getElementById('favCount').textContent = String(state.favorites.size);
+    function createCardElement(item, options = {}) {
+      const { showDateOnCard = false, isSpotlight = false } = options;
+      const b = badgeInfo(item.type);
+      const where = getWhereBadge(item);
+      const affUrl = getAmazonUrl(item.title, item.type);
+      const ctaText = getAffiliateCtaText(item.type);
+      const isFav = favorites.has(getFavKey(item));
+      const hot = getHotBadge(item);
 
-      const titles = {
-        HOME: ['Latest Releases', `Showing ${state.region} store schedule with cross-region Amazon links.`],
-        CALENDAR: ['Release Calendar', `Grouped by release date for ${state.region}.`],
-        HOT: ['Trending / Hot', `Most liked releases across ${state.region}.`],
-        FAVORITES: ['Saved Favorites', 'Your bookmarked releases across US & UK.']
+      const card = document.createElement("article");
+      card.className = isSpotlight
+        ? "group md:col-span-2 flex flex-col sm:flex-row overflow-hidden rounded-xl border border-amber-500/35 bg-gradient-to-br from-zinc-900 via-zinc-900/90 to-zinc-950 transition hover:border-purple-500/70 cursor-pointer shadow-lg"
+        : "group flex flex-col overflow-hidden rounded-xl border border-zinc-800/80 bg-zinc-900/50 transition hover:border-purple-500/50 hover:bg-zinc-900 cursor-pointer";
+
+      const posterWrapperClass = isSpotlight
+        ? "relative aspect-[2/3] w-full sm:aspect-auto sm:w-[70%] md:w-[72%] shrink-0 overflow-hidden bg-zinc-800"
+        : "relative aspect-[2/3] w-full overflow-hidden bg-zinc-800";
+
+      card.innerHTML = `
+        <div class="${posterWrapperClass}">
+          <img src="${item.poster}" alt="${item.title}" loading="lazy" class="h-full w-full object-cover transition duration-300 group-hover:scale-105" />
+          <span class="absolute left-2 top-2 rounded border px-2 py-0.5 text-[10px] font-extrabold tracking-wide ${b.cls}">
+            ${b.label}
+          </span>
+          <button type="button" title="${isFav ? "Remove from Favorites" : "Add to Favorites"}"
+            class="fav-btn absolute right-2 top-2 flex h-7 w-7 items-center justify-center rounded-full bg-black/80 text-xs backdrop-blur-md transition hover:scale-110 ${isFav ? "text-rose-500" : "text-zinc-300 hover:text-white"}">
+            ${isFav ? `<svg class="w-3.5 h-3.5 shrink-0 fill-current" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>` : `<svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>`}
+          </button>
+          ${item.rating && item.rating > 0 ? `<span class="absolute left-2 bottom-2 rounded bg-black/80 px-1.5 py-0.5 text-[10px] font-bold text-amber-300 backdrop-blur-md">★ ${item.rating.toFixed(1)}</span>` : ""}
+          ${showDateOnCard ? `<span class="absolute right-2 bottom-2 rounded bg-purple-600 px-1.5 py-0.5 text-[10px] font-bold text-white shadow">${formatShortDate(item.date)}</span>` : (item.trailer_key ? `<span class="absolute right-2 bottom-2 rounded bg-black/80 px-1.5 py-0.5 text-[10px] font-medium text-white backdrop-blur-md">▶ Trailer</span>` : "")}
+        </div>
+        <div class="flex flex-1 flex-col justify-between p-3 ${isSpotlight ? "sm:p-3 sm:min-w-0" : ""}">
+          <div class="space-y-1.5">
+            <div class="flex flex-wrap items-center gap-1.5">
+              ${hot ? `<span class="inline-flex items-center gap-1 rounded border px-1.5 py-0.5 text-[10px] font-bold ${hot.cls}">${hot.html}</span>` : ""}
+              ${getLikeCount(item) > 0 ? `<span class="inline-flex items-center rounded border border-rose-500/35 bg-rose-500/15 px-1.5 py-0.5 text-[10px] font-bold text-rose-300"><svg class="w-3.5 h-3.5 shrink-0 fill-current" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> ${getLikeCount(item)}</span>` : ""}
+              ${isSpotlight ? `<span class="text-[10px] font-bold uppercase tracking-wider text-amber-300">Top Pick</span>` : ""}
+            </div>
+            <h3 class="${isSpotlight ? "text-base sm:text-lg" : "text-xs"} font-bold text-white group-hover:text-sky-400 line-clamp-2" title="${item.title}">${item.title}</h3>
+            ${item.episode_info ? `<p class="text-[11px] font-medium text-purple-300 ${isSpotlight ? "" : "line-clamp-1"}">${item.episode_info}</p>` : ""}
+            <div class="flex items-center gap-1.5 text-[11px] font-medium text-sky-300">
+              <span>${where.icon}</span>
+              <span class="truncate">${where.text}</span>
+            </div>
+            ${renderMultiReleaseBar(item)}
+            ${isSpotlight && item.overview ? `<p class="pt-1 text-xs leading-relaxed text-zinc-400 line-clamp-2">${item.overview}</p>` : ""}
+          </div>
+          <div class="mt-3 pt-1">
+            <a href="${affUrl}" target="_blank" rel="nofollow sponsored noopener"
+               onclick="event.stopPropagation()"
+               class="block w-full rounded-md bg-zinc-800 py-1.5 text-center text-[11px] font-semibold text-sky-400 transition hover:bg-sky-400 hover:text-zinc-950">
+              ${ctaText} →
+            </a>
+          </div>
+        </div>
+      `;
+
+      card.querySelector(".fav-btn").addEventListener("click", (e) => {
+        e.stopPropagation();
+        toggleFavorite(item);
+      });
+      card.addEventListener("click", () => openModal(item));
+      return card;
+    }
+
+    function openModal(item) {
+      const modal = document.getElementById("detailModal");
+      const body = document.getElementById("modalBody");
+      const allRegionItems = getActiveItems();
+      const relatedReleases = allRegionItems
+        .filter(x => x.tmdb_id === item.tmdb_id && x.media_type === item.media_type)
+        .sort((a, b) => a.date.localeCompare(b.date));
+
+      const isFav = favorites.has(getFavKey(item));
+
+      const trailerHtml = item.trailer_key
+        ? `<div class="aspect-video w-full overflow-hidden rounded-xl border border-zinc-800 bg-black">
+             <iframe class="h-full w-full" src="https://www.youtube.com/embed/${item.trailer_key}" title="Trailer" frameborder="0" allowfullscreen></iframe>
+           </div>`
+        : "";
+
+      const ratingHtml = item.rating && item.rating > 0
+        ? `<span class="inline-flex items-center gap-1 rounded-md bg-amber-500/15 border border-amber-500/30 px-2 py-0.5 text-xs font-bold text-amber-300">★ ${item.rating.toFixed(1)} / 10</span>`
+        : `<span class="inline-flex items-center rounded-md bg-zinc-800 px-2 py-0.5 text-xs text-zinc-400">Not rated yet</span>`;
+
+      const genresHtml = (item.genres || [])
+        .map(g => `<span class="rounded-full bg-zinc-800 px-2.5 py-0.5 text-[11px] text-zinc-300">${g}</span>`)
+        .join("");
+
+      const datesListHtml = relatedReleases.map(rel => {
+        const b = badgeInfo(rel.type);
+        const where = getWhereBadge(rel);
+        const aff = getAmazonUrl(rel.title, rel.type);
+        return `
+          <div class="flex flex-wrap items-center justify-between gap-2 rounded-lg border border-zinc-800 bg-zinc-900/70 px-3 py-2 text-xs">
+            <div class="flex items-center gap-2">
+              <span class="rounded border px-1.5 py-0.5 text-[10px] font-bold ${b.cls}">${b.label}</span>
+              <span class="font-semibold text-white">${formatDateHeader(rel.date)}</span>
+              <span class="text-sky-300">• ${where.icon} ${where.text}</span>
+            </div>
+            <a href="${aff}" target="_blank" rel="nofollow sponsored noopener" class="font-semibold text-sky-400 hover:underline">
+              ${rel.type === "BLURAY" ? "Pre-order Disc" : "Check Amazon"} →
+            </a>
+          </div>
+        `;
+      }).join("");
+
+      body.innerHTML = `
+        <div class="flex flex-col sm:flex-row gap-4">
+          <img src="${item.poster}" alt="${item.title}" class="h-44 w-32 shrink-0 rounded-xl object-cover bg-zinc-800 border border-zinc-800" />
+          <div class="space-y-2.5 flex-1">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div class="flex items-center gap-2">
+                ${ratingHtml}
+                <span class="text-xs text-zinc-400 uppercase font-semibold">${item.media_type === "tv" ? "TV Series" : "Movie"}</span>
+              </div>
+              <button id="modalFavBtn" class="rounded-lg border border-zinc-700 bg-zinc-900 px-2.5 py-1 text-xs font-semibold text-white hover:bg-zinc-800">
+                ${isFav ? `<svg class="w-3.5 h-3.5 shrink-0 fill-current" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> Favorited` : `<svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg> Add to Favorites`}
+              </button>
+            </div>
+            <h2 class="text-xl font-bold text-white leading-snug">${item.title}</h2>
+            ${item.episode_info ? `<p class="text-xs font-medium text-purple-300">${item.episode_info}</p>` : ""}
+            <div class="flex flex-wrap gap-1.5">${genresHtml}</div>
+            <p class="text-xs leading-relaxed text-zinc-300">${item.overview || "No synopsis available yet."}</p>
+          </div>
+        </div>
+
+        ${trailerHtml}
+
+        <div class="space-y-2">
+          <h3 class="text-xs font-bold uppercase tracking-wider text-zinc-400">All Upcoming Release Windows (${currentRegion})</h3>
+          <div class="space-y-2">${datesListHtml}</div>
+        </div>
+      `;
+
+      document.getElementById("modalFavBtn").addEventListener("click", () => {
+        toggleFavorite(item);
+        openModal(item);
+      });
+
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    }
+
+    function createLeadHeroCard(item) {
+      const b = badgeInfo(item.type);
+      const where = getWhereBadge(item);
+      const affUrl = getAmazonUrl(item.title, item.type);
+      const ctaText = getAffiliateCtaText(item.type);
+      const isFav = favorites.has(getFavKey(item));
+      const hot = getHotBadge(item);
+      const likes = getLikeCount(item);
+
+      const card = document.createElement("article");
+      card.className = "group relative flex flex-col sm:flex-row overflow-hidden rounded-2xl border border-sky-400/30 bg-gradient-to-br from-[#161c2e] via-[#121624] to-[#0d1018] shadow-xl transition hover:border-purple-400/60 cursor-pointer";
+
+      card.innerHTML = `
+        <div class="relative aspect-[2/3] sm:aspect-auto sm:w-52 md:w-60 shrink-0 overflow-hidden bg-zinc-900">
+          <img src="${item.poster}" alt="${item.title}" loading="lazy" class="h-full w-full object-cover transition duration-300 group-hover:scale-105" />
+          <span class="absolute left-2.5 top-2.5 rounded border px-2 py-0.5 text-[10px] font-extrabold tracking-wide ${b.cls}">
+            ${b.label}
+          </span>
+          <button type="button" title="${isFav ? "Remove from Favorites" : "Add to Favorites"}"
+            class="fav-btn absolute right-2.5 top-2.5 flex h-8 w-8 items-center justify-center rounded-full bg-black/80 text-xs backdrop-blur-md transition hover:scale-110 ${isFav ? "text-rose-500" : "text-zinc-300 hover:text-white"}">
+            ${isFav ? `<svg class="w-3.5 h-3.5 shrink-0 fill-current" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>` : `<svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>`}
+          </button>
+          ${item.rating && item.rating > 0 ? `<span class="absolute left-2.5 bottom-2.5 rounded bg-black/85 px-2 py-0.5 text-[11px] font-bold text-amber-300 backdrop-blur-md">★ ${item.rating.toFixed(1)}</span>` : ""}
+        </div>
+        <div class="flex flex-1 flex-col justify-between p-4 sm:p-5 min-w-0">
+          <div class="space-y-2.5">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="rounded-md bg-gradient-to-r from-sky-400/20 to-purple-500/20 border border-sky-400/35 px-2 py-0.5 text-[10px] font-extrabold uppercase tracking-wider text-sky-300">#1 Spotlight</span>
+              ${hot ? `<span class="inline-flex items-center gap-1 rounded border px-1.5 py-0.5 text-[10px] font-bold ${hot.cls}">${hot.html}</span>` : ""}
+              ${likes > 0 ? `<span class="inline-flex items-center rounded border border-rose-500/35 bg-rose-500/15 px-1.5 py-0.5 text-[10px] font-bold text-rose-300"><svg class="w-3.5 h-3.5 shrink-0 fill-current" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> ${likes}</span>` : ""}
+              <span class="ml-auto rounded-md bg-purple-600/90 px-2 py-0.5 text-[11px] font-bold text-white">${formatShortDate(item.date)}</span>
+            </div>
+            <h3 class="text-lg sm:text-xl font-extrabold text-white group-hover:text-sky-300 leading-snug line-clamp-2" title="${item.title}">${item.title}</h3>
+            ${item.episode_info ? `<p class="text-xs font-semibold text-purple-300">${item.episode_info}</p>` : ""}
+            <div class="flex items-center gap-1.5 text-xs font-medium text-sky-300">
+              <span>${where.icon}</span>
+              <span class="truncate">${where.text}</span>
+            </div>
+            ${renderMultiReleaseBar(item)}
+            ${item.overview ? `<p class="text-xs leading-relaxed text-zinc-400 line-clamp-3">${item.overview}</p>` : ""}
+          </div>
+          <div class="mt-4 flex flex-wrap items-center gap-2.5 pt-2 border-t border-white/[0.06]">
+            <a href="${affUrl}" target="_blank" rel="nofollow sponsored noopener"
+               onclick="event.stopPropagation()"
+               class="flex-1 min-w-[140px] rounded-lg bg-gradient-to-r from-sky-400 to-purple-500 px-3 py-2 text-center text-xs font-bold text-zinc-950 transition hover:opacity-95">
+              ${ctaText} →
+            </a>
+            <button type="button" class="rounded-lg border border-white/10 bg-white/[0.04] px-3 py-2 text-xs font-semibold text-zinc-200 hover:bg-white/[0.09]">
+              Details ${item.trailer_key ? "· ▶" : ""}
+            </button>
+          </div>
+        </div>
+      `;
+
+      card.querySelector(".fav-btn").addEventListener("click", (e) => {
+        e.stopPropagation();
+        toggleFavorite(item);
+      });
+      card.addEventListener("click", () => openModal(item));
+      return card;
+    }
+
+    function createCompactRowCard(item) {
+      const b = badgeInfo(item.type);
+      const where = getWhereBadge(item);
+      const isFav = favorites.has(getFavKey(item));
+      const hot = getHotBadge(item);
+
+      const row = document.createElement("article");
+      row.className = "group flex items-stretch gap-3.5 rounded-xl border border-white/10 bg-[#121724]/90 p-2.5 transition hover:border-sky-400/50 hover:bg-[#171d2e] cursor-pointer overflow-hidden";
+
+      row.innerHTML = `
+        <div class="relative w-24 sm:w-28 shrink-0 self-stretch min-h-[118px] overflow-hidden rounded-lg bg-zinc-800">
+          <img src="${item.poster}" alt="${item.title}" loading="lazy" class="h-full w-full object-cover transition duration-300 group-hover:scale-105" />
+          ${item.rating && item.rating > 0 ? `<span class="absolute bottom-1.5 left-1.5 rounded bg-black/85 px-1.5 py-0.5 text-[10px] font-bold text-amber-300">★ ${item.rating.toFixed(1)}</span>` : ""}
+        </div>
+        <div class="min-w-0 flex-1 space-y-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <span class="truncate text-[11px] font-semibold text-sky-300">${where.icon} ${where.text}</span>
+            <span class="shrink-0 rounded-md bg-purple-600/80 px-2 py-0.5 text-[10px] font-bold text-white">${formatShortDate(item.date)}</span>
+          </div>
+          <h4 class="text-sm font-bold text-white group-hover:text-sky-300 line-clamp-1" title="${item.title}">${item.title}</h4>
+          ${renderMultiReleaseBar(item)}
+          <div class="flex items-center justify-between gap-2 pt-0.5">
+            <div class="flex items-center gap-1.5 min-w-0">
+              <span class="rounded border px-1.5 py-0.5 text-[10px] font-extrabold ${b.cls}">${b.label.replace(/^[^ ]+ /, "")}</span>
+              ${hot ? `<span class="inline-flex items-center gap-1 rounded border px-1.5 py-0.5 text-[10px] font-bold ${hot.cls}">${hot.html}</span>` : ""}
+            </div>
+            <button type="button" title="${isFav ? "Remove from Favorites" : "Add to Favorites"}"
+              class="fav-btn shrink-0 rounded-full p-1 text-sm transition hover:scale-110 ${isFav ? "text-rose-500" : "text-zinc-400 hover:text-white"}">
+              ${isFav ? `<svg class="w-3.5 h-3.5 shrink-0 fill-current" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>` : `<svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>`}
+            </button>
+          </div>
+        </div>
+      `;
+
+      row.querySelector(".fav-btn").addEventListener("click", (e) => {
+        e.stopPropagation();
+        toggleFavorite(item);
+      });
+      row.addEventListener("click", () => openModal(item));
+      return row;
+    }
+
+    function renderHomeSections(filtered) {
+      const today = getTodayLocalISO();
+      const in7Days = addDaysISO(today, 7);
+
+      const uniqueMap = new Map();
+      filtered
+        .slice()
+        .sort((a, b) => a.date.localeCompare(b.date))
+        .forEach(item => {
+          const key = `${item.type}_${item.media_type}_${item.tmdb_id}`;
+          if (!uniqueMap.has(key)) uniqueMap.set(key, item);
+        });
+
+      const uniqueList = Array.from(uniqueMap.values());
+      const getWeeklyHeatScore = (item) => {
+        let score = getEffectivePopularity(item);
+        const rating = Number(item.rating || 0);
+        if (rating >= 7.5) score += 16;
+        else if (rating >= 6.5) score += 6;
+        else if (rating > 0 && rating < 5.5) score -= 12;
+
+        const dayDiff = Math.max(0, Math.round((new Date(item.date + "T00:00:00") - new Date(today + "T00:00:00")) / 86400000));
+        if (dayDiff <= 3) score += 14;
+        else if (dayDiff <= 7) score += 8;
+        else if (dayDiff <= 14) score -= 8;
+        else score -= 22;
+
+        return score;
       };
-      const [t, s] = titles[state.view] || titles.HOME;
-      document.getElementById('viewTitle').textContent = t;
-      document.getElementById('viewSubtitle').textContent = s;
 
-      const notice = document.getElementById('dataNotice');
-      if (state.usingFallback) {
-        notice.textContent = 'Using built-in sample data because releases.json could not be loaded (check path, JSON syntax, or deploy cache).';
-        notice.classList.remove('hidden');
-      } else if (state.loadedEmpty) {
-        notice.textContent = 'releases.json loaded, but US and UK arrays are empty.';
-        notice.classList.remove('hidden');
-      } else {
-        notice.classList.add('hidden');
+      const byHype = (a, b) => {
+        const likeDiff = getLikeCount(b) - getLikeCount(a);
+        if (likeDiff !== 0) return likeDiff;
+        const heatDiff = getWeeklyHeatScore(b) - getWeeklyHeatScore(a);
+        if (heatDiff !== 0) return heatDiff;
+        return (getEffectivePopularity(b) || b.rating * 10 || 0) - (getEffectivePopularity(a) || a.rating * 10 || 0);
+      };
+
+      const pickWeeklyCategory = (predicate) => {
+        const in14Days = addDaysISO(today, 14);
+        const weekly = uniqueList.filter(x => x.date <= in7Days && predicate(x)).sort(byHype);
+        if (weekly.length >= 5) return weekly.slice(0, 5).sort(byHype);
+
+        const nearFallback = uniqueList.filter(x => x.date > in7Days && x.date <= in14Days && predicate(x)).sort(byHype);
+        const merged = [...weekly];
+        nearFallback.forEach(item => {
+          if (merged.length < 5 && !merged.some(m => m.tmdb_id === item.tmdb_id && m.media_type === item.media_type && m.type === item.type)) {
+            merged.push(item);
+          }
+        });
+        return merged.slice(0, 5).sort(byHype);
+      };
+
+      const heroBox = document.createElement("div");
+      heroBox.className = "mx-auto w-full max-w-4xl lg:translate-x-[120px] xl:translate-x-[145px] rounded-2xl border border-white/10 bg-[#111520]/85 p-5 sm:p-6 shadow-2xl backdrop-blur-xl space-y-4 text-center transition-transform";
+      heroBox.innerHTML = `
+        <div class="text-center space-y-1.5">
+          <h1 class="rt-tagline-gradient text-xl sm:text-2xl md:text-[28px] leading-tight">
+            Track your favourite movies and products releases
+          </h1>
+          <p class="text-xs text-zinc-400">
+            Weekly highlights across Movies, TV Series &amp; VOD — with a personal watchlist twist.
+          </p>
+        </div>
+        <div class="mx-auto max-w-xl relative">
+          <span class="pointer-events-none absolute inset-y-0 left-3.5 flex items-center text-sky-400"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span>
+          <input
+            id="homeQuickSearch"
+            type="text"
+            value="${searchQuery.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;")}"
+            placeholder="Search movies, TV series, networks..."
+            class="w-full rounded-xl border border-white/10 bg-[#0b0e16]/95 pl-9 pr-4 py-2.5 text-xs sm:text-sm text-white placeholder-zinc-500 focus:border-sky-400 focus:outline-none"
+          />
+        </div>
+        <div class="flex justify-center pt-1">
+          <button type="button" data-jump-view="CALENDAR"
+            class="jump-cal-btn w-full max-w-md flex items-center justify-center gap-2.5 rounded-xl bg-gradient-to-r from-sky-400 via-indigo-400 to-purple-500 px-6 py-3.5 text-sm sm:text-base font-extrabold text-zinc-950 shadow-lg shadow-purple-500/20 transition hover:brightness-110">
+            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            <span>Release Calendar</span>
+            <span aria-hidden="true">→</span>
+          </button>
+        </div>
+      `;
+      timelineEl.appendChild(heroBox);
+
+      const quickInput = heroBox.querySelector("#homeQuickSearch");
+      quickInput.addEventListener("input", (e) => {
+        searchQuery = e.target.value;
+        document.getElementById("searchInput").value = searchQuery;
+        render();
+        const nextQuick = document.getElementById("homeQuickSearch");
+        if (nextQuick) {
+          nextQuick.focus();
+          nextQuick.setSelectionRange(nextQuick.value.length, nextQuick.value.length);
+        }
+      });
+
+      const categories = [
+        {
+          id: "hot-movies-week",
+          badge: "CINEMA",
+          title: "Hot Movies This Week",
+          subtitle: "Biggest cinema picks & buzz over the next 7 days",
+          items: pickWeeklyCategory(x => x.type === "CINEMA" || x.media_type === "movie")
+        },
+        {
+          id: "hot-shows-week",
+          badge: "SERIES & SHOWS",
+          title: "Hot Shows This Week",
+          subtitle: "Trending series premieres and new episodes dropping now",
+          items: pickWeeklyCategory(x => x.type === "TV" || x.media_type === "tv")
+        },
+        {
+          id: "hot-vod-week",
+          badge: "DIGITAL & VOD",
+          title: "Hot VOD This Week",
+          subtitle: "Fresh streaming & digital releases ready to watch at home",
+          items: pickWeeklyCategory(x => x.type === "VOD")
+        }
+      ];
+
+      let anyCat = false;
+      categories.forEach(cat => {
+        if (!cat.items || cat.items.length === 0) return;
+        anyCat = true;
+        const lead = cat.items[0];
+        const rest = cat.items.slice(1, 5);
+
+        const sec = document.createElement("section");
+        sec.id = cat.id;
+        sec.className = "scroll-mt-32 space-y-3.5";
+        sec.innerHTML = `
+          <div class="flex flex-wrap items-end justify-between gap-2 border-b border-white/10 pb-2.5">
+            <div class="space-y-0.5">
+              <div class="flex items-center gap-2">
+                <span class="rounded bg-white/[0.06] px-2 py-0.5 text-[10px] font-bold tracking-wider text-sky-300">${cat.badge}</span>
+                <h2 class="rt-date-header text-lg sm:text-xl text-white">${cat.title}</h2>
+              </div>
+              <p class="text-xs text-zinc-400">${cat.subtitle}</p>
+            </div>
+            <button type="button" data-jump-view="CALENDAR" class="jump-cal-btn rounded-lg border border-white/10 bg-white/[0.04] px-2.5 py-1 text-[11px] font-semibold text-sky-300 hover:bg-white/[0.09]">
+              Release Calendar →
+            </button>
+          </div>
+        `;
+
+        const layoutGrid = document.createElement("div");
+        layoutGrid.className = "grid grid-cols-1 xl:grid-cols-12 gap-4 items-stretch";
+
+        const leadCol = document.createElement("div");
+        leadCol.className = "xl:col-span-6 flex";
+        const heroCard = createLeadHeroCard(lead);
+        heroCard.classList.add("w-full");
+        leadCol.appendChild(heroCard);
+        layoutGrid.appendChild(leadCol);
+
+        const sideCol = document.createElement("div");
+        sideCol.className = "xl:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-3 auto-rows-fr";
+        rest.forEach(item => sideCol.appendChild(createCompactRowCard(item)));
+        layoutGrid.appendChild(sideCol);
+
+        sec.appendChild(layoutGrid);
+        timelineEl.appendChild(sec);
+      });
+
+      timelineEl.querySelectorAll(".jump-cal-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          currentView = "CALENDAR";
+          document.querySelectorAll(".view-btn").forEach(b => {
+            const active = b.dataset.view === "CALENDAR";
+            b.className = active
+              ? `${VIEW_BTN_BASE} bg-gradient-to-r from-sky-400 via-indigo-400 to-purple-500 text-zinc-950 font-extrabold shadow-lg shadow-purple-500/20`
+              : `${VIEW_BTN_BASE} text-zinc-400 hover:text-white`;
+          });
+          render();
+        });
+      });
+
+      if (!anyCat) {
+        timelineEl.innerHTML += `<div class="rounded-xl border border-zinc-800 bg-zinc-900/40 p-10 text-center text-sm text-zinc-400">No weekly highlights match your current filters.</div>`;
       }
     }
 
-    function createCardHtml(item) {
-      const pair = getAffiliatePair(item);
-      const isFav = state.favorites.has(item.id);
-      const likes = getLikeCount(item);
-      return `
-        <article class="card rounded-2xl overflow-hidden flex flex-col">
-          <div class="relative aspect-[16/10] bg-slate-900 overflow-hidden cursor-pointer" data-open="${escapeHtml(item.id)}">
-            <img src="${escapeHtml(item.poster_url || '')}" alt="${escapeHtml(item.title)}" class="w-full h-full object-cover" loading="lazy" onerror="this.style.display='none'" />
-            <div class="absolute top-2.5 left-2.5 flex gap-1.5">
-              <span class="px-2 py-0.5 rounded-md text-[11px] font-semibold bg-slate-950/85 border border-slate-700">${escapeHtml(item.type || 'RELEASE')}</span>
-              ${item.platform ? `<span class="px-2 py-0.5 rounded-md text-[11px] bg-slate-950/85 border border-slate-700 text-sky-300">${escapeHtml(item.platform)}</span>` : ''}
-            </div>
-          </div>
-          <div class="p-4 flex-1 flex flex-col justify-between gap-3">
+    function renderHotSections(filtered) {
+      const today = getTodayLocalISO();
+      const in30Days = addDaysISO(today, 30);
+
+      const uniqueMap = new Map();
+      filtered
+        .slice()
+        .sort((a, b) => a.date.localeCompare(b.date))
+        .forEach(item => {
+          const key = getFavKey(item);
+          if (!uniqueMap.has(key)) uniqueMap.set(key, item);
+        });
+
+      const uniqueList = Array.from(uniqueMap.values());
+      const byHype = (a, b) => {
+        const likeDiff = getLikeCount(b) - getLikeCount(a);
+        if (likeDiff !== 0) return likeDiff;
+        const popDiff = getEffectivePopularity(b) - getEffectivePopularity(a);
+        if (popDiff !== 0) return popDiff;
+        return (b.rating || 0) - (a.rating || 0);
+      };
+
+      const hotMovies = uniqueList.filter(x => x.media_type === "movie").sort(byHype).slice(0, 12);
+      const hotSeries = uniqueList.filter(x => x.media_type === "tv").sort(byHype).slice(0, 12);
+      const droppingSoonHot = uniqueList.filter(x => x.date <= in30Days).sort(byHype).slice(0, 8);
+
+      const sections = [
+        { title: "Hot This Month", subtitle: "Highest buzz dropping in the next 30 days", items: droppingSoonHot },
+        { title: "Hot Movies", subtitle: "Ranked by audience anticipation & popularity", items: hotMovies },
+        { title: "Hot TV Series", subtitle: "Top trending seasons & upcoming episodes", items: hotSeries }
+      ];
+
+      let renderedAny = false;
+      sections.forEach(sec => {
+        if (sec.items.length === 0) return;
+        renderedAny = true;
+        const sectionEl = document.createElement("section");
+        sectionEl.className = "space-y-3";
+        sectionEl.innerHTML = `
+          <div class="flex flex-wrap items-baseline justify-between gap-2 border-b border-zinc-800/80 pb-2">
             <div>
-              <div class="text-xs text-slate-400">${escapeHtml(item.release_date || 'TBA')}</div>
-              <h3 class="font-semibold text-base leading-snug mt-0.5 cursor-pointer hover:text-sky-300" data-open="${escapeHtml(item.id)}">${escapeHtml(item.title)}</h3>
+              <h2 class="text-base font-bold text-white">${sec.title}</h2>
+              <p class="text-xs text-zinc-400">${sec.subtitle}</p>
             </div>
-            <div class="space-y-2">
-              <div class="flex items-center gap-2">
-                <a href="${escapeHtml(pair.primary.href)}" target="_blank" rel="noopener noreferrer sponsored" class="btn-primary flex-1 text-center py-2 px-3 rounded-xl text-xs">${escapeHtml(pair.primary.label)}</a>
-                <button data-fav="${escapeHtml(item.id)}" class="btn-secondary px-2.5 py-2 rounded-xl text-xs" title="Save">${isFav ? '★' : '☆'}</button>
-                <button data-like="${escapeHtml(item.id)}" class="btn-secondary px-2.5 py-2 rounded-xl text-xs" title="Like">♥ ${likes}</button>
-              </div>
-              <a href="${escapeHtml(pair.secondary.href)}" target="_blank" rel="noopener noreferrer sponsored" class="block text-center text-[11px] text-slate-400 hover:text-sky-300">${escapeHtml(pair.secondary.label)}</a>
-            </div>
+            <span class="text-xs text-zinc-500">${sec.items.length} titles</span>
           </div>
-        </article>
-      `;
+        `;
+        const grid = document.createElement("div");
+        grid.className = "grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4 2xl:grid-cols-5";
+        sec.items.forEach((item, idx) => {
+          grid.appendChild(createCardElement(item, { showDateOnCard: true, isSpotlight: idx === 0 && getEffectivePopularity(item) >= 55 }));
+        });
+        sectionEl.appendChild(grid);
+        timelineEl.appendChild(sectionEl);
+      });
+
+      if (!renderedAny) {
+        timelineEl.innerHTML = `<div class="rounded-xl border border-zinc-800 bg-zinc-900/40 p-10 text-center text-sm text-zinc-400">No trending titles match your current filters.</div>`;
+      }
     }
 
-    function renderContent() {
-      renderHeaderState();
-      buildSidebarFilters();
+    function render() {
+      try {
+      const today = getTodayLocalISO();
+      const items = getActiveItems();
 
-      const area = document.getElementById('contentArea');
-      const items = getFilteredItems();
+      let filtered = items
+        .filter(item => selectedFormats.has(item.type))
+        .filter(item => selectedPlatforms.size === 0 || selectedPlatforms.has(item.platform))
+        .filter(item => selectedGenres.size === 0 || (item.genres || []).some(g => selectedGenres.has(g)))
+        .filter(item => {
+          if (!searchQuery) return true;
+          const q = searchQuery.toLowerCase().trim();
+          if (!q) return true;
+          const hay = [
+            item.title || "",
+            item.platform || "",
+            item.episode_info || "",
+            item.type || "",
+            ...(item.genres || [])
+          ].join(" ").toLowerCase();
+          return hay.includes(q);
+        });
 
-      if (!items.length) {
-        area.className = 'rounded-2xl glass border p-8 text-center text-slate-400 text-sm';
-        area.textContent = 'No releases match your current filters.';
+      if (currentView === "FAVORITES") {
+        filtered = filtered.filter(item => favorites.has(getFavKey(item)));
+      }
+
+      timelineEl.innerHTML = "";
+
+      if (currentView === "HOME") {
+        statusBannerEl.textContent = `[${currentRegion}] Home · Hot This Week (Movies, Shows & VOD)`;
+        renderHomeSections(filtered);
         return;
       }
 
-      if (state.view === 'CALENDAR') {
-        area.className = 'space-y-6';
-        const groups = items.reduce((acc, item) => {
-          const key = item.release_date || 'TBA';
-          (acc[key] = acc[key] || []).push(item);
-          return acc;
-        }, {});
-        area.innerHTML = Object.entries(groups).map(([date, group]) => `
-          <section class="space-y-3">
-            <h2 class="text-sm font-bold uppercase tracking-wider text-sky-300 border-b border-slate-800 pb-1.5">${escapeHtml(date)}</h2>
-            <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-4">${group.map(createCardHtml).join('')}</div>
-          </section>
-        `).join('');
+      if (currentView === "HOT") {
+        statusBannerEl.textContent = `[${currentRegion}] Hot & Most Anticipated Releases`;
+        renderHotSections(filtered);
+        return;
+      }
+
+      if (currentView === "FAVORITES") {
+        statusBannerEl.textContent = `[${currentRegion}] Your Saved Favorites (${filtered.length} upcoming drops)`;
+        if (filtered.length === 0) {
+          timelineEl.innerHTML = `
+            <div class="rounded-xl border border-zinc-800 bg-zinc-900/40 p-10 text-center space-y-2">
+              <p class="text-sm font-semibold text-white">Your Favorites list is empty</p>
+              <p class="text-xs text-zinc-400">Click the heart icon on any movie or TV series to track its release dates here.</p>
+            </div>`;
+          return;
+        }
       } else {
-        area.className = 'grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-4';
-        area.innerHTML = items.map(createCardHtml).join('');
+        statusBannerEl.textContent = `[${currentRegion}] Showing ${filtered.length} releases starting from Today (${today})`;
+      }
+
+      const sorted = filtered.sort((a, b) => {
+        if (a.date !== b.date) return a.date.localeCompare(b.date);
+        const popDiff = getEffectivePopularity(b) - getEffectivePopularity(a);
+        if (popDiff !== 0) return popDiff;
+        return a.title.localeCompare(b.title);
+      });
+
+      const grouped = sorted.reduce((acc, item) => {
+        (acc[item.date] = acc[item.date] || []).push(item);
+        return acc;
+      }, {});
+
+      const dates = Object.keys(grouped);
+      if (dates.length === 0) {
+        timelineEl.innerHTML = `<div class="rounded-xl border border-zinc-800 bg-zinc-900/40 p-10 text-center text-sm text-zinc-400">No upcoming releases match your current filters.</div>`;
+        return;
+      }
+
+      dates.forEach(date => {
+        const section = document.createElement("section");
+        section.className = "space-y-3";
+
+        const header = document.createElement("div");
+        header.className = "sticky top-4 z-20 flex items-center gap-3 bg-[#090b10]/95 py-2.5 backdrop-blur-md";
+        header.innerHTML = `
+          <span class="h-5 w-1.5 rounded-full bg-gradient-to-b from-sky-400 to-purple-500 shrink-0"></span>
+          <h2 class="rt-date-header text-lg sm:text-xl text-white">${formatDateHeader(date)}</h2>
+          <div class="h-px flex-1 bg-white/10"></div>
+          <span class="rounded-md bg-white/[0.06] px-2 py-0.5 text-xs font-semibold text-zinc-300">${grouped[date].length} title${grouped[date].length > 1 ? "s" : ""}</span>
+        `;
+        section.appendChild(header);
+
+        const grid = document.createElement("div");
+        grid.className = "grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4 2xl:grid-cols-5";
+        const dayItems = grouped[date];
+        dayItems.forEach((item, idx) => {
+          const spotlight = idx === 0 && getEffectivePopularity(item) >= 55 && dayItems.length >= 2;
+          grid.appendChild(createCardElement(item, { showDateOnCard: false, isSpotlight: spotlight }));
+        });
+
+        section.appendChild(grid);
+        timelineEl.appendChild(section);
+      });
+      } catch (err) {
+        console.error("Render error:", err);
       }
     }
 
-    function openDetailModal(id) {
-      const item = getAllItems().find((i) => i.id === id);
-      if (!item) return;
-      const pair = getAffiliatePair(item);
-      document.getElementById('modalTitle').textContent = item.title;
-      document.getElementById('modalBody').innerHTML = `
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-          <img src="${escapeHtml(item.poster_url || '')}" alt="${escapeHtml(item.title)}" class="w-full rounded-xl object-cover bg-slate-900" onerror="this.style.display='none'" />
-          <div class="space-y-3 text-sm">
-            <div><span class="text-slate-400">Release date:</span> <strong>${escapeHtml(item.release_date || 'TBA')}</strong></div>
-            <div><span class="text-slate-400">Format:</span> <strong>${escapeHtml(item.type || 'RELEASE')}</strong></div>
-            <div><span class="text-slate-400">Edition:</span> <strong>${escapeHtml(item.platform || 'Standard')}</strong></div>
-            <div class="pt-2 space-y-2">
-              <a href="${escapeHtml(pair.primary.href)}" target="_blank" rel="noopener noreferrer sponsored" class="btn-primary block text-center py-2.5 px-4 rounded-xl text-xs">${escapeHtml(pair.primary.label)}</a>
-              <a href="${escapeHtml(pair.secondary.href)}" target="_blank" rel="noopener noreferrer sponsored" class="btn-secondary block text-center py-2.5 px-4 rounded-xl text-xs">${escapeHtml(pair.secondary.label)}</a>
-            </div>
-            <button id="icsSingleBtn" class="w-full btn-secondary py-2 rounded-xl text-xs font-semibold">Download .ICS Calendar Event</button>
+    async function init() {
+      saveFavorites();
+      try {
+        const res = await fetch("/releases.json?v=" + Date.now());
+        if (!res.ok) throw new Error("Could not load releases.json");
+        const data = await res.json();
+        if (Array.isArray(data)) {
+          rawData = { US: data, UK: data };
+        } else {
+          rawData = data;
+        }
+        buildSidebarFilters();
+        const allCombined = [...(rawData.US || []), ...(rawData.UK || rawData.GB || [])];
+        await fetchLikesForItems(allCombined);
+        render();
+        sentinelEl.textContent = "End of scheduled 6-month feed — updated daily.";
+      } catch (err) {
+        statusBannerEl.textContent = "Waiting for initial releases.json feed...";
+        sentinelEl.textContent = err.message;
+      }
+    }
+
+    function syncRegionButtons() {
+      document.querySelectorAll(".region-btn").forEach(btn => {
+        const active = btn.dataset.region === currentRegion;
+        btn.className = active
+          ? "region-btn rounded-md bg-sky-400 px-2.5 py-1 text-zinc-950 font-bold transition"
+          : "region-btn rounded-md px-2.5 py-1 text-zinc-300 hover:text-white transition";
+      });
+    }
+
+    document.getElementById("regionSwitch").addEventListener("click", (e) => {
+      const btn = e.target.closest(".region-btn");
+      if (!btn) return;
+      const nextRegion = btn.dataset.region;
+      if (!nextRegion || nextRegion === currentRegion) return;
+      currentRegion = nextRegion;
+      selectedPlatforms.clear();
+      selectedGenres.clear();
+      syncRegionButtons();
+      buildSidebarFilters();
+      render();
+    });
+
+    document.getElementById("majorOnlyToggle").addEventListener("change", (e) => {
+      majorOnly = e.target.checked;
+      selectedPlatforms.clear();
+      selectedGenres.clear();
+      buildSidebarFilters();
+      render();
+    });
+
+    const VIEW_BTN_BASE = "view-btn min-h-[40px] w-full flex items-center justify-start gap-2.5 rounded-xl px-3.5 py-2 text-sm font-semibold";
+    document.getElementById("viewModeSwitch").addEventListener("click", (e) => {
+      const btn = e.target.closest(".view-btn");
+      if (!btn) return;
+      currentView = btn.dataset.view;
+      document.querySelectorAll(".view-btn").forEach(b => {
+        b.className = `${VIEW_BTN_BASE} text-zinc-400 hover:text-white`;
+      });
+      btn.className = `${VIEW_BTN_BASE} bg-gradient-to-r from-sky-400 via-indigo-400 to-purple-500 text-zinc-950 font-extrabold shadow-lg shadow-purple-500/20`;
+      render();
+    });
+
+    const TOP_PILL_BASE = "top-type-btn min-h-[38px] w-full inline-flex items-center justify-center rounded-full px-4 py-1.5 text-sm";
+    document.getElementById("topTypePills").addEventListener("click", (e) => {
+      const targetBtn = e.target.closest(".top-type-btn");
+      if (!targetBtn) return;
+      const chosen = targetBtn.dataset.type;
+      document.querySelectorAll(".top-type-btn").forEach(btn => {
+        btn.className = `${TOP_PILL_BASE} bg-zinc-800/90 text-zinc-200 font-medium hover:bg-zinc-700`;
+      });
+      targetBtn.className = `${TOP_PILL_BASE} bg-sky-400 text-zinc-950 font-semibold`;
+
+      selectedPlatforms.clear();
+
+      if (chosen === "ALL") {
+        selectedFormats = new Set(["CINEMA", "TV", "VOD", "BLURAY"]);
+      } else {
+        selectedFormats = new Set([chosen]);
+      }
+      document.querySelectorAll(".fmt-cb").forEach(cb => {
+        cb.checked = selectedFormats.has(cb.value);
+      });
+      buildSidebarFilters();
+      render();
+    });
+
+    document.getElementById("formatCheckboxes").addEventListener("change", (e) => {
+      if (!e.target.matches(".fmt-cb")) return;
+      if (e.target.checked) selectedFormats.add(e.target.value);
+      else selectedFormats.delete(e.target.value);
+      selectedPlatforms.clear();
+      buildSidebarFilters();
+      render();
+    });
+
+    document.getElementById("platformCheckboxes").addEventListener("change", (e) => {
+      if (!e.target.matches(".plat-cb")) return;
+      if (e.target.checked) selectedPlatforms.add(e.target.value);
+      else selectedPlatforms.delete(e.target.value);
+      render();
+    });
+
+    document.getElementById("genreCheckboxes").addEventListener("change", (e) => {
+      if (!e.target.matches(".gen-cb")) return;
+      if (e.target.checked) selectedGenres.add(e.target.value);
+      else selectedGenres.delete(e.target.value);
+      render();
+    });
+
+    document.getElementById("resetFiltersBtn").addEventListener("click", () => {
+      currentRegion = "US";
+      syncRegionButtons();
+      majorOnly = true;
+      document.getElementById("majorOnlyToggle").checked = true;
+      selectedFormats = new Set(["CINEMA", "TV", "VOD", "BLURAY"]);
+      selectedPlatforms.clear();
+      selectedGenres.clear();
+      searchQuery = "";
+      document.getElementById("searchInput").value = "";
+      document.querySelectorAll(".fmt-cb").forEach(cb => cb.checked = true);
+      document.querySelectorAll(".top-type-btn").forEach((btn, idx) => {
+        btn.className = idx === 0
+          ? `${TOP_PILL_BASE} bg-sky-400 text-zinc-950 font-semibold`
+          : `${TOP_PILL_BASE} bg-zinc-800/90 text-zinc-200 font-medium hover:bg-zinc-700`;
+      });
+      buildSidebarFilters();
+      render();
+    });
+
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      searchQuery = e.target.value;
+      const quickEl = document.getElementById("homeQuickSearch");
+      if (quickEl && quickEl.value !== searchQuery) {
+        quickEl.value = searchQuery;
+      }
+      render();
+    });
+
+    function syncMobileFilterVisibility() {
+      const sidebar = document.getElementById("filterSidebar");
+      const btn = document.getElementById("mobileFilterToggle");
+      if (!sidebar) return;
+      if (window.innerWidth >= 1024) {
+        sidebar.classList.remove("hidden");
+        if (btn) btn.setAttribute("aria-expanded", "true");
+      } else {
+        const isOpen = sidebar.dataset.mobileOpen === "true";
+        sidebar.classList.toggle("hidden", !isOpen);
+        if (btn) btn.setAttribute("aria-expanded", isOpen ? "true" : "false");
+      }
+    }
+
+    document.getElementById("mobileFilterToggle").addEventListener("click", () => {
+      const sidebar = document.getElementById("filterSidebar");
+      const nextOpen = sidebar.dataset.mobileOpen !== "true";
+      sidebar.dataset.mobileOpen = nextOpen ? "true" : "false";
+      syncMobileFilterVisibility();
+      if (nextOpen) {
+        sidebar.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      }
+    });
+
+    window.addEventListener("resize", syncMobileFilterVisibility);
+
+    document.getElementById("closeModalBtn").addEventListener("click", () => {
+      const modal = document.getElementById("detailModal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+      document.getElementById("modalBody").innerHTML = "";
+    });
+
+    document.getElementById("detailModal").addEventListener("click", (e) => {
+      if (e.target.id === "detailModal") document.getElementById("closeModalBtn").click();
+    });
+
+    document.getElementById("accountBtn").addEventListener("click", () => {
+      renderAccountModal();
+      const modal = document.getElementById("accountModal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    });
+
+    const CONSENT_STORAGE_KEY = "releasestrackers_cookie_consent_v1";
+    const USER_STORAGE_KEY = "releasestrackers_user_email_v1";
+    let cookieConsent = localStorage.getItem(CONSENT_STORAGE_KEY);
+    let currentUserEmail = localStorage.getItem(USER_STORAGE_KEY) || "";
+
+    function applyConsentState(mode) {
+      cookieConsent = mode;
+      localStorage.setItem(CONSENT_STORAGE_KEY, mode);
+      document.getElementById("cookieBanner").classList.add("hidden");
+      window.releasestrackersTrackingAllowed = (mode === "all");
+    }
+
+    function initCookieBanner() {
+      const banner = document.getElementById("cookieBanner");
+      window.releasestrackersTrackingAllowed = (cookieConsent === "all");
+      if (!cookieConsent) {
+        banner.classList.remove("hidden");
+      }
+    }
+
+    function updateAccountHeaderLabel() {
+      const btn = document.getElementById("accountBtn");
+      const labelSpan = btn.querySelector("span.hidden.md\\:inline");
+      if (labelSpan) {
+        labelSpan.textContent = currentUserEmail ? currentUserEmail.split("@")[0] : "Sign in";
+      }
+    }
+
+    function renderAccountModal() {
+      const signedOutEl = document.getElementById("signedOutView");
+      const signedInEl = document.getElementById("signedInView");
+      const badgeEl = document.getElementById("accountStatusBadge");
+      const listEl = document.getElementById("personalCalendarList");
+
+      updateAccountHeaderLabel();
+
+      if (!currentUserEmail) {
+        signedOutEl.classList.remove("hidden");
+        signedInEl.classList.add("hidden");
+        badgeEl.textContent = "Guest mode";
+        return;
+      }
+
+      signedOutEl.classList.add("hidden");
+      signedInEl.classList.remove("hidden");
+      badgeEl.textContent = "Active profile";
+      document.getElementById("activeUserEmail").textContent = currentUserEmail;
+
+      const favItems = getActiveItems()
+        .filter(item => favorites.has(getFavKey(item)))
+        .sort((a, b) => a.date.localeCompare(b.date));
+
+      if (favItems.length === 0) {
+        listEl.innerHTML = `<p class="rounded-lg border border-zinc-800 bg-zinc-900/60 p-3 text-xs text-zinc-400">You haven't saved any favorites yet. Click the heart icon on any title to add it to your calendar.</p>`;
+        return;
+      }
+
+      listEl.innerHTML = favItems.map(item => `
+        <div class="flex items-center justify-between gap-2 rounded-lg border border-zinc-800 bg-zinc-900/80 px-3 py-2 text-xs">
+          <div class="min-w-0">
+            <p class="font-semibold text-white truncate">${item.title}</p>
+            <p class="text-[11px] text-sky-300">${formatDateHeader(item.date)} · ${item.platform || item.type}</p>
           </div>
+          <span class="shrink-0 rounded bg-purple-600/25 border border-purple-500/40 px-2 py-0.5 text-[10px] font-semibold text-purple-200">${item.type}</span>
         </div>
-        ${item.trailer_key ? `
-          <div class="aspect-video rounded-xl overflow-hidden bg-slate-950 border border-slate-800">
-            <iframe class="w-full h-full" src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(item.trailer_key)}" title="Trailer" allowfullscreen></iframe>
-          </div>` : ''}
-      `;
-      document.getElementById('icsSingleBtn').onclick = () => downloadIcs([item]);
-      const modal = document.getElementById('detailModal');
-      modal.classList.remove('hidden');
-      modal.classList.add('flex');
+      `).join("");
     }
 
-    function downloadIcs(items) {
-      const lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//ReleasesTrackers//EN'];
-      for (const item of items) {
-        const dt = String(item.release_date || '20260701').replace(/-/g, '');
-        lines.push('BEGIN:VEVENT', `UID:${item.id}@releasestrackers`, `DTSTART;VALUE=DATE:${dt}`, `SUMMARY:${String(item.title || '').replace(/,/g, '\\,')}`, 'END:VEVENT');
+    function foldIcsLine(line) {
+      if (line.length <= 75) return line;
+      const chunks = [];
+      for (let i = 0; i < line.length; i += 74) {
+        chunks.push((i === 0 ? "" : " ") + line.slice(i, i + 74));
       }
-      lines.push('END:VCALENDAR');
-      const blob = new Blob([lines.join('\r\n')], { type: 'text/calendar;charset=utf-8' });
+      return chunks.join("\r\n");
+    }
+
+    function escapeIcsText(str) {
+      return String(str || "")
+        .replace(/\\/g, "\\\\")
+        .replace(/\r?\n/g, "\\n")
+        .replace(/[,;]/g, " ")
+        .trim();
+    }
+
+    function exportFavoritesToIcs() {
+      const favItems = getActiveItems()
+        .filter(item => favorites.has(getFavKey(item)))
+        .sort((a, b) => a.date.localeCompare(b.date));
+
+      if (favItems.length === 0) return;
+
+      const dtStamp = new Date().toISOString().replace(/[-:]/g, "").replace(/\.\d{3}Z$/, "Z");
+      const lines = [
+        "BEGIN:VCALENDAR",
+        "VERSION:2.0",
+        "CALSCALE:GREGORIAN",
+        "PRODID:-//Releasestrackers//Personal Calendar//EN"
+      ];
+
+      favItems.forEach((item, idx) => {
+        const dtStart = (item.date || "").replace(/[^0-9]/g, "");
+        if (dtStart.length !== 8) return;
+        const safeSummary = escapeIcsText(item.title || "Release");
+        const safeDesc = escapeIcsText(`${item.type || "RELEASE"} - ${item.platform || ""}`);
+        lines.push("BEGIN:VEVENT");
+        lines.push(foldIcsLine(`UID:${getFavKey(item)}-${idx}@releasestrackers.com`));
+        lines.push(`DTSTAMP:${dtStamp}`);
+        lines.push(`DTSTART;VALUE=DATE:${dtStart}`);
+        lines.push(foldIcsLine(`SUMMARY:${safeSummary}`));
+        lines.push(foldIcsLine(`DESCRIPTION:${safeDesc}`));
+        lines.push("END:VEVENT");
+      });
+
+      lines.push("END:VCALENDAR");
+      const blob = new Blob([lines.join("\r\n") + "\r\n"], { type: "text/calendar;charset=utf-8" });
       const url = URL.createObjectURL(blob);
-      const a = document.createElement('a');
+      const a = document.createElement("a");
       a.href = url;
-      a.download = 'releasestrackers.ics';
+      a.download = "releasestrackers-calendar.ics";
+      document.body.appendChild(a);
       a.click();
+      document.body.removeChild(a);
       URL.revokeObjectURL(url);
     }
 
-    function openAccountModal() {
-      const favItems = getAllItems().filter((i) => state.favorites.has(i.id));
-      document.getElementById('accountBody').innerHTML = `
-        <p class="text-slate-300">Active region: <strong>${escapeHtml(state.region)}</strong> (${escapeHtml(REGION_META[state.region].store)})</p>
-        <p class="text-slate-400">Saved favorites: <strong>${favItems.length}</strong></p>
-        <button id="exportFavIcsBtn" class="btn-primary w-full py-2.5 rounded-xl text-xs">Export Favorites (.ICS)</button>
-      `;
-      document.getElementById('exportFavIcsBtn').onclick = () => downloadIcs(favItems.length ? favItems : getActiveItems().slice(0, 5));
-      const modal = document.getElementById('accountModal');
-      modal.classList.remove('hidden');
-      modal.classList.add('flex');
-    }
+    document.getElementById("cookieAcceptBtn").addEventListener("click", () => applyConsentState("all"));
+    document.getElementById("cookieRejectBtn").addEventListener("click", () => applyConsentState("functional"));
+    document.getElementById("openCookieSettingsBtn").addEventListener("click", () => {
+      document.getElementById("cookieBanner").classList.remove("hidden");
+    });
 
-    async function loadReleases() {
-      try {
-        const res = await fetch('./releases.json', { cache: 'no-store' });
-        if (!res.ok) throw new Error('HTTP ' + res.status);
-        const json = await res.json();
-        const regionsObj = (json && json.regions && typeof json.regions === 'object') ? json.regions : json;
-        if (Array.isArray(json)) {
-          state.data = { US: json, UK: json };
-        } else {
-          const usList = Array.isArray(regionsObj.US) ? regionsObj.US : (Array.isArray(regionsObj.us) ? regionsObj.us : []);
-          const ukList = Array.isArray(regionsObj.UK) ? regionsObj.UK : (Array.isArray(regionsObj.uk) ? regionsObj.uk : []);
-          state.data = { US: usList, UK: ukList };
-        }
-        state.loadedEmpty = (state.data.US.length + state.data.UK.length) === 0;
-        state.usingFallback = false;
-      } catch (_) {
-        state.data = FALLBACK_DATA;
-        state.usingFallback = true;
-      }
-    }
+    document.getElementById("signInForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const val = document.getElementById("signInEmailInput").value.trim();
+      if (!val) return;
+      currentUserEmail = val;
+      localStorage.setItem(USER_STORAGE_KEY, currentUserEmail);
+      renderAccountModal();
+    });
 
-    function bindEvents() {
-      document.querySelectorAll('.region-btn').forEach((btn) => {
-        btn.addEventListener('click', () => {
-          state.region = normalizeRegion(btn.dataset.region);
-          const url = new URL(window.location.href);
-          url.searchParams.set('region', state.region);
-          window.history.replaceState({}, '', url);
-          saveStorage();
-          renderContent();
-        });
-      });
+    document.getElementById("signOutBtn").addEventListener("click", () => {
+      currentUserEmail = "";
+      localStorage.removeItem(USER_STORAGE_KEY);
+      renderAccountModal();
+    });
 
-      document.querySelectorAll('.nav-btn').forEach((btn) => {
-        btn.addEventListener('click', () => {
-          state.view = btn.dataset.view;
-          renderContent();
-        });
-      });
+    document.getElementById("exportCalendarBtn").addEventListener("click", exportFavoritesToIcs);
 
-      document.getElementById('searchInput').addEventListener('input', (e) => {
-        state.search = e.target.value;
-        renderContent();
+    ["closeAccountBtn", "closeAccountDoneBtn"].forEach(id => {
+      document.getElementById(id).addEventListener("click", () => {
+        const modal = document.getElementById("accountModal");
+        modal.classList.add("hidden");
+        modal.classList.remove("flex");
       });
-      document.getElementById('sortSelect').addEventListener('change', (e) => {
-        state.sort = e.target.value;
-        renderContent();
-      });
-      document.getElementById('resetFiltersBtn').addEventListener('click', () => {
-        state.type = 'ALL';
-        state.platform = 'ALL';
-        state.search = '';
-        document.getElementById('searchInput').value = '';
-        renderContent();
-      });
+    });
 
-      document.addEventListener('click', (e) => {
-        const typeBtn = e.target.closest('.type-btn');
-        if (typeBtn) { state.type = typeBtn.dataset.type; renderContent(); return; }
-        const platBtn = e.target.closest('.plat-btn');
-        if (platBtn) { state.platform = platBtn.dataset.platform; renderContent(); return; }
-        const openEl = e.target.closest('[data-open]');
-        if (openEl) { openDetailModal(openEl.dataset.open); return; }
-        const favBtn = e.target.closest('[data-fav]');
-        if (favBtn) {
-          const id = favBtn.dataset.fav;
-          if (state.favorites.has(id)) state.favorites.delete(id); else state.favorites.add(id);
-          saveStorage(); renderContent(); return;
-        }
-        const likeBtn = e.target.closest('[data-like]');
-        if (likeBtn) {
-          const id = likeBtn.dataset.like;
-          state.likes[id] = (state.likes[id] || 0) + 1;
-          saveStorage(); renderContent(); return;
-        }
-      });
-
-      document.getElementById('closeModalBtn').addEventListener('click', () => {
-        const m = document.getElementById('detailModal');
-        m.classList.add('hidden'); m.classList.remove('flex');
-      });
-      document.getElementById('openAccountBtn').addEventListener('click', openAccountModal);
-      document.getElementById('closeAccountBtn').addEventListener('click', () => {
-        const m = document.getElementById('accountModal');
-        m.classList.add('hidden'); m.classList.remove('flex');
-      });
-      document.getElementById('acceptCookiesBtn').addEventListener('click', () => {
-        try { localStorage.setItem('rt_cookie_ok', '1'); } catch (_) {}
-        document.getElementById('cookieBanner').classList.add('hidden');
-      });
-    }
-
-    (async function init() {
-      loadStorage();
-      bindEvents();
-      await loadReleases();
-      renderContent();
-    })();
+    initCookieBanner();
+    updateAccountHeaderLabel();
+    syncMobileFilterVisibility();
+    init();
   </script>
 </body>
 </html>
