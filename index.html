@@ -1341,6 +1341,7 @@
           US: Array.isArray(data.US) ? data.US : [],
           DE: Array.isArray(data.DE) ? data.DE : []
         };
+        syncRegionButtons();
         buildSidebarFilters();
         const allCombined = Object.values(rawData).flat();
         await fetchLikesForItems(allCombined);
