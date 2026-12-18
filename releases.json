@@ -1,6 +1,467 @@
 {
   "US": [
     {
+      "tmdb_id": 1824565,
+      "media_type": "movie",
+      "date": "2026-12-11",
+      "title": "As Good As Dead 2",
+      "type": "CINEMA",
+      "platform": "In Theaters",
+      "genres": [
+        "Action"
+      ],
+      "rating": 7.0,
+      "popularity": 6.1629,
+      "overview": "After his Mexico assassins fail to eliminate DEA Agent Bryant Powell (Michael Jai White), Sonny Kilbane (Tom Berenger) is put on the hit list by his deep state former partners. Bryant must now break his former enemy out of prison and get him to safety, so he can testify, with assassins hot on their tails both north and south of the border.",
+      "poster": "https://image.tmdb.org/t/p/w342/fWm2ZjrXt2dFaHFV6RIZErO8tsy.jpg",
+      "trailer_key": "Ivw_abJcLQI"
+    },
+    {
+      "tmdb_id": 1824565,
+      "media_type": "movie",
+      "date": "2026-12-11",
+      "title": "As Good As Dead 2",
+      "type": "VOD",
+      "platform": "Digital / VOD",
+      "genres": [
+        "Action"
+      ],
+      "rating": 7.0,
+      "popularity": 6.1629,
+      "overview": "After his Mexico assassins fail to eliminate DEA Agent Bryant Powell (Michael Jai White), Sonny Kilbane (Tom Berenger) is put on the hit list by his deep state former partners. Bryant must now break his former enemy out of prison and get him to safety, so he can testify, with assassins hot on their tails both north and south of the border.",
+      "poster": "https://image.tmdb.org/t/p/w342/fWm2ZjrXt2dFaHFV6RIZErO8tsy.jpg",
+      "trailer_key": "Ivw_abJcLQI"
+    },
+    {
+      "tmdb_id": 1515392,
+      "media_type": "movie",
+      "date": "2026-12-11",
+      "title": "Bad Day",
+      "type": "VOD",
+      "platform": "Netflix",
+      "genres": [
+        "Comedy"
+      ],
+      "rating": 6.1,
+      "popularity": 164.6193,
+      "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
+      "poster": "https://image.tmdb.org/t/p/w342/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
+      "trailer_key": "zHSYXDLH4io"
+    },
+    {
+      "tmdb_id": 1381071,
+      "media_type": "movie",
+      "date": "2026-12-11",
+      "title": "Godzilla Minus Zero",
+      "type": "CINEMA",
+      "platform": "Black and white version",
+      "genres": [
+        "Science Fiction",
+        "Horror",
+        "Action"
+      ],
+      "rating": 7.6,
+      "popularity": 42.5337,
+      "overview": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
+      "poster": "https://image.tmdb.org/t/p/w342/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg",
+      "trailer_key": "XbWoyfA44qA"
+    },
+    {
+      "tmdb_id": 1532610,
+      "media_type": "movie",
+      "date": "2026-12-11",
+      "title": "INK",
+      "type": "CINEMA",
+      "platform": "In Theaters",
+      "genres": [
+        "History",
+        "Drama"
+      ],
+      "rating": 6.1,
+      "popularity": 18.9177,
+      "overview": "After buying a struggling British tabloid in 1969, mogul Rupert Murdoch and editor Larry Lamb band together a group of misfits and visionaries to reshape the image of the news industry as we know it.",
+      "poster": "https://image.tmdb.org/t/p/w342/aZECpoGsveEXtxogaz0GMiyVB6n.jpg",
+      "trailer_key": "-IK_cCkRqfU"
+    },
+    {
+      "tmdb_id": 1876373,
+      "media_type": "movie",
+      "date": "2026-12-11",
+      "title": "Marvel's Doctor Doom vs. The Avengers: Most Powerful Villain Yet!",
+      "type": "VOD",
+      "platform": "Disney+",
+      "genres": [
+        "Animation",
+        "Action",
+        "Science Fiction"
+      ],
+      "rating": 3.8,
+      "popularity": 8.1117,
+      "overview": "The Avengers – Hulk, Iron Man, Captain America, Thor, and Black Panther – go up against one of their most powerful foes yet: Doctor Doom! After mysterious run-ins with dinosaurs across New York City and robotic Doombots in Avengers Tower, the Fantastic Four's Invisible Woman reveals the culprit and explains Victor Von Doom's backstory. An epic superhero-vs-villain battle ensues in Latveria! Can the Avengers defeat Doctor Doom or are they... doomed?",
+      "poster": "https://image.tmdb.org/t/p/w342/8DBvNEIrieDpRiOJnHD7VIDgHIw.jpg",
+      "trailer_key": null
+    },
+    {
+      "tmdb_id": 687163,
+      "media_type": "movie",
+      "date": "2026-12-11",
+      "title": "Project Hail Mary",
+      "type": "CINEMA",
+      "platform": "Re-release",
+      "genres": [
+        "Science Fiction",
+        "Adventure",
+        "Comedy"
+      ],
+      "rating": 8.6,
+      "popularity": 65.2547,
+      "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
+      "poster": "https://image.tmdb.org/t/p/w342/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
+      "trailer_key": "Q2UjkMU_ZWQ"
+    },
+    {
+      "tmdb_id": 1623160,
+      "media_type": "movie",
+      "date": "2026-12-11",
+      "title": "Proxies",
+      "type": "VOD",
+      "platform": "Netflix",
+      "genres": [
+        "Mystery",
+        "Thriller",
+        "Crime"
+      ],
+      "rating": 7.935,
+      "popularity": 165.5627,
+      "overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+      "poster": "https://image.tmdb.org/t/p/w342/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
+      "trailer_key": "drVqSxPSa6w"
+    },
+    {
+      "tmdb_id": 1584720,
+      "media_type": "movie",
+      "date": "2026-12-11",
+      "title": "Recep Ivedik 8 - Part 1: On Tab",
+      "type": "VOD",
+      "platform": "Hulu",
+      "genres": [
+        "Comedy"
+      ],
+      "rating": 5.441,
+      "popularity": 758.0366,
+      "overview": "Nurullah’s coffeehouse is on the verge of closing under mounting unpaid tabs. When Recep learns that one of its biggest debtors, Hulusi, was fired and denied his retirement payment, he decides to step in. Taking Hulusi’s place, Recep becomes a security guard for the first time. His new job soon leads him into a string of funny, unexpected, and increasingly complicated adventures in every new role.",
+      "poster": "https://image.tmdb.org/t/p/w342/ceBi43r8lBssQ59hFqWxzN1tJ0s.jpg",
+      "trailer_key": null
+    },
+    {
+      "tmdb_id": 1457866,
+      "media_type": "movie",
+      "date": "2026-12-11",
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "type": "CINEMA",
+      "platform": "35mm at the Egyptian Theatre (Hollywood, California)",
+      "genres": [
+        "Thriller",
+        "Crime",
+        "Comedy"
+      ],
+      "rating": 7.7,
+      "popularity": 24.2829,
+      "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
+      "poster": "https://image.tmdb.org/t/p/w342/5jO6rhfethzH7xdWl6KCOxCNCzQ.jpg",
+      "trailer_key": "fJH-wfSXnWg"
+    },
+    {
+      "tmdb_id": 1391239,
+      "media_type": "movie",
+      "date": "2026-12-11",
+      "title": "The Debut",
+      "type": "CINEMA",
+      "platform": "In Theaters",
+      "genres": [
+        "Music",
+        "Comedy",
+        "Drama"
+      ],
+      "rating": 6.5,
+      "popularity": 17.3222,
+      "overview": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director.",
+      "poster": "https://image.tmdb.org/t/p/w342/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
+      "trailer_key": "lF9n06SMDPU"
+    },
+    {
+      "tmdb_id": 1408207,
+      "media_type": "movie",
+      "date": "2026-12-11",
+      "title": "Zero A.D.: The Birth of Christ",
+      "type": "CINEMA",
+      "platform": "In Theaters",
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "rating": 7.5,
+      "popularity": 35.4241,
+      "overview": "A star rises over Bethlehem as Christ is born. But when Herod orders the slaughter of the innocents, Mary and Joseph must protect the child promised to save the world.",
+      "poster": "https://image.tmdb.org/t/p/w342/dUeEofJFpp04OjRr2hatZGCFrlR.jpg",
+      "trailer_key": "lRF1Etsd4wo"
+    },
+    {
+      "tmdb_id": 1842604,
+      "media_type": "movie",
+      "date": "2026-12-11",
+      "title": "the eternal sunshine diaries: the making of the tour",
+      "type": "VOD",
+      "platform": "Peacock",
+      "genres": [
+        "Documentary",
+        "Music"
+      ],
+      "rating": 8.0,
+      "popularity": 5.3618,
+      "overview": "The documentary follows Ariana Grande during the 30 days before the opening of her sold-out tour, capturing the intense preparations as she and her team work to bring the ambitious production to life. Alongside the tour preparations, Ariana is completing her eighth studio album, offering an intimate glimpse into her creative process during an important chapter of her career.",
+      "poster": "https://image.tmdb.org/t/p/w342/1axfahrNnrMKjDRzhPFPFwPlorv.jpg",
+      "trailer_key": "IUJJ1FEQFE8"
+    },
+    {
+      "tmdb_id": 1841136,
+      "media_type": "movie",
+      "date": "2026-12-12",
+      "title": "the eternal sunshine tour",
+      "type": "VOD",
+      "platform": "Peacock",
+      "genres": [
+        "Music"
+      ],
+      "rating": 7.967,
+      "popularity": 16.1177,
+      "overview": "In Ariana Grande's long-awaited return to the stage, she journeys through the collapse of her reality, a cosmic rebirth, a reconnection with her inner child, and the memories that shaped her. She transforms the Eternal Sunshine Tour into a cinematic celebration of healing, connection, and the music that has defined her life.",
+      "poster": "https://image.tmdb.org/t/p/w342/bAOTzlBHygp7pw2XyyT6rEtMe74.jpg",
+      "trailer_key": "IUJJ1FEQFE8"
+    },
+    {
+      "tmdb_id": 1492198,
+      "media_type": "movie",
+      "date": "2026-12-15",
+      "title": "Artificial",
+      "type": "CINEMA",
+      "platform": "Early Access",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "rating": 6.0,
+      "popularity": 12.2702,
+      "overview": "In November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman's return five days later.",
+      "poster": "https://image.tmdb.org/t/p/w342/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
+      "trailer_key": "kHU6xA3l_Fw"
+    },
+    {
+      "tmdb_id": 1389765,
+      "media_type": "movie",
+      "date": "2026-12-15",
+      "title": "Batman: Knightfall Part 2: Knightquest",
+      "type": "VOD",
+      "platform": "Digital / VOD",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "rating": 8.029,
+      "popularity": 65.3949,
+      "overview": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
+      "poster": "https://image.tmdb.org/t/p/w342/rS1v2H1q78oW5Q4oyudbvFmTWxx.jpg",
+      "trailer_key": "zG8TU7GTaoo"
+    },
+    {
+      "tmdb_id": 1389765,
+      "media_type": "movie",
+      "date": "2026-12-15",
+      "title": "Batman: Knightfall Part 2: Knightquest",
+      "type": "BLURAY",
+      "platform": "4K Ultra HD / Blu-ray / DVD",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "rating": 8.029,
+      "popularity": 65.3949,
+      "overview": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
+      "poster": "https://image.tmdb.org/t/p/w342/rS1v2H1q78oW5Q4oyudbvFmTWxx.jpg",
+      "trailer_key": "zG8TU7GTaoo"
+    },
+    {
+      "tmdb_id": 1461490,
+      "media_type": "movie",
+      "date": "2026-12-15",
+      "title": "Hershey",
+      "type": "VOD",
+      "platform": "Angel Studios",
+      "genres": [
+        "Drama",
+        "History",
+        "Romance"
+      ],
+      "rating": 8.9,
+      "popularity": 22.7164,
+      "overview": "Based on the life of Milton Hershey, founder of the iconic Hershey chocolate company. Milton's grit and determination to conquer the world of candy-making propel him from bankruptcy to monumental success, and the love of his life, Kitty, helps him build a legacy sweeter than any candy bar. But when Kitty falls ill, Milton’s wild optimism teeters on the edge of destruction, and she sparks an even bolder dream: to leave their fortune in the hands of America’s children in need.",
+      "poster": "https://image.tmdb.org/t/p/w342/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg",
+      "trailer_key": "NsHJw58wWRg"
+    },
+    {
+      "tmdb_id": 1286656,
+      "media_type": "movie",
+      "date": "2026-12-15",
+      "title": "I Play Rocky",
+      "type": "VOD",
+      "platform": "Digital / VOD",
+      "genres": [
+        "Drama",
+        "History"
+      ],
+      "rating": 8.139,
+      "popularity": 89.2159,
+      "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
+      "poster": "https://image.tmdb.org/t/p/w342/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
+      "trailer_key": "jq5oCjhQtIc"
+    },
+    {
+      "tmdb_id": 1241052,
+      "media_type": "movie",
+      "date": "2026-12-15",
+      "title": "Mouse",
+      "type": "VOD",
+      "platform": "Digital / VOD",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "rating": 7.833,
+      "popularity": 8.8823,
+      "overview": "When an introverted high-schooler's life is suddenly upended at the start of the summer, she forms unexpected bonds while navigating the fraught, fragile, and often funny stages of grief.",
+      "poster": "https://image.tmdb.org/t/p/w342/1tbzK7hRU0ZBGfausD5xEZHp9ju.jpg",
+      "trailer_key": "pk6UusrLwaM"
+    },
+    {
+      "tmdb_id": 1381273,
+      "media_type": "movie",
+      "date": "2026-12-15",
+      "title": "Paper Tiger",
+      "type": "VOD",
+      "platform": "Digital / VOD",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "rating": 7.039,
+      "popularity": 64.1359,
+      "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
+      "poster": "https://image.tmdb.org/t/p/w342/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+      "trailer_key": "dUxQ3ltEEwU"
+    },
+    {
+      "tmdb_id": 1620662,
+      "media_type": "movie",
+      "date": "2026-12-15",
+      "title": "The Champs",
+      "type": "VOD",
+      "platform": "Netflix",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "rating": 7.038,
+      "popularity": 24.0285,
+      "overview": "A stubborn and hotheaded minor league basketball coach is forced to train a Special Olympics team when he is sentenced to community service.",
+      "poster": "https://image.tmdb.org/t/p/w342/dD3xCuVLUOTF1vy1PvZK3AsgZIX.jpg",
+      "trailer_key": null
+    },
+    {
+      "tmdb_id": 1379486,
+      "media_type": "movie",
+      "date": "2026-12-15",
+      "title": "Victorian Psycho",
+      "type": "VOD",
+      "platform": "Digital / VOD",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "rating": 6.4,
+      "popularity": 30.9137,
+      "overview": "When eccentric young governess Winifred Notty arrives at a remote Gothic manor, a string of unsettling events leads the household to suspect she isn't who she claims to be—but the truth may be far more dangerous than they imagine.",
+      "poster": "https://image.tmdb.org/t/p/w342/9LHVZevgdsdbjJdkFr6bk9EwX7q.jpg",
+      "trailer_key": "sDiFol_2j2I"
+    },
+    {
+      "tmdb_id": 1831555,
+      "media_type": "movie",
+      "date": "2026-12-16",
+      "title": "A Deadly Affair: The Pamela Smart Story",
+      "type": "VOD",
+      "platform": "Netflix",
+      "genres": [
+        "Documentary"
+      ],
+      "rating": 6.3,
+      "popularity": 12.783,
+      "overview": "When Pamela Smart's husband is murdered, her relationship with a teenage student becomes central to a case that grips the nation.",
+      "poster": "https://image.tmdb.org/t/p/w342/4m2ZAKU3FBRHVjsjnDhZPF9FSZv.jpg",
+      "trailer_key": "fdrO-2S84KI"
+    },
+    {
+      "tmdb_id": 1780021,
+      "media_type": "movie",
+      "date": "2026-12-16",
+      "title": "Another Disaster Holiday",
+      "type": "VOD",
+      "platform": "Netflix",
+      "genres": [
+        "Comedy"
+      ],
+      "rating": 7.0,
+      "popularity": 12.9426,
+      "overview": "When his ex's new beau wins over his kids, jinxed dad Joseph hatches a chaotic plan to crash their vacation using his wife's babymoon as perfect cover.",
+      "poster": "https://image.tmdb.org/t/p/w342/bEXZjPJn5jhxBbAAqkmm12gVVhj.jpg",
+      "trailer_key": "sKQzj82nrRA"
+    },
+    {
+      "tmdb_id": 1559982,
+      "media_type": "movie",
+      "date": "2026-12-16",
+      "title": "Give Me Some Sugah",
+      "type": "VOD",
+      "platform": "Netflix",
+      "genres": [
+        "Drama"
+      ],
+      "rating": 7.9,
+      "popularity": 33.9987,
+      "overview": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpected.",
+      "poster": "https://image.tmdb.org/t/p/w342/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
+      "trailer_key": "tLdpJLVaVRQ"
+    },
+    {
+      "tmdb_id": 1417487,
+      "media_type": "movie",
+      "date": "2026-12-17",
+      "title": "Chor Nikal Ke Bhaga 2",
+      "type": "VOD",
+      "platform": "Netflix",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "rating": 3.2,
+      "popularity": 24.2901,
+      "overview": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.",
+      "poster": "https://image.tmdb.org/t/p/w342/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
+      "trailer_key": null
+    },
+    {
       "tmdb_id": 1003596,
       "media_type": "movie",
       "date": "2026-12-18",
@@ -2884,6 +3345,378 @@
     }
   ],
   "NL": [
+    {
+      "tmdb_id": 1824565,
+      "media_type": "movie",
+      "date": "2026-12-11",
+      "title": "As Good As Dead 2",
+      "type": "CINEMA",
+      "platform": "In Theaters",
+      "genres": [
+        "Action"
+      ],
+      "rating": 7.0,
+      "popularity": 6.1629,
+      "overview": "After his Mexico assassins fail to eliminate DEA Agent Bryant Powell (Michael Jai White), Sonny Kilbane (Tom Berenger) is put on the hit list by his deep state former partners. Bryant must now break his former enemy out of prison and get him to safety, so he can testify, with assassins hot on their tails both north and south of the border.",
+      "poster": "https://image.tmdb.org/t/p/w342/fWm2ZjrXt2dFaHFV6RIZErO8tsy.jpg",
+      "trailer_key": "Ivw_abJcLQI"
+    },
+    {
+      "tmdb_id": 1824565,
+      "media_type": "movie",
+      "date": "2026-12-11",
+      "title": "As Good As Dead 2",
+      "type": "VOD",
+      "platform": "Digital / VOD",
+      "genres": [
+        "Action"
+      ],
+      "rating": 7.0,
+      "popularity": 6.1629,
+      "overview": "After his Mexico assassins fail to eliminate DEA Agent Bryant Powell (Michael Jai White), Sonny Kilbane (Tom Berenger) is put on the hit list by his deep state former partners. Bryant must now break his former enemy out of prison and get him to safety, so he can testify, with assassins hot on their tails both north and south of the border.",
+      "poster": "https://image.tmdb.org/t/p/w342/fWm2ZjrXt2dFaHFV6RIZErO8tsy.jpg",
+      "trailer_key": "Ivw_abJcLQI"
+    },
+    {
+      "tmdb_id": 1515392,
+      "media_type": "movie",
+      "date": "2026-12-11",
+      "title": "Bad Day",
+      "type": "VOD",
+      "platform": "Netflix",
+      "genres": [
+        "Comedy"
+      ],
+      "rating": 6.1,
+      "popularity": 164.6193,
+      "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
+      "poster": "https://image.tmdb.org/t/p/w342/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
+      "trailer_key": "zHSYXDLH4io"
+    },
+    {
+      "tmdb_id": 1876373,
+      "media_type": "movie",
+      "date": "2026-12-11",
+      "title": "Marvel's Doctor Doom vs. The Avengers: Most Powerful Villain Yet!",
+      "type": "VOD",
+      "platform": "Disney+",
+      "genres": [
+        "Animation",
+        "Action",
+        "Science Fiction"
+      ],
+      "rating": 3.8,
+      "popularity": 8.1117,
+      "overview": "The Avengers – Hulk, Iron Man, Captain America, Thor, and Black Panther – go up against one of their most powerful foes yet: Doctor Doom! After mysterious run-ins with dinosaurs across New York City and robotic Doombots in Avengers Tower, the Fantastic Four's Invisible Woman reveals the culprit and explains Victor Von Doom's backstory. An epic superhero-vs-villain battle ensues in Latveria! Can the Avengers defeat Doctor Doom or are they... doomed?",
+      "poster": "https://image.tmdb.org/t/p/w342/8DBvNEIrieDpRiOJnHD7VIDgHIw.jpg",
+      "trailer_key": null
+    },
+    {
+      "tmdb_id": 1623160,
+      "media_type": "movie",
+      "date": "2026-12-11",
+      "title": "Proxies",
+      "type": "VOD",
+      "platform": "Netflix",
+      "genres": [
+        "Mystery",
+        "Thriller",
+        "Crime"
+      ],
+      "rating": 7.935,
+      "popularity": 165.5627,
+      "overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+      "poster": "https://image.tmdb.org/t/p/w342/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
+      "trailer_key": "drVqSxPSa6w"
+    },
+    {
+      "tmdb_id": 1584720,
+      "media_type": "movie",
+      "date": "2026-12-11",
+      "title": "Recep Ivedik 8 - Part 1: On Tab",
+      "type": "VOD",
+      "platform": "Hulu",
+      "genres": [
+        "Comedy"
+      ],
+      "rating": 5.441,
+      "popularity": 758.0366,
+      "overview": "Nurullah’s coffeehouse is on the verge of closing under mounting unpaid tabs. When Recep learns that one of its biggest debtors, Hulusi, was fired and denied his retirement payment, he decides to step in. Taking Hulusi’s place, Recep becomes a security guard for the first time. His new job soon leads him into a string of funny, unexpected, and increasingly complicated adventures in every new role.",
+      "poster": "https://image.tmdb.org/t/p/w342/ceBi43r8lBssQ59hFqWxzN1tJ0s.jpg",
+      "trailer_key": null
+    },
+    {
+      "tmdb_id": 1457866,
+      "media_type": "movie",
+      "date": "2026-12-11",
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "type": "CINEMA",
+      "platform": "35mm at the Egyptian Theatre (Hollywood, California)",
+      "genres": [
+        "Thriller",
+        "Crime",
+        "Comedy"
+      ],
+      "rating": 7.7,
+      "popularity": 24.2829,
+      "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
+      "poster": "https://image.tmdb.org/t/p/w342/5jO6rhfethzH7xdWl6KCOxCNCzQ.jpg",
+      "trailer_key": "fJH-wfSXnWg"
+    },
+    {
+      "tmdb_id": 1408207,
+      "media_type": "movie",
+      "date": "2026-12-11",
+      "title": "Zero A.D.: The Birth of Christ",
+      "type": "CINEMA",
+      "platform": "In Theaters",
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "rating": 7.5,
+      "popularity": 35.4241,
+      "overview": "A star rises over Bethlehem as Christ is born. But when Herod orders the slaughter of the innocents, Mary and Joseph must protect the child promised to save the world.",
+      "poster": "https://image.tmdb.org/t/p/w342/dUeEofJFpp04OjRr2hatZGCFrlR.jpg",
+      "trailer_key": "lRF1Etsd4wo"
+    },
+    {
+      "tmdb_id": 1842604,
+      "media_type": "movie",
+      "date": "2026-12-11",
+      "title": "the eternal sunshine diaries: the making of the tour",
+      "type": "VOD",
+      "platform": "Peacock",
+      "genres": [
+        "Documentary",
+        "Music"
+      ],
+      "rating": 8.0,
+      "popularity": 5.3618,
+      "overview": "The documentary follows Ariana Grande during the 30 days before the opening of her sold-out tour, capturing the intense preparations as she and her team work to bring the ambitious production to life. Alongside the tour preparations, Ariana is completing her eighth studio album, offering an intimate glimpse into her creative process during an important chapter of her career.",
+      "poster": "https://image.tmdb.org/t/p/w342/1axfahrNnrMKjDRzhPFPFwPlorv.jpg",
+      "trailer_key": "IUJJ1FEQFE8"
+    },
+    {
+      "tmdb_id": 1841136,
+      "media_type": "movie",
+      "date": "2026-12-12",
+      "title": "the eternal sunshine tour",
+      "type": "VOD",
+      "platform": "Peacock",
+      "genres": [
+        "Music"
+      ],
+      "rating": 7.967,
+      "popularity": 16.1177,
+      "overview": "In Ariana Grande's long-awaited return to the stage, she journeys through the collapse of her reality, a cosmic rebirth, a reconnection with her inner child, and the memories that shaped her. She transforms the Eternal Sunshine Tour into a cinematic celebration of healing, connection, and the music that has defined her life.",
+      "poster": "https://image.tmdb.org/t/p/w342/bAOTzlBHygp7pw2XyyT6rEtMe74.jpg",
+      "trailer_key": "IUJJ1FEQFE8"
+    },
+    {
+      "tmdb_id": 1389765,
+      "media_type": "movie",
+      "date": "2026-12-14",
+      "title": "Batman: Knightfall Part 2: Knightquest",
+      "type": "VOD",
+      "platform": "Digital / VOD",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "rating": 8.029,
+      "popularity": 65.3949,
+      "overview": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
+      "poster": "https://image.tmdb.org/t/p/w342/rS1v2H1q78oW5Q4oyudbvFmTWxx.jpg",
+      "trailer_key": "zG8TU7GTaoo"
+    },
+    {
+      "tmdb_id": 1492198,
+      "media_type": "movie",
+      "date": "2026-12-15",
+      "title": "Artificial",
+      "type": "CINEMA",
+      "platform": "Early Access",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "rating": 6.0,
+      "popularity": 12.2702,
+      "overview": "In November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman's return five days later.",
+      "poster": "https://image.tmdb.org/t/p/w342/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
+      "trailer_key": "kHU6xA3l_Fw"
+    },
+    {
+      "tmdb_id": 1461490,
+      "media_type": "movie",
+      "date": "2026-12-15",
+      "title": "Hershey",
+      "type": "VOD",
+      "platform": "Digital / VOD",
+      "genres": [
+        "Drama",
+        "History",
+        "Romance"
+      ],
+      "rating": 8.9,
+      "popularity": 22.7164,
+      "overview": "Based on the life of Milton Hershey, founder of the iconic Hershey chocolate company. Milton's grit and determination to conquer the world of candy-making propel him from bankruptcy to monumental success, and the love of his life, Kitty, helps him build a legacy sweeter than any candy bar. But when Kitty falls ill, Milton’s wild optimism teeters on the edge of destruction, and she sparks an even bolder dream: to leave their fortune in the hands of America’s children in need.",
+      "poster": "https://image.tmdb.org/t/p/w342/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg",
+      "trailer_key": "NsHJw58wWRg"
+    },
+    {
+      "tmdb_id": 1620662,
+      "media_type": "movie",
+      "date": "2026-12-15",
+      "title": "The Champs",
+      "type": "VOD",
+      "platform": "Netflix",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "rating": 7.038,
+      "popularity": 24.0285,
+      "overview": "A stubborn and hotheaded minor league basketball coach is forced to train a Special Olympics team when he is sentenced to community service.",
+      "poster": "https://image.tmdb.org/t/p/w342/dD3xCuVLUOTF1vy1PvZK3AsgZIX.jpg",
+      "trailer_key": null
+    },
+    {
+      "tmdb_id": 1831555,
+      "media_type": "movie",
+      "date": "2026-12-16",
+      "title": "A Deadly Affair: The Pamela Smart Story",
+      "type": "VOD",
+      "platform": "Netflix",
+      "genres": [
+        "Documentary"
+      ],
+      "rating": 6.3,
+      "popularity": 12.783,
+      "overview": "When Pamela Smart's husband is murdered, her relationship with a teenage student becomes central to a case that grips the nation.",
+      "poster": "https://image.tmdb.org/t/p/w342/4m2ZAKU3FBRHVjsjnDhZPF9FSZv.jpg",
+      "trailer_key": "fdrO-2S84KI"
+    },
+    {
+      "tmdb_id": 1780021,
+      "media_type": "movie",
+      "date": "2026-12-16",
+      "title": "Another Disaster Holiday",
+      "type": "VOD",
+      "platform": "Netflix",
+      "genres": [
+        "Comedy"
+      ],
+      "rating": 7.0,
+      "popularity": 12.9426,
+      "overview": "When his ex's new beau wins over his kids, jinxed dad Joseph hatches a chaotic plan to crash their vacation using his wife's babymoon as perfect cover.",
+      "poster": "https://image.tmdb.org/t/p/w342/bEXZjPJn5jhxBbAAqkmm12gVVhj.jpg",
+      "trailer_key": "sKQzj82nrRA"
+    },
+    {
+      "tmdb_id": 1003596,
+      "media_type": "movie",
+      "date": "2026-12-16",
+      "title": "Avengers: Doomsday",
+      "type": "CINEMA",
+      "platform": "In Theaters",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "rating": 6.728,
+      "popularity": 1623.595,
+      "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+      "poster": "https://image.tmdb.org/t/p/w342/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+      "trailer_key": "Wb8Tq_HD4E8"
+    },
+    {
+      "tmdb_id": 1170608,
+      "media_type": "movie",
+      "date": "2026-12-16",
+      "title": "Dune: Part Three",
+      "type": "CINEMA",
+      "platform": "In Theaters",
+      "genres": [
+        "Science Fiction",
+        "Adventure"
+      ],
+      "rating": 7.285,
+      "popularity": 384.7677,
+      "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+      "poster": "https://image.tmdb.org/t/p/w342/glt0v4I89rMWstDNCaFXc5SNyO1.jpg",
+      "trailer_key": "uJqaGLmZpGo"
+    },
+    {
+      "tmdb_id": 1559982,
+      "media_type": "movie",
+      "date": "2026-12-16",
+      "title": "Give Me Some Sugah",
+      "type": "VOD",
+      "platform": "Netflix",
+      "genres": [
+        "Drama"
+      ],
+      "rating": 7.9,
+      "popularity": 33.9987,
+      "overview": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpected.",
+      "poster": "https://image.tmdb.org/t/p/w342/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
+      "trailer_key": "tLdpJLVaVRQ"
+    },
+    {
+      "tmdb_id": 1258181,
+      "media_type": "movie",
+      "date": "2026-12-17",
+      "title": "A Woman's Life",
+      "type": "CINEMA",
+      "platform": "In Theaters",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "rating": 6.4,
+      "popularity": 1.9465,
+      "overview": "Gabrielle, a dedicated surgeon and head of a hospital department, is stretched thin by the weight of responsibility. There is little time left for her private life: a loving husband and a mother who depends on her care. Yet this is the life she wanted, the life she chose. When a novelist comes to observe her at work for a book, her balance begins to shift.",
+      "poster": "https://image.tmdb.org/t/p/w342/9xAYLvWZGASDKJZjt5XgvD7ugsn.jpg",
+      "trailer_key": null
+    },
+    {
+      "tmdb_id": 1417487,
+      "media_type": "movie",
+      "date": "2026-12-17",
+      "title": "Chor Nikal Ke Bhaga 2",
+      "type": "VOD",
+      "platform": "Netflix",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "rating": 3.2,
+      "popularity": 24.2901,
+      "overview": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.",
+      "poster": "https://image.tmdb.org/t/p/w342/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
+      "trailer_key": null
+    },
+    {
+      "tmdb_id": 1241052,
+      "media_type": "movie",
+      "date": "2026-12-17",
+      "title": "Mouse",
+      "type": "CINEMA",
+      "platform": "In Theaters",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "rating": 7.833,
+      "popularity": 8.8823,
+      "overview": "When an introverted high-schooler's life is suddenly upended at the start of the summer, she forms unexpected bonds while navigating the fraught, fragile, and often funny stages of grief.",
+      "poster": "https://image.tmdb.org/t/p/w342/1tbzK7hRU0ZBGfausD5xEZHp9ju.jpg",
+      "trailer_key": "pk6UusrLwaM"
+    },
     {
       "tmdb_id": 1630464,
       "media_type": "movie",
