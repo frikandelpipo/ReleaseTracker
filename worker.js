@@ -49,7 +49,6 @@ export default {
             );
           }
 
-          // Anti-spam cooldown (10s per client IP + title key)
           const ip = request.headers.get("CF-Connecting-IP") || "anon";
           const encoder = new TextEncoder();
           const digest = await crypto.subtle.digest("SHA-256", encoder.encode(`${ip}:${key}`));
