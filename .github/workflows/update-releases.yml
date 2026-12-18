@@ -176,7 +176,7 @@ jobs:
                   for t in data.get("results", []):
                       tv_map[t["id"]] = t
 
-          releases = {"US": [], "NL": []}
+          releases = {"NL": [], "UK": [], "US": [], "DE": []}
 
           for mid, m in movies_map.items():
               try:
@@ -200,8 +200,8 @@ jobs:
               rel_countries = {c["iso_3166_1"]: c["release_dates"] for c in details.get("release_dates", {}).get("results", [])}
               wp_results = details.get("watch/providers", {}).get("results", {})
 
-              for region in ["US", "NL"]:
-                  entries = rel_countries.get(region) or rel_countries.get("US") or []
+              for region in ["NL", "UK", "US", "DE"]:
+                  entries = rel_countries.get(region) or []
                   region_wp = wp_results.get(region, {})
                   flatrate_names = [normalize_platform(p.get("provider_name")) for p in region_wp.get("flatrate", []) if p.get("provider_name")]
 
@@ -330,7 +330,7 @@ jobs:
                       "trailer_key": trailer_key
                   })
 
-          for reg in ["US", "NL"]:
+          for reg in ["NL", "UK", "US", "DE"]:
               releases[reg].sort(key=lambda x: (x["date"], x["title"]))
 
           with open("releases.json", "w", encoding="utf-8") as f:
@@ -353,9 +353,9 @@ jobs:
           with open("robots.txt", "w", encoding="utf-8") as f:
               f.write(robots)
 
-          bluray_us = sum(1 for x in releases["US"] if x["type"] == "BLURAY")
-          bluray_nl = sum(1 for x in releases["NL"] if x["type"] == "BLURAY")
-          print(f"Saved {len(releases['US'])} US ({bluray_us} BLURAY) and {len(releases['NL'])} NL ({bluray_nl} BLURAY) releases")
+          for region in ["NL", "UK", "US", "DE"]:
+              bluray_count = sum(1 for x in releases[region] if x["type"] == "BLURAY")
+              print(f"Saved {len(releases[region])} {region} releases ({bluray_count} BLURAY)")
           EOF
 
       - name: Commit updated releases.json and SEO files
