@@ -1246,7 +1246,7 @@
           return;
         }
       } else {
-        statusBannerEl.textContent = `[${currentRegion}] Showing ${filtered.length} releases starting from Today (${today})`;
+        statusBannerEl.textContent = `[${currentRegion}] Calendar · ${filtered.length} releases (past 90 days & upcoming)`;
       }
 
       const sorted = filtered.sort((a, b) => {
