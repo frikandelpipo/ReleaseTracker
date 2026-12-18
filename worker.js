@@ -49,12 +49,35 @@ export default {
             );
           }
 
+          // Anti-spam cooldown (10s per client IP + title key)
+          const ip = request.headers.get("CF-Connecting-IP") || "anon";
+          const encoder = new TextEncoder();
+          const digest = await crypto.subtle.digest("SHA-256", encoder.encode(`${ip}:${key}`));
+          const hashHex = [...new Uint8Array(digest)]
+            .slice(0, 8)
+            .map((b) => b.toString(16).padStart(2, "0"))
+            .join("");
+          const cdKey = `cd_${hashHex}`;
+          const existingCd = await env.LIKES_KV.get(cdKey);
+          if (existingCd) {
+            const currentRaw = await env.LIKES_KV.get(key);
+            const current = parseInt(currentRaw || "0", 10);
+            const safeCurrent = Number.isFinite(current) && current > 0 ? current : 0;
+            return new Response(
+              JSON.stringify({ ok: true, kvConfigured: true, rateLimited: true, key, count: safeCurrent }),
+              { status: 200, headers }
+            );
+          }
+
           const currentRaw = await env.LIKES_KV.get(key);
           const current = parseInt(currentRaw || "0", 10);
           const safeCurrent = Number.isFinite(current) && current > 0 ? current : 0;
           const nextCount = Math.max(0, safeCurrent + delta);
 
-          await env.LIKES_KV.put(key, String(nextCount));
+          await Promise.all([
+            env.LIKES_KV.put(key, String(nextCount)),
+            env.LIKES_KV.put(cdKey, "1", { expirationTtl: 10 }),
+          ]);
 
           return new Response(
             JSON.stringify({ ok: true, kvConfigured: true, key, count: nextCount }),
