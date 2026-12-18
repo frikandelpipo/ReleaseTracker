@@ -139,31 +139,34 @@
     </main>
 
     <!-- Right Sidebar Filter Panel (Modern 2026 Collapsible Panel) -->
-    <aside id="filterSidebar" class="w-full lg:w-80 xl:w-[336px] shrink-0 space-y-4">
+    <aside id="filterSidebar" class="w-full lg:w-64 xl:w-72 shrink-0 space-y-3">
       <!-- Moved Navigation Tabs: Home / Calendar / Hot / Favorites + Format Pills -->
-      <div class="rounded-2xl border border-white/10 bg-[#111520]/85 backdrop-blur-xl p-3.5 shadow-2xl space-y-2.5">
-        <div class="grid grid-cols-2 gap-2 rounded-xl border border-zinc-800 bg-zinc-900/90 p-1.5 text-sm font-semibold" id="viewModeSwitch">
-          <button data-view="HOME" class="view-btn min-h-[48px] flex items-center justify-center gap-2 rounded-xl bg-purple-600 px-3.5 py-2.5 text-sm font-semibold text-white shadow">
-            <span class="text-sky-300 flex items-center"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span> <span>Home</span>
+      <div class="rounded-2xl border border-white/10 bg-[#111520]/85 backdrop-blur-xl p-3 shadow-2xl space-y-2.5">
+        <div class="grid grid-cols-1 gap-1.5 rounded-xl border border-zinc-800 bg-zinc-900/90 p-1.5 text-sm font-semibold" id="viewModeSwitch">
+          <button data-view="HOME" class="view-btn min-h-[40px] w-full flex items-center justify-start gap-2.5 rounded-xl bg-purple-600 px-3.5 py-2 text-sm font-semibold text-white shadow">
+            <span class="text-sky-300 flex items-center"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span> <span>Home</span>
           </button>
-          <button data-view="CALENDAR" class="view-btn min-h-[48px] flex items-center justify-center gap-2 rounded-xl px-3.5 py-2.5 text-sm font-semibold text-zinc-400 hover:text-white">
-            <span class="text-purple-300 flex items-center"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></span> <span>Release Calendar</span>
+          <button data-view="CALENDAR" class="view-btn min-h-[40px] w-full flex items-center justify-start gap-2.5 rounded-xl px-3.5 py-2 text-sm font-semibold text-zinc-400 hover:text-white">
+            <span class="text-purple-300 flex items-center"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></span> <span>Release Calendar</span>
           </button>
-          <button data-view="HOT" class="view-btn min-h-[48px] flex items-center justify-center gap-2 rounded-xl px-3.5 py-2.5 text-sm font-semibold text-zinc-400 hover:text-white">
-            <span class="flex items-center"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="url(#rtGradIcon)"><defs><linearGradient id="rtGradIcon" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#a855f7"/></linearGradient></defs><path d="M12 2c1.5 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.2-4.5 2.5-6-.2 1.8.8 3 2.5 3C11.5 7.5 11.5 4.5 12 2z"/></svg></span> <span>Hot</span>
+          <button data-view="HOT" class="view-btn min-h-[40px] w-full flex items-center justify-start gap-2.5 rounded-xl px-3.5 py-2 text-sm font-semibold text-zinc-400 hover:text-white">
+            <span class="flex items-center"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="url(#rtGradIcon)"><defs><linearGradient id="rtGradIcon" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#a855f7"/></linearGradient></defs><path d="M12 2c1.5 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.2-4.5 2.5-6-.2 1.8.8 3 2.5 3C11.5 7.5 11.5 4.5 12 2z"/></svg></span> <span>Hot</span>
           </button>
-          <button data-view="FAVORITES" class="view-btn min-h-[48px] flex items-center justify-center gap-2 rounded-xl px-3.5 py-2.5 text-sm font-semibold text-zinc-400 hover:text-white">
-            <span class="text-pink-400 flex items-center"><svg class="w-5 h-5 shrink-0 fill-current" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></span> <span>Favorites</span>
-            <span id="favCountBadge" class="ml-0.5 shrink-0 rounded-full bg-zinc-800 px-2 py-0.5 text-xs font-bold text-zinc-200">0</span>
+          <button data-view="FAVORITES" class="view-btn min-h-[40px] w-full flex items-center justify-between gap-2.5 rounded-xl px-3.5 py-2 text-sm font-semibold text-zinc-400 hover:text-white">
+            <span class="flex items-center gap-2.5">
+              <span class="text-pink-400 flex items-center"><svg class="w-4 h-4 shrink-0 fill-current" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></span>
+              <span>Favorites</span>
+            </span>
+            <span id="favCountBadge" class="shrink-0 rounded-full bg-zinc-800 px-2 py-0.5 text-xs font-bold text-zinc-200">0</span>
           </button>
         </div>
 
-        <div class="flex flex-wrap items-center justify-center gap-2 text-sm font-medium pt-1" id="topTypePills">
-          <button data-type="ALL" class="top-type-btn min-h-[42px] inline-flex items-center justify-center rounded-full bg-sky-400 px-4 py-2 text-zinc-950 font-semibold">All</button>
-          <button data-type="CINEMA" class="top-type-btn min-h-[42px] inline-flex items-center justify-center rounded-full bg-zinc-800/90 px-4 py-2 text-zinc-200 hover:bg-zinc-700">Movies</button>
-          <button data-type="TV" class="top-type-btn min-h-[42px] inline-flex items-center justify-center rounded-full bg-zinc-800/90 px-4 py-2 text-zinc-200 hover:bg-zinc-700">TV Series</button>
-          <button data-type="VOD" class="top-type-btn min-h-[42px] inline-flex items-center justify-center rounded-full bg-zinc-800/90 px-4 py-2 text-zinc-200 hover:bg-zinc-700">VOD / Digital</button>
-          <button data-type="BLURAY" class="top-type-btn min-h-[42px] inline-flex items-center justify-center rounded-full bg-zinc-800/90 px-4 py-2 text-zinc-200 hover:bg-zinc-700">4K Blu-ray</button>
+        <div class="flex flex-col gap-1.5 text-sm font-medium pt-0.5" id="topTypePills">
+          <button data-type="ALL" class="top-type-btn min-h-[38px] w-full inline-flex items-center justify-center rounded-full bg-sky-400 px-4 py-1.5 text-zinc-950 font-semibold">All</button>
+          <button data-type="CINEMA" class="top-type-btn min-h-[38px] w-full inline-flex items-center justify-center rounded-full bg-zinc-800/90 px-4 py-1.5 text-zinc-200 hover:bg-zinc-700">Movies</button>
+          <button data-type="TV" class="top-type-btn min-h-[38px] w-full inline-flex items-center justify-center rounded-full bg-zinc-800/90 px-4 py-1.5 text-zinc-200 hover:bg-zinc-700">TV Series</button>
+          <button data-type="VOD" class="top-type-btn min-h-[38px] w-full inline-flex items-center justify-center rounded-full bg-zinc-800/90 px-4 py-1.5 text-zinc-200 hover:bg-zinc-700">VOD / Digital</button>
+          <button data-type="BLURAY" class="top-type-btn min-h-[38px] w-full inline-flex items-center justify-center rounded-full bg-zinc-800/90 px-4 py-1.5 text-zinc-200 hover:bg-zinc-700">4K Blu-ray</button>
         </div>
 
         <div class="border-t border-white/[0.06] pt-2 text-center">
@@ -414,7 +417,7 @@
         if (res.ok) {
           const data = await res.json();
           if (data.ok && typeof data.count === "number") {
-            globalLikes[k] = data.count;
+                globalLikes[k] = data.count;
             render();
           }
         }
@@ -595,10 +598,12 @@
       const titleLower = (item.title || "").toLowerCase();
       const isRaygun = titleLower.includes("raygun") || titleLower.includes("ray gun");
 
+      // Dampen off-brand / niche movies without major platform backing
       if (isMovie && !major && score < 30) {
         score = score * 0.55;
       }
 
+      // Give VOD drops — especially notable releases like Raygun — fair visibility
       if (item.type === "VOD") {
         score += major ? 34 : 24;
         if (isRaygun) score += 28;
@@ -627,6 +632,7 @@
       const flame2 = `<span class="inline-flex items-center -space-x-1"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="url(#rtGradIcon)"><defs><linearGradient id="rtGradIcon" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#a855f7"/></linearGradient></defs><path d="M12 2c1.5 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.2-4.5 2.5-6-.2 1.8.8 3 2.5 3C11.5 7.5 11.5 4.5 12 2z"/></svg><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="url(#rtGradIcon)"><defs><linearGradient id="rtGradIcon" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#a855f7"/></linearGradient></defs><path d="M12 2c1.5 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.2-4.5 2.5-6-.2 1.8.8 3 2.5 3C11.5 7.5 11.5 4.5 12 2z"/></svg></span>`;
       const flame3 = `<span class="inline-flex items-center -space-x-1.5"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="url(#rtGradIcon)"><defs><linearGradient id="rtGradIcon" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#a855f7"/></linearGradient></defs><path d="M12 2c1.5 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.2-4.5 2.5-6-.2 1.8.8 3 2.5 3C11.5 7.5 11.5 4.5 12 2z"/></svg><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="url(#rtGradIcon)"><defs><linearGradient id="rtGradIcon" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#a855f7"/></linearGradient></defs><path d="M12 2c1.5 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.2-4.5 2.5-6-.2 1.8.8 3 2.5 3C11.5 7.5 11.5 4.5 12 2z"/></svg><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="url(#rtGradIcon)"><defs><linearGradient id="rtGradIcon" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#a855f7"/></linearGradient></defs><path d="M12 2c1.5 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.2-4.5 2.5-6-.2 1.8.8 3 2.5 3C11.5 7.5 11.5 4.5 12 2z"/></svg></span>`;
 
+      // Strict threshold for 3 flames so niche/off-brand titles do not over-trigger
       if (pop >= 195 && (isMajor || pop >= 240)) {
         return { html: `${flame3}<span>Hot</span>`, cls: "border-purple-400/40 bg-gradient-to-r from-sky-400/15 to-purple-500/20 text-purple-200" };
       }
@@ -958,6 +964,7 @@
         else if (rating >= 6.5) score += 6;
         else if (rating > 0 && rating < 5.5) score -= 12;
 
+        // Dichterbij vandaag = meer actualiteitsgewicht binnen het weekvenster
         const dayDiff = Math.max(0, Math.round((new Date(item.date + "T00:00:00") - new Date(today + "T00:00:00")) / 86400000));
         if (dayDiff <= 3) score += 14;
         else if (dayDiff <= 7) score += 8;
@@ -980,6 +987,7 @@
         const weekly = uniqueList.filter(x => x.date <= in7Days && predicate(x)).sort(byHype);
         if (weekly.length >= 5) return weekly.slice(0, 5).sort(byHype);
 
+        // Vul alleen aan met kort daarna verschijnende titels (max 14 dagen) en sorteer de hele lijst op heat/vlammen
         const nearFallback = uniqueList.filter(x => x.date > in7Days && x.date <= in14Days && predicate(x)).sort(byHype);
         const merged = [...weekly];
         nearFallback.forEach(item => {
@@ -992,7 +1000,7 @@
 
       // Hero block with gradient tagline + quick search + centered Release Calendar button
       const heroBox = document.createElement("div");
-      heroBox.className = "rounded-2xl border border-white/10 bg-[#111520]/85 p-5 sm:p-6 shadow-2xl backdrop-blur-xl space-y-4";
+      heroBox.className = "w-full rounded-2xl border border-white/10 bg-[#111520]/85 p-5 sm:p-6 shadow-2xl backdrop-blur-xl space-y-4";
       heroBox.innerHTML = `
         <div class="text-center space-y-1.5">
           <h1 class="rt-tagline-gradient text-xl sm:text-2xl md:text-[28px] leading-tight">
@@ -1237,6 +1245,7 @@
         statusBannerEl.textContent = `[${currentRegion}] Showing ${filtered.length} releases starting from Today (${today})`;
       }
 
+      // Sorteer binnen elke dag de grootste titels eerst, en daarop de datums chronologisch
       const sorted = filtered.sort((a, b) => {
         if (a.date !== b.date) return a.date.localeCompare(b.date);
         const popDiff = getEffectivePopularity(b) - getEffectivePopularity(a);
@@ -1337,7 +1346,7 @@
       render();
     });
 
-    const VIEW_BTN_BASE = "view-btn min-h-[48px] flex items-center justify-center gap-2 rounded-xl px-3.5 py-2.5 text-sm font-semibold";
+    const VIEW_BTN_BASE = "view-btn min-h-[40px] w-full flex items-center justify-start gap-2.5 rounded-xl px-3.5 py-2 text-sm font-semibold";
     document.getElementById("viewModeSwitch").addEventListener("click", (e) => {
       const btn = e.target.closest(".view-btn");
       if (!btn) return;
@@ -1349,7 +1358,7 @@
       render();
     });
 
-    const TOP_PILL_BASE = "top-type-btn min-h-[42px] inline-flex items-center justify-center rounded-full px-4 py-2 text-sm";
+    const TOP_PILL_BASE = "top-type-btn min-h-[38px] w-full inline-flex items-center justify-center rounded-full px-4 py-1.5 text-sm";
     document.getElementById("topTypePills").addEventListener("click", (e) => {
       const targetBtn = e.target.closest(".top-type-btn");
       if (!targetBtn) return;
@@ -1372,6 +1381,7 @@
       buildSidebarFilters();
       render();
     });
+
 
     document.getElementById("formatCheckboxes").addEventListener("change", (e) => {
       if (!e.target.matches(".fmt-cb")) return;
@@ -1618,6 +1628,7 @@
 
     document.getElementById("exportCalendarBtn").addEventListener("click", exportFavoritesToIcs);
 
+
     ["closeAccountBtn", "closeAccountDoneBtn"].forEach(id => {
       document.getElementById(id).addEventListener("click", () => {
         const modal = document.getElementById("accountModal");
@@ -1633,4 +1644,3 @@
   </script>
 </body>
 </html>
-```[cite: 12]
