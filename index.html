@@ -122,8 +122,10 @@
       <!-- Region Switcher + Account Button on the right -->
       <div class="md:col-span-4 order-3 flex items-center justify-end gap-2 shrink-0">
         <div id="regionSwitch" class="inline-flex items-center rounded-lg border border-zinc-800 bg-zinc-900 p-0.5 text-xs font-semibold" role="group" aria-label="Region">
-          <button type="button" data-region="US" class="region-btn rounded-md bg-sky-400 px-2.5 py-1 text-zinc-950 font-bold transition">US</button>
-          <button type="button" data-region="UK" class="region-btn rounded-md px-2.5 py-1 text-zinc-300 hover:text-white transition">UK</button>
+          <button type="button" data-region="NL" aria-label="Netherlands" title="Netherlands" class="region-btn rounded-md px-2 py-1 text-zinc-300 hover:text-white transition">NL</button>
+          <button type="button" data-region="UK" aria-label="United Kingdom" title="United Kingdom" class="region-btn rounded-md px-2 py-1 text-zinc-300 hover:text-white transition">UK</button>
+          <button type="button" data-region="US" aria-label="United States" title="United States" class="region-btn rounded-md px-2 py-1 text-zinc-300 hover:text-white transition">US</button>
+          <button type="button" data-region="DE" aria-label="Germany" title="Germany" class="region-btn rounded-md px-2 py-1 text-zinc-300 hover:text-white transition">DE</button>
         </div>
         <button id="accountBtn" class="flex items-center gap-1.5 rounded-lg border border-zinc-800 bg-zinc-900 px-3 py-1.5 text-xs font-medium text-zinc-300 hover:border-zinc-700 hover:text-white">
           <span class="text-sky-400 flex items-center"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span> <span class="hidden md:inline">Sign in</span>
@@ -354,6 +356,7 @@
     const AMAZON_TAG_US = "releasestrackers-20";
     const AMAZON_TAG_UK = "releasestrackers-21"; // Vervang door je echte Amazon UK Associates-tag
     const FAV_STORAGE_KEY = "releasestrackers_favorites_v1";
+    const REGION_STORAGE_KEY = "releasestrackers_region_v1";
 
     const MAJOR_PLATFORMS = [
       "netflix",
@@ -384,8 +387,9 @@
 
     const MIN_POPULARITY = 8;
 
-    let rawData = { US: [], UK: [] };
-    let currentRegion = "US";
+    let rawData = { NL: [], UK: [], US: [], DE: [] };
+    const savedRegion = localStorage.getItem(REGION_STORAGE_KEY);
+    let currentRegion = ["NL", "UK", "US", "DE"].includes(savedRegion) ? savedRegion : "US";
     let currentView = "HOME";
     let calendarNeedsTodayScroll = false;
     let majorOnly = true;
@@ -1332,11 +1336,13 @@
         if (!res.ok) throw new Error("Could not load releases.json");
         const data = await res.json();
         rawData = {
+          NL: Array.isArray(data.NL) ? data.NL : [],
+          UK: Array.isArray(data.UK) ? data.UK : [],
           US: Array.isArray(data.US) ? data.US : [],
-          UK: Array.isArray(data.UK) ? data.UK : []
+          DE: Array.isArray(data.DE) ? data.DE : []
         };
         buildSidebarFilters();
-        const allCombined = [...rawData.US, ...rawData.UK];
+        const allCombined = Object.values(rawData).flat();
         await fetchLikesForItems(allCombined);
         render();
         sentinelEl.textContent = "End of scheduled 6-month feed — updated daily.";
@@ -1361,6 +1367,7 @@
       const nextRegion = btn.dataset.region;
       if (!nextRegion || nextRegion === currentRegion) return;
       currentRegion = nextRegion;
+      localStorage.setItem(REGION_STORAGE_KEY, currentRegion);
       selectedPlatforms.clear();
       selectedGenres.clear();
       syncRegionButtons();
