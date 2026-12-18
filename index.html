@@ -1,101 +1,740 @@
-export default {
-  async fetch(request, env) {
-    const url = new URL(request.url);
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Releasestrackers — Film, Serie, Show &amp; VOD Releases</title>
+  <meta name="description" content="Chronological release calendar and trending hot list for upcoming cinema movies, TV series, VOD/streaming drops, and 4K Blu-ray discs in the US and UK." />
+  <link rel="canonical" href="https://releasestrackers.com/" />
+  <meta property="og:title" content="Releasestrackers — Film, Serie, Show &amp; VOD Releases" />
+  <meta property="og:description" content="Track upcoming movies, TV series, VOD/streaming, and 4K Blu-ray release dates from today onward on Releasestrackers." />
+  <meta property="og:url" content="https://releasestrackers.com/" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="apple-touch-icon" href="/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      background-color: #090b10;
+      background-image: radial-gradient(circle at 18% 0%, rgba(147, 51, 234, 0.08), transparent 42%),
+                        radial-gradient(circle at 85% 12%, rgba(56, 189, 248, 0.06), transparent 45%);
+      color: #e5e7eb;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .custom-scroll::-webkit-scrollbar { width: 5px; }
+    .custom-scroll::-webkit-scrollbar-track { background: transparent; }
+    .custom-scroll::-webkit-scrollbar-thumb { background: rgba(113, 113, 122, 0.35); border-radius: 9999px; }
+    .custom-scroll::-webkit-scrollbar-thumb:hover { background: rgba(148, 163, 184, 0.55); }
 
-    if (url.pathname === "/api/likes") {
-      const headers = {
-        "Content-Type": "application/json; charset=utf-8",
-        "Cache-Control": "no-store",
-      };
+    input[type="checkbox"].rt-check {
+      appearance: none;
+      -webkit-appearance: none;
+      width: 1rem;
+      height: 1rem;
+      flex-shrink: 0;
+      border-radius: 0.375rem;
+      border: 1px solid rgba(113, 113, 122, 0.55);
+      background-color: rgba(24, 24, 27, 0.9);
+      display: inline-grid;
+      place-content: center;
+      cursor: pointer;
+      transition: all 140ms ease;
+    }
+    input[type="checkbox"].rt-check:hover {
+      border-color: rgba(56, 189, 248, 0.75);
+      background-color: rgba(39, 39, 42, 0.95);
+    }
+    input[type="checkbox"].rt-check:checked {
+      border-color: #38bdf8;
+      background: linear-gradient(135deg, #38bdf8 0%, #818cf8 100%);
+    }
+    input[type="checkbox"].rt-check:checked::before {
+      content: "";
+      width: 0.55rem;
+      height: 0.55rem;
+      clip-path: polygon(14% 44%, 0 65%, 50% 100%, 100% 16%, 80% 0%, 43% 62%);
+      background-color: #090b10;
+    }
+    .rt-date-header {
+      font-family: "Plus Jakarta Sans", Inter, ui-sans-serif, system-ui, sans-serif;
+      color: #ffffff;
+      font-weight: 800;
+      letter-spacing: -0.015em;
+    }
+    .view-btn {
+      transition: background 180ms ease, color 180ms ease, box-shadow 180ms ease, transform 150ms ease;
+    }
+    .view-btn:hover {
+      background-image: linear-gradient(90deg, #38bdf8 0%, #818cf8 52%, #a855f7 100%);
+      color: #090b10 !important;
+      box-shadow: 0 10px 25px -5px rgba(168, 85, 247, 0.35);
+    }
+    .view-btn:hover svg,
+    .view-btn:hover span {
+      color: #090b10 !important;
+    }
+    .rt-tagline-gradient {
+      font-family: "Plus Jakarta Sans", Inter, ui-sans-serif, system-ui, sans-serif;
+      background: linear-gradient(90deg, #38bdf8 0%, #818cf8 52%, #a855f7 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+  </style>
+</head>
+<body class="min-h-screen antialiased flex flex-col">
+  <svg width="0" height="0" class="sr-only" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="rtGradIcon" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#38bdf8"/>
+        <stop offset="100%" stop-color="#a855f7"/>
+      </linearGradient>
+    </defs>
+  </svg>
 
-      if (!env.LIKES_KV) {
-        return new Response(
-          JSON.stringify({ ok: false, kvConfigured: false, counts: {} }),
-          { status: 200, headers }
-        );
-      }
+  <header class="sticky top-0 z-30 border-b border-zinc-800/80 bg-[#0b0d12]/95 backdrop-blur-md">
+    <div class="mx-auto grid max-w-[1720px] grid-cols-1 md:grid-cols-12 items-center gap-3 sm:gap-4 px-4 sm:px-6 py-3.5">
+      <div class="md:col-span-4 order-2 md:order-1 flex justify-center md:justify-start">
+        <div class="relative w-full max-w-sm">
+          <span class="pointer-events-none absolute inset-y-0 left-3 flex items-center text-sky-400"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span>
+          <input
+            id="searchInput"
+            type="text"
+            placeholder="Search movies, TV series, networks..."
+            class="w-full rounded-lg border border-zinc-800 bg-zinc-900/90 pl-8 pr-3 py-2 text-sm text-white placeholder-zinc-500 focus:border-sky-400 focus:outline-none"
+          />
+        </div>
+      </div>
 
-      if (request.method === "GET") {
-        const rawKeys = (url.searchParams.get("keys") || "").trim();
-        const keys = rawKeys
-          ? [...new Set(rawKeys.split(",").map((k) => k.trim()).filter(Boolean))].slice(0, 120)
-          : [];
+      <div class="md:col-span-4 order-1 md:order-2 flex justify-center items-center">
+        <a href="/" class="flex items-center justify-center shrink-0 focus:outline-none py-0.5">
+          <img
+            src="/ReleasesTracker.com-Glossy-Media-Logo.png"
+            alt="Releasestrackers — Film, Serie, Show, VOD Releases"
+            class="h-16 sm:h-20 md:h-[88px] w-auto max-w-[280px] sm:max-w-[340px] md:max-w-[380px] object-contain transition-transform duration-150 hover:scale-[1.02]"
+          />
+        </a>
+      </div>
 
-        const counts = {};
-        await Promise.all(
-          keys.map(async (key) => {
-            const val = await env.LIKES_KV.get(key);
-            const num = parseInt(val || "0", 10);
-            counts[key] = Number.isFinite(num) && num > 0 ? num : 0;
-          })
-        );
+      <div class="md:col-span-4 order-3 flex items-center justify-end gap-2 shrink-0">
+        <div id="regionSwitch" class="inline-flex items-center rounded-lg border border-zinc-800 bg-zinc-900 p-0.5 text-xs font-semibold" role="group" aria-label="Region">
+          <button type="button" data-region="US" class="region-btn rounded-md bg-sky-400 px-2.5 py-1 text-zinc-950 font-bold transition">US</button>
+          <button type="button" data-region="UK" class="region-btn rounded-md px-2.5 py-1 text-zinc-300 hover:text-white transition">UK</button>
+        </div>
+        <button id="accountBtn" class="flex items-center gap-1.5 rounded-lg border border-zinc-800 bg-zinc-900 px-3 py-1.5 text-xs font-medium text-zinc-300 hover:border-zinc-700 hover:text-white">
+          <span class="text-sky-400 flex items-center"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span> <span class="hidden md:inline">Sign in</span>
+        </button>
+      </div>
+    </div>
+  </header>
 
-        return new Response(
-          JSON.stringify({ ok: true, kvConfigured: true, counts }),
-          { status: 200, headers }
-        );
-      }
+  <div class="mx-auto flex w-full max-w-[1720px] flex-1 flex-col lg:flex-row gap-6 px-4 sm:px-6 py-6">
+    <main class="min-w-0 flex-1">
+      <div class="mb-4 flex items-center justify-between lg:hidden">
+        <span class="text-xs text-zinc-400">Filter by format, platform or genre</span>
+        <button id="mobileFilterToggle" class="rounded-lg border border-zinc-800 bg-zinc-900 px-3 py-1.5 text-xs font-medium text-zinc-200 hover:bg-zinc-800">
+          Filters ▾
+        </button>
+      </div>
+      <div id="timeline" class="space-y-9"></div>
+      <div id="sentinel" class="py-10 text-center text-xs text-zinc-500"></div>
+    </main>
 
-      if (request.method === "POST") {
-        try {
-          const body = await request.json();
-          const key = typeof body.key === "string" ? body.key.trim() : "";
-          const delta = body.delta === -1 ? -1 : 1;
+    <aside id="filterSidebar" class="w-full lg:w-64 xl:w-72 shrink-0 space-y-3">
+      <div class="rounded-2xl border border-white/10 bg-[#111520]/85 backdrop-blur-xl p-3 shadow-2xl space-y-2.5">
+        <div class="grid grid-cols-1 gap-1.5 rounded-xl border border-zinc-800 bg-zinc-900/90 p-1.5 text-sm font-semibold" id="viewModeSwitch">
+          <button data-view="HOME" class="view-btn min-h-[40px] w-full flex items-center justify-start gap-2.5 rounded-xl bg-gradient-to-r from-sky-400 via-indigo-400 to-purple-500 px-3.5 py-2 text-sm font-extrabold text-zinc-950 shadow-lg shadow-purple-500/20">
+            <span class="text-sky-300 flex items-center"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span> <span>Home</span>
+          </button>
+          <button data-view="CALENDAR" class="view-btn min-h-[40px] w-full flex items-center justify-start gap-2.5 rounded-xl px-3.5 py-2 text-sm font-semibold text-zinc-400 hover:text-white">
+            <span class="text-purple-300 flex items-center"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></span> <span>Release Calendar</span>
+          </button>
+          <button data-view="HOT" class="view-btn min-h-[40px] w-full flex items-center justify-start gap-2.5 rounded-xl px-3.5 py-2 text-sm font-semibold text-zinc-400 hover:text-white">
+            <span class="flex items-center"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="url(#rtGradIcon)"><path d="M12 2c1.5 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.2-4.5 2.5-6-.2 1.8.8 3 2.5 3C11.5 7.5 11.5 4.5 12 2z"/></svg></span> <span>Hot</span>
+          </button>
+          <button data-view="FAVORITES" class="view-btn min-h-[40px] w-full flex items-center justify-between gap-2.5 rounded-xl px-3.5 py-2 text-sm font-semibold text-zinc-400 hover:text-white">
+            <span class="flex items-center gap-2.5">
+              <span class="text-pink-400 flex items-center"><svg class="w-4 h-4 shrink-0 fill-current" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></span>
+              <span>Favorites</span>
+            </span>
+            <span id="favCountBadge" class="shrink-0 rounded-full bg-zinc-800 px-2 py-0.5 text-xs font-bold text-zinc-200">0</span>
+          </button>
+        </div>
 
-          if (!/^(movie|tv)_[0-9]+$/.test(key)) {
-            return new Response(
-              JSON.stringify({ ok: false, error: "Invalid key" }),
-              { status: 400, headers }
-            );
+        <div class="flex flex-col gap-1.5 text-sm font-medium pt-0.5" id="topTypePills">
+          <button data-type="ALL" class="top-type-btn min-h-[38px] w-full inline-flex items-center justify-center rounded-full bg-sky-400 px-4 py-1.5 text-zinc-950 font-semibold">All</button>
+          <button data-type="CINEMA" class="top-type-btn min-h-[38px] w-full inline-flex items-center justify-center rounded-full bg-zinc-800/90 px-4 py-1.5 text-zinc-200 hover:bg-zinc-700">Movies</button>
+          <button data-type="TV" class="top-type-btn min-h-[38px] w-full inline-flex items-center justify-center rounded-full bg-zinc-800/90 px-4 py-1.5 text-zinc-200 hover:bg-zinc-700">TV Series</button>
+          <button data-type="VOD" class="top-type-btn min-h-[38px] w-full inline-flex items-center justify-center rounded-full bg-zinc-800/90 px-4 py-1.5 text-zinc-200 hover:bg-zinc-700">VOD / Digital</button>
+          <button data-type="BLURAY" class="top-type-btn min-h-[38px] w-full inline-flex items-center justify-center rounded-full bg-zinc-800/90 px-4 py-1.5 text-zinc-200 hover:bg-zinc-700">4K Blu-ray</button>
+        </div>
+
+        <div class="border-t border-white/[0.06] pt-2 text-center">
+          <span id="statusBanner" class="text-[11px] text-zinc-400">Loading releases...</span>
+        </div>
+      </div>
+
+      <div class="sticky top-28 rounded-2xl border border-white/10 bg-[#111520]/85 backdrop-blur-xl p-4 shadow-2xl space-y-3 max-h-[calc(100vh-8rem)] overflow-y-auto custom-scroll">
+        <div class="flex items-center justify-between border-b border-white/10 pb-3">
+          <h2 class="text-lg sm:text-xl font-bold text-white tracking-tight">Filters</h2>
+          <button id="resetFiltersBtn" class="rounded-lg border border-white/10 bg-white/5 px-2.5 py-1 text-[11px] font-medium text-sky-300 transition hover:border-sky-400/40 hover:bg-sky-400/10 hover:text-sky-200">Reset all</button>
+        </div>
+
+        <details open class="group rounded-xl border border-white/[0.06] bg-white/[0.02] px-3 py-2.5 transition">
+          <summary class="flex cursor-pointer list-none items-center justify-between text-[11px] font-semibold uppercase tracking-wider text-zinc-300 hover:text-white">
+            <span>Curation</span>
+            <span class="text-zinc-500 transition-transform duration-200 group-open:rotate-180">▾</span>
+          </summary>
+          <div class="mt-2.5 pt-1">
+            <label class="flex items-center gap-2.5 cursor-pointer rounded-lg px-2 py-1.5 text-xs text-zinc-200 transition hover:bg-white/[0.05] hover:text-white">
+              <input type="checkbox" id="majorOnlyToggle" checked class="rt-check" />
+              <span>Major networks &amp; streamers only</span>
+            </label>
+          </div>
+        </details>
+
+        <details open class="group rounded-xl border border-white/[0.06] bg-white/[0.02] px-3 py-2.5 transition">
+          <summary class="flex cursor-pointer list-none items-center justify-between text-[11px] font-semibold uppercase tracking-wider text-zinc-300 hover:text-white">
+            <span>Format &amp; Type</span>
+            <span class="text-zinc-500 transition-transform duration-200 group-open:rotate-180">▾</span>
+          </summary>
+          <div class="mt-2.5 space-y-1 text-xs text-zinc-300" id="formatCheckboxes">
+            <label class="flex items-center gap-2.5 cursor-pointer rounded-lg px-2 py-1.5 transition hover:bg-white/[0.05] hover:text-white">
+              <input type="checkbox" value="CINEMA" checked class="fmt-cb rt-check" />
+              <span class="text-sky-400 flex items-center"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="2.18"/><line x1="7" y1="2" x2="7" y2="22"/><line x1="17" y1="2" x2="17" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/></svg></span> <span>Movies (Cinema)</span>
+            </label>
+            <label class="flex items-center gap-2.5 cursor-pointer rounded-lg px-2 py-1.5 transition hover:bg-white/[0.05] hover:text-white">
+              <input type="checkbox" value="TV" checked class="fmt-cb rt-check" />
+              <span class="text-purple-400 flex items-center"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="15" rx="2"/><polyline points="17 2 12 7 7 2"/></svg></span> <span>TV Series / Shows</span>
+            </label>
+            <label class="flex items-center gap-2.5 cursor-pointer rounded-lg px-2 py-1.5 transition hover:bg-white/[0.05] hover:text-white">
+              <input type="checkbox" value="VOD" checked class="fmt-cb rt-check" />
+              <span class="text-indigo-400 flex items-center"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg></span> <span>Digital / VOD</span>
+            </label>
+            <label class="flex items-center gap-2.5 cursor-pointer rounded-lg px-2 py-1.5 transition hover:bg-white/[0.05] hover:text-white">
+              <input type="checkbox" value="BLURAY" checked class="fmt-cb rt-check" />
+              <span class="text-fuchsia-400 flex items-center"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/></svg></span> <span>4K Blu-ray / Disc</span>
+            </label>
+          </div>
+        </details>
+
+        <details open class="group rounded-xl border border-white/[0.06] bg-white/[0.02] px-3 py-2.5 transition">
+          <summary class="flex cursor-pointer list-none items-center justify-between text-[11px] font-semibold uppercase tracking-wider text-zinc-300 hover:text-white">
+            <span>Platforms &amp; Networks</span>
+            <span class="text-zinc-500 transition-transform duration-200 group-open:rotate-180">▾</span>
+          </summary>
+          <div class="mt-2.5 space-y-1 text-xs text-zinc-300 max-h-52 overflow-y-auto custom-scroll pr-1" id="platformCheckboxes"></div>
+        </details>
+
+        <details open class="group rounded-xl border border-white/[0.06] bg-white/[0.02] px-3 py-2.5 transition">
+          <summary class="flex cursor-pointer list-none items-center justify-between text-[11px] font-semibold uppercase tracking-wider text-zinc-300 hover:text-white">
+            <span>Genres</span>
+            <span class="text-zinc-500 transition-transform duration-200 group-open:rotate-180">▾</span>
+          </summary>
+          <div class="mt-2.5 space-y-1 text-xs text-zinc-300 max-h-52 overflow-y-auto custom-scroll pr-1" id="genreCheckboxes"></div>
+        </details>
+      </div>
+    </aside>
+  </div>
+
+  <div id="detailModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 p-4 backdrop-blur-sm">
+    <div class="relative w-full max-w-2xl overflow-hidden rounded-2xl border border-zinc-800 bg-[#11141c] shadow-2xl max-h-[90vh] flex flex-col">
+      <button id="closeModalBtn" class="absolute right-3 top-3 z-10 flex h-8 w-8 items-center justify-center rounded-full bg-zinc-900/90 text-zinc-300 hover:bg-zinc-800 hover:text-white">✕</button>
+      <div id="modalBody" class="overflow-y-auto custom-scroll p-5 sm:p-6 space-y-5"></div>
+    </div>
+  </div>
+
+  <div id="accountModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 p-4 backdrop-blur-sm">
+    <div class="relative w-full max-w-lg rounded-2xl border border-zinc-800 bg-[#11141c] p-6 shadow-2xl space-y-4 max-h-[90vh] overflow-y-auto custom-scroll">
+      <button id="closeAccountBtn" class="absolute right-3 top-3 flex h-8 w-8 items-center justify-center rounded-full bg-zinc-900 text-zinc-400 hover:text-white">✕</button>
+      <div class="flex items-center justify-between gap-2 pr-8">
+        <div class="flex items-center gap-2">
+          <span class="text-sky-400 flex items-center"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span>
+          <h2 class="text-lg font-bold text-white">Account &amp; My Calendar</h2>
+        </div>
+        <span id="accountStatusBadge" class="rounded-full border border-zinc-700 bg-zinc-900 px-2.5 py-0.5 text-[11px] text-zinc-300">Guest mode</span>
+      </div>
+      <div id="signedOutView" class="space-y-3">
+        <p class="text-xs leading-relaxed text-zinc-300">Sign in with your email address to activate a personal profile and view or export (.ics) your saved favorites.</p>
+        <form id="signInForm" class="flex flex-col sm:flex-row gap-2">
+          <input id="signInEmailInput" type="email" required placeholder="you@example.com" class="flex-1 rounded-lg border border-zinc-700 bg-zinc-900 px-3 py-2 text-xs text-white placeholder-zinc-500 focus:border-sky-400 focus:outline-none" />
+          <button type="submit" class="rounded-lg bg-purple-600 px-4 py-2 text-xs font-semibold text-white hover:bg-purple-500 shrink-0">Sign in</button>
+        </form>
+      </div>
+      <div id="signedInView" class="hidden space-y-3">
+        <div class="flex items-center justify-between rounded-xl border border-zinc-800 bg-zinc-900/80 px-3.5 py-2.5 text-xs">
+          <div>
+            <p class="text-[11px] text-zinc-400">Signed in as</p>
+            <p id="activeUserEmail" class="font-semibold text-white"></p>
+          </div>
+          <button type="button" id="signOutBtn" class="rounded-lg border border-zinc-700 bg-zinc-800 px-2.5 py-1 text-[11px] font-medium text-zinc-200 hover:bg-zinc-700">Sign out</button>
+        </div>
+        <div class="space-y-2">
+          <div class="flex items-center justify-between">
+            <h3 class="text-xs font-bold uppercase tracking-wider text-sky-400">Your saved release calendar</h3>
+            <button type="button" id="exportCalendarBtn" class="rounded-md bg-sky-400/15 border border-sky-400/40 px-2.5 py-1 text-[11px] font-semibold text-sky-300 hover:bg-sky-400/25">Download .ics calendar</button>
+          </div>
+          <div id="personalCalendarList" class="space-y-1.5 max-h-52 overflow-y-auto custom-scroll pr-1"></div>
+        </div>
+      </div>
+      <button id="closeAccountDoneBtn" class="w-full rounded-lg bg-zinc-800 py-2 text-xs font-semibold text-white hover:bg-zinc-700">Close</button>
+    </div>
+  </div>
+
+  <div id="cookieBanner" class="fixed bottom-4 left-4 right-4 z-40 mx-auto max-w-2xl hidden rounded-2xl border border-zinc-700/90 bg-[#121620]/95 p-4 shadow-2xl backdrop-blur-md">
+    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+      <div class="space-y-1">
+        <p class="text-xs font-bold text-white">Privacy &amp; Cookies (GDPR)</p>
+        <p class="text-[11px] leading-relaxed text-zinc-300">We use functional browser storage for your favorites and calendar preferences. Affiliate links and future ads may set tracking cookies if you consent.</p>
+      </div>
+      <div class="flex items-center gap-2 shrink-0">
+        <button id="cookieRejectBtn" class="rounded-lg border border-zinc-700 bg-zinc-900 px-3 py-1.5 text-xs font-medium text-zinc-300 hover:bg-zinc-800 hover:text-white">Functional only</button>
+        <button id="cookieAcceptBtn" class="rounded-lg bg-sky-400 px-3 py-1.5 text-xs font-semibold text-zinc-950 hover:bg-sky-300">Accept all</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="border-t border-zinc-900 py-6 px-4 text-center text-xs text-zinc-500 space-y-1.5">
+    <p>&copy; <span id="footerYear"></span> Releasestrackers — Film, Serie, Show &amp; VOD Releases. Powered by TMDB.</p>
+    <p class="text-[11px] text-zinc-500/90">
+      Affiliate disclosure: As an Amazon Associate, Releasestrackers may earn from qualifying purchases made through Amazon links. ·
+      <button type="button" id="openCookieSettingsBtn" class="underline hover:text-zinc-300">Cookie settings</button>
+    </p>
+  </footer>
+
+  <script>
+    const AMAZON_TAG_US = "releasestrackers-20";
+    const AMAZON_TAG_UK = "releasestrackers-21";
+    const FAV_STORAGE_KEY = "releasestrackers_favorites_v1";
+
+    const MAJOR_PLATFORMS = [
+      "netflix", "hbo", "max", "hbo max", "amazon prime video", "prime video",
+      "apple tv+", "apple tv", "peacock", "disney+", "disney plus", "hulu",
+      "paramount+", "paramount plus", "skyshowtime", "videoland", "nbc",
+      "cbs", "abc", "fox", "fx", "amc", "showtime", "starz", "britbox"
+    ];
+
+    const MIN_POPULARITY = 8;
+
+    let rawData = { US: [], UK: [] };
+    let currentRegion = "US";
+    let currentView = "HOME";
+    let majorOnly = true;
+    let searchQuery = "";
+    let selectedFormats = new Set(["CINEMA", "TV", "VOD", "BLURAY"]);
+    let selectedPlatforms = new Set();
+    let selectedGenres = new Set();
+    let favorites = new Set(JSON.parse(localStorage.getItem(FAV_STORAGE_KEY) || "[]"));
+    let globalLikes = {};
+
+    const timelineEl = document.getElementById("timeline");
+    const statusBannerEl = document.getElementById("statusBanner");
+    const sentinelEl = document.getElementById("sentinel");
+    document.getElementById("footerYear").textContent = new Date().getFullYear();
+
+    function getFavKey(item) { return `${item.media_type}_${item.tmdb_id}`; }
+    function getLikeCount(item) {
+      const n = globalLikes[getFavKey(item)];
+      return typeof n === "number" ? n : 0;
+    }
+
+    async function fetchLikesForItems(itemsList) {
+      if (!itemsList || itemsList.length === 0) return;
+      const uniqueKeys = [...new Set(itemsList.map(getFavKey))].slice(0, 120);
+      if (uniqueKeys.length === 0) return;
+      try {
+        const res = await fetch("/api/likes?keys=" + encodeURIComponent(uniqueKeys.join(",")));
+        if (!res.ok) return;
+        const data = await res.json();
+        if (data.counts && typeof data.counts === "object") globalLikes = { ...globalLikes, ...data.counts };
+      } catch (_) {}
+    }
+
+    async function syncLikeDelta(item, delta) {
+      const k = getFavKey(item);
+      globalLikes[k] = Math.max(0, (globalLikes[k] || 0) + delta);
+      try {
+        const res = await fetch("/api/likes", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ key: k, delta })
+        });
+        if (res.ok) {
+          const data = await res.json();
+          if (data.ok && typeof data.count === "number") {
+            globalLikes[k] = data.count;
+            render();
           }
-
-          const ip = request.headers.get("CF-Connecting-IP") || "anon";
-          const encoder = new TextEncoder();
-          const digest = await crypto.subtle.digest("SHA-256", encoder.encode(`${ip}:${key}`));
-          const hashHex = [...new Uint8Array(digest)]
-            .slice(0, 8)
-            .map((b) => b.toString(16).padStart(2, "0"))
-            .join("");
-          const cdKey = `cd_${hashHex}`;
-          const existingCd = await env.LIKES_KV.get(cdKey);
-          if (existingCd) {
-            const currentRaw = await env.LIKES_KV.get(key);
-            const current = parseInt(currentRaw || "0", 10);
-            const safeCurrent = Number.isFinite(current) && current > 0 ? current : 0;
-            return new Response(
-              JSON.stringify({ ok: true, kvConfigured: true, rateLimited: true, key, count: safeCurrent }),
-              { status: 200, headers }
-            );
-          }
-
-          const currentRaw = await env.LIKES_KV.get(key);
-          const current = parseInt(currentRaw || "0", 10);
-          const safeCurrent = Number.isFinite(current) && current > 0 ? current : 0;
-          const nextCount = Math.max(0, safeCurrent + delta);
-
-          await Promise.all([
-            env.LIKES_KV.put(key, String(nextCount)),
-            env.LIKES_KV.put(cdKey, "1", { expirationTtl: 10 }),
-          ]);
-
-          return new Response(
-            JSON.stringify({ ok: true, kvConfigured: true, key, count: nextCount }),
-            { status: 200, headers }
-          );
-        } catch (_) {
-          return new Response(
-            JSON.stringify({ ok: false, error: "Bad request" }),
-            { status: 400, headers }
-          );
         }
+      } catch (_) {}
+    }
+
+    function isMajorPlatform(platformName) {
+      if (!platformName) return false;
+      const lower = platformName.toLowerCase().trim();
+      return MAJOR_PLATFORMS.some(p => lower === p || lower.includes(p));
+    }
+
+    function isCuratedRelease(item) {
+      if (!majorOnly) return true;
+      if (item.type === "BLURAY") return true;
+      const popOk = (item.popularity || 0) >= MIN_POPULARITY;
+      if (item.type === "TV") return isMajorPlatform(item.platform) && (item.popularity || 0) >= 4;
+      return isMajorPlatform(item.platform) || popOk;
+    }
+
+    function saveFavorites() {
+      localStorage.setItem(FAV_STORAGE_KEY, JSON.stringify([...favorites]));
+      document.getElementById("favCountBadge").textContent = favorites.size;
+    }
+
+    function toggleFavorite(item) {
+      const k = getFavKey(item);
+      if (favorites.has(k)) {
+        favorites.delete(k);
+        syncLikeDelta(item, -1);
+      } else {
+        favorites.add(k);
+        syncLikeDelta(item, 1);
+      }
+      saveFavorites();
+      render();
+    }
+
+    function getTodayLocalISO() {
+      const now = new Date();
+      return `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
+    }
+
+    function addDaysISO(isoDate, days) {
+      const dt = new Date(isoDate + "T00:00:00");
+      dt.setDate(dt.getDate() + days);
+      return `${dt.getFullYear()}-${String(dt.getMonth() + 1).padStart(2, "0")}-${String(dt.getDate()).padStart(2, "0")}`;
+    }
+
+    function formatDateHeader(dateStr) {
+      const today = getTodayLocalISO();
+      const tomorrow = addDaysISO(today, 1);
+      const formatted = new Date(dateStr + "T00:00:00").toLocaleDateString("en-US", {
+        weekday: "short", month: "short", day: "numeric", year: "numeric"
+      });
+      if (dateStr === today) return `TODAY — ${formatted}`;
+      if (dateStr === tomorrow) return `TOMORROW — ${formatted}`;
+      return formatted;
+    }
+
+    function formatShortDate(dateStr) {
+      return new Date(dateStr + "T00:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric" });
+    }
+
+    function getAmazonUrl(title, type) {
+      const isUK = currentRegion === "UK";
+      const domain = isUK ? "https://www.amazon.co.uk/s" : "https://www.amazon.com/s";
+      const tag = isUK ? AMAZON_TAG_UK : AMAZON_TAG_US;
+      const cleanTitle = (title || "").replace(/\s*\(\d{4}\)\s*$/, "").trim();
+      const suffix = type === "BLURAY" ? "4K UHD Blu-ray" : type === "TV" ? "TV series" : type === "VOD" ? "Prime Video" : "movie";
+      return `${domain}?k=${encodeURIComponent(`${cleanTitle} ${suffix}`.trim())}&tag=${tag}`;
+    }
+
+    function getAffiliateCtaText(type) {
+      if (type === "BLURAY") return "Pre-order 4K";
+      if (type === "VOD") return "Watch / VOD on Amazon";
+      if (type === "TV") return "View Series on Amazon";
+      return "Check on Amazon";
+    }
+
+    function badgeInfo(type) {
+      if (type === "CINEMA") return { label: "CINEMA", cls: "bg-rose-600 text-white border-rose-400/60 shadow-sm" };
+      if (type === "TV") return { label: "TV SERIES", cls: "bg-purple-600 text-white border-purple-400/60 shadow-sm" };
+      if (type === "BLURAY") return { label: "4K BLU-RAY", cls: "bg-amber-500 text-zinc-950 border-amber-300/80 shadow-sm" };
+      return { label: "VOD", cls: "bg-sky-500 text-zinc-950 border-sky-300/80 shadow-sm" };
+    }
+
+    function getWhereBadge(item) {
+      const plat = (item.platform || "").trim();
+      if (item.type === "CINEMA") return { icon: "🎬", text: plat && plat !== "In Theaters" ? `Cinema (${plat})` : "Cinema" };
+      if (item.type === "BLURAY") return { icon: "💿", text: plat && plat !== "4K Ultra HD / Blu-ray" ? plat : "4K Blu-ray / Disc" };
+      if (item.type === "VOD") return { icon: "▶", text: plat && plat !== "Digital / VOD" ? plat : "VOD / Digital" };
+      return { icon: "📺", text: plat || "TV / Streaming" };
+    }
+
+    function getEffectivePopularity(item) {
+      let score = Number(item.popularity || 0);
+      const likes = getLikeCount(item);
+      const major = isMajorPlatform(item.platform);
+      if ((item.media_type === "movie" || item.type === "CINEMA") && !major && score < 30) score *= 0.55;
+      if (item.type === "VOD") score += major ? 34 : 24;
+      if (likes > 0) score += likes * 110;
+      return score;
+    }
+
+    function getHotBadge(item) {
+      const pop = getEffectivePopularity(item);
+      if (!pop || pop < 28) return null;
+      const flame = `<svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="url(#rtGradIcon)"><path d="M12 2c1.5 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.2-4.5 2.5-6-.2 1.8.8 3 2.5 3C11.5 7.5 11.5 4.5 12 2z"/></svg>`;
+      if (pop >= 195) return { html: `${flame}${flame}<span>Hot</span>`, cls: "border-purple-400/40 bg-purple-500/15 text-purple-200" };
+      return { html: `${flame}<span>Hot</span>`, cls: "border-sky-400/35 bg-sky-400/15 text-sky-200" };
+    }
+
+    function getActiveItems() {
+      const today = getTodayLocalISO();
+      const regionKey = (currentRegion === "UK" && !rawData.UK && rawData.GB) ? "GB" : currentRegion;
+      const list = (rawData[regionKey] && rawData[regionKey].length > 0)
+        ? rawData[regionKey]
+        : (rawData.US || rawData.UK || rawData.GB || []);
+      return list.filter(item => item.date >= today && isCuratedRelease(item));
+    }
+
+    function buildSidebarFilters() {
+      const items = getActiveItems().filter(item => selectedFormats.has(item.type));
+      const platformCounts = {};
+      const genreCounts = {};
+      items.forEach(item => {
+        if (item.platform) platformCounts[item.platform] = (platformCounts[item.platform] || 0) + 1;
+        (item.genres || []).forEach(g => { genreCounts[g] = (genreCounts[g] || 0) + 1; });
+      });
+
+      const platEl = document.getElementById("platformCheckboxes");
+      const sortedPlats = Object.entries(platformCounts).sort((a, b) => b[1] - a[1]);
+      platEl.innerHTML = sortedPlats.length
+        ? sortedPlats.map(([plat, count]) => `
+            <label class="flex items-center justify-between gap-2 cursor-pointer rounded-lg px-2 py-1.5 transition hover:bg-white/[0.05] hover:text-white">
+              <span class="flex items-center gap-2.5 truncate">
+                <input type="checkbox" value="${plat}" ${selectedPlatforms.has(plat) ? "checked" : ""} class="plat-cb rt-check" />
+                <span class="truncate">${plat}</span>
+              </span>
+              <span class="rounded-md bg-white/[0.06] px-1.5 py-0.5 text-[10px] font-medium text-zinc-400">${count}</span>
+            </label>`).join("")
+        : `<p class="px-2 py-1 text-[11px] text-zinc-500">No platforms for selected type</p>`;
+
+      const genEl = document.getElementById("genreCheckboxes");
+      genEl.innerHTML = Object.entries(genreCounts).sort((a, b) => b[1] - a[1]).map(([gen, count]) => `
+        <label class="flex items-center justify-between gap-2 cursor-pointer rounded-lg px-2 py-1.5 transition hover:bg-white/[0.05] hover:text-white">
+          <span class="flex items-center gap-2.5 truncate">
+            <input type="checkbox" value="${gen}" ${selectedGenres.has(gen) ? "checked" : ""} class="gen-cb rt-check" />
+            <span class="truncate">${gen}</span>
+          </span>
+          <span class="rounded-md bg-white/[0.06] px-1.5 py-0.5 text-[10px] font-medium text-zinc-400">${count}</span>
+        </label>`).join("");
+    }
+
+    function createCardElement(item, options = {}) {
+      const { showDateOnCard = false, isSpotlight = false } = options;
+      const b = badgeInfo(item.type);
+      const where = getWhereBadge(item);
+      const isFav = favorites.has(getFavKey(item));
+      const hot = getHotBadge(item);
+      const card = document.createElement("article");
+      card.className = isSpotlight
+        ? "group md:col-span-2 flex flex-col sm:flex-row overflow-hidden rounded-xl border border-amber-500/35 bg-zinc-900 cursor-pointer"
+        : "group flex flex-col overflow-hidden rounded-xl border border-zinc-800/80 bg-zinc-900/50 hover:border-purple-500/50 cursor-pointer";
+      card.innerHTML = `
+        <div class="relative aspect-[2/3] w-full overflow-hidden bg-zinc-800">
+          <img src="${item.poster}" alt="${item.title}" loading="lazy" class="h-full w-full object-cover" />
+          <span class="absolute left-2 top-2 rounded border px-2 py-0.5 text-[10px] font-extrabold ${b.cls}">${b.label}</span>
+          <button type="button" class="fav-btn absolute right-2 top-2 flex h-7 w-7 items-center justify-center rounded-full bg-black/80 ${isFav ? "text-rose-500" : "text-zinc-300"}">♥</button>
+          ${showDateOnCard ? `<span class="absolute right-2 bottom-2 rounded bg-purple-600 px-1.5 py-0.5 text-[10px] font-bold text-white">${formatShortDate(item.date)}</span>` : ""}
+        </div>
+        <div class="flex flex-1 flex-col justify-between p-3 space-y-2">
+          <div class="space-y-1">
+            ${hot ? `<span class="inline-flex items-center gap-1 rounded border px-1.5 py-0.5 text-[10px] font-bold ${hot.cls}">${hot.html}</span>` : ""}
+            <h3 class="text-xs font-bold text-white line-clamp-2">${item.title}</h3>
+            <p class="text-[11px] text-sky-300 truncate">${where.icon} ${where.text}</p>
+          </div>
+          <a href="${getAmazonUrl(item.title, item.type)}" target="_blank" rel="nofollow sponsored noopener" onclick="event.stopPropagation()" class="block w-full rounded-md bg-zinc-800 py-1.5 text-center text-[11px] font-semibold text-sky-400 hover:bg-sky-400 hover:text-zinc-950">${getAffiliateCtaText(item.type)} →</a>
+        </div>`;
+      card.querySelector(".fav-btn").addEventListener("click", (e) => { e.stopPropagation(); toggleFavorite(item); });
+      card.addEventListener("click", () => openModal(item));
+      return card;
+    }
+
+    function openModal(item) {
+      const modal = document.getElementById("detailModal");
+      document.getElementById("modalBody").innerHTML = `
+        <div class="flex flex-col sm:flex-row gap-4">
+          <img src="${item.poster}" alt="${item.title}" class="h-44 w-32 rounded-xl object-cover bg-zinc-800" />
+          <div class="space-y-2 flex-1">
+            <h2 class="text-xl font-bold text-white">${item.title}</h2>
+            <p class="text-xs text-sky-300">${formatDateHeader(item.date)} · ${item.platform || item.type}</p>
+            <p class="text-xs text-zinc-300">${item.overview || "No synopsis available yet."}</p>
+            <a href="${getAmazonUrl(item.title, item.type)}" target="_blank" rel="nofollow sponsored noopener" class="inline-block rounded-lg bg-sky-400 px-3 py-1.5 text-xs font-bold text-zinc-950">${getAffiliateCtaText(item.type)} →</a>
+          </div>
+        </div>`;
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    }
+
+    function render() {
+      const today = getTodayLocalISO();
+      let filtered = getActiveItems()
+        .filter(item => selectedFormats.has(item.type))
+        .filter(item => selectedPlatforms.size === 0 || selectedPlatforms.has(item.platform))
+        .filter(item => selectedGenres.size === 0 || (item.genres || []).some(g => selectedGenres.has(g)))
+        .filter(item => {
+          if (!searchQuery.trim()) return true;
+          const q = searchQuery.toLowerCase().trim();
+          return [item.title || "", item.platform || "", item.type || "", ...(item.genres || [])].join(" ").toLowerCase().includes(q);
+        });
+
+      if (currentView === "FAVORITES") filtered = filtered.filter(item => favorites.has(getFavKey(item)));
+      if (currentView === "HOT") filtered = filtered.slice().sort((a, b) => getEffectivePopularity(b) - getEffectivePopularity(a)).slice(0, 40);
+
+      timelineEl.innerHTML = "";
+      statusBannerEl.textContent = `[${currentRegion}] ${currentView} · ${filtered.length} releases from ${today}`;
+
+      if (filtered.length === 0) {
+        timelineEl.innerHTML = `<div class="rounded-xl border border-zinc-800 bg-zinc-900/40 p-10 text-center text-sm text-zinc-400">No releases match your current filters.</div>`;
+        return;
       }
 
-      return new Response(JSON.stringify({ ok: false, error: "Method not allowed" }), {
-        status: 405,
-        headers,
+      if (currentView === "HOT") {
+        const grid = document.createElement("div");
+        grid.className = "grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4 2xl:grid-cols-5";
+        filtered.forEach(item => grid.appendChild(createCardElement(item, { showDateOnCard: true })));
+        timelineEl.appendChild(grid);
+        return;
+      }
+
+      const grouped = filtered.sort((a, b) => a.date.localeCompare(b.date)).reduce((acc, item) => {
+        (acc[item.date] = acc[item.date] || []).push(item);
+        return acc;
+      }, {});
+
+      Object.keys(grouped).forEach(date => {
+        const sec = document.createElement("section");
+        sec.className = "space-y-3";
+        sec.innerHTML = `<div class="flex items-center gap-3 py-2"><h2 class="rt-date-header text-lg">${formatDateHeader(date)}</h2><div class="h-px flex-1 bg-white/10"></div></div>`;
+        const grid = document.createElement("div");
+        grid.className = "grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4 2xl:grid-cols-5";
+        grouped[date].forEach(item => grid.appendChild(createCardElement(item)));
+        sec.appendChild(grid);
+        timelineEl.appendChild(sec);
       });
     }
 
-    return env.ASSETS.fetch(request);
-  },
-};
+    async function init() {
+      saveFavorites();
+      try {
+        const res = await fetch("/releases.json?v=" + Date.now());
+        const data = await res.json();
+        rawData = Array.isArray(data) ? { US: data, UK: data } : data;
+        buildSidebarFilters();
+        await fetchLikesForItems([...(rawData.US || []), ...(rawData.UK || rawData.GB || [])]);
+        render();
+        sentinelEl.textContent = "End of scheduled feed — updated daily.";
+      } catch (err) {
+        statusBannerEl.textContent = "Waiting for releases.json...";
+        sentinelEl.textContent = err.message;
+      }
+    }
+
+    document.getElementById("regionSwitch").addEventListener("click", (e) => {
+      const btn = e.target.closest(".region-btn");
+      if (!btn || btn.dataset.region === currentRegion) return;
+      currentRegion = btn.dataset.region;
+      document.querySelectorAll(".region-btn").forEach(b => {
+        b.className = b.dataset.region === currentRegion
+          ? "region-btn rounded-md bg-sky-400 px-2.5 py-1 text-zinc-950 font-bold transition"
+          : "region-btn rounded-md px-2.5 py-1 text-zinc-300 hover:text-white transition";
+      });
+      selectedPlatforms.clear();
+      selectedGenres.clear();
+      buildSidebarFilters();
+      render();
+    });
+
+    document.getElementById("viewModeSwitch").addEventListener("click", (e) => {
+      const btn = e.target.closest(".view-btn");
+      if (!btn) return;
+      currentView = btn.dataset.view;
+      document.querySelectorAll(".view-btn").forEach(b => {
+        b.className = b.dataset.view === currentView
+          ? "view-btn min-h-[40px] w-full flex items-center justify-start gap-2.5 rounded-xl bg-gradient-to-r from-sky-400 via-indigo-400 to-purple-500 px-3.5 py-2 text-sm font-extrabold text-zinc-950"
+          : "view-btn min-h-[40px] w-full flex items-center justify-start gap-2.5 rounded-xl px-3.5 py-2 text-sm font-semibold text-zinc-400 hover:text-white";
+      });
+      render();
+    });
+
+    document.getElementById("topTypePills").addEventListener("click", (e) => {
+      const btn = e.target.closest(".top-type-btn");
+      if (!btn) return;
+      const chosen = btn.dataset.type;
+      document.querySelectorAll(".top-type-btn").forEach(b => {
+        b.className = b.dataset.type === chosen
+          ? "top-type-btn min-h-[38px] w-full inline-flex items-center justify-center rounded-full bg-sky-400 px-4 py-1.5 text-zinc-950 font-semibold"
+          : "top-type-btn min-h-[38px] w-full inline-flex items-center justify-center rounded-full bg-zinc-800/90 px-4 py-1.5 text-zinc-200 hover:bg-zinc-700";
+      });
+      selectedFormats = chosen === "ALL" ? new Set(["CINEMA", "TV", "VOD", "BLURAY"]) : new Set([chosen]);
+      document.querySelectorAll(".fmt-cb").forEach(cb => { cb.checked = selectedFormats.has(cb.value); });
+      selectedPlatforms.clear();
+      buildSidebarFilters();
+      render();
+    });
+
+    document.getElementById("majorOnlyToggle").addEventListener("change", (e) => { majorOnly = e.target.checked; buildSidebarFilters(); render(); });
+    document.getElementById("formatCheckboxes").addEventListener("change", (e) => {
+      if (!e.target.matches(".fmt-cb")) return;
+      e.target.checked ? selectedFormats.add(e.target.value) : selectedFormats.delete(e.target.value);
+      buildSidebarFilters();
+      render();
+    });
+    document.getElementById("platformCheckboxes").addEventListener("change", (e) => {
+      if (!e.target.matches(".plat-cb")) return;
+      e.target.checked ? selectedPlatforms.add(e.target.value) : selectedPlatforms.delete(e.target.value);
+      render();
+    });
+    document.getElementById("genreCheckboxes").addEventListener("change", (e) => {
+      if (!e.target.matches(".gen-cb")) return;
+      e.target.checked ? selectedGenres.add(e.target.value) : selectedGenres.delete(e.target.value);
+      render();
+    });
+    document.getElementById("resetFiltersBtn").addEventListener("click", () => {
+      majorOnly = true;
+      document.getElementById("majorOnlyToggle").checked = true;
+      selectedFormats = new Set(["CINEMA", "TV", "VOD", "BLURAY"]);
+      selectedPlatforms.clear();
+      selectedGenres.clear();
+      searchQuery = "";
+      document.getElementById("searchInput").value = "";
+      document.querySelectorAll(".fmt-cb").forEach(cb => { cb.checked = true; });
+      buildSidebarFilters();
+      render();
+    });
+    document.getElementById("searchInput").addEventListener("input", (e) => { searchQuery = e.target.value; render(); });
+
+    document.getElementById("closeModalBtn").addEventListener("click", () => {
+      const modal = document.getElementById("detailModal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    });
+    document.getElementById("detailModal").addEventListener("click", (e) => { if (e.target.id === "detailModal") document.getElementById("closeModalBtn").click(); });
+
+    document.getElementById("accountBtn").addEventListener("click", () => {
+      const modal = document.getElementById("accountModal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    });
+    ["closeAccountBtn", "closeAccountDoneBtn"].forEach(id => {
+      document.getElementById(id).addEventListener("click", () => {
+        const modal = document.getElementById("accountModal");
+        modal.classList.add("hidden");
+        modal.classList.remove("flex");
+      });
+    });
+
+    const CONSENT_KEY = "releasestrackers_cookie_consent_v1";
+    if (!localStorage.getItem(CONSENT_KEY)) document.getElementById("cookieBanner").classList.remove("hidden");
+    document.getElementById("cookieAcceptBtn").addEventListener("click", () => { localStorage.setItem(CONSENT_KEY, "all"); document.getElementById("cookieBanner").classList.add("hidden"); });
+    document.getElementById("cookieRejectBtn").addEventListener("click", () => { localStorage.setItem(CONSENT_KEY, "functional"); document.getElementById("cookieBanner").classList.add("hidden"); });
+    document.getElementById("openCookieSettingsBtn").addEventListener("click", () => document.getElementById("cookieBanner").classList.remove("hidden"));
+
+    init();
+  </script>
+</body>
+</html>
