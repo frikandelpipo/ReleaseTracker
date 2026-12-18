@@ -414,7 +414,7 @@
         if (res.ok) {
           const data = await res.json();
           if (data.ok && typeof data.count === "number") {
-                globalLikes[k] = data.count;
+            globalLikes[k] = data.count;
             render();
           }
         }
@@ -595,12 +595,10 @@
       const titleLower = (item.title || "").toLowerCase();
       const isRaygun = titleLower.includes("raygun") || titleLower.includes("ray gun");
 
-      // Dampen off-brand / niche movies without major platform backing
       if (isMovie && !major && score < 30) {
         score = score * 0.55;
       }
 
-      // Give VOD drops — especially notable releases like Raygun — fair visibility
       if (item.type === "VOD") {
         score += major ? 34 : 24;
         if (isRaygun) score += 28;
@@ -629,7 +627,6 @@
       const flame2 = `<span class="inline-flex items-center -space-x-1"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="url(#rtGradIcon)"><defs><linearGradient id="rtGradIcon" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#a855f7"/></linearGradient></defs><path d="M12 2c1.5 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.2-4.5 2.5-6-.2 1.8.8 3 2.5 3C11.5 7.5 11.5 4.5 12 2z"/></svg><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="url(#rtGradIcon)"><defs><linearGradient id="rtGradIcon" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#a855f7"/></linearGradient></defs><path d="M12 2c1.5 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.2-4.5 2.5-6-.2 1.8.8 3 2.5 3C11.5 7.5 11.5 4.5 12 2z"/></svg></span>`;
       const flame3 = `<span class="inline-flex items-center -space-x-1.5"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="url(#rtGradIcon)"><defs><linearGradient id="rtGradIcon" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#a855f7"/></linearGradient></defs><path d="M12 2c1.5 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.2-4.5 2.5-6-.2 1.8.8 3 2.5 3C11.5 7.5 11.5 4.5 12 2z"/></svg><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="url(#rtGradIcon)"><defs><linearGradient id="rtGradIcon" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#a855f7"/></linearGradient></defs><path d="M12 2c1.5 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.2-4.5 2.5-6-.2 1.8.8 3 2.5 3C11.5 7.5 11.5 4.5 12 2z"/></svg><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="url(#rtGradIcon)"><defs><linearGradient id="rtGradIcon" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#a855f7"/></linearGradient></defs><path d="M12 2c1.5 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.2-4.5 2.5-6-.2 1.8.8 3 2.5 3C11.5 7.5 11.5 4.5 12 2z"/></svg></span>`;
 
-      // Strict threshold for 3 flames so niche/off-brand titles do not over-trigger
       if (pop >= 195 && (isMajor || pop >= 240)) {
         return { html: `${flame3}<span>Hot</span>`, cls: "border-purple-400/40 bg-gradient-to-r from-sky-400/15 to-purple-500/20 text-purple-200" };
       }
@@ -961,7 +958,6 @@
         else if (rating >= 6.5) score += 6;
         else if (rating > 0 && rating < 5.5) score -= 12;
 
-        // Dichterbij vandaag = meer actualiteitsgewicht binnen het weekvenster
         const dayDiff = Math.max(0, Math.round((new Date(item.date + "T00:00:00") - new Date(today + "T00:00:00")) / 86400000));
         if (dayDiff <= 3) score += 14;
         else if (dayDiff <= 7) score += 8;
@@ -984,7 +980,6 @@
         const weekly = uniqueList.filter(x => x.date <= in7Days && predicate(x)).sort(byHype);
         if (weekly.length >= 5) return weekly.slice(0, 5).sort(byHype);
 
-        // Vul alleen aan met kort daarna verschijnende titels (max 14 dagen) en sorteer de hele lijst op heat/vlammen
         const nearFallback = uniqueList.filter(x => x.date > in7Days && x.date <= in14Days && predicate(x)).sort(byHype);
         const merged = [...weekly];
         nearFallback.forEach(item => {
@@ -995,13 +990,13 @@
         return merged.slice(0, 5).sort(byHype);
       };
 
-      // Hero block with gradient tagline + quick search + category jump links (original twist)
+      // Hero block with gradient tagline + quick search + centered Release Calendar button
       const heroBox = document.createElement("div");
       heroBox.className = "rounded-2xl border border-white/10 bg-[#111520]/85 p-5 sm:p-6 shadow-2xl backdrop-blur-xl space-y-4";
       heroBox.innerHTML = `
         <div class="text-center space-y-1.5">
           <h1 class="rt-tagline-gradient text-xl sm:text-2xl md:text-[28px] leading-tight">
-            Track your favourite movies and products
+            Track your favourite movies and products releases
           </h1>
           <p class="text-xs text-zinc-400">
             Weekly highlights across Movies, TV Series &amp; VOD — with a personal watchlist twist.
@@ -1013,24 +1008,17 @@
             id="homeQuickSearch"
             type="text"
             value="${searchQuery.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;")}"
-            placeholder="Quick filter this week's movies, shows & VOD..."
+            placeholder="Search movies, TV series, networks..."
             class="w-full rounded-xl border border-white/10 bg-[#0b0e16]/95 pl-9 pr-4 py-2.5 text-xs sm:text-sm text-white placeholder-zinc-500 focus:border-sky-400 focus:outline-none"
           />
         </div>
-        <div class="grid grid-cols-1 md:grid-cols-12 gap-3 items-stretch pt-1">
-          <div class="md:col-span-5 flex">
-            <button type="button" data-jump-view="CALENDAR"
-              class="jump-cal-btn w-full flex items-center justify-center gap-2.5 rounded-xl bg-gradient-to-r from-sky-400 via-indigo-400 to-purple-500 px-5 py-3.5 text-sm sm:text-base font-extrabold text-zinc-950 shadow-lg shadow-purple-500/20 transition hover:brightness-110">
-              <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-              <span>Release Calendar</span>
-              <span aria-hidden="true">→</span>
-            </button>
-          </div>
-          <div class="md:col-span-7 flex flex-wrap items-center justify-center md:justify-start gap-2 text-xs font-semibold">
-            <a href="#hot-movies-week" class="inline-flex items-center gap-1.5 rounded-xl border border-sky-400/30 bg-white/[0.04] px-3.5 py-2.5 text-sky-200 transition hover:border-sky-400/60 hover:bg-white/[0.08]"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="2.18"/><line x1="7" y1="2" x2="7" y2="22"/><line x1="17" y1="2" x2="17" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/></svg><span>Hot Movies This Week</span></a>
-            <a href="#hot-shows-week" class="inline-flex items-center gap-1.5 rounded-xl border border-purple-400/30 bg-white/[0.04] px-3.5 py-2.5 text-purple-200 transition hover:border-purple-400/60 hover:bg-white/[0.08]"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="15" rx="2"/><polyline points="17 2 12 7 7 2"/></svg><span>Hot Shows This Week</span></a>
-            <a href="#hot-vod-week" class="inline-flex items-center gap-1.5 rounded-xl border border-indigo-400/30 bg-white/[0.04] px-3.5 py-2.5 text-indigo-200 transition hover:border-indigo-400/60 hover:bg-white/[0.08]"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg><span>Hot VOD This Week</span></a>
-          </div>
+        <div class="flex justify-center pt-1">
+          <button type="button" data-jump-view="CALENDAR"
+            class="jump-cal-btn w-full max-w-md flex items-center justify-center gap-2.5 rounded-xl bg-gradient-to-r from-sky-400 via-indigo-400 to-purple-500 px-6 py-3.5 text-sm sm:text-base font-extrabold text-zinc-950 shadow-lg shadow-purple-500/20 transition hover:brightness-110">
+            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            <span>Release Calendar</span>
+            <span aria-hidden="true">→</span>
+          </button>
         </div>
       `;
       timelineEl.appendChild(heroBox);
@@ -1205,8 +1193,16 @@
         .filter(item => selectedGenres.size === 0 || (item.genres || []).some(g => selectedGenres.has(g)))
         .filter(item => {
           if (!searchQuery) return true;
-          const q = searchQuery.toLowerCase();
-          return item.title.toLowerCase().includes(q) || (item.platform || "").toLowerCase().includes(q);
+          const q = searchQuery.toLowerCase().trim();
+          if (!q) return true;
+          const hay = [
+            item.title || "",
+            item.platform || "",
+            item.episode_info || "",
+            item.type || "",
+            ...(item.genres || [])
+          ].join(" ").toLowerCase();
+          return hay.includes(q);
         });
 
       if (currentView === "FAVORITES") {
@@ -1241,7 +1237,6 @@
         statusBannerEl.textContent = `[${currentRegion}] Showing ${filtered.length} releases starting from Today (${today})`;
       }
 
-      // Sorteer binnen elke dag de grootste titels eerst, en daarop de datums chronologisch
       const sorted = filtered.sort((a, b) => {
         if (a.date !== b.date) return a.date.localeCompare(b.date);
         const popDiff = getEffectivePopularity(b) - getEffectivePopularity(a);
@@ -1378,7 +1373,6 @@
       render();
     });
 
-
     document.getElementById("formatCheckboxes").addEventListener("change", (e) => {
       if (!e.target.matches(".fmt-cb")) return;
       if (e.target.checked) selectedFormats.add(e.target.value);
@@ -1424,6 +1418,10 @@
 
     document.getElementById("searchInput").addEventListener("input", (e) => {
       searchQuery = e.target.value;
+      const quickEl = document.getElementById("homeQuickSearch");
+      if (quickEl && quickEl.value !== searchQuery) {
+        quickEl.value = searchQuery;
+      }
       render();
     });
 
@@ -1620,7 +1618,6 @@
 
     document.getElementById("exportCalendarBtn").addEventListener("click", exportFavoritesToIcs);
 
-
     ["closeAccountBtn", "closeAccountDoneBtn"].forEach(id => {
       document.getElementById(id).addEventListener("click", () => {
         const modal = document.getElementById("accountModal");
@@ -1636,3 +1633,4 @@
   </script>
 </body>
 </html>
+```[cite: 12]
