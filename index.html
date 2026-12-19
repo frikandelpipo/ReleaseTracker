@@ -2294,11 +2294,32 @@
     let cookieConsent = safeGetItem(CONSENT_STORAGE_KEY);
     let currentUserEmail = safeGetItem(USER_STORAGE_KEY, "") || "";
 
+    const GA_MEASUREMENT_ID = "G-734ZXP14W0";
+
+    function loadGoogleAnalytics() {
+      if (!window.releasestrackersTrackingAllowed || window.releasestrackersGaLoaded) return;
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = window.gtag || function() { window.dataLayer.push(arguments); };
+      window.gtag("js", new Date());
+      window.gtag("config", GA_MEASUREMENT_ID);
+      const gaScript = document.createElement("script");
+      gaScript.async = true;
+      gaScript.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(GA_MEASUREMENT_ID);
+      document.head.appendChild(gaScript);
+      window.releasestrackersGaLoaded = true;
+    }
+
     function applyConsentState(mode) {
       cookieConsent = mode;
       safeSetItem(CONSENT_STORAGE_KEY, mode);
       document.getElementById("cookieBanner").classList.add("hidden");
       window.releasestrackersTrackingAllowed = (mode === "all");
+
+      if (mode === "all") {
+        loadGoogleAnalytics();
+      } else if (typeof window.gtag === "function") {
+        window.gtag("consent", "update", { analytics_storage: "denied" });
+      }
     }
 
     function initCookieBanner() {
@@ -2307,6 +2328,7 @@
       if (!cookieConsent) {
         banner.classList.remove("hidden");
       }
+      if (cookieConsent === "all") loadGoogleAnalytics();
     }
 
     function updateAccountHeaderLabel() {
