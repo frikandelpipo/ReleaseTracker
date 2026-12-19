@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Movie Release Calendar &amp; Upcoming Movies | ReleasesTracker</title>
-  <meta name="description" content="Explore the movie release calendar for upcoming movies, new movies this week, TV series and streaming releases. Track cinema, VOD and Blu-ray dates in the US, UK, Netherlands and Germany." />
+  <meta name="description" content="Explore the movie release calendar for upcoming movies, new movies this week, TV series and streaming releases. Track cinema, VOD and Blu-ray dates in the US and UK." />
   <link rel="canonical" href="https://releasestracker.com/" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Movie Release Calendar &amp; Upcoming Movies | ReleasesTracker" />
@@ -15,12 +15,12 @@
     "@type": "WebSite",
     "name": "ReleasesTracker",
     "url": "https://releasestracker.com/",
-    "description": "A movie release calendar for upcoming movies, TV series, streaming, cinema and physical media releases in the US, UK, Netherlands and Germany.",
+    "description": "A movie release calendar for upcoming movies, TV series, streaming, cinema and physical media releases in the US and UK.",
     "inLanguage": "en"
   }
   </script>
   <meta property="og:title" content="Movie Release Calendar &amp; Upcoming Movies | ReleasesTracker" />
-  <meta property="og:description" content="Explore upcoming movie, TV series, streaming, cinema and Blu-ray release dates across the US, UK, Netherlands and Germany." />
+  <meta property="og:description" content="Explore upcoming movie, TV series, streaming, cinema and Blu-ray release dates across the US and UK." />
   <meta property="og:url" content="https://releasestracker.com/" />
   <meta property="og:type" content="website" />
   <link rel="icon" type="image/png" href="/favicon.png" />
@@ -643,7 +643,7 @@
         return { icon: `<svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="2.18"/><line x1="7" y1="2" x2="7" y2="22"/><line x1="17" y1="2" x2="17" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/></svg>`, text: plat && plat !== "In Theaters" ? `Cinema (${plat})` : "Cinema" };
       }
       if (item.type === "BLURAY") {
-        const marketLabel = { NL: "Netherlands", UK: "United Kingdom", US: "United States", DE: "Germany" }[item.release_region];
+        const marketLabel = { UK: "United Kingdom", US: "United States" }[item.release_region];
         const discText = plat && plat !== "4K Ultra HD / Blu-ray" ? plat : "4K Blu-ray / Disc";
         return { icon: `<svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/></svg>`, text: marketLabel ? `${discText} · ${marketLabel} release` : discText };
       }
