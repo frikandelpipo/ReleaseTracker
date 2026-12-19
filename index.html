@@ -381,6 +381,22 @@
     const FAV_STORAGE_KEY = "releasestrackers_favorites_v1";
     const REGION_STORAGE_KEY = "releasestrackers_region_v1";
 
+    // Optional browser storage must never prevent the site from loading.
+    function safeGetItem(key, fallback = null) {
+      try {
+        const value = window.localStorage.getItem(key);
+        return value === null ? fallback : value;
+      } catch {
+        return fallback;
+      }
+    }
+    function safeSetItem(key, value) {
+      try { window.localStorage.setItem(key, value); } catch { /* Continue without persistence. */ }
+    }
+    function safeRemoveItem(key) {
+      try { window.localStorage.removeItem(key); } catch { /* Continue without persistence. */ }
+    }
+
     const MAJOR_PLATFORMS = [
       "netflix",
       "hbo",
@@ -411,7 +427,7 @@
     const MIN_POPULARITY = 8;
 
     let rawData = { US: [], UK: [] };
-    const savedRegion = localStorage.getItem(REGION_STORAGE_KEY);
+    const savedRegion = safeGetItem(REGION_STORAGE_KEY);
     // US is the reliable default for new visitors or visitors without a saved preference.
     let currentRegion = ["US", "UK"].includes(savedRegion) ? savedRegion : "US";
     let currentView = "HOME";
@@ -421,7 +437,7 @@
     let selectedFormats = new Set(["CINEMA", "TV", "VOD", "BLURAY"]);
     let selectedPlatforms = new Set();
     let selectedGenres = new Set();
-    let favorites = new Set(JSON.parse(localStorage.getItem(FAV_STORAGE_KEY) || "[]"));
+    let favorites = new Set((() => { try { return JSON.parse(safeGetItem(FAV_STORAGE_KEY, "[]") || "[]"); } catch { return []; } })());
     let globalLikes = {};
 
     function getLikeCount(item) {
@@ -493,7 +509,7 @@
     }
 
     function saveFavorites() {
-      localStorage.setItem(FAV_STORAGE_KEY, JSON.stringify([...favorites]));
+      safeSetItem(FAV_STORAGE_KEY, JSON.stringify([...favorites]));
       document.getElementById("favCountBadge").textContent = favorites.size;
     }
 
@@ -1496,7 +1512,7 @@
       if (!nextRegion || nextRegion === currentRegion) return;
       currentRegion = nextRegion;
       if (currentView === "CALENDAR") calendarNeedsTodayScroll = true;
-      localStorage.setItem(REGION_STORAGE_KEY, currentRegion);
+      safeSetItem(REGION_STORAGE_KEY, currentRegion);
       selectedPlatforms.clear();
       selectedGenres.clear();
       syncRegionButtons();
@@ -1703,12 +1719,12 @@
 
     const CONSENT_STORAGE_KEY = "releasestrackers_cookie_consent_v1";
     const USER_STORAGE_KEY = "releasestrackers_user_email_v1";
-    let cookieConsent = localStorage.getItem(CONSENT_STORAGE_KEY);
-    let currentUserEmail = localStorage.getItem(USER_STORAGE_KEY) || "";
+    let cookieConsent = safeGetItem(CONSENT_STORAGE_KEY);
+    let currentUserEmail = safeGetItem(USER_STORAGE_KEY, "") || "";
 
     function applyConsentState(mode) {
       cookieConsent = mode;
-      localStorage.setItem(CONSENT_STORAGE_KEY, mode);
+      safeSetItem(CONSENT_STORAGE_KEY, mode);
       document.getElementById("cookieBanner").classList.add("hidden");
       window.releasestrackersTrackingAllowed = (mode === "all");
     }
@@ -1838,13 +1854,13 @@
       const val = document.getElementById("signInEmailInput").value.trim();
       if (!val) return;
       currentUserEmail = val;
-      localStorage.setItem(USER_STORAGE_KEY, currentUserEmail);
+      safeSetItem(USER_STORAGE_KEY, currentUserEmail);
       renderAccountModal();
     });
 
     document.getElementById("signOutBtn").addEventListener("click", () => {
       currentUserEmail = "";
-      localStorage.removeItem(USER_STORAGE_KEY);
+      safeRemoveItem(USER_STORAGE_KEY);
       renderAccountModal();
     });
 
