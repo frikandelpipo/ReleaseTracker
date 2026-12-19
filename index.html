@@ -1275,7 +1275,7 @@
         .filter(item => currentView === "TBA" || selectedPlatforms.size === 0 || selectedPlatforms.has(item.platform))
         .filter(item => currentView === "TBA" || selectedGenres.size === 0 || (item.genres || []).some(g => selectedGenres.has(g)))
         .filter(item => {
-          if (!searchQuery) return true;
+          if (currentView === "TBA" || !searchQuery) return true;
           const q = searchQuery.toLowerCase().trim();
           if (!q) return true;
           const hay = [
@@ -1460,6 +1460,14 @@
       if (!btn) return;
       currentView = btn.dataset.view;
       setMobileMenuOpen(false);
+      // TBA is a standalone discovery view; don\x27t let an old search hide its titles.
+      if (currentView === "TBA") {
+        searchQuery = "";
+        const searchInput = document.getElementById("searchInput");
+        if (searchInput) searchInput.value = "";
+        const homeQuickSearch = document.getElementById("homeQuickSearch");
+        if (homeQuickSearch) homeQuickSearch.value = "";
+      }
       if (currentView === "CALENDAR") calendarNeedsTodayScroll = true;
       document.querySelectorAll(".view-btn").forEach(b => {
         b.className = `${VIEW_BTN_BASE} text-zinc-400 hover:text-white`;
