@@ -199,6 +199,14 @@ jobs:
                   for t in data.get("results", []):
                       tv_map[t["id"]] = t
 
+          # Popular titles are also checked for region-specific TBA status.
+          for page in range(1, 3):
+              for item in tmdb_get("/movie/popular", {"page": page}).get("results", []):
+                  movies_map[item["id"]] = item
+          for page in range(1, 3):
+              for item in tmdb_get("/tv/popular", {"page": page}).get("results", []):
+                  tv_map[item["id"]] = item
+
           releases = {"NL": [], "UK": [], "US": [], "DE": []}
 
           for mid, m in movies_map.items():
@@ -227,6 +235,22 @@ jobs:
                   entries = rel_countries.get(region) or []
                   region_wp = wp_results.get(region, {})
                   flatrate_names = [normalize_platform(p.get("provider_name")) for p in region_wp.get("flatrate", []) if p.get("provider_name")]
+                  has_upcoming_region_date = any(
+                      today_str <= (r.get("release_date") or "")[:10] <= end_str
+                      for r in entries if r.get("release_date")
+                  )
+                  if (not has_upcoming_region_date
+                      and details.get("status") in ("Planned", "In Production", "Post Production")
+                      and popularity >= 10):
+                      releases[region].append({
+                          "tmdb_id": mid, "media_type": "movie", "date": "",
+                          "title": title, "type": "TBA",
+                          "platform": "Release date not announced",
+                          "genres": genres, "rating": rating, "popularity": popularity,
+                          "overview": overview, "poster": poster, "trailer_key": trailer_key,
+                          "watch_providers": build_watch_provider_data(region_wp)
+                      })
+                      continue
 
                   seen_types = set()
                   for r in entries:
@@ -291,6 +315,28 @@ jobs:
               elif first_air and today_str <= first_air <= end_str:
                   air_date = first_air
               else:
+                  genres = [tv_genres.get(gid) for gid in t.get("genre_ids", []) if tv_genres.get(gid)]
+                  popularity = float(t.get("popularity") or 0)
+                  if (details.get("status") in ("Returning Series", "In Production", "Planned")
+                      and popularity >= 10
+                      and not any(g in BLOCKED_TV_GENRES for g in genres)):
+                      networks = [normalize_platform(n["name"]) for n in details.get("networks", []) if n.get("name")]
+                      wp_results = details.get("watch/providers", {}).get("results", {})
+                      trailer_key = next((v.get("key") for v in details.get("videos", {}).get("results", []) if v.get("site") == "YouTube" and v.get("type") == "Trailer"), None)
+                      poster = f"https://image.tmdb.org/t/p/w342{t['poster_path']}" if t.get("poster_path") else "https://placehold.co/342x513/18181b/a1a1aa?text=No+Poster"
+                      rating = float(t.get("vote_average") or 0)
+                      overview = t.get("overview") or ""
+                      title = t.get("name") or "Untitled Series"
+                      for region in ["NL", "UK", "US", "DE"]:
+                          region_wp = wp_results.get(region, {})
+                          releases[region].append({
+                              "tmdb_id": tid, "media_type": "tv", "date": "",
+                              "title": title, "type": "TBA",
+                              "platform": "Release date not announced",
+                              "genres": genres, "rating": rating, "popularity": popularity,
+                              "overview": overview, "poster": poster, "trailer_key": trailer_key,
+                              "watch_providers": build_watch_provider_data(region_wp)
+                          })
                   continue
 
               genres = [tv_genres.get(gid) for gid in t.get("genre_ids", []) if tv_genres.get(gid)]
@@ -356,7 +402,7 @@ jobs:
                   })
 
           for reg in ["NL", "UK", "US", "DE"]:
-              releases[reg].sort(key=lambda x: (x["date"], x["title"]))
+              releases[reg].sort(key=lambda x: (x["type"] == "TBA", x["date"], x["title"]))
 
           with open("releases.json", "w", encoding="utf-8") as f:
               json.dump(releases, f, ensure_ascii=False, indent=2)
