@@ -1142,20 +1142,25 @@
       ];
       const savedLanguage = safeGetItem("releasestrackers_language_v1", "en");
       const activeLanguage = languageChoices.find(language => language.code === savedLanguage) || languageChoices[0];
+      const heroLayout = document.createElement("div");
+      heroLayout.className = "relative w-full";
+
+      const languageControl = document.createElement("div");
+      languageControl.className = "flex justify-center mb-3 lg:absolute lg:left-0 lg:top-5 lg:z-20 lg:mb-0 lg:justify-start";
+      languageControl.innerHTML = `
+        <label class="relative shrink-0" aria-label="Choose language">
+          <span class="sr-only">Choose language</span>
+          <select id="languageSelect" title="Choose language" class="appearance-none cursor-pointer rounded-xl border border-white/10 bg-[#0b0e16] py-[7px] pl-[7px] pr-[25px] text-[18px] focus:border-sky-400 focus:outline-none">
+            ${languageChoices.map(language => `<option value="${language.code}" ${language.code === activeLanguage.code ? "selected" : ""}>${language.flag} ${language.name}</option>`).join("")}
+          </select>
+          <span class="pointer-events-none absolute right-[7px] top-1/2 -translate-y-1/2 text-[9px] text-zinc-400">▼</span>
+        </label>
+      `;
+
       heroBox.innerHTML = `
-        <div class="flex items-start gap-3 text-center">
-          <label class="relative shrink-0" aria-label="Choose language">
-            <span class="sr-only">Choose language</span>
-            <select id="languageSelect" title="Choose language" class="appearance-none cursor-pointer rounded-xl border border-white/10 bg-[#0b0e16] py-[7px] pl-[7px] pr-[25px] text-[18px] focus:border-sky-400 focus:outline-none">
-              ${languageChoices.map(language => `<option value="${language.code}" ${language.code === activeLanguage.code ? "selected" : ""}>${language.flag} ${language.name}</option>`).join("")}
-            </select>
-            <span class="pointer-events-none absolute right-[7px] top-1/2 -translate-y-1/2 text-[9px] text-zinc-400">▼</span>
-          </label>
-          <div class="min-w-0 flex-1 space-y-1.5">
-            <h1 id="heroMainTitle" class="rt-tagline-gradient text-xl sm:text-2xl md:text-[28px] leading-tight">${activeLanguage.title}</h1>
-            <p id="heroMainSubtitle" class="rt-tagline-gradient text-xs sm:text-sm">${activeLanguage.subtitle}</p>
-          </div>
-          <span class="w-[74px] shrink-0" aria-hidden="true"></span>
+        <div class="text-center space-y-1.5">
+          <h1 id="heroMainTitle" class="rt-tagline-gradient text-xl sm:text-2xl md:text-[28px] leading-tight">${activeLanguage.title}</h1>
+          <p id="heroMainSubtitle" class="rt-tagline-gradient text-xs sm:text-sm">${activeLanguage.subtitle}</p>
         </div>
         <div class="mx-auto max-w-xl relative">
           <span class="pointer-events-none absolute inset-y-0 left-3.5 flex items-center text-sky-400"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span>
@@ -1177,7 +1182,7 @@
         </div>
       `;
       document.documentElement.lang = activeLanguage.code;
-      heroBox.querySelector("#languageSelect").addEventListener("change", event => {
+      languageControl.querySelector("#languageSelect").addEventListener("change", event => {
         const selected = languageChoices.find(language => language.code === event.target.value) || languageChoices[0];
         document.getElementById("heroMainTitle").textContent = selected.title;
         document.getElementById("heroMainSubtitle").textContent = selected.subtitle;
@@ -1186,7 +1191,9 @@
         if (quickSearch) quickSearch.placeholder = selected.search;
         safeSetItem("releasestrackers_language_v1", selected.code);
       });
-      timelineEl.appendChild(heroBox);
+      heroLayout.appendChild(languageControl);
+      heroLayout.appendChild(heroBox);
+      timelineEl.appendChild(heroLayout);
 
       const quickInput = heroBox.querySelector("#homeQuickSearch");
       quickInput.addEventListener("input", (e) => {
