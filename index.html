@@ -686,6 +686,7 @@
       const textNodes = [];
       while (walker.nextNode()) textNodes.push(walker.currentNode);
       textNodes.forEach(node => {
+        if (node.parentElement && node.parentElement.closest("[data-no-translate], .notranslate")) return;
         if (!UI_TEXT_ORIGINALS.has(node)) UI_TEXT_ORIGINALS.set(node, node.nodeValue);
         const original = UI_TEXT_ORIGINALS.get(node);
         const translated = translateUiText(original);
@@ -693,6 +694,7 @@
       });
       const elements = root.nodeType === 1 ? [root, ...root.querySelectorAll("*")] : [...root.querySelectorAll("*")];
       elements.forEach(el => {
+        if (el.closest && el.closest("[data-no-translate], .notranslate")) return;
         ["placeholder", "title", "aria-label"].forEach(attr => {
           if (!el.hasAttribute(attr)) return;
           let originals = UI_ATTR_ORIGINALS.get(el);
@@ -1132,7 +1134,7 @@
 
               ${isSpotlight ? `<span class="text-[10px] font-bold uppercase tracking-wider text-amber-300">Top Pick</span>` : ""}
             </div>
-            <h3 class="${isSpotlight ? "text-base sm:text-lg" : "text-xs"} font-bold text-white group-hover:text-sky-400 line-clamp-2" title="${getDisplayTitle(item)}">${getDisplayTitle(item)}</h3>
+            <h3 class="${isSpotlight ? "text-base sm:text-lg" : "text-xs"} font-bold text-white group-hover:text-sky-400 line-clamp-2 notranslate" title="${getDisplayTitle(item)}">${getDisplayTitle(item)}</h3>
             ${item.episode_info ? `<p class="text-[11px] font-medium text-purple-300 ${isSpotlight ? "" : "line-clamp-1"}">${item.episode_info}</p>` : ""}
             <div class="flex items-center gap-1.5 text-[11px] font-medium text-sky-300">
               <span>${where.icon}</span>
@@ -1254,7 +1256,7 @@
                 ${isFav ? `<svg class="w-3.5 h-3.5 shrink-0 fill-current" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> ${translateUiText("Favorited")}` : `<svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg> ${translateUiText("Add to Favorites")}` }
               </button>
             </div>
-            <h2 class="text-xl font-bold text-white leading-snug">${getDisplayTitle(item)}</h2>
+            <h2 class="text-xl font-bold text-white leading-snug notranslate">${getDisplayTitle(item)}</h2>
             ${item.episode_info ? `<p class="text-xs font-medium text-purple-300">${item.episode_info}</p>` : ""}
             <div class="flex flex-wrap gap-1.5">${genresHtml}</div>
             <p class="text-xs leading-relaxed text-zinc-300">${getDisplayOverview(item) || translateUiText("No synopsis available yet.")}</p>
@@ -1361,7 +1363,7 @@
             <span class="truncate text-[11px] font-semibold text-sky-300">${where.icon} ${where.text}</span>
             <span class="shrink-0 rounded-md bg-purple-600/80 px-2 py-0.5 text-[10px] font-bold text-white">${formatShortDate(item.date)}</span>
           </div>
-          <h4 class="text-sm font-bold text-white group-hover:text-sky-300 line-clamp-1" title="${getDisplayTitle(item)}">${getDisplayTitle(item)}</h4>
+          <h4 class="text-sm font-bold text-white group-hover:text-sky-300 line-clamp-1 notranslate" title="${getDisplayTitle(item)}">${getDisplayTitle(item)}</h4>
           ${renderMultiReleaseBar(item)}
           <div class="flex items-center justify-between gap-2 pt-0.5">
             <div class="flex items-center gap-1.5 min-w-0">
@@ -2116,7 +2118,7 @@
       listEl.innerHTML = favItems.map(item => `
         <div class="flex items-center justify-between gap-2 rounded-lg border border-zinc-800 bg-zinc-900/80 px-3 py-2 text-xs">
           <div class="min-w-0">
-            <p class="font-semibold text-white truncate">${getDisplayTitle(item)}</p>
+            <p class="font-semibold text-white truncate notranslate">${getDisplayTitle(item)}</p>
             <p class="text-[11px] text-sky-300">${formatDateHeader(item.date)} · ${item.platform || item.type}</p>
           </div>
           <span class="shrink-0 rounded bg-purple-600/25 border border-purple-500/40 px-2 py-0.5 text-[10px] font-semibold text-purple-200">${item.type}</span>
