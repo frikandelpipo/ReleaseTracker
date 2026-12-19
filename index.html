@@ -338,6 +338,15 @@
         </div>
       </div>
 
+      <div class="rounded-xl border border-sky-500/30 bg-sky-500/5 p-3 space-y-2">
+        <div>
+          <h3 class="text-xs font-bold uppercase tracking-wider text-sky-300">Release alerts</h3>
+          <p class="mt-1 text-[11px] leading-relaxed text-zinc-300">Get browser notifications about release dates for titles you have saved with the heart button. You can turn alerts off at any time.</p>
+        </div>
+        <button type="button" id="pushNotificationsBtn" class="w-full rounded-lg border border-sky-400/40 bg-sky-400/10 px-3 py-2 text-xs font-semibold text-sky-200 hover:bg-sky-400/20">Enable browser notifications</button>
+        <p id="pushNotificationsStatus" role="status" aria-live="polite" class="text-[11px] leading-relaxed text-zinc-400">Browser alerts are optional and require your permission.</p>
+      </div>
+
       <div class="rounded-xl border border-zinc-800 bg-zinc-900/60 p-3 text-[11px] text-zinc-400">
         Your favorites sync with your account and stay available when you sign in on another device.
       </div>
@@ -387,6 +396,7 @@
   <script>
     const SUPABASE_URL = "https://xjixxnjndqrgvvieunlv.supabase.co";
     const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_Ngp50C3_8hW7OmD6W5f3vg_PuRONudH";
+    const VAPID_PUBLIC_KEY = "BL_Info3NH-yKyAhmD-m4RqBX4S_dN9_cXtC0Or8Y4n3MuWsAXpf1El-C2qucGnFisl31ebktDbw4z0D_nPrlCY";
     const supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY);
 
     const AMAZON_TAG_US = "releasestrackers-20";
@@ -992,6 +1002,7 @@
       }
       saveFavorites();
       if (currentAuthUser?.id) persistFavoriteToSupabase(item, !wasFav);
+      refreshPushSubscriptionLink().catch(error => console.warn("Could not update push favorite list:", error.message));
       render();
     }
 
@@ -2399,11 +2410,18 @@
         currentUserEmail = currentAuthUser?.email || "";
         renderAccountModal();
         if (currentAuthUser) {
+          window.setTimeout(async () => {
+            try {
+              await syncFavoritesWithSupabase();
+              await refreshPushSubscriptionLink();
+            } catch (syncError) {
+              console.error("Could not sync account favorites or push subscription:", syncError.message);
+              setAuthMessage("Your account is signed in, but some saved data could not be synced. Please refresh and try again.", true);
+            }
+          }, 0);
+        } else {
           window.setTimeout(() => {
-            syncFavoritesWithSupabase().catch(syncError => {
-              console.error("Could not sync account favorites:", syncError.message);
-              setAuthMessage("Your account is signed in, but favorites could not be synced. Please refresh and try again.", true);
-            });
+            refreshPushSubscriptionLink().catch(error => console.warn("Could not refresh guest push favorites:", error.message));
           }, 0);
         }
       });
@@ -2621,14 +2639,152 @@
       });
     });
 
-    function registerServiceWorker() {
-      if (!("serviceWorker" in navigator) || !window.isSecureContext) return;
+    let releasesTrackerServiceWorkerRegistration = null;
 
-      navigator.serviceWorker.register("/service-worker.js")
+    function registerServiceWorker() {
+      if (!("serviceWorker" in navigator) || !window.isSecureContext) return null;
+
+      releasesTrackerServiceWorkerRegistration = navigator.serviceWorker.register("/service-worker.js")
         .catch(error => {
           console.warn("ReleasesTracker service worker registration failed:", error);
+          return null;
         });
+      return releasesTrackerServiceWorkerRegistration;
     }
+
+    function urlBase64ToUint8Array(base64String) {
+      const padding = "=".repeat((4 - base64String.length % 4) % 4);
+      const base64 = (base64String + padding).replace(/-/g, "+").replace(/_/g, "/");
+      const raw = window.atob(base64);
+      return Uint8Array.from(raw, char => char.charCodeAt(0));
+    }
+
+    function getFavoriteItemsForPush() {
+      return [...favorites].map(key => {
+        const separator = key.lastIndexOf("_");
+        if (separator <= 0) return null;
+        const mediaType = key.slice(0, separator);
+        const tmdbId = Number(key.slice(separator + 1));
+        if (!["movie", "tv"].includes(mediaType) || !Number.isSafeInteger(tmdbId) || tmdbId <= 0) return null;
+        return { tmdb_id: tmdbId, media_type: mediaType };
+      }).filter(Boolean).slice(0, 200);
+    }
+
+    async function sendPushSubscriptionToServer(subscription) {
+      let accessToken = null;
+      if (currentAuthUser?.id) {
+        const { data } = await supabaseClient.auth.getSession();
+        accessToken = data?.session?.access_token || null;
+        if (!accessToken) throw new Error("Your account session has expired. Please sign in again.");
+      }
+
+      const response = await fetch("/api/push/subscribe", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          endpoint: subscription.endpoint,
+          keys: subscription.toJSON().keys,
+          items: getFavoriteItemsForPush(),
+          accessToken
+        })
+      });
+      const result = await response.json().catch(() => ({}));
+      if (!response.ok || !result.ok) {
+        throw new Error(result.error || "Could not save your browser notification settings.");
+      }
+      return result;
+    }
+
+    async function refreshPushSubscriptionLink() {
+      if (!("serviceWorker" in navigator) || !("PushManager" in window)) return;
+      const registration = await navigator.serviceWorker.ready;
+      const subscription = await registration.pushManager.getSubscription();
+      if (subscription && Notification.permission === "granted") {
+        await sendPushSubscriptionToServer(subscription);
+      }
+    }
+
+    async function updatePushNotificationsUI() {
+      const button = document.getElementById("pushNotificationsBtn");
+      const status = document.getElementById("pushNotificationsStatus");
+      if (!button || !status) return;
+
+      if (!("Notification" in window) || !("serviceWorker" in navigator) || !("PushManager" in window)) {
+        button.disabled = true;
+        button.textContent = "Browser notifications unavailable";
+        status.textContent = "This browser does not support web push notifications.";
+        return;
+      }
+
+      if (Notification.permission === "denied") {
+        button.disabled = true;
+        button.textContent = "Notifications blocked";
+        status.textContent = "Notifications are blocked in your browser settings. Change the site permission there to enable alerts.";
+        return;
+      }
+
+      let subscription = null;
+      try {
+        const registration = await navigator.serviceWorker.ready;
+        subscription = await registration.pushManager.getSubscription();
+      } catch (_) {}
+
+      button.disabled = false;
+      button.textContent = subscription ? "Turn off browser notifications" : "Enable browser notifications";
+      status.textContent = subscription
+        ? "Browser notifications are enabled on this device. Release alerts will arrive when the alert service is activated."
+        : "Browser alerts are optional and require your permission. Your saved favorites will be used to select alerts.";
+    }
+
+    async function togglePushNotifications() {
+      const button = document.getElementById("pushNotificationsBtn");
+      const status = document.getElementById("pushNotificationsStatus");
+      if (!button) return;
+      button.disabled = true;
+      status.textContent = "Updating your browser notification settings…";
+
+      try {
+        if (!("Notification" in window) || !("serviceWorker" in navigator) || !("PushManager" in window)) {
+          throw new Error("This browser does not support web push notifications.");
+        }
+
+        const registration = await navigator.serviceWorker.ready;
+        let subscription = await registration.pushManager.getSubscription();
+
+        if (subscription) {
+          const response = await fetch("/api/push/unsubscribe", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ endpoint: subscription.endpoint })
+          });
+          const result = await response.json().catch(() => ({}));
+          if (!response.ok || !result.ok) throw new Error(result.error || "Could not turn off browser notifications.");
+          await subscription.unsubscribe();
+          status.textContent = "Browser notifications have been turned off on this device.";
+        } else {
+          let permission = Notification.permission;
+          if (permission === "default") permission = await Notification.requestPermission();
+          if (permission !== "granted") {
+            throw new Error(permission === "denied"
+              ? "Notifications are blocked in your browser settings."
+              : "You did not allow browser notifications.");
+          }
+
+          subscription = await registration.pushManager.subscribe({
+            userVisibleOnly: true,
+            applicationServerKey: urlBase64ToUint8Array(VAPID_PUBLIC_KEY)
+          });
+          await sendPushSubscriptionToServer(subscription);
+          status.textContent = "Browser notifications are enabled on this device.";
+        }
+      } catch (error) {
+        status.textContent = error.message || "Something went wrong while updating notifications.";
+      } finally {
+        await updatePushNotificationsUI();
+      }
+    }
+
+    document.getElementById("pushNotificationsBtn").addEventListener("click", togglePushNotifications);
 
     (async () => {
       registerServiceWorker();
@@ -2639,6 +2795,7 @@
       initCookieBanner();
       await initializeSupabaseAuth();
       updateAccountHeaderLabel();
+      updatePushNotificationsUI();
       syncMobileFilterVisibility();
       startUiTranslation();
       init();
