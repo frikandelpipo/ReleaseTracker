@@ -1511,12 +1511,23 @@
 
       const heroBox = document.createElement("div");
       heroBox.className = "mx-auto w-full max-w-4xl rounded-2xl border border-white/10 bg-[#111520]/85 p-5 sm:p-6 shadow-2xl backdrop-blur-xl space-y-4 text-center relative lg:translate-x-[120px] xl:translate-x-[145px]";
+      function releaseTrackerFlagSvg(code){
+  const common='class="block h-4 w-6 rounded-[2px] shadow-sm" viewBox="0 0 24 16" xmlns="http://www.w3.org/2000/svg"';
+  const flags={
+    en:`<svg ${common}><rect width="24" height="16" fill="#1B2A6B"/><path d="M0 0 24 16M24 0 0 16" stroke="#fff" stroke-width="4"/><path d="M0 0 24 16M24 0 0 16" stroke="#C8102E" stroke-width="1.7"/><path d="M12 0v16M0 8h24" stroke="#fff" stroke-width="6"/><path d="M12 0v16M0 8h24" stroke="#C8102E" stroke-width="3"/></svg>`,
+    nl:`<svg ${common}><rect width="24" height="5.34" fill="#AE1C28"/><rect y="5.33" width="24" height="5.34" fill="#fff"/><rect y="10.66" width="24" height="5.34" fill="#21468B"/></svg>`,
+    de:`<svg ${common}><rect width="24" height="5.34" fill="#000"/><rect y="5.33" width="24" height="5.34" fill="#D00"/><rect y="10.66" width="24" height="5.34" fill="#FFCE00"/></svg>`,
+    es:`<svg ${common}><rect width="24" height="4" fill="#AA151B"/><rect y="4" width="24" height="8" fill="#F1BF00"/><rect y="12" width="24" height="4" fill="#AA151B"/></svg>`,
+    fr:`<svg ${common}><rect width="8" height="16" fill="#0055A4"/><rect x="8" width="8" height="16" fill="#fff"/><rect x="16" width="8" height="16" fill="#EF4135"/></svg>`
+  };
+  return flags[code]||flags.en;
+}
       const languageChoices = [
-        { code: "en", flag: "🇬🇧", name: "English", title: "Movie Release Calendar — Upcoming Movies & TV Releases", subtitle: "Weekly highlights across Movies, TV Series & VOD — with a personal watchlist and release calendar.", search: "Search movies, TV series, networks..." },
-        { code: "nl", flag: "🇳🇱", name: "Nederlands", title: "Filmagenda — Verwachte films & tv-releases", subtitle: "Wekelijkse highlights van films, series en VOD — met persoonlijke watchlist en releasekalender.", search: "Zoek films, tv-series, zenders..." },
-        { code: "de", flag: "🇩🇪", name: "Deutsch", title: "Film-Release-Kalender — Kommende Filme & Serien", subtitle: "Wöchentliche Highlights aus Filmen, Serien und VOD — mit persönlicher Merkliste und Veröffentlichungskalender.", search: "Filme, Serien, Sender suchen..." },
-        { code: "es", flag: "🇪🇸", name: "Español", title: "Calendario de estrenos — Próximas películas y series", subtitle: "Lo más destacado de películas, series y VOD — con lista personal y calendario de estrenos.", search: "Buscar películas, series y canales..." },
-        { code: "fr", flag: "🇫🇷", name: "Français", title: "Calendrier des sorties — Films et séries à venir", subtitle: "Les temps forts des films, séries et VOD — avec liste personnelle et calendrier des sorties.", search: "Rechercher films, séries, chaînes..." }
+        { code: "en", name: "English", title: "Movie Release Calendar — Upcoming Movies & TV Releases", subtitle: "Weekly highlights across Movies, TV Series & VOD — with a personal watchlist and release calendar.", search: "Search movies, TV series, networks..." },
+        { code: "nl", name: "Nederlands", title: "Filmagenda — Verwachte films & tv-releases", subtitle: "Wekelijkse highlights van films, series en VOD — met persoonlijke watchlist en releasekalender.", search: "Zoek films, tv-series, zenders..." },
+        { code: "de", name: "Deutsch", title: "Film-Release-Kalender — Kommende Filme & Serien", subtitle: "Wöchentliche Highlights aus Filmen, Serien und VOD — mit persönlicher Merkliste und Veröffentlichungskalender.", search: "Filme, Serien, Sender suchen..." },
+        { code: "es", name: "Español", title: "Calendario de estrenos — Próximas películas y series", subtitle: "Lo más destacado de películas, series y VOD — con lista personal y calendario de estrenos.", search: "Buscar películas, series y canales..." },
+        { code: "fr", name: "Français", title: "Calendrier des sorties — Films et séries à venir", subtitle: "Les temps forts des films, séries et VOD — avec liste personnelle et calendrier des sorties.", search: "Rechercher films, séries, chaînes..." }
       ];
       const savedLanguage = safeGetItem("releasestrackers_language_v1", siteLanguage);
       const activeLanguage = languageChoices.find(language => language.code === savedLanguage) || languageChoices.find(language => language.code === siteLanguage) || languageChoices[0];
@@ -1530,8 +1541,9 @@
       languageControl.innerHTML = `
         <label class="relative shrink-0" aria-label="Choose language">
           <span class="sr-only">Choose language</span>
-          <select id="languageSelect" title="Choose language" class="appearance-none cursor-pointer rounded-xl border border-white/10 bg-[#0b0e16] py-[7px] pl-[7px] pr-[25px] text-[18px] focus:border-sky-400 focus:outline-none">
-            ${languageChoices.map(language => `<option value="${language.code}" ${language.code === activeLanguage.code ? "selected" : ""}>${language.flag} ${language.name}</option>`).join("")}
+          <span id="languageFlagIcon" class="pointer-events-none absolute left-2 top-1/2 z-10 -translate-y-1/2">${releaseTrackerFlagSvg(activeLanguage.code)}</span>
+          <select id="languageSelect" title="Choose language" class="appearance-none cursor-pointer rounded-xl border border-white/10 bg-[#0b0e16] py-[7px] pl-[34px] pr-[25px] text-[14px] focus:border-sky-400 focus:outline-none">
+            ${languageChoices.map(language => `<option value="${language.code}" ${language.code === activeLanguage.code ? "selected" : ""}>${language.name}</option>`).join("")}
           </select>
           <span class="pointer-events-none absolute right-[7px] top-1/2 -translate-y-1/2 text-[9px] text-zinc-400">▼</span>
         </label>
@@ -1564,6 +1576,7 @@
       document.documentElement.lang = activeLanguage.code;
       languageControl.querySelector("#languageSelect").addEventListener("change", event => {
         const selected = languageChoices.find(language => language.code === event.target.value) || languageChoices[0];
+        languageControl.querySelector("#languageFlagIcon").innerHTML = releaseTrackerFlagSvg(selected.code);
         siteLanguage = selected.code;
         document.documentElement.lang = selected.code;
         safeSetItem("releasestrackers_language_v1", selected.code);
