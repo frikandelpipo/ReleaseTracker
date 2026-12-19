@@ -135,10 +135,8 @@
       <!-- Region Switcher + Account Button on the right -->
       <div class="md:col-span-4 order-3 flex items-center justify-end gap-2 shrink-0">
         <div id="regionSwitch" class="inline-flex items-center rounded-lg border border-zinc-800 bg-zinc-900 p-0.5 text-xs font-semibold" role="group" aria-label="Region">
-          <button type="button" data-region="NL" aria-label="Netherlands" title="Netherlands" class="region-btn rounded-md px-2 py-1 text-zinc-300 hover:text-white transition">NL</button>
-          <button type="button" data-region="UK" aria-label="United Kingdom" title="United Kingdom" class="region-btn rounded-md px-2 py-1 text-zinc-300 hover:text-white transition">UK</button>
           <button type="button" data-region="US" aria-label="United States" title="United States" class="region-btn rounded-md px-2 py-1 text-zinc-300 hover:text-white transition">US</button>
-          <button type="button" data-region="DE" aria-label="Germany" title="Germany" class="region-btn rounded-md px-2 py-1 text-zinc-300 hover:text-white transition">DE</button>
+          <button type="button" data-region="UK" aria-label="United Kingdom" title="United Kingdom" class="region-btn rounded-md px-2 py-1 text-zinc-300 hover:text-white transition">UK</button>
         </div>
         <button id="accountBtn" class="flex items-center gap-1.5 rounded-lg border border-zinc-800 bg-zinc-900 px-3 py-1.5 text-xs font-medium text-zinc-300 hover:border-zinc-700 hover:text-white">
           <span class="text-sky-400 flex items-center"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span> <span class="hidden md:inline">Sign in</span>
@@ -412,9 +410,10 @@
 
     const MIN_POPULARITY = 8;
 
-    let rawData = { NL: [], UK: [], US: [], DE: [] };
+    let rawData = { US: [], UK: [] };
     const savedRegion = localStorage.getItem(REGION_STORAGE_KEY);
-    let currentRegion = ["NL", "UK", "US", "DE"].includes(savedRegion) ? savedRegion : "US";
+    // US is the reliable default for new visitors or visitors without a saved preference.
+    let currentRegion = ["US", "UK"].includes(savedRegion) ? savedRegion : "US";
     let currentView = "HOME";
     let calendarNeedsTodayScroll = false;
     let majorOnly = true;
@@ -607,10 +606,8 @@
 
     function getAmazonUrl(title, type, releaseRegion = currentRegion) {
       const amazonMarkets = {
-        NL: { domain: "https://www.amazon.nl/s", tag: "" },
         UK: { domain: "https://www.amazon.co.uk/s", tag: AMAZON_TAG_UK },
-        US: { domain: "https://www.amazon.com/s", tag: AMAZON_TAG_US },
-        DE: { domain: "https://www.amazon.de/s", tag: "" }
+        US: { domain: "https://www.amazon.com/s", tag: AMAZON_TAG_US }
       };
       const market = amazonMarkets[releaseRegion] || amazonMarkets.US;
       const cleanTitle = (title || "").replace(/\s*\(\d{4}\)\s*$/, "").trim();
@@ -904,14 +901,18 @@
           const logo = typeof provider.logo_path === "string" && provider.logo_path.startsWith("/")
             ? `<img src="https://image.tmdb.org/t/p/w185${provider.logo_path}" alt="${name}" loading="lazy" class="h-12 w-12 rounded-xl object-contain">`
             : `<span class="flex h-12 w-12 items-center justify-center rounded-xl bg-zinc-800 text-sm font-bold text-zinc-300">${name.slice(0, 1)}</span>`;
-          return providerWatchUrl
-            ? `<a href="${providerWatchUrl}" target="_blank" rel="noopener noreferrer" aria-label="Find ${name} availability" title="Find on ${name}" class="group flex w-[88px] flex-col items-center gap-2 rounded-xl border border-zinc-800 bg-zinc-900/80 p-2 text-center transition hover:border-sky-400 hover:bg-zinc-800">${logo}<span class="line-clamp-2 text-[10px] font-semibold leading-tight text-zinc-200 group-hover:text-white">${name}</span></a>`
+          const affiliateTarget = typeof provider.affiliate_url === "string" && /^https:\/\//i.test(provider.affiliate_url)
+            ? provider.affiliate_url
+            : providerWatchUrl;
+          return affiliateTarget
+            ? `<a href="${affiliateTarget}" target="_blank" rel="nofollow sponsored noopener noreferrer" aria-label="Find ${name} availability" title="Find on ${name}" class="group flex w-[88px] flex-col items-center gap-2 rounded-xl border border-zinc-800 bg-zinc-900/80 p-2 text-center transition hover:border-sky-400 hover:bg-zinc-800">${logo}<span class="line-clamp-2 text-[10px] font-semibold leading-tight text-zinc-200 group-hover:text-white">${name}</span></a>`
             : `<div title="${name}" class="flex w-[88px] flex-col items-center gap-2 rounded-xl border border-zinc-800 bg-zinc-900/80 p-2 text-center">${logo}<span class="line-clamp-2 text-[10px] font-semibold leading-tight text-zinc-200">${name}</span></div>`;
         }).join("");
         return `<div class="space-y-2.5"><h4 class="text-[11px] font-bold uppercase tracking-[0.16em] text-zinc-400">${group.label}</h4><div class="flex flex-wrap gap-2.5">${buttons}</div></div>`;
       }).join("");
-      const providersHtml = providerSections
-        ? `<section class="space-y-4 rounded-2xl border border-zinc-800 bg-zinc-950/70 p-4"><div class="flex flex-wrap items-center justify-between gap-2"><h3 class="text-sm font-bold text-white">Where to watch in ${currentRegion}</h3><span class="text-[10px] text-zinc-500">Availability can change</span></div>${providerSections}${providerWatchUrl ? '<p class="text-[10px] leading-relaxed text-zinc-500">Select a provider to view regional availability. Links open the TMDB watch page.</p>' : ""}</section>`
+      const providerAvailabilityHtml = providerSections || `<p class="text-xs leading-relaxed text-zinc-400">No streaming, rental or purchase options are listed for this title in ${currentRegion} yet. Availability may be added later.</p>`;
+      const providersHtml = (item.media_type === "movie" || item.media_type === "tv")
+        ? `<section class="space-y-4 rounded-2xl border border-zinc-800 bg-zinc-950/70 p-4"><div class="flex flex-wrap items-center justify-between gap-2"><h3 class="text-sm font-bold text-white">Where to watch in ${currentRegion}</h3><span class="text-[10px] text-zinc-500">Availability can change</span></div>${providerAvailabilityHtml}${providerWatchUrl ? '<p class="text-[10px] leading-relaxed text-zinc-500">Select a provider to view regional availability. Links open the TMDB watch page.</p>' : ""}</section>`
         : "";
 
       body.innerHTML = `
@@ -1464,10 +1465,8 @@
         if (!res.ok) throw new Error("Could not load releases.json");
         const data = await res.json();
         rawData = {
-          NL: Array.isArray(data.NL) ? data.NL : [],
-          UK: Array.isArray(data.UK) ? data.UK : [],
           US: Array.isArray(data.US) ? data.US : [],
-          DE: Array.isArray(data.DE) ? data.DE : []
+          UK: Array.isArray(data.UK) ? data.UK : []
         };
         syncRegionButtons();
         buildSidebarFilters();
