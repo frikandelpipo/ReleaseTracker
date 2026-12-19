@@ -1177,7 +1177,7 @@
         </div>
       `;
       document.documentElement.lang = activeLanguage.code;
-      document.getElementById("languageSelect").addEventListener("change", event => {
+      heroBox.querySelector("#languageSelect").addEventListener("change", event => {
         const selected = languageChoices.find(language => language.code === event.target.value) || languageChoices[0];
         document.getElementById("heroMainTitle").textContent = selected.title;
         document.getElementById("heroMainSubtitle").textContent = selected.subtitle;
