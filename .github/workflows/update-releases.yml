@@ -235,11 +235,11 @@ jobs:
                   entries = rel_countries.get(region) or []
                   region_wp = wp_results.get(region, {})
                   flatrate_names = [normalize_platform(p.get("provider_name")) for p in region_wp.get("flatrate", []) if p.get("provider_name")]
-                  has_upcoming_region_date = any(
-                      today_str <= (r.get("release_date") or "")[:10] <= end_str
+                  has_announced_future_date = any(
+                      (r.get("release_date") or "")[:10] >= today_str
                       for r in entries if r.get("release_date")
                   )
-                  if (not has_upcoming_region_date
+                  if (not has_announced_future_date
                       and details.get("status") in ("Planned", "In Production", "Post Production")
                       and popularity >= 10):
                       releases[region].append({
@@ -317,7 +317,12 @@ jobs:
               else:
                   genres = [tv_genres.get(gid) for gid in t.get("genre_ids", []) if tv_genres.get(gid)]
                   popularity = float(t.get("popularity") or 0)
-                  if (details.get("status") in ("Returning Series", "In Production", "Planned")
+                  has_announced_future_date = (
+                      bool(next_ep_date and next_ep_date >= today_str)
+                      or bool(first_air and first_air > today_str)
+                  )
+                  if (not has_announced_future_date
+                      and details.get("status") in ("Returning Series", "In Production", "Planned")
                       and popularity >= 10
                       and not any(g in BLOCKED_TV_GENRES for g in genres)):
                       networks = [normalize_platform(n["name"]) for n in details.get("networks", []) if n.get("name")]
