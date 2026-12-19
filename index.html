@@ -1156,24 +1156,15 @@
             <p id="heroMainSubtitle" class="rt-tagline-gradient text-xs sm:text-sm">${activeLanguage.subtitle}</p>
           </div>
           <span class="w-[74px] shrink-0" aria-hidden="true"></span>
+        </div>
         </div>`;
-      document.documentElement.lang = activeLanguage.code;
-      document.getElementById("languageSelect").addEventListener("change", event => {
-        const selected = languageChoices.find(language => language.code === event.target.value) || languageChoices[0];
-        document.getElementById("heroMainTitle").textContent = selected.title;
-        document.getElementById("heroMainSubtitle").textContent = selected.subtitle;
-        document.documentElement.lang = selected.code;
-        const quickSearch = document.getElementById("homeQuickSearch");
-        if (quickSearch) quickSearch.placeholder = selected.search;
-        safeSetItem("releasestrackers_language_v1", selected.code);
-      });
         <div class="mx-auto max-w-xl relative">
           <span class="pointer-events-none absolute inset-y-0 left-3.5 flex items-center text-sky-400"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span>
           <input
             id="homeQuickSearch"
             type="text"
             value="${searchQuery.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;")}"
-            placeholder="Search movies, TV series, networks..."
+            placeholder="${activeLanguage.search}"
             class="w-full rounded-xl border border-white/10 bg-[#0b0e16]/95 pl-9 pr-4 py-2.5 text-xs sm:text-sm text-white placeholder-zinc-500 focus:border-sky-400 focus:outline-none"
           />
         </div>
@@ -1186,6 +1177,16 @@
           </button>
         </div>
       `;
+      document.documentElement.lang = activeLanguage.code;
+      document.getElementById("languageSelect").addEventListener("change", event => {
+        const selected = languageChoices.find(language => language.code === event.target.value) || languageChoices[0];
+        document.getElementById("heroMainTitle").textContent = selected.title;
+        document.getElementById("heroMainSubtitle").textContent = selected.subtitle;
+        document.documentElement.lang = selected.code;
+        const quickSearch = document.getElementById("homeQuickSearch");
+        if (quickSearch) quickSearch.placeholder = selected.search;
+        safeSetItem("releasestrackers_language_v1", selected.code);
+      });
       timelineEl.appendChild(heroBox);
 
       const quickInput = heroBox.querySelector("#homeQuickSearch");
