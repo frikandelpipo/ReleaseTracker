@@ -230,13 +230,13 @@ jobs:
                   for t in data.get("results", []):
                       tv_map[t["id"]] = t
 
-          # Expand TBA discovery beyond the first two popular pages.
-          # Explicit title searches ensure notable announced projects are considered
-          # even when TMDB popularity is still relatively low.
-          for page in range(1, 6):
+          # Expand TBA discovery using a broader pool of popular movies and TV series.
+          # The status and genre checks below still filter out released/cancelled projects
+          # and low-quality matches; this only gives those checks more candidates to inspect.
+          for page in range(1, 11):
               for item in tmdb_get("/movie/popular", {"page": page}).get("results", []):
                   movies_map[item["id"]] = item
-          for page in range(1, 6):
+          for page in range(1, 11):
               for item in tmdb_get("/tv/popular", {"page": page}).get("results", []):
                   tv_map[item["id"]] = item
 
@@ -284,7 +284,7 @@ jobs:
                   )
                   if (not has_announced_future_date
                       and details.get("status") in ("Rumored", "Planned", "In Production", "Post Production")
-                      and (popularity >= 10 or mid in priority_tba_movie_ids)):
+                      and (popularity >= 5 or mid in priority_tba_movie_ids)):
                       releases[region].append({
                           "tmdb_id": mid, "media_type": "movie", "date": "",
                           "title": title, "type": "TBA", "tba_category": "Movie",
@@ -367,7 +367,7 @@ jobs:
                   )
                   if (not has_announced_future_date
                       and details.get("status") in ("Returning Series", "In Production", "Planned", "Pilot")
-                      and popularity >= 10
+                      and popularity >= 5
                       and not any(g in BLOCKED_TV_GENRES for g in genres)):
                       networks = [normalize_platform(n["name"]) for n in details.get("networks", []) if n.get("name")]
                       wp_results = details.get("watch/providers", {}).get("results", {})
