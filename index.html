@@ -1838,14 +1838,6 @@
       // have no matching release until a much later date (or none at all).
       if (currentView === "CALENDAR" && !grouped[today]) grouped[today] = [];
       const dates = Object.keys(grouped).sort();
-      if (dates.length === 0) {
-        const emptyMessage = selectedFormats.size === 1 && selectedFormats.has("BLURAY")
-          ? `No DVD or Blu-ray releases are currently listed for ${currentRegion}. Try another region or check back after the next data update.`
-          : "No upcoming releases match your current filters.";
-        timelineEl.innerHTML = `<div class="rounded-xl border border-zinc-800 bg-zinc-900/40 p-10 text-center text-sm text-zinc-400">${emptyMessage}</div>`;
-        return;
-      }
-
       if (currentView === "CALENDAR") {
         const calendarHome = document.createElement("div");
         calendarHome.className = "mb-5 flex items-center justify-between gap-3 rounded-xl border border-white/10 bg-[#111520]/80 px-4 py-3";
@@ -1861,6 +1853,17 @@
         `;
         calendarHome.querySelector("#calendarHomeBtn").addEventListener("click", () => navigateToView("HOME"));
         timelineEl.appendChild(calendarHome);
+      }
+
+      if (dates.length === 0) {
+        const emptyMessage = selectedFormats.size === 1 && selectedFormats.has("BLURAY")
+          ? `No DVD or Blu-ray releases are currently listed for ${currentRegion}. Try another region or check back after the next data update.`
+          : "No upcoming releases match your current filters.";
+        const emptyState = document.createElement("div");
+        emptyState.className = "rounded-xl border border-zinc-800 bg-zinc-900/40 p-10 text-center text-sm text-zinc-400";
+        emptyState.textContent = emptyMessage;
+        timelineEl.appendChild(emptyState);
+        return;
       }
 
       dates.forEach(date => {
@@ -1955,6 +1958,7 @@
       if (!btn) return;
       const nextRegion = btn.dataset.region;
       if (!nextRegion || nextRegion === currentRegion) return;
+      window.history.replaceState(getAppHistorySnapshot(), "", window.location.href);
       currentRegion = nextRegion;
       if (currentView === "CALENDAR") calendarNeedsTodayScroll = true;
       safeSetItem(REGION_STORAGE_KEY, currentRegion);
@@ -2004,6 +2008,7 @@
 
     function navigateToView(nextView) {
       if (!nextView || nextView === currentView) return;
+      window.history.replaceState(getAppHistorySnapshot(), "", window.location.href);
       currentView = nextView;
       setMobileMenuOpen(false);
       if (currentView === "TBA") {
@@ -2046,6 +2051,7 @@
       const targetBtn = e.target.closest(".top-type-btn");
       if (!targetBtn) return;
       const chosen = targetBtn.dataset.type;
+      window.history.replaceState(getAppHistorySnapshot(), "", window.location.href);
       setMobileMenuOpen(false);
       document.querySelectorAll(".top-type-btn").forEach(btn => {
         btn.className = `${TOP_PILL_BASE} bg-zinc-800/90 text-zinc-200 font-medium hover:bg-zinc-700`;
