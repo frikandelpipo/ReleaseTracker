@@ -2,6 +2,19 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
 
+    if (url.pathname === "/api/location") {
+      return new Response(
+        JSON.stringify({ country: request.cf?.country || null }),
+        {
+          status: 200,
+          headers: {
+            "Content-Type": "application/json; charset=utf-8",
+            "Cache-Control": "no-store",
+          },
+        }
+      );
+    }
+
     if (url.pathname === "/api/likes") {
       const headers = {
         "Content-Type": "application/json; charset=utf-8",
