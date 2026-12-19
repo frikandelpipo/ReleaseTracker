@@ -605,18 +605,23 @@
       return dateObj.toLocaleDateString("en-US", { month: "short", day: "numeric" });
     }
 
-    function getAmazonUrl(title, type) {
-      const isUK = currentRegion === "UK";
-      const domain = isUK ? "https://www.amazon.co.uk/s" : "https://www.amazon.com/s";
-      const tag = isUK ? AMAZON_TAG_UK : AMAZON_TAG_US;
+    function getAmazonUrl(title, type, releaseRegion = currentRegion) {
+      const amazonMarkets = {
+        NL: { domain: "https://www.amazon.nl/s", tag: "" },
+        UK: { domain: "https://www.amazon.co.uk/s", tag: AMAZON_TAG_UK },
+        US: { domain: "https://www.amazon.com/s", tag: AMAZON_TAG_US },
+        DE: { domain: "https://www.amazon.de/s", tag: "" }
+      };
+      const market = amazonMarkets[releaseRegion] || amazonMarkets.US;
       const cleanTitle = (title || "").replace(/\s*\(\d{4}\)\s*$/, "").trim();
       let suffix = "movie";
       if (type === "BLURAY") suffix = "4K UHD Blu-ray";
       else if (type === "TV") suffix = "TV series";
       else if (type === "VOD") suffix = "Prime Video";
       else if (type === "CINEMA") suffix = "movie";
-      const q = encodeURIComponent(`${cleanTitle} ${suffix}`.trim());
-      return `${domain}?k=${q}&tag=${tag}`;
+      const params = new URLSearchParams({ k: `${cleanTitle} ${suffix}`.trim() });
+      if (market.tag) params.set("tag", market.tag);
+      return `${market.domain}?${params.toString()}`;
     }
 
     function getAffiliateCtaText(type) {
@@ -641,7 +646,9 @@
         return { icon: `<svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="2.18"/><line x1="7" y1="2" x2="7" y2="22"/><line x1="17" y1="2" x2="17" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/></svg>`, text: plat && plat !== "In Theaters" ? `Cinema (${plat})` : "Cinema" };
       }
       if (item.type === "BLURAY") {
-        return { icon: `<svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/></svg>`, text: plat && plat !== "4K Ultra HD / Blu-ray" ? plat : "4K Blu-ray / Disc" };
+        const marketLabel = { NL: "Netherlands", UK: "United Kingdom", US: "United States", DE: "Germany" }[item.release_region];
+        const discText = plat && plat !== "4K Ultra HD / Blu-ray" ? plat : "4K Blu-ray / Disc";
+        return { icon: `<svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/></svg>`, text: marketLabel ? `${discText} · ${marketLabel} release` : discText };
       }
       if (item.type === "VOD") {
         return { icon: `<svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>`, text: plat && plat !== "Digital / VOD" ? plat : "VOD / Digital" };
@@ -703,9 +710,26 @@
 
     function getActiveItems() {
       const today = getTodayLocalISO();
-      const list = rawData[currentRegion] || [];
       const calendarHistoryCutoff = addDaysISO(today, -90);
-      return list.filter(item => item.date >= calendarHistoryCutoff && isCuratedRelease(item));
+      const localItems = (rawData[currentRegion] || [])
+        .filter(item => item.type !== "BLURAY" && item.date >= calendarHistoryCutoff && isCuratedRelease(item));
+
+      // Physical media is international: show releases from every supported market,
+      // regardless of the visitor's selected home/streaming region.
+      const internationalDiscItems = Object.entries(rawData).flatMap(([releaseRegion, list]) =>
+        (list || [])
+          .filter(item => item.type === "BLURAY" && item.date >= calendarHistoryCutoff)
+          .map(item => ({ ...item, release_region: releaseRegion }))
+      );
+
+      const unique = new Map();
+      [...localItems, ...internationalDiscItems].forEach(item => {
+        const key = item.type === "BLURAY"
+          ? `${item.tmdb_id}_${item.date}_${item.release_region}`
+          : `${item.type}_${item.media_type}_${item.tmdb_id}_${item.date}`;
+        if (!unique.has(key)) unique.set(key, item);
+      });
+      return [...unique.values()];
     }
 
     function buildSidebarFilters() {
@@ -754,7 +778,7 @@
       const { showDateOnCard = false, isSpotlight = false } = options;
       const b = badgeInfo(item.type);
       const where = getWhereBadge(item);
-      const affUrl = getAmazonUrl(item.title, item.type);
+      const affUrl = getAmazonUrl(item.title, item.type, item.release_region || currentRegion);
       const ctaText = getAffiliateCtaText(item.type);
       const isFav = favorites.has(getFavKey(item));
       const hot = getHotBadge(item);
