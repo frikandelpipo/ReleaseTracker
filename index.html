@@ -1266,6 +1266,13 @@
     }
 
     async function openModal(item) {
+      trackAnalyticsEvent("view_release", {
+        content_type: item.media_type || "unknown",
+        item_id: String(item.tmdb_id || ""),
+        item_name: item.title || "",
+        release_type: item.type || "unknown",
+        region: currentRegion
+      });
       await fetchLikesForItems([item]);
       const modal = document.getElementById("detailModal");
       const body = document.getElementById("modalBody");
@@ -2307,6 +2314,11 @@
       gaScript.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(GA_MEASUREMENT_ID);
       document.head.appendChild(gaScript);
       window.releasestrackersGaLoaded = true;
+    }
+
+    function trackAnalyticsEvent(eventName, params = {}) {
+      if (!window.releasestrackersTrackingAllowed || typeof window.gtag !== "function") return;
+      window.gtag("event", eventName, params);
     }
 
     function applyConsentState(mode) {
