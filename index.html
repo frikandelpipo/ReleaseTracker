@@ -662,7 +662,6 @@
       let translated = dict[trimmed];
       if (!translated) {
         const patterns = [
-          [/^\[(US|UK)\] Home · Hot This Week \(Movies, Shows & VOD\)$/, m => `[${m[1]}] Startseite · Highlights der Woche`],
           [/^\[(US|UK)\] Home · Hot This Week/, m => siteLanguage === "nl" ? `[${m[1]}] Startpagina · Populair deze week` : siteLanguage === "es" ? `[${m[1]}] Inicio · Destacados de esta semana` : siteLanguage === "fr" ? `[${m[1]}] Accueil · À la une cette semaine` : `[${m[1]}] Startseite · Wochenhighlights`],
           [/^\[(US|UK)\] Calendar · (\d+) releases \(past 90 days & upcoming\)$/, m => siteLanguage === "nl" ? `[${m[1]}] Kalender · ${m[2]} releases (afgelopen 90 dagen en aankomend)` : siteLanguage === "es" ? `[${m[1]}] Calendario · ${m[2]} estrenos (últimos 90 días y próximos)` : siteLanguage === "fr" ? `[${m[1]}] Calendrier · ${m[2]} sorties (90 derniers jours et à venir)` : `[${m[1]}] Kalender · ${m[2]} Veröffentlichungen (letzte 90 Tage und kommende)`],
           [/^\[(US|UK)\] Hot & Most Anticipated Releases$/, m => siteLanguage === "nl" ? `[${m[1]}] Populairste en meest verwachte releases` : siteLanguage === "es" ? `[${m[1]}] Estrenos populares y más esperados` : siteLanguage === "fr" ? `[${m[1]}] Sorties populaires et très attendues` : `[${m[1]}] Beliebte und meist erwartete Veröffentlichungen`],
@@ -670,7 +669,7 @@
           [/^\[(US|UK)\] To Be Announced · (\d+) titles$/, m => siteLanguage === "nl" ? `[${m[1]}] Nog aan te kondigen · ${m[2]} titels` : siteLanguage === "es" ? `[${m[1]}] Por anunciar · ${m[2]} títulos` : siteLanguage === "fr" ? `[${m[1]}] À annoncer · ${m[2]} titres` : `[${m[1]}] Noch nicht angekündigt · ${m[2]} Titel`]
         ];
         const extraPatterns = [
-          [/^No DVD or Blu-ray releases are currently listed for (US|UK)\\. (.+)$/, m => siteLanguage === "nl" ? `Er staan momenteel geen dvd- of Blu-ray-releases vermeld voor ${m[1]}. ${m[2]}` : siteLanguage === "es" ? `No hay estrenos en DVD o Blu-ray disponibles actualmente para ${m[1]}. ${m[2]}` : siteLanguage === "fr" ? `Aucune sortie DVD ou Blu-ray n'est actuellement répertoriée pour ${m[1]}. ${m[2]}` : `Derzeit sind keine DVD- oder Blu-ray-Veröffentlichungen für ${m[1]} aufgeführt. ${m[2]}`],
+          [/^No DVD or Blu-ray releases are currently listed for (US|UK)\\. (.+)$/, m => siteLanguage === "nl" ? `Er staan momenteel geen dvd- of Blu-ray-releases vermeld voor ${m[1]}. ${translateUiText(m[2])}` : siteLanguage === "es" ? `No hay estrenos en DVD o Blu-ray disponibles actualmente para ${m[1]}. ${translateUiText(m[2])}` : siteLanguage === "fr" ? `Aucune sortie DVD ou Blu-ray n'est actuellement répertoriée pour ${m[1]}. ${translateUiText(m[2])}` : `Derzeit sind keine DVD- oder Blu-ray-Veröffentlichungen für ${m[1]} aufgeführt. ${translateUiText(m[2])}`],
           [/^Where to watch in (US|UK)$/, m => `${translateUiText("Where to watch in")} ${m[1]}`]
         ];
         for (const [pattern, formatter] of extraPatterns) { const match = trimmed.match(pattern); if (match) { translated = formatter(match); break; } }
