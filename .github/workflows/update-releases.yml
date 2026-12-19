@@ -412,14 +412,20 @@ jobs:
           with open("releases.json", "w", encoding="utf-8") as f:
               json.dump(releases, f, ensure_ascii=False, indent=2)
 
+          sitemap_urls = [
+              ("https://releasestracker.com/", "daily", "1.0"),
+              ("https://releasestracker.com/upcoming-movies.html", "daily", "0.9"),
+              ("https://releasestracker.com/movie-release-calendar.html", "daily", "0.9"),
+              ("https://releasestracker.com/new-movies-this-week.html", "daily", "0.8"),
+              ("https://releasestracker.com/upcoming-tv-series.html", "daily", "0.8"),
+          ]
+          sitemap_entries = "\\n".join(
+              f"  <url><loc>{url}</loc><lastmod>{today_str}</lastmod><changefreq>{frequency}</changefreq><priority>{priority}</priority></url>"
+              for url, frequency, priority in sitemap_urls
+          )
           sitemap = f"""<?xml version="1.0" encoding="UTF-8"?>
           <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-            <url>
-              <loc>https://releasestracker.com/</loc>
-              <lastmod>{today_str}</lastmod>
-              <changefreq>daily</changefreq>
-              <priority>1.0</priority>
-            </url>
+          {sitemap_entries}
           </urlset>
           """
           with open("sitemap.xml", "w", encoding="utf-8") as f:
