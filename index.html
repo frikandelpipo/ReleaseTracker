@@ -440,6 +440,32 @@
     let favorites = new Set((() => { try { return JSON.parse(safeGetItem(FAV_STORAGE_KEY, "[]") || "[]"); } catch { return []; } })());
     let globalLikes = {};
     let siteLanguage = ["en", "nl", "de", "es", "fr"].includes(safeGetItem("releasestrackers_language_v1", "en")) ? safeGetItem("releasestrackers_language_v1", "en") : "en";
+
+    async function detectInitialLanguage() {
+      const supported = ["en", "nl", "de", "es", "fr"];
+      const savedLanguage = safeGetItem("releasestrackers_language_v1");
+      if (supported.includes(savedLanguage)) return savedLanguage;
+
+      const browserLanguages = Array.isArray(navigator.languages) && navigator.languages.length
+        ? navigator.languages
+        : [navigator.language || "en"];
+      for (const browserLanguage of browserLanguages) {
+        const code = String(browserLanguage || "").toLowerCase().split(/[-_]/)[0];
+        if (supported.includes(code)) return code;
+      }
+
+      try {
+        const response = await fetch("/api/location", { cache: "no-store" });
+        if (response.ok) {
+          const data = await response.json();
+          const countryLanguage = { NL: "nl", DE: "de", ES: "es", FR: "fr" };
+          return countryLanguage[String(data.country || "").toUpperCase()] || "en";
+        }
+      } catch (_) {
+        // If location lookup is unavailable, use English.
+      }
+      return "en";
+    }
     const UI_TRANSLATIONS = {
       nl: {
         "Home":"Startpagina","Release Calendar":"Releasekalender","Hot":"Populair","Favorites":"Favorieten","To Be Announced":"Nog aan te kondigen","All":"Alles","Movies":"Films","TV Series":"Tv-series","VOD / Digital":"VOD / digitaal","Sign in":"Inloggen","Filters":"Filters","Reset all":"Alles wissen","Curation":"Selectie","Major networks & streamers only":"Alleen grote zenders en streamingdiensten","Format & Type":"Formaat en type","Movies (Cinema)":"Films (bioscoop)","TV Series / Shows":"Tv-series / programma's","Digital / VOD":"Digitaal / VOD","Platforms & Networks":"Platforms en zenders","Genres":"Genres","Menu":"Menu","Account & My Calendar":"Account en mijn kalender","Guest mode":"Gastmodus","Signed in as":"Ingelogd als","Sign out":"Uitloggen","Your saved release calendar":"Je opgeslagen releasekalender","Download .ics calendar":"Download .ics-kalender","Close":"Sluiten","Privacy & Cookies (GDPR)":"Privacy en cookies (AVG)","Functional only":"Alleen functionele cookies","Accept all":"Alles accepteren","Cookie settings":"Cookie-instellingen","Loading releases...":"Releases laden...","Release Calendar →":"Releasekalender →","Hot Movies This Week":"Populaire films deze week","Biggest cinema picks & buzz over the next 7 days":"De grootste bioscoopfilms en favorieten voor de komende 7 dagen","Hot Shows This Week":"Populaire series deze week","Trending series premieres and new episodes dropping now":"Populaire seriepremières en nieuwe afleveringen","Hot VOD This Week":"Populaire VOD deze week","Fresh streaming & digital releases ready to watch at home":"Nieuwe streaming- en digitale releases om thuis te bekijken","No TBA titles found":"Geen titels gevonden zonder releasedatum","Announced Projects":"Aangekondigde projecten","Movies, TV series and streaming projects without a confirmed release date.":"Films, series en streamingprojecten zonder bevestigde releasedatum.","Announced Movies":"Aangekondigde films","Announced TV Series":"Aangekondigde tv-series","titles":"titels","No announced projects match your search. New projects are added as the data feed updates.":"Geen aangekondigde projecten gevonden bij je zoekopdracht. Nieuwe projecten worden toegevoegd zodra de gegevens worden bijgewerkt.","Popular upcoming or in-production titles without a known release date will appear here.":"Populaire aankomende of in productie zijnde titels zonder bekende releasedatum verschijnen hier.","No upcoming releases match your current filters.":"Er zijn geen aankomende releases die aan je filters voldoen.","Your Favorites list is empty":"Je favorietenlijst is leeg","Click the heart icon on any movie or TV series to track its release dates here.":"Klik op het hartje bij een film of serie om de releasedatums hier te volgen.","Not rated yet":"Nog niet beoordeeld","Release date not announced":"Releasedatum nog niet aangekondigd","Cinema":"Bioscoop","VOD / Digital":"VOD / digitaal","TV / Streaming":"TV / streaming","4K Blu-ray / Disc":"4K Blu-ray / disc","Subscription":"Abonnement","Rent":"Huren","Buy":"Kopen","Free":"Gratis","Discover more": "Ontdek meer","No synopsis available": "Geen beschrijving beschikbaar","Amazon links": "Amazon-links",
@@ -2420,12 +2446,17 @@
       });
     });
 
-    window.history.replaceState(getAppHistorySnapshot(), "", window.location.href);
-    initCookieBanner();
-    updateAccountHeaderLabel();
-    syncMobileFilterVisibility();
-    startUiTranslation();
-    init();
+    (async () => {
+      if (!safeGetItem("releasestrackers_language_v1")) {
+        siteLanguage = await detectInitialLanguage();
+      }
+      window.history.replaceState(getAppHistorySnapshot(), "", window.location.href);
+      initCookieBanner();
+      updateAccountHeaderLabel();
+      syncMobileFilterVisibility();
+      startUiTranslation();
+      init();
+    })();
   </script>
 </body>
 </html>
