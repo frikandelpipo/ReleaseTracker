@@ -1267,8 +1267,8 @@
 
       let filtered = items
         .filter(item => currentView === "TBA" || selectedFormats.has(item.type))
-        .filter(item => selectedPlatforms.size === 0 || selectedPlatforms.has(item.platform))
-        .filter(item => selectedGenres.size === 0 || (item.genres || []).some(g => selectedGenres.has(g)))
+        .filter(item => currentView === "TBA" || selectedPlatforms.size === 0 || selectedPlatforms.has(item.platform))
+        .filter(item => currentView === "TBA" || selectedGenres.size === 0 || (item.genres || []).some(g => selectedGenres.has(g)))
         .filter(item => {
           if (!searchQuery) return true;
           const q = searchQuery.toLowerCase().trim();
