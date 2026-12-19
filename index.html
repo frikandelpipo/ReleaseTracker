@@ -299,12 +299,20 @@
         <p class="text-xs leading-relaxed text-zinc-300">
           Sign in with your email address to activate a personal profile and view or export (.ics) your saved favorites as a personal calendar/watchlist. Hearts also work right away without signing in.
         </p>
-        <form id="signInForm" class="flex flex-col sm:flex-row gap-2">
-          <input id="signInEmailInput" type="email" required placeholder="you@example.com"
-            class="flex-1 rounded-lg border border-zinc-700 bg-zinc-900 px-3 py-2 text-xs text-white placeholder-zinc-500 focus:border-sky-400 focus:outline-none" />
-          <button type="submit" class="rounded-lg bg-purple-600 px-4 py-2 text-xs font-semibold text-white hover:bg-purple-500 shrink-0">
-            Sign in
-          </button>
+        <form id="signInForm" class="space-y-2">
+          <input id="signInEmailInput" type="email" required autocomplete="email" placeholder="you@example.com"
+            class="w-full rounded-lg border border-zinc-700 bg-zinc-900 px-3 py-2 text-xs text-white placeholder-zinc-500 focus:border-sky-400 focus:outline-none" />
+          <input id="signInPasswordInput" type="password" required minlength="6" autocomplete="current-password" placeholder="Password (at least 6 characters)"
+            class="w-full rounded-lg border border-zinc-700 bg-zinc-900 px-3 py-2 text-xs text-white placeholder-zinc-500 focus:border-sky-400 focus:outline-none" />
+          <div class="flex flex-col sm:flex-row gap-2">
+            <button type="submit" class="flex-1 rounded-lg bg-purple-600 px-4 py-2 text-xs font-semibold text-white hover:bg-purple-500">
+              Sign in
+            </button>
+            <button id="signUpBtn" type="button" class="flex-1 rounded-lg border border-sky-400/40 bg-sky-400/10 px-4 py-2 text-xs font-semibold text-sky-300 hover:bg-sky-400/20">
+              Create account
+            </button>
+          </div>
+          <p id="authMessage" role="status" aria-live="polite" class="hidden text-xs leading-relaxed text-sky-300"></p>
         </form>
       </div>
 
@@ -375,7 +383,12 @@
     </p>
   </footer>
 
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script>
+    const SUPABASE_URL = "https://xjixxnjndqrgvvieunlv.supabase.co";
+    const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_Ngp50C3_8hW7OmD6W5f3vg_PuRONudH";
+    const supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY);
+
     const AMAZON_TAG_US = "releasestrackers-20";
     const AMAZON_TAG_UK = "releasestrackers-21"; // Vervang door je echte Amazon UK Associates-tag
     const FAV_STORAGE_KEY = "releasestrackers_favorites_v1";
@@ -2297,9 +2310,32 @@
     });
 
     const CONSENT_STORAGE_KEY = "releasestrackers_cookie_consent_v1";
-    const USER_STORAGE_KEY = "releasestrackers_user_email_v1";
     let cookieConsent = safeGetItem(CONSENT_STORAGE_KEY);
-    let currentUserEmail = safeGetItem(USER_STORAGE_KEY, "") || "";
+    let currentUserEmail = "";
+    let currentAuthUser = null;
+
+    function setAuthMessage(message, isError = false) {
+      const el = document.getElementById("authMessage");
+      if (!el) return;
+      el.textContent = message;
+      el.classList.toggle("hidden", !message);
+      el.classList.toggle("text-rose-300", isError);
+      el.classList.toggle("text-sky-300", !isError);
+    }
+
+    async function initializeSupabaseAuth() {
+      const { data, error } = await supabaseClient.auth.getSession();
+      if (error) console.error("Could not restore Supabase session:", error.message);
+      currentAuthUser = data?.session?.user || null;
+      currentUserEmail = currentAuthUser?.email || "";
+      renderAccountModal();
+
+      supabaseClient.auth.onAuthStateChange((_event, session) => {
+        currentAuthUser = session?.user || null;
+        currentUserEmail = currentAuthUser?.email || "";
+        renderAccountModal();
+      });
+    }
 
     const GA_MEASUREMENT_ID = "G-734ZXP14W0";
 
@@ -2455,19 +2491,52 @@
       document.getElementById("cookieBanner").classList.remove("hidden");
     });
 
-    document.getElementById("signInForm").addEventListener("submit", (e) => {
+    document.getElementById("signInForm").addEventListener("submit", async (e) => {
       e.preventDefault();
-      const val = document.getElementById("signInEmailInput").value.trim();
-      if (!val) return;
-      currentUserEmail = val;
-      safeSetItem(USER_STORAGE_KEY, currentUserEmail);
-      renderAccountModal();
+      setAuthMessage("");
+      const email = document.getElementById("signInEmailInput").value.trim();
+      const password = document.getElementById("signInPasswordInput").value;
+      const button = e.submitter;
+      if (button) button.disabled = true;
+      const { error } = await supabaseClient.auth.signInWithPassword({ email, password });
+      if (button) button.disabled = false;
+      if (error) {
+        setAuthMessage(error.message, true);
+        return;
+      }
+      setAuthMessage("You are signed in.");
     });
 
-    document.getElementById("signOutBtn").addEventListener("click", () => {
-      currentUserEmail = "";
-      safeRemoveItem(USER_STORAGE_KEY);
-      renderAccountModal();
+    document.getElementById("signUpBtn").addEventListener("click", async () => {
+      setAuthMessage("");
+      const email = document.getElementById("signInEmailInput").value.trim();
+      const password = document.getElementById("signInPasswordInput").value;
+      if (!email || password.length < 6) {
+        setAuthMessage("Enter a valid email address and a password of at least 6 characters.", true);
+        return;
+      }
+      const button = document.getElementById("signUpBtn");
+      button.disabled = true;
+      const { data, error } = await supabaseClient.auth.signUp({
+        email,
+        password,
+        options: { emailRedirectTo: window.location.origin }
+      });
+      button.disabled = false;
+      if (error) {
+        setAuthMessage(error.message, true);
+        return;
+      }
+      if (!data.session) {
+        setAuthMessage("Account created. Please check your email and confirm your address before signing in.");
+      } else {
+        setAuthMessage("Your account has been created and you are signed in.");
+      }
+    });
+
+    document.getElementById("signOutBtn").addEventListener("click", async () => {
+      const { error } = await supabaseClient.auth.signOut();
+      if (error) setAuthMessage(error.message, true);
     });
 
     document.getElementById("exportCalendarBtn").addEventListener("click", exportFavoritesToIcs);
@@ -2486,6 +2555,7 @@
       }
       window.history.replaceState(getAppHistorySnapshot(), "", window.location.href);
       initCookieBanner();
+      await initializeSupabaseAuth();
       updateAccountHeaderLabel();
       syncMobileFilterVisibility();
       startUiTranslation();
