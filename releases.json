@@ -2430,6 +2430,31 @@
       }
     },
     {
+      "tmdb_id": 8426,
+      "media_type": "tv",
+      "date": "2026-12-19",
+      "title": "MTV Roadies",
+      "type": "TV",
+      "platform": "Netflix",
+      "episode_info": "S21E20 — Episode 20",
+      "genres": [
+        "Reality",
+        "Action & Adventure"
+      ],
+      "rating": 6.75,
+      "popularity": 30.5673,
+      "overview": "MTV Roadies is a youth-based popular reality television show. It is an Indian version of the original show, Road Rules. In this show, a group of contestants travel to different destinations and participate in various tasks that challenge their physical, social and mental strength.",
+      "poster": "https://image.tmdb.org/t/p/w342/fhkhgqyRL5qSsOrjxk0xzGCUNwL.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
       "tmdb_id": 70672,
       "media_type": "tv",
       "date": "2026-12-19",
@@ -5877,30 +5902,6 @@
       }
     },
     {
-      "tmdb_id": 8426,
-      "media_type": "tv",
-      "date": "",
-      "title": "MTV Roadies",
-      "type": "TBA",
-      "platform": "Release date not announced",
-      "genres": [
-        "Reality",
-        "Action & Adventure"
-      ],
-      "rating": 6.75,
-      "popularity": 30.5673,
-      "overview": "MTV Roadies is a youth-based popular reality television show. It is an Indian version of the original show, Road Rules. In this show, a group of contestants travel to different destinations and participate in various tasks that challenge their physical, social and mental strength.",
-      "poster": "https://image.tmdb.org/t/p/w342/fhkhgqyRL5qSsOrjxk0xzGCUNwL.jpg",
-      "trailer_key": null,
-      "watch_providers": {
-        "watch_url": "",
-        "flatrate": [],
-        "rent": [],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
       "tmdb_id": 301376,
       "media_type": "tv",
       "date": "",
@@ -6256,6 +6257,31 @@
       "popularity": 131.8645,
       "overview": "Yoo Jae-suk reunites the producing team of Infinite Challenge and presents you How Do You Play? The Indefinitely expanding YOONIVERSE, based on Yoo's blood, sweat, and tears, will entertain viewers at home. Let's follow Yoo and his friends' new projects every week.",
       "poster": "https://image.tmdb.org/t/p/w342/dJd8LFodX9831AeRD3CzWklYcS5.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 8426,
+      "media_type": "tv",
+      "date": "2026-12-19",
+      "title": "MTV Roadies",
+      "type": "TV",
+      "platform": "Netflix",
+      "episode_info": "S21E20 — Episode 20",
+      "genres": [
+        "Reality",
+        "Action & Adventure"
+      ],
+      "rating": 6.75,
+      "popularity": 30.5673,
+      "overview": "MTV Roadies is a youth-based popular reality television show. It is an Indian version of the original show, Road Rules. In this show, a group of contestants travel to different destinations and participate in various tasks that challenge their physical, social and mental strength.",
+      "poster": "https://image.tmdb.org/t/p/w342/fhkhgqyRL5qSsOrjxk0xzGCUNwL.jpg",
       "trailer_key": null,
       "watch_providers": {
         "watch_url": "",
@@ -8609,30 +8635,6 @@
       "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
       "poster": "https://image.tmdb.org/t/p/w342/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
       "trailer_key": "6AEju7_sZxg",
-      "watch_providers": {
-        "watch_url": "",
-        "flatrate": [],
-        "rent": [],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
-      "tmdb_id": 8426,
-      "media_type": "tv",
-      "date": "",
-      "title": "MTV Roadies",
-      "type": "TBA",
-      "platform": "Release date not announced",
-      "genres": [
-        "Reality",
-        "Action & Adventure"
-      ],
-      "rating": 6.75,
-      "popularity": 30.5673,
-      "overview": "MTV Roadies is a youth-based popular reality television show. It is an Indian version of the original show, Road Rules. In this show, a group of contestants travel to different destinations and participate in various tasks that challenge their physical, social and mental strength.",
-      "poster": "https://image.tmdb.org/t/p/w342/fhkhgqyRL5qSsOrjxk0xzGCUNwL.jpg",
-      "trailer_key": null,
       "watch_providers": {
         "watch_url": "",
         "flatrate": [],
@@ -21206,6 +21208,31 @@
       }
     },
     {
+      "tmdb_id": 8426,
+      "media_type": "tv",
+      "date": "2026-12-19",
+      "title": "MTV Roadies",
+      "type": "TV",
+      "platform": "Netflix",
+      "episode_info": "S21E20 — Episode 20",
+      "genres": [
+        "Reality",
+        "Action & Adventure"
+      ],
+      "rating": 6.75,
+      "popularity": 30.5673,
+      "overview": "MTV Roadies is a youth-based popular reality television show. It is an Indian version of the original show, Road Rules. In this show, a group of contestants travel to different destinations and participate in various tasks that challenge their physical, social and mental strength.",
+      "poster": "https://image.tmdb.org/t/p/w342/fhkhgqyRL5qSsOrjxk0xzGCUNwL.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
       "tmdb_id": 70672,
       "media_type": "tv",
       "date": "2026-12-19",
@@ -29243,30 +29270,6 @@
       }
     },
     {
-      "tmdb_id": 8426,
-      "media_type": "tv",
-      "date": "",
-      "title": "MTV Roadies",
-      "type": "TBA",
-      "platform": "Release date not announced",
-      "genres": [
-        "Reality",
-        "Action & Adventure"
-      ],
-      "rating": 6.75,
-      "popularity": 30.5673,
-      "overview": "MTV Roadies is a youth-based popular reality television show. It is an Indian version of the original show, Road Rules. In this show, a group of contestants travel to different destinations and participate in various tasks that challenge their physical, social and mental strength.",
-      "poster": "https://image.tmdb.org/t/p/w342/fhkhgqyRL5qSsOrjxk0xzGCUNwL.jpg",
-      "trailer_key": null,
-      "watch_providers": {
-        "watch_url": "",
-        "flatrate": [],
-        "rent": [],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
       "tmdb_id": 301376,
       "media_type": "tv",
       "date": "",
@@ -34688,6 +34691,31 @@
             "affiliate_url": null
           }
         ],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 8426,
+      "media_type": "tv",
+      "date": "2026-12-19",
+      "title": "MTV Roadies",
+      "type": "TV",
+      "platform": "Netflix",
+      "episode_info": "S21E20 — Episode 20",
+      "genres": [
+        "Reality",
+        "Action & Adventure"
+      ],
+      "rating": 6.75,
+      "popularity": 30.5673,
+      "overview": "MTV Roadies is a youth-based popular reality television show. It is an Indian version of the original show, Road Rules. In this show, a group of contestants travel to different destinations and participate in various tasks that challenge their physical, social and mental strength.",
+      "poster": "https://image.tmdb.org/t/p/w342/fhkhgqyRL5qSsOrjxk0xzGCUNwL.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
         "rent": [],
         "buy": [],
         "free": []
@@ -40522,30 +40550,6 @@
       "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
       "poster": "https://image.tmdb.org/t/p/w342/11rWvQOEZBouD7wet0sWHwu7NDs.jpg",
       "trailer_key": "UNiCrolP7hA",
-      "watch_providers": {
-        "watch_url": "",
-        "flatrate": [],
-        "rent": [],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
-      "tmdb_id": 8426,
-      "media_type": "tv",
-      "date": "",
-      "title": "MTV Roadies",
-      "type": "TBA",
-      "platform": "Release date not announced",
-      "genres": [
-        "Reality",
-        "Action & Adventure"
-      ],
-      "rating": 6.75,
-      "popularity": 30.5673,
-      "overview": "MTV Roadies is a youth-based popular reality television show. It is an Indian version of the original show, Road Rules. In this show, a group of contestants travel to different destinations and participate in various tasks that challenge their physical, social and mental strength.",
-      "poster": "https://image.tmdb.org/t/p/w342/fhkhgqyRL5qSsOrjxk0xzGCUNwL.jpg",
-      "trailer_key": null,
       "watch_providers": {
         "watch_url": "",
         "flatrate": [],
