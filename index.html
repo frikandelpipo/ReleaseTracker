@@ -3,11 +3,24 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ReleasesTracker — Film, Serie, Show &amp; VOD Releases</title>
-  <meta name="description" content="Chronological release calendar and trending hot list for upcoming cinema movies, TV series, VOD/streaming drops, and 4K Blu-ray discs in the US and UK." />
+  <title>Movie Release Calendar &amp; Upcoming Movies | ReleasesTracker</title>
+  <meta name="description" content="Explore the movie release calendar for upcoming movies, new movies this week, TV series and streaming releases. Track cinema, VOD and Blu-ray dates in the US, UK, Netherlands and Germany." />
   <link rel="canonical" href="https://releasestracker.com/" />
-  <meta property="og:title" content="ReleasesTracker — Film, Serie, Show &amp; VOD Releases" />
-  <meta property="og:description" content="Track upcoming movies, TV series, VOD/streaming, and 4K Blu-ray release dates from today onward on ReleasesTracker." />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Movie Release Calendar &amp; Upcoming Movies | ReleasesTracker" />
+  <meta name="twitter:description" content="Explore upcoming movie, TV series, streaming, cinema and Blu-ray release dates across four regions." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "ReleasesTracker",
+    "url": "https://releasestracker.com/",
+    "description": "A movie release calendar for upcoming movies, TV series, streaming, cinema and physical media releases in the US, UK, Netherlands and Germany.",
+    "inLanguage": "en"
+  }
+  </script>
+  <meta property="og:title" content="Movie Release Calendar &amp; Upcoming Movies | ReleasesTracker" />
+  <meta property="og:description" content="Explore upcoming movie, TV series, streaming, cinema and Blu-ray release dates across the US, UK, Netherlands and Germany." />
   <meta property="og:url" content="https://releasestracker.com/" />
   <meta property="og:type" content="website" />
   <link rel="icon" type="image/png" href="/favicon.png" />
@@ -351,7 +364,7 @@
 
   <!-- Footer -->
   <footer class="border-t border-zinc-900 py-6 px-4 text-center text-xs text-zinc-500 space-y-1.5">
-    <p>&copy; <span id="footerYear"></span> ReleasesTracker — Film, Serie, Show &amp; VOD Releases. Powered by TMDB.</p>
+    <p>&copy; <span id="footerYear"></span> ReleasesTracker — Movie Release Calendar, Upcoming Movies &amp; TV Releases. Powered by TMDB.</p>
     <p class="text-[11px] text-zinc-500/90">
       Affiliate disclosure: As an Amazon Associate, ReleasesTracker may earn from qualifying purchases made through Amazon links. ·
       <button type="button" id="openCookieSettingsBtn" class="underline hover:text-zinc-300">Cookie settings</button>
@@ -1076,7 +1089,7 @@
       heroBox.innerHTML = `
         <div class="text-center space-y-1.5">
           <h1 class="rt-tagline-gradient text-xl sm:text-2xl md:text-[28px] leading-tight">
-            Track your favourite movies and products releases
+            Movie Release Calendar — Upcoming Movies &amp; TV Releases
           </h1>
           <p class="rt-tagline-gradient text-xs sm:text-sm">
             Weekly highlights across Movies, TV Series &amp; VOD — with a personal watchlist and release calendar.
