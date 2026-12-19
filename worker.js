@@ -169,7 +169,8 @@ async function handlePushUnsubscribe(request, env) {
     return jsonResponse({ ok: false, error: "Could not remove push subscription" }, 500);
   }
 }
-\nexport default {
+
+export default {
   async fetch(request, env) {
     const url = new URL(request.url);
 
