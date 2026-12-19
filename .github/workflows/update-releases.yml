@@ -157,19 +157,19 @@ jobs:
                   "en": {
                       "title": original_title,
                       "overview": original_overview,
-                      "genres": [base_genres.get(gid) for gid in genre_ids if base_genres.get(gid)]
+                      "genres": [base_genres.get(gid) for gid in (genre_ids or []) if base_genres.get(gid)]
                   }
               }
               preferred_countries = {"nl": "NL", "de": "DE", "es": "ES", "fr": "FR"}
               for lang, country in preferred_countries.items():
                   candidates = [entry for entry in (translation_results or []) if entry.get("iso_639_1") == lang]
                   candidates.sort(key=lambda entry: 0 if entry.get("iso_3166_1") == country else 1)
-                  data = candidates[0].get("data", {}) if candidates else {}
+                  data = (candidates[0].get("data") or {}) if candidates else {}
                   genre_map = localized_genres.get(lang, {}).get(media_type, {})
                   localized[lang] = {
                       "title": data.get(title_field) or original_title,
                       "overview": data.get("overview") or original_overview,
-                      "genres": [genre_map.get(gid) or base_genres.get(gid) for gid in genre_ids if genre_map.get(gid) or base_genres.get(gid)]
+                      "genres": [genre_map.get(gid) or base_genres.get(gid) for gid in (genre_ids or []) if genre_map.get(gid) or base_genres.get(gid)]
                   }
               return localized
 
