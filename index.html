@@ -1367,7 +1367,10 @@
 
       const dates = Object.keys(grouped);
       if (dates.length === 0) {
-        timelineEl.innerHTML = `<div class="rounded-xl border border-zinc-800 bg-zinc-900/40 p-10 text-center text-sm text-zinc-400">No upcoming releases match your current filters.</div>`;
+        const emptyMessage = selectedFormats.size === 1 && selectedFormats.has("BLURAY")
+          ? `No DVD or Blu-ray releases are currently listed for ${currentRegion}. Try another region or check back after the next data update.`
+          : "No upcoming releases match your current filters.";
+        timelineEl.innerHTML = `<div class="rounded-xl border border-zinc-800 bg-zinc-900/40 p-10 text-center text-sm text-zinc-400">${emptyMessage}</div>`;
         return;
       }
 
@@ -1513,6 +1516,20 @@
       } else {
         selectedFormats = new Set([chosen]);
       }
+
+      // Physical media has its own dated release list, not a weekly homepage highlight.
+      // Open the calendar automatically so the DVD / Blu-ray filter shows its releases.
+      if (chosen === "BLURAY") {
+        currentView = "CALENDAR";
+        calendarNeedsTodayScroll = true;
+        document.querySelectorAll(".view-btn").forEach(btn => {
+          btn.className = `${VIEW_BTN_BASE} text-zinc-400 hover:text-white`;
+          if (btn.dataset.view === "CALENDAR") {
+            btn.className = `${VIEW_BTN_BASE} bg-gradient-to-r from-sky-400 via-indigo-400 to-purple-500 text-zinc-950 font-extrabold shadow-lg shadow-purple-500/20`;
+          }
+        });
+      }
+
       document.querySelectorAll(".fmt-cb").forEach(cb => {
         cb.checked = selectedFormats.has(cb.value);
       });
