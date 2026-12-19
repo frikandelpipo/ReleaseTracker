@@ -115,7 +115,7 @@
           <input
             id="searchInput"
             type="text"
-            placeholder="Search movies, TV series, networks..."
+            placeholder="${activeLanguage.search}"
             class="w-full rounded-lg border border-zinc-800 bg-zinc-900/90 pl-8 pr-3 py-2 text-sm text-white placeholder-zinc-500 focus:border-sky-400 focus:outline-none"
           />
         </div>
@@ -1133,15 +1133,40 @@
 
       const heroBox = document.createElement("div");
       heroBox.className = "mx-auto w-full max-w-4xl rounded-2xl border border-white/10 bg-[#111520]/85 p-5 sm:p-6 shadow-2xl backdrop-blur-xl space-y-4 text-center relative lg:translate-x-[120px] xl:translate-x-[145px]";
+      const languageChoices = [
+        { code: "en", flag: "🇬🇧", name: "English", title: "Movie Release Calendar — Upcoming Movies & TV Releases", subtitle: "Weekly highlights across Movies, TV Series & VOD — with a personal watchlist and release calendar.", search: "Search movies, TV series, networks..." },
+        { code: "nl", flag: "🇳🇱", name: "Nederlands", title: "Filmagenda — Verwachte films & tv-releases", subtitle: "Wekelijkse highlights van films, series en VOD — met persoonlijke watchlist en releasekalender.", search: "Zoek films, tv-series, zenders..." },
+        { code: "de", flag: "🇩🇪", name: "Deutsch", title: "Film-Release-Kalender — Kommende Filme & Serien", subtitle: "Wöchentliche Highlights aus Filmen, Serien und VOD — mit persönlicher Merkliste und Veröffentlichungskalender.", search: "Filme, Serien, Sender suchen..." },
+        { code: "es", flag: "🇪🇸", name: "Español", title: "Calendario de estrenos — Próximas películas y series", subtitle: "Lo más destacado de películas, series y VOD — con lista personal y calendario de estrenos.", search: "Buscar películas, series y canales..." },
+        { code: "fr", flag: "🇫🇷", name: "Français", title: "Calendrier des sorties — Films et séries à venir", subtitle: "Les temps forts des films, séries et VOD — avec liste personnelle et calendrier des sorties.", search: "Rechercher films, séries, chaînes..." }
+      ];
+      const savedLanguage = safeGetItem("releasestrackers_language_v1", "en");
+      const activeLanguage = languageChoices.find(language => language.code === savedLanguage) || languageChoices[0];
       heroBox.innerHTML = `
-        <div class="text-center space-y-1.5">
-          <h1 class="rt-tagline-gradient text-xl sm:text-2xl md:text-[28px] leading-tight">
-            Movie Release Calendar — Upcoming Movies &amp; TV Releases
-          </h1>
-          <p class="rt-tagline-gradient text-xs sm:text-sm">
-            Weekly highlights across Movies, TV Series &amp; VOD — with a personal watchlist and release calendar.
-          </p>
-        </div>
+        <div class="flex items-start gap-3 text-center">
+          <label class="relative shrink-0" aria-label="Choose language">
+            <span class="sr-only">Choose language</span>
+            <select id="languageSelect" title="Choose language" class="appearance-none cursor-pointer rounded-xl border border-white/10 bg-[#0b0e16] py-2 pl-2 pr-7 text-xl focus:border-sky-400 focus:outline-none">
+              ${languageChoices.map(language => `<option value="${language.code}" ${language.code === activeLanguage.code ? "selected" : ""}>${language.flag} ${language.name}</option>`).join("")}
+            </select>
+            <span class="pointer-events-none absolute right-2 top-1/2 -translate-y-1/2 text-[10px] text-zinc-400">▼</span>
+          </label>
+          <div class="min-w-0 flex-1 space-y-1.5">
+            <h1 id="heroMainTitle" class="rt-tagline-gradient text-xl sm:text-2xl md:text-[28px] leading-tight">${activeLanguage.title}</h1>
+            <p id="heroMainSubtitle" class="rt-tagline-gradient text-xs sm:text-sm">${activeLanguage.subtitle}</p>
+          </div>
+          <span class="w-[74px] shrink-0" aria-hidden="true"></span>
+        </div>`;
+      document.documentElement.lang = activeLanguage.code;
+      document.getElementById("languageSelect").addEventListener("change", event => {
+        const selected = languageChoices.find(language => language.code === event.target.value) || languageChoices[0];
+        document.getElementById("heroMainTitle").textContent = selected.title;
+        document.getElementById("heroMainSubtitle").textContent = selected.subtitle;
+        document.documentElement.lang = selected.code;
+        const quickSearch = document.getElementById("homeQuickSearch");
+        if (quickSearch) quickSearch.placeholder = selected.search;
+        safeSetItem("releasestrackers_language_v1", selected.code);
+      });
         <div class="mx-auto max-w-xl relative">
           <span class="pointer-events-none absolute inset-y-0 left-3.5 flex items-center text-sky-400"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span>
           <input
