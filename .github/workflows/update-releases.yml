@@ -207,7 +207,8 @@ jobs:
               for item in tmdb_get("/tv/popular", {"page": page}).get("results", []):
                   tv_map[item["id"]] = item
 
-          releases = {"NL": [], "UK": [], "US": [], "DE": []}
+          releases = {"US": [], "UK": []}
+          tmdb_region_for_site = {"US": "US", "UK": "GB"}
 
           for mid, m in movies_map.items():
               try:
@@ -231,9 +232,10 @@ jobs:
               rel_countries = {c["iso_3166_1"]: c["release_dates"] for c in details.get("release_dates", {}).get("results", [])}
               wp_results = details.get("watch/providers", {}).get("results", {})
 
-              for region in ["NL", "UK", "US", "DE"]:
-                  entries = rel_countries.get(region) or []
-                  region_wp = wp_results.get(region, {})
+              for region in ["US", "UK"]:
+                  tmdb_region = tmdb_region_for_site[region]
+                  entries = rel_countries.get(tmdb_region) or []
+                  region_wp = wp_results.get(tmdb_region, {})
                   flatrate_names = [normalize_platform(p.get("provider_name")) for p in region_wp.get("flatrate", []) if p.get("provider_name")]
                   has_announced_future_date = any(
                       (r.get("release_date") or "")[:10] >= today_str
@@ -332,8 +334,9 @@ jobs:
                       rating = float(t.get("vote_average") or 0)
                       overview = t.get("overview") or ""
                       title = t.get("name") or "Untitled Series"
-                      for region in ["NL", "UK", "US", "DE"]:
-                          region_wp = wp_results.get(region, {})
+                      for region in ["US", "UK"]:
+                          tmdb_region = tmdb_region_for_site[region]
+                          region_wp = wp_results.get(tmdb_region, {})
                           releases[region].append({
                               "tmdb_id": tid, "media_type": "tv", "date": "",
                               "title": title, "type": "TBA",
@@ -377,8 +380,9 @@ jobs:
               elif first_air == air_date:
                   ep_info = "Season 1 — Series Premiere"
 
-              for region in ["NL", "UK", "US", "DE"]:
-                  region_wp = wp_results.get(region, {})
+              for region in ["US", "UK"]:
+                  tmdb_region = tmdb_region_for_site[region]
+                  region_wp = wp_results.get(tmdb_region, {})
                   flatrate = [normalize_platform(p.get("provider_name")) for p in region_wp.get("flatrate", []) if p.get("provider_name")]
                   major_plats = [p for p in (networks + flatrate) if p in MAJOR_PLATFORM_CANONICAL]
 
@@ -406,7 +410,7 @@ jobs:
                       "watch_providers": build_watch_provider_data(region_wp)
                   })
 
-          for reg in ["NL", "UK", "US", "DE"]:
+          for reg in ["US", "UK"]:
               releases[reg].sort(key=lambda x: (x["type"] == "TBA", x["date"], x["title"]))
 
           with open("releases.json", "w", encoding="utf-8") as f:
@@ -435,7 +439,7 @@ jobs:
           with open("robots.txt", "w", encoding="utf-8") as f:
               f.write(robots)
 
-          for region in ["NL", "UK", "US", "DE"]:
+          for region in ["US", "UK"]:
               bluray_count = sum(1 for x in releases[region] if x["type"] == "BLURAY")
               print(f"Saved {len(releases[region])} {region} releases ({bluray_count} BLURAY)")
           EOF
