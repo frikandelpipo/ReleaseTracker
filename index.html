@@ -2621,7 +2621,17 @@
       });
     });
 
+    function registerServiceWorker() {
+      if (!("serviceWorker" in navigator) || !window.isSecureContext) return;
+
+      navigator.serviceWorker.register("/service-worker.js")
+        .catch(error => {
+          console.warn("ReleasesTracker service worker registration failed:", error);
+        });
+    }
+
     (async () => {
+      registerServiceWorker();
       if (!safeGetItem("releasestrackers_language_v1")) {
         siteLanguage = await detectInitialLanguage();
       }
