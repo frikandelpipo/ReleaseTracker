@@ -1,6 +1,111 @@
 {
   "NL": [
     {
+      "tmdb_id": 299534,
+      "media_type": "movie",
+      "date": "2026-09-23",
+      "title": "Avengers: Endgame",
+      "type": "CINEMA",
+      "platform": "Avengers Endgame: Encore",
+      "genres": [
+        "Adventure",
+        "Science Fiction",
+        "Action"
+      ],
+      "rating": 8.245,
+      "popularity": 58.4985,
+      "overview": "After the devastating events of Avengers: Infinity War, the universe is in ruins due to the efforts of the Mad Titan, Thanos. With the help of remaining allies, the Avengers must assemble once more in order to undo Thanos' actions and restore order to the universe once and for all, no matter what consequences may be in store.",
+      "poster": "https://image.tmdb.org/t/p/w342/jtDv3lCnST0fZRvdYFwR5CVwK2x.jpg",
+      "trailer_key": "L2NAh3CIdig",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/movie/299534-avengers-endgame/watch?locale=NL",
+        "flatrate": [
+          {
+            "provider_id": 337,
+            "provider_name": "Disney Plus",
+            "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+            "display_priority": 5,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 472,
+            "provider_name": "NLZIET",
+            "logo_path": "/jY3kxKfekzgpEDtghtK9elh4G6T.png",
+            "display_priority": 23,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [
+          {
+            "provider_id": 71,
+            "provider_name": "Pathé Thuis",
+            "logo_path": "/oB7QrPnusUtIpKr8k0YQ12INLeP.png",
+            "display_priority": 11,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 35,
+            "provider_name": "Rakuten TV",
+            "logo_path": "/872dfVu1biZISJ8rO143CZZutPR.png",
+            "display_priority": 16,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+            "display_priority": 36,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 697,
+            "provider_name": "meJane",
+            "logo_path": "/sLa7ctMpAoKdxIS72mHl7xuhONL.png",
+            "display_priority": 41,
+            "affiliate_url": null
+          }
+        ],
+        "buy": [
+          {
+            "provider_id": 71,
+            "provider_name": "Pathé Thuis",
+            "logo_path": "/oB7QrPnusUtIpKr8k0YQ12INLeP.png",
+            "display_priority": 11,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+            "display_priority": 12,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 35,
+            "provider_name": "Rakuten TV",
+            "logo_path": "/872dfVu1biZISJ8rO143CZZutPR.png",
+            "display_priority": 16,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+            "display_priority": 36,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 697,
+            "provider_name": "meJane",
+            "logo_path": "/sLa7ctMpAoKdxIS72mHl7xuhONL.png",
+            "display_priority": 41,
+            "affiliate_url": null
+          }
+        ],
+        "free": []
+      }
+    },
+    {
       "tmdb_id": 1263337,
       "media_type": "movie",
       "date": "2026-09-24",
@@ -808,7 +913,7 @@
         "Thriller",
         "Science Fiction"
       ],
-      "rating": 7.725,
+      "rating": 7.726,
       "popularity": 143.6291,
       "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
       "poster": "https://image.tmdb.org/t/p/w342/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
@@ -916,7 +1021,7 @@
         "Fantasy",
         "Adventure"
       ],
-      "rating": 8.3,
+      "rating": 8.259,
       "popularity": 80.275,
       "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
       "poster": "https://image.tmdb.org/t/p/w342/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
@@ -1212,7 +1317,7 @@
         "Adventure",
         "Fantasy"
       ],
-      "rating": 7.4,
+      "rating": 7.366,
       "popularity": 100.6797,
       "overview": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
       "poster": "https://image.tmdb.org/t/p/w342/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
@@ -1630,7 +1735,7 @@
         "Drama",
         "History"
       ],
-      "rating": 8.139,
+      "rating": 8.138,
       "popularity": 89.2159,
       "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
       "poster": "https://image.tmdb.org/t/p/w342/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
@@ -1655,7 +1760,7 @@
         "Action",
         "Adventure"
       ],
-      "rating": 7.6,
+      "rating": 7.576,
       "popularity": 143.6439,
       "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
       "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
@@ -1899,7 +2004,7 @@
       "genres": [
         "Comedy"
       ],
-      "rating": 6.769,
+      "rating": 6.786,
       "popularity": 71.6707,
       "overview": "Two families who first crossed paths amid the chaos of a wedding years ago find themselves caught up in chaos once again.",
       "poster": "https://image.tmdb.org/t/p/w342/IBJ6cot7bAAsq1TTnJmKMDffBT.jpg",
@@ -2044,7 +2149,7 @@
         "Action",
         "Adventure"
       ],
-      "rating": 6.732,
+      "rating": 6.727,
       "popularity": 1623.595,
       "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
       "poster": "https://image.tmdb.org/t/p/w342/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
@@ -2068,7 +2173,7 @@
         "Science Fiction",
         "Adventure"
       ],
-      "rating": 7.289,
+      "rating": 7.28,
       "popularity": 384.7677,
       "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
       "poster": "https://image.tmdb.org/t/p/w342/glt0v4I89rMWstDNCaFXc5SNyO1.jpg",
@@ -2945,6 +3050,33 @@
       }
     },
     {
+      "tmdb_id": 107116,
+      "media_type": "tv",
+      "date": "2026-12-21",
+      "title": "Supreme God Emperor",
+      "type": "TV",
+      "platform": "Tencent Video",
+      "episode_info": "S01E668 — Episode 668",
+      "genres": [
+        "Animation",
+        "Sci-Fi & Fantasy",
+        "Drama",
+        "Action & Adventure"
+      ],
+      "rating": 7.2,
+      "popularity": 70.0814,
+      "overview": "Ten thousand years after his betrayal, Immortal King Mu Yun awakens in the body of a \"useless\" young man. With hidden alchemy skills and the Slaughter Immortal Diagram, he cures Qin Mengyao, uncovering her Ice Phoenix spirit. As their bond grows, jealous rival Dongfang Yu seeks revenge. Mu Yun embarks on a training journey—unaware assassins await their chance to strike.",
+      "poster": "https://image.tmdb.org/t/p/w342/jRVxGrTpUY1dOM1Yf5gt86YjQ46.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
       "tmdb_id": 130853,
       "media_type": "tv",
       "date": "2026-12-22",
@@ -3020,7 +3152,7 @@
       "genres": [
         "Drama"
       ],
-      "rating": 8.7,
+      "rating": 8.697,
       "popularity": 1729.527,
       "overview": "Fleeing a bloody incident in Cyprus with his friend Kadir, Eşref Tek opens Istanbul's highest-stakes secret casino to buy a $1M classic car, the last memory of his childhood love, Rüya. Crossing paths with The Orphans and facing a tough test when gambling baron Tayfun's daughter, Derin, falls in love with him, Eşref enters a major war against Istanbul's dark underworld.",
       "poster": "https://image.tmdb.org/t/p/w342/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
@@ -5402,6 +5534,627 @@
         "buy": [],
         "free": []
       }
+    },
+    {
+      "tmdb_id": 1003598,
+      "media_type": "movie",
+      "date": "",
+      "title": "Avengers: Secret Wars",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "rating": 0.0,
+      "popularity": 68.3236,
+      "overview": "An upcoming film in Phase Six of the Marvel Cinematic Universe (MCU) and the finale of The Multiverse Saga. TBA.",
+      "poster": "https://image.tmdb.org/t/p/w342/f0YBuh4hyiAheXhh4JnJWoKi9g5.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 15226,
+      "media_type": "tv",
+      "date": "",
+      "title": "C.I.D.",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Action & Adventure",
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "rating": 5.389,
+      "popularity": 242.1746,
+      "overview": "A team of dedicated men and women in the Crime Investigation Department will risk everything to solve Mumbai's toughest, most complicated crimes.",
+      "poster": "https://image.tmdb.org/t/p/w342/3UymnlLfLMKxG8OcFhSnAlnhQfZ.jpg",
+      "trailer_key": "7FzohPmliGs",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/tv/15226-siaidi/watch?locale=NL",
+        "flatrate": [
+          {
+            "provider_id": 8,
+            "provider_name": "Netflix",
+            "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+            "display_priority": 0,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 1434,
+      "media_type": "tv",
+      "date": "",
+      "title": "Family Guy",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Animation",
+        "Comedy"
+      ],
+      "rating": 7.418,
+      "popularity": 331.8695,
+      "overview": "Sick, twisted, politically incorrect and Freakin' Sweet animated series featuring the adventures of the dysfunctional Griffin family. Bumbling Peter and long-suffering Lois have three kids. Stewie (a brilliant but sadistic baby bent on killing his mother and taking over the world), Meg (the oldest, and is the most unpopular girl in town) and Chris (the middle kid, he's not very bright but has a passion for movies). The final member of the family is Brian - a talking dog and much more than a pet, he keeps Stewie in check whilst sipping Martinis and sorting through his own life issues.",
+      "poster": "https://image.tmdb.org/t/p/w342/3PFsEuAiyLkWsP4GG6dIV37Q6gu.jpg",
+      "trailer_key": "x-jJ41Qhqb0",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/tv/1434-family-guy/watch?locale=NL",
+        "flatrate": [
+          {
+            "provider_id": 337,
+            "provider_name": "Disney Plus",
+            "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+            "display_priority": 5,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 296244,
+      "media_type": "tv",
+      "date": "",
+      "title": "Frisco King",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Comedy"
+      ],
+      "rating": 9.3,
+      "popularity": 10.6401,
+      "overview": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
+      "poster": "https://image.tmdb.org/t/p/w342/os92rN7yuta5okrQGldDIfWDJHk.jpg",
+      "trailer_key": "s3EPaBCzwXM",
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 1288438,
+      "media_type": "movie",
+      "date": "",
+      "title": "Godzilla x Kong: Supernova",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "rating": 0.0,
+      "popularity": 12.2254,
+      "overview": "When crystalline meteors crash to Earth, rookie Monarch employee Jesse discovers they are the first sign of a far more dangerous cosmic threat. Alliances both human and Titan are tested as she convinces her superiors, including Titan veterinarian Trapper, to join forces with Godzilla and Kong against an impending global cataclysm. But when Kong is infected by an enemy hellbent on destroying Godzilla, Earth stands on the brink of annihilation.",
+      "poster": "https://image.tmdb.org/t/p/w342/te3tfcwTadbDU3sCo72fBbOgbtH.jpg",
+      "trailer_key": "7-H5jiGZeTM",
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 65701,
+      "media_type": "tv",
+      "date": "",
+      "title": "Good Mythical Morning",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Comedy"
+      ],
+      "rating": 6.887,
+      "popularity": 237.169,
+      "overview": "Two \"Internetainers\" (Rhett & Link) go far out and do the weirdest things, giving you a daily dose of casual comedy every Monday-Friday.",
+      "poster": "https://image.tmdb.org/t/p/w342/jMpBQr2aNOFAI6wsC47zsOG6qOh.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 65282,
+      "media_type": "tv",
+      "date": "",
+      "title": "Home Alone",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Reality"
+      ],
+      "rating": 7.2,
+      "popularity": 222.7026,
+      "overview": "It can be a badge of honor to be “single.” “I Live Alone” is a documentary-style South Korean reality series that follows the members of a self-formed club called Rainbow, which is comprised of  celebrities who are single and live alone.",
+      "poster": "https://image.tmdb.org/t/p/w342/1hqGagr94soBq70Lq7tPHvNmmxy.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/tv/65282-na-honja-sanda/watch?locale=NL",
+        "flatrate": [
+          {
+            "provider_id": 464,
+            "provider_name": "Kocowa",
+            "logo_path": "/tUXhi1QnIhdoPOTFUKKTrshUuiV.png",
+            "display_priority": 58,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 1384758,
+      "media_type": "movie",
+      "date": "",
+      "title": "Ice Age: Boiling Point",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Family",
+        "Comedy"
+      ],
+      "rating": 0.0,
+      "popularity": 12.6749,
+      "overview": "A dinosaur-and-lava-filled madcap adventure takes Manny, Sid, Diego, Ellie, Buck, acorn-obsessed Scrat – this time joined by Baby Scrat and the enormous Jurassic Scrat – and the rest of the herd to visit never before-seen corners of the treacherous Lost World.",
+      "poster": "https://image.tmdb.org/t/p/w342/h90ZGL00jrbCIwRoQJ86xN8Wdov.jpg",
+      "trailer_key": "uYtay82EPfk",
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 65278,
+      "media_type": "tv",
+      "date": "",
+      "title": "Inkigayo",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Reality",
+        "Family"
+      ],
+      "rating": 7.5,
+      "popularity": 305.6458,
+      "overview": "The program is a weekly music show that features and introduces viewers to the most popular artists in Korea. Every week, they ask viewers to vote and select the most popular song of the week.",
+      "poster": "https://image.tmdb.org/t/p/w342/hvY5NH73JRvfJI714MF6Ja4TM3.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/tv/65278-sbs/watch?locale=NL",
+        "flatrate": [
+          {
+            "provider_id": 464,
+            "provider_name": "Kocowa",
+            "logo_path": "/tUXhi1QnIhdoPOTFUKKTrshUuiV.png",
+            "display_priority": 58,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 273801,
+      "media_type": "tv",
+      "date": "",
+      "title": "It's Florida, Man.",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "rating": 5.5,
+      "popularity": 15.7802,
+      "overview": "This irreverent late-night comedy series brings to life unbelievable, ripped-from-the-headlines tales of the Sunshine State. Featuring interviews with everyday Floridians and playful recreations starring a rotating cast of actors and comedians, this hilarious and outrageous series sheds light on the viral, wacky, and weird.",
+      "poster": "https://image.tmdb.org/t/p/w342/yrGQwoY9XUglAlCDzsIlr3ws4pM.jpg",
+      "trailer_key": "TAkBkyTA5Eo",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/tv/273801-it-s-florida-man/watch?locale=NL",
+        "flatrate": [
+          {
+            "provider_id": 1899,
+            "provider_name": "HBO Max",
+            "logo_path": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+            "display_priority": 48,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 1825,
+            "provider_name": "HBO Max Amazon Channel",
+            "logo_path": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png",
+            "display_priority": 73,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 2912,
+      "media_type": "tv",
+      "date": "",
+      "title": "Jeopardy!",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Reality",
+        "Family"
+      ],
+      "rating": 6.922,
+      "popularity": 215.5567,
+      "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
+      "poster": "https://image.tmdb.org/t/p/w342/11rWvQOEZBouD7wet0sWHwu7NDs.jpg",
+      "trailer_key": "UNiCrolP7hA",
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 1145110,
+      "media_type": "movie",
+      "date": "",
+      "title": "King",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "rating": 0.0,
+      "popularity": 17.7156,
+      "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
+      "poster": "https://image.tmdb.org/t/p/w342/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+      "trailer_key": "6AEju7_sZxg",
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 8426,
+      "media_type": "tv",
+      "date": "",
+      "title": "MTV Roadies",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Reality",
+        "Action & Adventure"
+      ],
+      "rating": 6.75,
+      "popularity": 30.5673,
+      "overview": "MTV Roadies is a youth-based popular reality television show. It is an Indian version of the original show, Road Rules. In this show, a group of contestants travel to different destinations and participate in various tasks that challenge their physical, social and mental strength.",
+      "poster": "https://image.tmdb.org/t/p/w342/fhkhgqyRL5qSsOrjxk0xzGCUNwL.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 301376,
+      "media_type": "tv",
+      "date": "",
+      "title": "Páginas da Vida",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Drama"
+      ],
+      "rating": 0.0,
+      "popularity": 17.3826,
+      "overview": "Nanda dies after giving birth to twins, Francisco and Clara. Marta, the maternal grandmother, agrees to keep the boy, but gives the girl, who has Down syndrome, up for adoption. Helena, the doctor who delivers the baby, becomes attached to the child and secretly adopts her. Years later, Leo returns to Portugal and discovers he is a father. In an attempt to regain custody of the children, he relies on Marta's opportunistic support. But Helena is determined to fight him for Clara's guardianship.\n\nRemake of the Brazilian telenovela of the same name.",
+      "poster": "https://image.tmdb.org/t/p/w342/3oUZgvok5DDQEjY92ckvS9mJ52K.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 1401586,
+      "media_type": "movie",
+      "date": "",
+      "title": "Sonic the Hedgehog 4",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Comedy",
+        "Action",
+        "Family",
+        "Science Fiction"
+      ],
+      "rating": 0.0,
+      "popularity": 27.4122,
+      "overview": "Just when life in Green Hills seems back to normal, a mysterious hammer-wielding hedgehog named Amy arrives to deliver a warning; Sonic's arch nemesis Dr. Robotnik is alive and planning to rewrite history in order to rule the world. Now it's up to Sonic and his friends, along with Shadow, to embark on a high-speed thrill ride through time to stop Robotnik and his seemingly unstoppable new creation.",
+      "poster": "https://image.tmdb.org/t/p/w342/fszzCq8FHAw0Z5aTu9EuRtcpDuP.jpg",
+      "trailer_key": "lbnbHkpQRPw",
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 911916,
+      "media_type": "movie",
+      "date": "",
+      "title": "Spider-Man: Beyond the Spider-Verse",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Science Fiction"
+      ],
+      "rating": 0.0,
+      "popularity": 17.6309,
+      "overview": "Hunted by Miguel O'Hara's Spider Society and uncertain whether he can trust the friends who once stood beside him, Miles finds himself trapped in a universe where he comes face-to-face with the Prowler - an alternate version of himself who never became Spider-Man. With his father's life at stake, Miles has to find his way home and fight to change a future he refuses to believe is already written.",
+      "poster": "https://image.tmdb.org/t/p/w342/jsMslDmt9Epo7Psq1JQph6Wukm3.jpg",
+      "trailer_key": "pDFKv81BxFU",
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 71026,
+      "media_type": "tv",
+      "date": "",
+      "title": "Super Wings",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Animation",
+        "Kids"
+      ],
+      "rating": 6.3,
+      "popularity": 83.8335,
+      "overview": "An action-packed preschool series about an adorable jet plane named Jett who travels the world delivering packages to children. On every delivery, Jett encounters a new problem that the he and his friends the Super Wings must work together to solve!",
+      "poster": "https://image.tmdb.org/t/p/w342/lu2DNsIQgn1Jb6djHvrqJSUQXXl.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 256726,
+      "media_type": "tv",
+      "date": "",
+      "title": "Tantara",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Drama"
+      ],
+      "rating": 7.8,
+      "popularity": 66.6614,
+      "overview": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
+      "poster": "https://image.tmdb.org/t/p/w342/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+      "trailer_key": "jotnnMcKTBU",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/tv/256726-cheoncheonhi-ganglyeolhage/watch?locale=NL",
+        "flatrate": [
+          {
+            "provider_id": 8,
+            "provider_name": "Netflix",
+            "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+            "display_priority": 0,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 220542,
+      "media_type": "tv",
+      "date": "",
+      "title": "The Apothecary Diaries",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Drama"
+      ],
+      "rating": 8.68,
+      "popularity": 117.8216,
+      "overview": "Maomao lived a peaceful life with her apothecary father. Until one day, she's sold as a lowly servant to the emperor's palace. But she wasn't meant for a compliant life among royalty. So when imperial heirs fall ill, she decides to step in and find a cure! This catches the eye of Jinshi, a handsome palace official who promotes her. Now, she's making a name for herself solving medical mysteries!",
+      "poster": "https://image.tmdb.org/t/p/w342/sJZcy8QsOPuRPiCfoCWVB3r9Ohg.jpg",
+      "trailer_key": "3lfb_KeqdEM",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/tv/220542-yao-wu-nohitorigoto/watch?locale=NL",
+        "flatrate": [
+          {
+            "provider_id": 8,
+            "provider_name": "Netflix",
+            "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+            "display_priority": 0,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 283,
+            "provider_name": "Crunchyroll",
+            "logo_path": "/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png",
+            "display_priority": 44,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 1968,
+            "provider_name": "Crunchyroll Amazon Channel",
+            "logo_path": "/qHLLmKo7udRgiSnIASVTwP2IxfJ.png",
+            "display_priority": 54,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 1440769,
+      "media_type": "movie",
+      "date": "",
+      "title": "The Beekeeper 2",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "rating": 0.0,
+      "popularity": 13.5692,
+      "overview": "Pulled back into the fight when the Beekeeper organization goes rogue and sets its sights on controlling the government, Clay must take on the very group that made him.",
+      "poster": "https://image.tmdb.org/t/p/w342/xlutnD8qZkrZmaDVyzIRCJlrUPp.jpg",
+      "trailer_key": "5HK3wimDxBI",
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 1549,
+      "media_type": "tv",
+      "date": "",
+      "title": "WWE Friday Night SmackDown",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Reality"
+      ],
+      "rating": 7.4,
+      "popularity": 107.6622,
+      "overview": "The superstars of World Wrestling Entertainment's \"SmackDown\" brand collide each and every Friday on WWE Friday Night SmackDown.",
+      "poster": "https://image.tmdb.org/t/p/w342/nO1dO7DjG9A3FyiJWSMo0GoaKQW.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/tv/1549-wwe-friday-night-smackdown/watch?locale=NL",
+        "flatrate": [
+          {
+            "provider_id": 8,
+            "provider_name": "Netflix",
+            "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+            "display_priority": 0,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 63452,
+      "media_type": "tv",
+      "date": "",
+      "title": "Wer weiß denn sowas?",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Reality",
+        "Family"
+      ],
+      "rating": 7.4,
+      "popularity": 77.3222,
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w342/abKjah96esLWObidBcWmvKJv61E.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
     }
   ],
   "UK": [
@@ -5985,6 +6738,33 @@
       }
     },
     {
+      "tmdb_id": 107116,
+      "media_type": "tv",
+      "date": "2026-12-21",
+      "title": "Supreme God Emperor",
+      "type": "TV",
+      "platform": "Tencent Video",
+      "episode_info": "S01E668 — Episode 668",
+      "genres": [
+        "Animation",
+        "Sci-Fi & Fantasy",
+        "Drama",
+        "Action & Adventure"
+      ],
+      "rating": 7.2,
+      "popularity": 70.0814,
+      "overview": "Ten thousand years after his betrayal, Immortal King Mu Yun awakens in the body of a \"useless\" young man. With hidden alchemy skills and the Slaughter Immortal Diagram, he cures Qin Mengyao, uncovering her Ice Phoenix spirit. As their bond grows, jealous rival Dongfang Yu seeks revenge. Mu Yun embarks on a training journey—unaware assassins await their chance to strike.",
+      "poster": "https://image.tmdb.org/t/p/w342/jRVxGrTpUY1dOM1Yf5gt86YjQ46.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
       "tmdb_id": 130853,
       "media_type": "tv",
       "date": "2026-12-22",
@@ -6045,7 +6825,7 @@
       "genres": [
         "Drama"
       ],
-      "rating": 8.7,
+      "rating": 8.697,
       "popularity": 1729.527,
       "overview": "Fleeing a bloody incident in Cyprus with his friend Kadir, Eşref Tek opens Istanbul's highest-stakes secret casino to buy a $1M classic car, the last memory of his childhood love, Rüya. Crossing paths with The Orphans and facing a tough test when gambling baron Tayfun's daughter, Derin, falls in love with him, Eşref enters a major war against Istanbul's dark underworld.",
       "poster": "https://image.tmdb.org/t/p/w342/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
@@ -7539,6 +8319,593 @@
         "buy": [],
         "free": []
       }
+    },
+    {
+      "tmdb_id": 1003598,
+      "media_type": "movie",
+      "date": "",
+      "title": "Avengers: Secret Wars",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "rating": 0.0,
+      "popularity": 68.3236,
+      "overview": "An upcoming film in Phase Six of the Marvel Cinematic Universe (MCU) and the finale of The Multiverse Saga. TBA.",
+      "poster": "https://image.tmdb.org/t/p/w342/f0YBuh4hyiAheXhh4JnJWoKi9g5.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 15226,
+      "media_type": "tv",
+      "date": "",
+      "title": "C.I.D.",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Action & Adventure",
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "rating": 5.389,
+      "popularity": 242.1746,
+      "overview": "A team of dedicated men and women in the Crime Investigation Department will risk everything to solve Mumbai's toughest, most complicated crimes.",
+      "poster": "https://image.tmdb.org/t/p/w342/3UymnlLfLMKxG8OcFhSnAlnhQfZ.jpg",
+      "trailer_key": "7FzohPmliGs",
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 1434,
+      "media_type": "tv",
+      "date": "",
+      "title": "Family Guy",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Animation",
+        "Comedy"
+      ],
+      "rating": 7.418,
+      "popularity": 331.8695,
+      "overview": "Sick, twisted, politically incorrect and Freakin' Sweet animated series featuring the adventures of the dysfunctional Griffin family. Bumbling Peter and long-suffering Lois have three kids. Stewie (a brilliant but sadistic baby bent on killing his mother and taking over the world), Meg (the oldest, and is the most unpopular girl in town) and Chris (the middle kid, he's not very bright but has a passion for movies). The final member of the family is Brian - a talking dog and much more than a pet, he keeps Stewie in check whilst sipping Martinis and sorting through his own life issues.",
+      "poster": "https://image.tmdb.org/t/p/w342/3PFsEuAiyLkWsP4GG6dIV37Q6gu.jpg",
+      "trailer_key": "x-jJ41Qhqb0",
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 296244,
+      "media_type": "tv",
+      "date": "",
+      "title": "Frisco King",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Comedy"
+      ],
+      "rating": 9.3,
+      "popularity": 10.6401,
+      "overview": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
+      "poster": "https://image.tmdb.org/t/p/w342/os92rN7yuta5okrQGldDIfWDJHk.jpg",
+      "trailer_key": "s3EPaBCzwXM",
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 1288438,
+      "media_type": "movie",
+      "date": "",
+      "title": "Godzilla x Kong: Supernova",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "rating": 0.0,
+      "popularity": 12.2254,
+      "overview": "When crystalline meteors crash to Earth, rookie Monarch employee Jesse discovers they are the first sign of a far more dangerous cosmic threat. Alliances both human and Titan are tested as she convinces her superiors, including Titan veterinarian Trapper, to join forces with Godzilla and Kong against an impending global cataclysm. But when Kong is infected by an enemy hellbent on destroying Godzilla, Earth stands on the brink of annihilation.",
+      "poster": "https://image.tmdb.org/t/p/w342/te3tfcwTadbDU3sCo72fBbOgbtH.jpg",
+      "trailer_key": "7-H5jiGZeTM",
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 65701,
+      "media_type": "tv",
+      "date": "",
+      "title": "Good Mythical Morning",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Comedy"
+      ],
+      "rating": 6.887,
+      "popularity": 237.169,
+      "overview": "Two \"Internetainers\" (Rhett & Link) go far out and do the weirdest things, giving you a daily dose of casual comedy every Monday-Friday.",
+      "poster": "https://image.tmdb.org/t/p/w342/jMpBQr2aNOFAI6wsC47zsOG6qOh.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 65282,
+      "media_type": "tv",
+      "date": "",
+      "title": "Home Alone",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Reality"
+      ],
+      "rating": 7.2,
+      "popularity": 222.7026,
+      "overview": "It can be a badge of honor to be “single.” “I Live Alone” is a documentary-style South Korean reality series that follows the members of a self-formed club called Rainbow, which is comprised of  celebrities who are single and live alone.",
+      "poster": "https://image.tmdb.org/t/p/w342/1hqGagr94soBq70Lq7tPHvNmmxy.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 1458319,
+      "media_type": "movie",
+      "date": "",
+      "title": "How to Train Your Dragon 2",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Fantasy",
+        "Family",
+        "Action",
+        "Adventure"
+      ],
+      "rating": 0.0,
+      "popularity": 12.3235,
+      "overview": "Two years after Hiccup, Toothless, Astrid, and their friends united Vikings and dragons, harmony reigns on the island of Berk. Chief Stoick the Vast is now beginning to prepare Hiccup to lead, even if Hiccup himself isn’t quite sure about that plan. He would much rather be traveling the wider world with Toothless, helping to resolve human-dragon conflicts beyond Berk, and that goal will lead him to a life-changing discovery. However, a new threat is brewing. A vengeful warlord, who harbors a simmering rage toward Hiccup’s family, is building an army powerful enough to destroy the peace that Hiccup and his friends fought to create. Now, all of Berk must bring together everything they know about dragons and justice to protect the people, and dragons, they most love.",
+      "poster": "https://image.tmdb.org/t/p/w342/cCWu39xB8P5SFRCaCxgkzmxy9jE.jpg",
+      "trailer_key": "M34P44nuRRc",
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 1384758,
+      "media_type": "movie",
+      "date": "",
+      "title": "Ice Age: Boiling Point",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Family",
+        "Comedy"
+      ],
+      "rating": 0.0,
+      "popularity": 12.6749,
+      "overview": "A dinosaur-and-lava-filled madcap adventure takes Manny, Sid, Diego, Ellie, Buck, acorn-obsessed Scrat – this time joined by Baby Scrat and the enormous Jurassic Scrat – and the rest of the herd to visit never before-seen corners of the treacherous Lost World.",
+      "poster": "https://image.tmdb.org/t/p/w342/h90ZGL00jrbCIwRoQJ86xN8Wdov.jpg",
+      "trailer_key": "uYtay82EPfk",
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 65278,
+      "media_type": "tv",
+      "date": "",
+      "title": "Inkigayo",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Reality",
+        "Family"
+      ],
+      "rating": 7.5,
+      "popularity": 305.6458,
+      "overview": "The program is a weekly music show that features and introduces viewers to the most popular artists in Korea. Every week, they ask viewers to vote and select the most popular song of the week.",
+      "poster": "https://image.tmdb.org/t/p/w342/hvY5NH73JRvfJI714MF6Ja4TM3.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 273801,
+      "media_type": "tv",
+      "date": "",
+      "title": "It's Florida, Man.",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "rating": 5.5,
+      "popularity": 15.7802,
+      "overview": "This irreverent late-night comedy series brings to life unbelievable, ripped-from-the-headlines tales of the Sunshine State. Featuring interviews with everyday Floridians and playful recreations starring a rotating cast of actors and comedians, this hilarious and outrageous series sheds light on the viral, wacky, and weird.",
+      "poster": "https://image.tmdb.org/t/p/w342/yrGQwoY9XUglAlCDzsIlr3ws4pM.jpg",
+      "trailer_key": "TAkBkyTA5Eo",
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 2912,
+      "media_type": "tv",
+      "date": "",
+      "title": "Jeopardy!",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Reality",
+        "Family"
+      ],
+      "rating": 6.922,
+      "popularity": 215.5567,
+      "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
+      "poster": "https://image.tmdb.org/t/p/w342/11rWvQOEZBouD7wet0sWHwu7NDs.jpg",
+      "trailer_key": "UNiCrolP7hA",
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 1145110,
+      "media_type": "movie",
+      "date": "",
+      "title": "King",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "rating": 0.0,
+      "popularity": 17.7156,
+      "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
+      "poster": "https://image.tmdb.org/t/p/w342/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+      "trailer_key": "6AEju7_sZxg",
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 8426,
+      "media_type": "tv",
+      "date": "",
+      "title": "MTV Roadies",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Reality",
+        "Action & Adventure"
+      ],
+      "rating": 6.75,
+      "popularity": 30.5673,
+      "overview": "MTV Roadies is a youth-based popular reality television show. It is an Indian version of the original show, Road Rules. In this show, a group of contestants travel to different destinations and participate in various tasks that challenge their physical, social and mental strength.",
+      "poster": "https://image.tmdb.org/t/p/w342/fhkhgqyRL5qSsOrjxk0xzGCUNwL.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 1147572,
+      "media_type": "movie",
+      "date": "",
+      "title": "Narnia: The Magician's Nephew",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Family"
+      ],
+      "rating": 0.0,
+      "popularity": 18.5599,
+      "overview": "Two children discover a wood full of pools leading to other worlds. One takes them to a dead city beneath a dying sun, where they wake a queen who exterminated its population and accidentally bring her back to London.",
+      "poster": "https://image.tmdb.org/t/p/w342/DuNa7LRXtUKaokpMUYTQX77lE7.jpg",
+      "trailer_key": "rUDxKRL2MPU",
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 301376,
+      "media_type": "tv",
+      "date": "",
+      "title": "Páginas da Vida",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Drama"
+      ],
+      "rating": 0.0,
+      "popularity": 17.3826,
+      "overview": "Nanda dies after giving birth to twins, Francisco and Clara. Marta, the maternal grandmother, agrees to keep the boy, but gives the girl, who has Down syndrome, up for adoption. Helena, the doctor who delivers the baby, becomes attached to the child and secretly adopts her. Years later, Leo returns to Portugal and discovers he is a father. In an attempt to regain custody of the children, he relies on Marta's opportunistic support. But Helena is determined to fight him for Clara's guardianship.\n\nRemake of the Brazilian telenovela of the same name.",
+      "poster": "https://image.tmdb.org/t/p/w342/3oUZgvok5DDQEjY92ckvS9mJ52K.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 1401586,
+      "media_type": "movie",
+      "date": "",
+      "title": "Sonic the Hedgehog 4",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Comedy",
+        "Action",
+        "Family",
+        "Science Fiction"
+      ],
+      "rating": 0.0,
+      "popularity": 27.4122,
+      "overview": "Just when life in Green Hills seems back to normal, a mysterious hammer-wielding hedgehog named Amy arrives to deliver a warning; Sonic's arch nemesis Dr. Robotnik is alive and planning to rewrite history in order to rule the world. Now it's up to Sonic and his friends, along with Shadow, to embark on a high-speed thrill ride through time to stop Robotnik and his seemingly unstoppable new creation.",
+      "poster": "https://image.tmdb.org/t/p/w342/fszzCq8FHAw0Z5aTu9EuRtcpDuP.jpg",
+      "trailer_key": "lbnbHkpQRPw",
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 911916,
+      "media_type": "movie",
+      "date": "",
+      "title": "Spider-Man: Beyond the Spider-Verse",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Science Fiction"
+      ],
+      "rating": 0.0,
+      "popularity": 17.6309,
+      "overview": "Hunted by Miguel O'Hara's Spider Society and uncertain whether he can trust the friends who once stood beside him, Miles finds himself trapped in a universe where he comes face-to-face with the Prowler - an alternate version of himself who never became Spider-Man. With his father's life at stake, Miles has to find his way home and fight to change a future he refuses to believe is already written.",
+      "poster": "https://image.tmdb.org/t/p/w342/jsMslDmt9Epo7Psq1JQph6Wukm3.jpg",
+      "trailer_key": "pDFKv81BxFU",
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 71026,
+      "media_type": "tv",
+      "date": "",
+      "title": "Super Wings",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Animation",
+        "Kids"
+      ],
+      "rating": 6.3,
+      "popularity": 83.8335,
+      "overview": "An action-packed preschool series about an adorable jet plane named Jett who travels the world delivering packages to children. On every delivery, Jett encounters a new problem that the he and his friends the Super Wings must work together to solve!",
+      "poster": "https://image.tmdb.org/t/p/w342/lu2DNsIQgn1Jb6djHvrqJSUQXXl.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 256726,
+      "media_type": "tv",
+      "date": "",
+      "title": "Tantara",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Drama"
+      ],
+      "rating": 7.8,
+      "popularity": 66.6614,
+      "overview": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
+      "poster": "https://image.tmdb.org/t/p/w342/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+      "trailer_key": "jotnnMcKTBU",
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 220542,
+      "media_type": "tv",
+      "date": "",
+      "title": "The Apothecary Diaries",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Drama"
+      ],
+      "rating": 8.68,
+      "popularity": 117.8216,
+      "overview": "Maomao lived a peaceful life with her apothecary father. Until one day, she's sold as a lowly servant to the emperor's palace. But she wasn't meant for a compliant life among royalty. So when imperial heirs fall ill, she decides to step in and find a cure! This catches the eye of Jinshi, a handsome palace official who promotes her. Now, she's making a name for herself solving medical mysteries!",
+      "poster": "https://image.tmdb.org/t/p/w342/sJZcy8QsOPuRPiCfoCWVB3r9Ohg.jpg",
+      "trailer_key": "3lfb_KeqdEM",
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 1440769,
+      "media_type": "movie",
+      "date": "",
+      "title": "The Beekeeper 2",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "rating": 0.0,
+      "popularity": 13.5692,
+      "overview": "Pulled back into the fight when the Beekeeper organization goes rogue and sets its sights on controlling the government, Clay must take on the very group that made him.",
+      "poster": "https://image.tmdb.org/t/p/w342/xlutnD8qZkrZmaDVyzIRCJlrUPp.jpg",
+      "trailer_key": "5HK3wimDxBI",
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 1549,
+      "media_type": "tv",
+      "date": "",
+      "title": "WWE Friday Night SmackDown",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Reality"
+      ],
+      "rating": 7.4,
+      "popularity": 107.6622,
+      "overview": "The superstars of World Wrestling Entertainment's \"SmackDown\" brand collide each and every Friday on WWE Friday Night SmackDown.",
+      "poster": "https://image.tmdb.org/t/p/w342/nO1dO7DjG9A3FyiJWSMo0GoaKQW.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 63452,
+      "media_type": "tv",
+      "date": "",
+      "title": "Wer weiß denn sowas?",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Reality",
+        "Family"
+      ],
+      "rating": 7.4,
+      "popularity": 77.3222,
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w342/abKjah96esLWObidBcWmvKJv61E.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
     }
   ],
   "US": [
@@ -7667,6 +9034,118 @@
             "provider_name": "Fandango At Home",
             "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
             "display_priority": 42,
+            "affiliate_url": null
+          }
+        ],
+        "buy": [
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+            "display_priority": 11,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+            "display_priority": 12,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 3,
+            "provider_name": "Google Play Movies",
+            "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+            "display_priority": 25,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 192,
+            "provider_name": "YouTube",
+            "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+            "display_priority": 26,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 7,
+            "provider_name": "Fandango At Home",
+            "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+            "display_priority": 42,
+            "affiliate_url": null
+          }
+        ],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 299534,
+      "media_type": "movie",
+      "date": "2026-09-25",
+      "title": "Avengers: Endgame",
+      "type": "CINEMA",
+      "platform": "Avengers Endgame: Encore",
+      "genres": [
+        "Adventure",
+        "Science Fiction",
+        "Action"
+      ],
+      "rating": 8.245,
+      "popularity": 58.4985,
+      "overview": "After the devastating events of Avengers: Infinity War, the universe is in ruins due to the efforts of the Mad Titan, Thanos. With the help of remaining allies, the Avengers must assemble once more in order to undo Thanos' actions and restore order to the universe once and for all, no matter what consequences may be in store.",
+      "poster": "https://image.tmdb.org/t/p/w342/jtDv3lCnST0fZRvdYFwR5CVwK2x.jpg",
+      "trailer_key": "L2NAh3CIdig",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/movie/299534-avengers-endgame/watch?locale=US",
+        "flatrate": [
+          {
+            "provider_id": 337,
+            "provider_name": "Disney Plus",
+            "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+            "display_priority": 8,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 257,
+            "provider_name": "fuboTV",
+            "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+            "display_priority": 13,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 123,
+            "provider_name": "FXNow",
+            "logo_path": "/a7ZF6Ng3d6KDMylLUMH1OjAeTqW.png",
+            "display_priority": 47,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+            "display_priority": 11,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+            "display_priority": 12,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 3,
+            "provider_name": "Google Play Movies",
+            "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+            "display_priority": 25,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 192,
+            "provider_name": "YouTube",
+            "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+            "display_priority": 26,
             "affiliate_url": null
           }
         ],
@@ -8576,6 +10055,103 @@
             "provider_name": "Fandango At Home",
             "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
             "display_priority": 42,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 538,
+            "provider_name": "Plex",
+            "logo_path": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+            "display_priority": 130,
+            "affiliate_url": null
+          }
+        ],
+        "buy": [
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+            "display_priority": 11,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+            "display_priority": 12,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 3,
+            "provider_name": "Google Play Movies",
+            "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+            "display_priority": 25,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 192,
+            "provider_name": "YouTube",
+            "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+            "display_priority": 26,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 7,
+            "provider_name": "Fandango At Home",
+            "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+            "display_priority": 42,
+            "affiliate_url": null
+          }
+        ],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 969681,
+      "media_type": "movie",
+      "date": "2026-10-06",
+      "title": "Spider-Man: Brand New Day",
+      "type": "VOD",
+      "platform": "Digital / VOD",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "rating": 8.411,
+      "popularity": 227.732,
+      "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
+      "poster": "https://image.tmdb.org/t/p/w342/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+      "trailer_key": "P3uI5sLosKU",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=US",
+        "flatrate": [],
+        "rent": [
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+            "display_priority": 11,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+            "display_priority": 12,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 7,
+            "provider_name": "Fandango At Home",
+            "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+            "display_priority": 42,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 331,
+            "provider_name": "FlixFling",
+            "logo_path": "/hkw2s2Su8EyifB9EbbQP64Fj1xA.png",
+            "display_priority": 100,
             "affiliate_url": null
           },
           {
@@ -10173,7 +11749,7 @@
         "Thriller",
         "Science Fiction"
       ],
-      "rating": 7.725,
+      "rating": 7.726,
       "popularity": 143.6291,
       "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
       "poster": "https://image.tmdb.org/t/p/w342/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
@@ -10581,7 +12157,7 @@
         "Fantasy",
         "Adventure"
       ],
-      "rating": 8.3,
+      "rating": 8.259,
       "popularity": 80.275,
       "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
       "poster": "https://image.tmdb.org/t/p/w342/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
@@ -11595,6 +13171,62 @@
       }
     },
     {
+      "tmdb_id": 1481600,
+      "media_type": "movie",
+      "date": "2026-11-03",
+      "title": "Operation Kabul",
+      "type": "VOD",
+      "platform": "Digital / VOD",
+      "genres": [
+        "Action",
+        "History",
+        "Drama",
+        "War"
+      ],
+      "rating": 6.7,
+      "popularity": 75.4275,
+      "overview": "A Hungarian doctor's story intertwines with soldiers' sacrificial fight and desperate refugees' escape from a war-torn city.",
+      "poster": "https://image.tmdb.org/t/p/w342/p7OeCkNKNjaTvQud5YV1jdIqiwK.jpg",
+      "trailer_key": "N7Gu6GUfazA",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/movie/1481600-sarkanyok-kabul-felett/watch?locale=US",
+        "flatrate": [],
+        "rent": [
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+            "display_priority": 11,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 7,
+            "provider_name": "Fandango At Home",
+            "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+            "display_priority": 42,
+            "affiliate_url": null
+          }
+        ],
+        "buy": [
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+            "display_priority": 11,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 7,
+            "provider_name": "Fandango At Home",
+            "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+            "display_priority": 42,
+            "affiliate_url": null
+          }
+        ],
+        "free": []
+      }
+    },
+    {
       "tmdb_id": 1375441,
       "media_type": "movie",
       "date": "2026-11-03",
@@ -12277,7 +13909,7 @@
         "Adventure",
         "Fantasy"
       ],
-      "rating": 7.4,
+      "rating": 7.366,
       "popularity": 100.6797,
       "overview": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
       "poster": "https://image.tmdb.org/t/p/w342/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
@@ -12490,7 +14122,7 @@
         "Drama",
         "History"
       ],
-      "rating": 8.139,
+      "rating": 8.138,
       "popularity": 89.2159,
       "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
       "poster": "https://image.tmdb.org/t/p/w342/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
@@ -13380,6 +15012,118 @@
       }
     },
     {
+      "tmdb_id": 299534,
+      "media_type": "movie",
+      "date": "2026-11-13",
+      "title": "Avengers: Endgame",
+      "type": "VOD",
+      "platform": "Disney+",
+      "genres": [
+        "Adventure",
+        "Science Fiction",
+        "Action"
+      ],
+      "rating": 8.245,
+      "popularity": 58.4985,
+      "overview": "After the devastating events of Avengers: Infinity War, the universe is in ruins due to the efforts of the Mad Titan, Thanos. With the help of remaining allies, the Avengers must assemble once more in order to undo Thanos' actions and restore order to the universe once and for all, no matter what consequences may be in store.",
+      "poster": "https://image.tmdb.org/t/p/w342/jtDv3lCnST0fZRvdYFwR5CVwK2x.jpg",
+      "trailer_key": "L2NAh3CIdig",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/movie/299534-avengers-endgame/watch?locale=US",
+        "flatrate": [
+          {
+            "provider_id": 337,
+            "provider_name": "Disney Plus",
+            "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+            "display_priority": 8,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 257,
+            "provider_name": "fuboTV",
+            "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+            "display_priority": 13,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 123,
+            "provider_name": "FXNow",
+            "logo_path": "/a7ZF6Ng3d6KDMylLUMH1OjAeTqW.png",
+            "display_priority": 47,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+            "display_priority": 11,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+            "display_priority": 12,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 3,
+            "provider_name": "Google Play Movies",
+            "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+            "display_priority": 25,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 192,
+            "provider_name": "YouTube",
+            "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+            "display_priority": 26,
+            "affiliate_url": null
+          }
+        ],
+        "buy": [
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+            "display_priority": 11,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+            "display_priority": 12,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 3,
+            "provider_name": "Google Play Movies",
+            "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+            "display_priority": 25,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 192,
+            "provider_name": "YouTube",
+            "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+            "display_priority": 26,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 7,
+            "provider_name": "Fandango At Home",
+            "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+            "display_priority": 42,
+            "affiliate_url": null
+          }
+        ],
+        "free": []
+      }
+    },
+    {
       "tmdb_id": 1733518,
       "media_type": "movie",
       "date": "2026-11-13",
@@ -13439,6 +15183,305 @@
         "flatrate": [],
         "rent": [],
         "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 438631,
+      "media_type": "movie",
+      "date": "2026-11-13",
+      "title": "Dune",
+      "type": "CINEMA",
+      "platform": "IMAX re-release",
+      "genres": [
+        "Science Fiction",
+        "Adventure"
+      ],
+      "rating": 7.789,
+      "popularity": 96.2404,
+      "overview": "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence - a commodity capable of unlocking humanity's greatest potential - only those who can conquer their fear will survive.",
+      "poster": "https://image.tmdb.org/t/p/w342/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
+      "trailer_key": "w0HgHet0sxg",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/movie/438631-dune/watch?locale=US",
+        "flatrate": [
+          {
+            "provider_id": 1825,
+            "provider_name": "HBO Max Amazon Channel",
+            "logo_path": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png",
+            "display_priority": 15,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2528,
+            "provider_name": "YouTube TV",
+            "logo_path": "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png",
+            "display_priority": 43,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 363,
+            "provider_name": "TNT",
+            "logo_path": "/6cgMswJ1yXtJLP1uJhM476h2WTH.png",
+            "display_priority": 105,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 506,
+            "provider_name": "TBS",
+            "logo_path": "/8MX4rbkjJUf2NMb2ZVwHq0IATJf.png",
+            "display_priority": 121,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 507,
+            "provider_name": "tru TV",
+            "logo_path": "/sksAwn7y5P55CNGZ2znVuwLNM8S.png",
+            "display_priority": 127,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 1899,
+            "provider_name": "HBO Max",
+            "logo_path": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+            "display_priority": 156,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+            "display_priority": 11,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+            "display_priority": 12,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 3,
+            "provider_name": "Google Play Movies",
+            "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+            "display_priority": 25,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 192,
+            "provider_name": "YouTube",
+            "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+            "display_priority": 26,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 7,
+            "provider_name": "Fandango At Home",
+            "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+            "display_priority": 42,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 538,
+            "provider_name": "Plex",
+            "logo_path": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+            "display_priority": 130,
+            "affiliate_url": null
+          }
+        ],
+        "buy": [
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+            "display_priority": 11,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+            "display_priority": 12,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 3,
+            "provider_name": "Google Play Movies",
+            "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+            "display_priority": 25,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 192,
+            "provider_name": "YouTube",
+            "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+            "display_priority": 26,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 7,
+            "provider_name": "Fandango At Home",
+            "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+            "display_priority": 42,
+            "affiliate_url": null
+          }
+        ],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 693134,
+      "media_type": "movie",
+      "date": "2026-11-13",
+      "title": "Dune: Part Two",
+      "type": "CINEMA",
+      "platform": "IMAX re-release",
+      "genres": [
+        "Science Fiction",
+        "Adventure"
+      ],
+      "rating": 8.143,
+      "popularity": 110.4926,
+      "overview": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
+      "poster": "https://image.tmdb.org/t/p/w342/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
+      "trailer_key": "U2Qp5pL3ovA",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/movie/693134-dune-part-two/watch?locale=US",
+        "flatrate": [
+          {
+            "provider_id": 1825,
+            "provider_name": "HBO Max Amazon Channel",
+            "logo_path": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png",
+            "display_priority": 15,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2528,
+            "provider_name": "YouTube TV",
+            "logo_path": "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png",
+            "display_priority": 43,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 363,
+            "provider_name": "TNT",
+            "logo_path": "/6cgMswJ1yXtJLP1uJhM476h2WTH.png",
+            "display_priority": 105,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 506,
+            "provider_name": "TBS",
+            "logo_path": "/8MX4rbkjJUf2NMb2ZVwHq0IATJf.png",
+            "display_priority": 121,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 507,
+            "provider_name": "tru TV",
+            "logo_path": "/sksAwn7y5P55CNGZ2znVuwLNM8S.png",
+            "display_priority": 127,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 1899,
+            "provider_name": "HBO Max",
+            "logo_path": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+            "display_priority": 156,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+            "display_priority": 11,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+            "display_priority": 12,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 3,
+            "provider_name": "Google Play Movies",
+            "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+            "display_priority": 25,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 192,
+            "provider_name": "YouTube",
+            "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+            "display_priority": 26,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 7,
+            "provider_name": "Fandango At Home",
+            "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+            "display_priority": 42,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 486,
+            "provider_name": "Spectrum On Demand",
+            "logo_path": "/6qPtM96UZkt3Bu4ZFPsDeHFWUZ2.png",
+            "display_priority": 125,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 538,
+            "provider_name": "Plex",
+            "logo_path": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+            "display_priority": 130,
+            "affiliate_url": null
+          }
+        ],
+        "buy": [
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+            "display_priority": 11,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+            "display_priority": 12,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 3,
+            "provider_name": "Google Play Movies",
+            "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+            "display_priority": 25,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 192,
+            "provider_name": "YouTube",
+            "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+            "display_priority": 26,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 7,
+            "provider_name": "Fandango At Home",
+            "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+            "display_priority": 42,
+            "affiliate_url": null
+          }
+        ],
         "free": []
       }
     },
@@ -13592,7 +15635,7 @@
         "Drama",
         "History"
       ],
-      "rating": 8.139,
+      "rating": 8.138,
       "popularity": 89.2159,
       "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
       "poster": "https://image.tmdb.org/t/p/w342/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
@@ -14118,6 +16161,128 @@
       }
     },
     {
+      "tmdb_id": 1368337,
+      "media_type": "movie",
+      "date": "2026-11-17",
+      "title": "The Odyssey",
+      "type": "VOD",
+      "platform": "Digital / VOD",
+      "genres": [
+        "Adventure",
+        "Action",
+        "Fantasy"
+      ],
+      "rating": 8.044,
+      "popularity": 137.5197,
+      "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+      "poster": "https://image.tmdb.org/t/p/w342/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+      "trailer_key": "AyIZ9tiiN8I",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/movie/1368337-the-odyssey/watch?locale=US",
+        "flatrate": [],
+        "rent": [],
+        "buy": [
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+            "display_priority": 11,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+            "display_priority": 12,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 3,
+            "provider_name": "Google Play Movies",
+            "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+            "display_priority": 25,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 192,
+            "provider_name": "YouTube",
+            "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+            "display_priority": 26,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 7,
+            "provider_name": "Fandango At Home",
+            "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+            "display_priority": 42,
+            "affiliate_url": null
+          }
+        ],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 1368337,
+      "media_type": "movie",
+      "date": "2026-11-17",
+      "title": "The Odyssey",
+      "type": "BLURAY",
+      "platform": "4K Ultra HD / Blu-ray / DVD",
+      "genres": [
+        "Adventure",
+        "Action",
+        "Fantasy"
+      ],
+      "rating": 8.044,
+      "popularity": 137.5197,
+      "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+      "poster": "https://image.tmdb.org/t/p/w342/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+      "trailer_key": "AyIZ9tiiN8I",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/movie/1368337-the-odyssey/watch?locale=US",
+        "flatrate": [],
+        "rent": [],
+        "buy": [
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+            "display_priority": 11,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+            "display_priority": 12,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 3,
+            "provider_name": "Google Play Movies",
+            "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+            "display_priority": 25,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 192,
+            "provider_name": "YouTube",
+            "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+            "display_priority": 26,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 7,
+            "provider_name": "Fandango At Home",
+            "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+            "display_priority": 42,
+            "affiliate_url": null
+          }
+        ],
+        "free": []
+      }
+    },
+    {
       "tmdb_id": 1473148,
       "media_type": "movie",
       "date": "2026-11-18",
@@ -14347,7 +16512,7 @@
         "Drama",
         "History"
       ],
-      "rating": 8.139,
+      "rating": 8.138,
       "popularity": 89.2159,
       "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
       "poster": "https://image.tmdb.org/t/p/w342/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
@@ -14561,7 +16726,7 @@
         "Action",
         "Adventure"
       ],
-      "rating": 7.6,
+      "rating": 7.576,
       "popularity": 143.6439,
       "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
       "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
@@ -16434,6 +18599,103 @@
       }
     },
     {
+      "tmdb_id": 969681,
+      "media_type": "movie",
+      "date": "2026-12-04",
+      "title": "Spider-Man: Brand New Day",
+      "type": "CINEMA",
+      "platform": "Extended version",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "rating": 8.411,
+      "popularity": 227.732,
+      "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
+      "poster": "https://image.tmdb.org/t/p/w342/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+      "trailer_key": "P3uI5sLosKU",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=US",
+        "flatrate": [],
+        "rent": [
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+            "display_priority": 11,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+            "display_priority": 12,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 7,
+            "provider_name": "Fandango At Home",
+            "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+            "display_priority": 42,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 331,
+            "provider_name": "FlixFling",
+            "logo_path": "/hkw2s2Su8EyifB9EbbQP64Fj1xA.png",
+            "display_priority": 100,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 538,
+            "provider_name": "Plex",
+            "logo_path": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+            "display_priority": 130,
+            "affiliate_url": null
+          }
+        ],
+        "buy": [
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+            "display_priority": 11,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+            "display_priority": 12,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 3,
+            "provider_name": "Google Play Movies",
+            "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+            "display_priority": 25,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 192,
+            "provider_name": "YouTube",
+            "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+            "display_priority": 26,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 7,
+            "provider_name": "Fandango At Home",
+            "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+            "display_priority": 42,
+            "affiliate_url": null
+          }
+        ],
+        "free": []
+      }
+    },
+    {
       "tmdb_id": 1379537,
       "media_type": "movie",
       "date": "2026-12-04",
@@ -16541,7 +18803,7 @@
         "Thriller",
         "Science Fiction"
       ],
-      "rating": 7.725,
+      "rating": 7.726,
       "popularity": 143.6291,
       "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
       "poster": "https://image.tmdb.org/t/p/w342/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
@@ -16866,7 +19128,7 @@
         "Fantasy",
         "Adventure"
       ],
-      "rating": 8.3,
+      "rating": 8.259,
       "popularity": 80.275,
       "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
       "poster": "https://image.tmdb.org/t/p/w342/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
@@ -17225,7 +19487,7 @@
       "genres": [
         "Comedy"
       ],
-      "rating": 6.121,
+      "rating": 6.124,
       "popularity": 164.6193,
       "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
       "poster": "https://image.tmdb.org/t/p/w342/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
@@ -17507,7 +19769,7 @@
         "Thriller",
         "Crime"
       ],
-      "rating": 7.942,
+      "rating": 7.935,
       "popularity": 165.5627,
       "overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
       "poster": "https://image.tmdb.org/t/p/w342/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
@@ -17891,7 +20153,7 @@
         "Drama",
         "History"
       ],
-      "rating": 8.139,
+      "rating": 8.138,
       "popularity": 89.2159,
       "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
       "poster": "https://image.tmdb.org/t/p/w342/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
@@ -18202,6 +20464,103 @@
             "provider_name": "Fandango At Home",
             "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
             "display_priority": 42,
+            "affiliate_url": null
+          }
+        ],
+        "buy": [
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+            "display_priority": 11,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+            "display_priority": 12,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 3,
+            "provider_name": "Google Play Movies",
+            "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+            "display_priority": 25,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 192,
+            "provider_name": "YouTube",
+            "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+            "display_priority": 26,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 7,
+            "provider_name": "Fandango At Home",
+            "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+            "display_priority": 42,
+            "affiliate_url": null
+          }
+        ],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 969681,
+      "media_type": "movie",
+      "date": "2026-12-15",
+      "title": "Spider-Man: Brand New Day",
+      "type": "BLURAY",
+      "platform": "4K Ultra HD / Blu-ray / DVD",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "rating": 8.411,
+      "popularity": 227.732,
+      "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
+      "poster": "https://image.tmdb.org/t/p/w342/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+      "trailer_key": "P3uI5sLosKU",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=US",
+        "flatrate": [],
+        "rent": [
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+            "display_priority": 11,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+            "display_priority": 12,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 7,
+            "provider_name": "Fandango At Home",
+            "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+            "display_priority": 42,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 331,
+            "provider_name": "FlixFling",
+            "logo_path": "/hkw2s2Su8EyifB9EbbQP64Fj1xA.png",
+            "display_priority": 100,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 538,
+            "provider_name": "Plex",
+            "logo_path": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+            "display_priority": 130,
             "affiliate_url": null
           }
         ],
@@ -18655,7 +21014,7 @@
         "Action",
         "Adventure"
       ],
-      "rating": 6.732,
+      "rating": 6.727,
       "popularity": 1623.595,
       "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
       "poster": "https://image.tmdb.org/t/p/w342/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
@@ -18679,7 +21038,7 @@
         "Science Fiction",
         "Adventure"
       ],
-      "rating": 7.289,
+      "rating": 7.28,
       "popularity": 384.7677,
       "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
       "poster": "https://image.tmdb.org/t/p/w342/glt0v4I89rMWstDNCaFXc5SNyO1.jpg",
@@ -19836,6 +22195,41 @@
       }
     },
     {
+      "tmdb_id": 107116,
+      "media_type": "tv",
+      "date": "2026-12-21",
+      "title": "Supreme God Emperor",
+      "type": "TV",
+      "platform": "Tencent Video",
+      "episode_info": "S01E668 — Episode 668",
+      "genres": [
+        "Animation",
+        "Sci-Fi & Fantasy",
+        "Drama",
+        "Action & Adventure"
+      ],
+      "rating": 7.2,
+      "popularity": 70.0814,
+      "overview": "Ten thousand years after his betrayal, Immortal King Mu Yun awakens in the body of a \"useless\" young man. With hidden alchemy skills and the Slaughter Immortal Diagram, he cures Qin Mengyao, uncovering her Ice Phoenix spirit. As their bond grows, jealous rival Dongfang Yu seeks revenge. Mu Yun embarks on a training journey—unaware assassins await their chance to strike.",
+      "poster": "https://image.tmdb.org/t/p/w342/jRVxGrTpUY1dOM1Yf5gt86YjQ46.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/tv/107116-wu-shang-shen-di/watch?locale=US",
+        "flatrate": [
+          {
+            "provider_id": 623,
+            "provider_name": "Tencent Video",
+            "logo_path": "/oxcvMEkpFb1x4I2xQuRH1yxuJoA.png",
+            "display_priority": 382,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
       "tmdb_id": 130853,
       "media_type": "tv",
       "date": "2026-12-22",
@@ -20031,7 +22425,7 @@
       "genres": [
         "Drama"
       ],
-      "rating": 8.7,
+      "rating": 8.697,
       "popularity": 1729.527,
       "overview": "Fleeing a bloody incident in Cyprus with his friend Kadir, Eşref Tek opens Istanbul's highest-stakes secret casino to buy a $1M classic car, the last memory of his childhood love, Rüya. Crossing paths with The Orphans and facing a tough test when gambling baron Tayfun's daughter, Derin, falls in love with him, Eşref enters a major war against Istanbul's dark underworld.",
       "poster": "https://image.tmdb.org/t/p/w342/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
@@ -21308,6 +23702,103 @@
             "provider_name": "Fandango At Home",
             "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
             "display_priority": 42,
+            "affiliate_url": null
+          }
+        ],
+        "buy": [
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+            "display_priority": 11,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+            "display_priority": 12,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 3,
+            "provider_name": "Google Play Movies",
+            "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+            "display_priority": 25,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 192,
+            "provider_name": "YouTube",
+            "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+            "display_priority": 26,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 7,
+            "provider_name": "Fandango At Home",
+            "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+            "display_priority": 42,
+            "affiliate_url": null
+          }
+        ],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 969681,
+      "media_type": "movie",
+      "date": "2026-12-29",
+      "title": "Spider-Man: Brand New Day",
+      "type": "VOD",
+      "platform": "Netflix",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "rating": 8.411,
+      "popularity": 227.732,
+      "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
+      "poster": "https://image.tmdb.org/t/p/w342/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+      "trailer_key": "P3uI5sLosKU",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=US",
+        "flatrate": [],
+        "rent": [
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+            "display_priority": 11,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+            "display_priority": 12,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 7,
+            "provider_name": "Fandango At Home",
+            "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+            "display_priority": 42,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 331,
+            "provider_name": "FlixFling",
+            "logo_path": "/hkw2s2Su8EyifB9EbbQP64Fj1xA.png",
+            "display_priority": 100,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 538,
+            "provider_name": "Plex",
+            "logo_path": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+            "display_priority": 130,
             "affiliate_url": null
           }
         ],
@@ -22835,7 +25326,7 @@
         "Thriller",
         "Science Fiction"
       ],
-      "rating": 7.725,
+      "rating": 7.726,
       "popularity": 143.6291,
       "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
       "poster": "https://image.tmdb.org/t/p/w342/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
@@ -23228,7 +25719,7 @@
         "Fantasy",
         "Adventure"
       ],
-      "rating": 8.3,
+      "rating": 8.259,
       "popularity": 80.275,
       "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
       "poster": "https://image.tmdb.org/t/p/w342/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
@@ -26368,6 +28859,738 @@
         "buy": [],
         "free": []
       }
+    },
+    {
+      "tmdb_id": 15226,
+      "media_type": "tv",
+      "date": "",
+      "title": "C.I.D.",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Action & Adventure",
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "rating": 5.389,
+      "popularity": 242.1746,
+      "overview": "A team of dedicated men and women in the Crime Investigation Department will risk everything to solve Mumbai's toughest, most complicated crimes.",
+      "poster": "https://image.tmdb.org/t/p/w342/3UymnlLfLMKxG8OcFhSnAlnhQfZ.jpg",
+      "trailer_key": "7FzohPmliGs",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/tv/15226-siaidi/watch?locale=US",
+        "flatrate": [
+          {
+            "provider_id": 8,
+            "provider_name": "Netflix",
+            "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+            "display_priority": 2,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 1434,
+      "media_type": "tv",
+      "date": "",
+      "title": "Family Guy",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Animation",
+        "Comedy"
+      ],
+      "rating": 7.418,
+      "popularity": 331.8695,
+      "overview": "Sick, twisted, politically incorrect and Freakin' Sweet animated series featuring the adventures of the dysfunctional Griffin family. Bumbling Peter and long-suffering Lois have three kids. Stewie (a brilliant but sadistic baby bent on killing his mother and taking over the world), Meg (the oldest, and is the most unpopular girl in town) and Chris (the middle kid, he's not very bright but has a passion for movies). The final member of the family is Brian - a talking dog and much more than a pet, he keeps Stewie in check whilst sipping Martinis and sorting through his own life issues.",
+      "poster": "https://image.tmdb.org/t/p/w342/3PFsEuAiyLkWsP4GG6dIV37Q6gu.jpg",
+      "trailer_key": "x-jJ41Qhqb0",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/tv/1434-family-guy/watch?locale=US",
+        "flatrate": [
+          {
+            "provider_id": 15,
+            "provider_name": "Hulu",
+            "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+            "display_priority": 9,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 257,
+            "provider_name": "fuboTV",
+            "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+            "display_priority": 13,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2528,
+            "provider_name": "YouTube TV",
+            "logo_path": "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png",
+            "display_priority": 43,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 123,
+            "provider_name": "FXNow",
+            "logo_path": "/a7ZF6Ng3d6KDMylLUMH1OjAeTqW.png",
+            "display_priority": 47,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 318,
+            "provider_name": "Adult Swim",
+            "logo_path": "/lEboSJfLzmtWaoLsms0jYBxYqka.png",
+            "display_priority": 98,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2554,
+            "provider_name": "FOX One Amazon Channel",
+            "logo_path": "/b3KR9gzy7QkvLNyNzUROavLpsrq.png",
+            "display_priority": 341,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2545,
+            "provider_name": "FOX One",
+            "logo_path": "/4ZP1ns91pBkc90BOGmLBFKWeta1.png",
+            "display_priority": 342,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [],
+        "buy": [
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+            "display_priority": 11,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+            "display_priority": 12,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 3,
+            "provider_name": "Google Play Movies",
+            "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+            "display_priority": 25,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 7,
+            "provider_name": "Fandango At Home",
+            "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+            "display_priority": 42,
+            "affiliate_url": null
+          }
+        ],
+        "free": [
+          {
+            "provider_id": 9,
+            "provider_name": "Amazon Prime Video",
+            "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+            "display_priority": 6,
+            "affiliate_url": null
+          }
+        ]
+      }
+    },
+    {
+      "tmdb_id": 296244,
+      "media_type": "tv",
+      "date": "",
+      "title": "Frisco King",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Comedy"
+      ],
+      "rating": 9.3,
+      "popularity": 10.6401,
+      "overview": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
+      "poster": "https://image.tmdb.org/t/p/w342/os92rN7yuta5okrQGldDIfWDJHk.jpg",
+      "trailer_key": "s3EPaBCzwXM",
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 65701,
+      "media_type": "tv",
+      "date": "",
+      "title": "Good Mythical Morning",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Comedy"
+      ],
+      "rating": 6.887,
+      "popularity": 237.169,
+      "overview": "Two \"Internetainers\" (Rhett & Link) go far out and do the weirdest things, giving you a daily dose of casual comedy every Monday-Friday.",
+      "poster": "https://image.tmdb.org/t/p/w342/jMpBQr2aNOFAI6wsC47zsOG6qOh.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/tv/65701-good-mythical-morning/watch?locale=US",
+        "flatrate": [
+          {
+            "provider_id": 8,
+            "provider_name": "Netflix",
+            "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+            "display_priority": 2,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 188,
+            "provider_name": "YouTube Premium",
+            "logo_path": "/eWHpKZihdiY617s5LipWJWvN28U.png",
+            "display_priority": 38,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 1796,
+            "provider_name": "Netflix Standard with Ads",
+            "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+            "display_priority": 155,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 65282,
+      "media_type": "tv",
+      "date": "",
+      "title": "Home Alone",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Reality"
+      ],
+      "rating": 7.2,
+      "popularity": 222.7026,
+      "overview": "It can be a badge of honor to be “single.” “I Live Alone” is a documentary-style South Korean reality series that follows the members of a self-formed club called Rainbow, which is comprised of  celebrities who are single and live alone.",
+      "poster": "https://image.tmdb.org/t/p/w342/1hqGagr94soBq70Lq7tPHvNmmxy.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/tv/65282-na-honja-sanda/watch?locale=US",
+        "flatrate": [
+          {
+            "provider_id": 344,
+            "provider_name": "Rakuten Viki",
+            "logo_path": "/AoNsevRecTdVv4xQEf1oLRGO2yh.png",
+            "display_priority": 102,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 575,
+            "provider_name": "OnDemandKorea",
+            "logo_path": "/t4tushezwJkXCposaC73oZTwF5a.png",
+            "display_priority": 140,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2413,
+            "provider_name": "Kocowa Amazon Channel",
+            "logo_path": "/aH7G4UQLcj4DQwK5mVhXfVTUzR2.png",
+            "display_priority": 265,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 464,
+            "provider_name": "Kocowa",
+            "logo_path": "/tUXhi1QnIhdoPOTFUKKTrshUuiV.png",
+            "display_priority": 331,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 65278,
+      "media_type": "tv",
+      "date": "",
+      "title": "Inkigayo",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Reality",
+        "Family"
+      ],
+      "rating": 7.5,
+      "popularity": 305.6458,
+      "overview": "The program is a weekly music show that features and introduces viewers to the most popular artists in Korea. Every week, they ask viewers to vote and select the most popular song of the week.",
+      "poster": "https://image.tmdb.org/t/p/w342/hvY5NH73JRvfJI714MF6Ja4TM3.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/tv/65278-sbs/watch?locale=US",
+        "flatrate": [
+          {
+            "provider_id": 575,
+            "provider_name": "OnDemandKorea",
+            "logo_path": "/t4tushezwJkXCposaC73oZTwF5a.png",
+            "display_priority": 140,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2413,
+            "provider_name": "Kocowa Amazon Channel",
+            "logo_path": "/aH7G4UQLcj4DQwK5mVhXfVTUzR2.png",
+            "display_priority": 265,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 464,
+            "provider_name": "Kocowa",
+            "logo_path": "/tUXhi1QnIhdoPOTFUKKTrshUuiV.png",
+            "display_priority": 331,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 273801,
+      "media_type": "tv",
+      "date": "",
+      "title": "It's Florida, Man.",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "rating": 5.5,
+      "popularity": 15.7802,
+      "overview": "This irreverent late-night comedy series brings to life unbelievable, ripped-from-the-headlines tales of the Sunshine State. Featuring interviews with everyday Floridians and playful recreations starring a rotating cast of actors and comedians, this hilarious and outrageous series sheds light on the viral, wacky, and weird.",
+      "poster": "https://image.tmdb.org/t/p/w342/yrGQwoY9XUglAlCDzsIlr3ws4pM.jpg",
+      "trailer_key": "TAkBkyTA5Eo",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/tv/273801-it-s-florida-man/watch?locale=US",
+        "flatrate": [
+          {
+            "provider_id": 1825,
+            "provider_name": "HBO Max Amazon Channel",
+            "logo_path": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png",
+            "display_priority": 15,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 1899,
+            "provider_name": "HBO Max",
+            "logo_path": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+            "display_priority": 156,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [],
+        "buy": [
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+            "display_priority": 11,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+            "display_priority": 12,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 3,
+            "provider_name": "Google Play Movies",
+            "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+            "display_priority": 25,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 7,
+            "provider_name": "Fandango At Home",
+            "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+            "display_priority": 42,
+            "affiliate_url": null
+          }
+        ],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 2912,
+      "media_type": "tv",
+      "date": "",
+      "title": "Jeopardy!",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Reality",
+        "Family"
+      ],
+      "rating": 6.922,
+      "popularity": 215.5567,
+      "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
+      "poster": "https://image.tmdb.org/t/p/w342/11rWvQOEZBouD7wet0sWHwu7NDs.jpg",
+      "trailer_key": "UNiCrolP7hA",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/tv/2912-jeopardy/watch?locale=US",
+        "flatrate": [
+          {
+            "provider_id": 15,
+            "provider_name": "Hulu",
+            "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+            "display_priority": 9,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2383,
+            "provider_name": "Philo",
+            "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+            "display_priority": 22,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 387,
+            "provider_name": "Peacock Premium Plus",
+            "logo_path": "/yrEwyMzEKdqAoGhaWUARtIxByol.png",
+            "display_priority": 216,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 8426,
+      "media_type": "tv",
+      "date": "",
+      "title": "MTV Roadies",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Reality",
+        "Action & Adventure"
+      ],
+      "rating": 6.75,
+      "popularity": 30.5673,
+      "overview": "MTV Roadies is a youth-based popular reality television show. It is an Indian version of the original show, Road Rules. In this show, a group of contestants travel to different destinations and participate in various tasks that challenge their physical, social and mental strength.",
+      "poster": "https://image.tmdb.org/t/p/w342/fhkhgqyRL5qSsOrjxk0xzGCUNwL.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 301376,
+      "media_type": "tv",
+      "date": "",
+      "title": "Páginas da Vida",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Drama"
+      ],
+      "rating": 0.0,
+      "popularity": 17.3826,
+      "overview": "Nanda dies after giving birth to twins, Francisco and Clara. Marta, the maternal grandmother, agrees to keep the boy, but gives the girl, who has Down syndrome, up for adoption. Helena, the doctor who delivers the baby, becomes attached to the child and secretly adopts her. Years later, Leo returns to Portugal and discovers he is a father. In an attempt to regain custody of the children, he relies on Marta's opportunistic support. But Helena is determined to fight him for Clara's guardianship.\n\nRemake of the Brazilian telenovela of the same name.",
+      "poster": "https://image.tmdb.org/t/p/w342/3oUZgvok5DDQEjY92ckvS9mJ52K.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 71026,
+      "media_type": "tv",
+      "date": "",
+      "title": "Super Wings",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Animation",
+        "Kids"
+      ],
+      "rating": 6.3,
+      "popularity": 83.8335,
+      "overview": "An action-packed preschool series about an adorable jet plane named Jett who travels the world delivering packages to children. On every delivery, Jett encounters a new problem that the he and his friends the Super Wings must work together to solve!",
+      "poster": "https://image.tmdb.org/t/p/w342/lu2DNsIQgn1Jb6djHvrqJSUQXXl.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/tv/71026-chuldong-syupeowingseu/watch?locale=US",
+        "flatrate": [
+          {
+            "provider_id": 9,
+            "provider_name": "Amazon Prime Video",
+            "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+            "display_priority": 6,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2100,
+            "provider_name": "Amazon Prime Video with Ads",
+            "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+            "display_priority": 204,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [],
+        "buy": [
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+            "display_priority": 11,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+            "display_priority": 12,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 3,
+            "provider_name": "Google Play Movies",
+            "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+            "display_priority": 25,
+            "affiliate_url": null
+          }
+        ],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 256726,
+      "media_type": "tv",
+      "date": "",
+      "title": "Tantara",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Drama"
+      ],
+      "rating": 7.8,
+      "popularity": 66.6614,
+      "overview": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
+      "poster": "https://image.tmdb.org/t/p/w342/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+      "trailer_key": "jotnnMcKTBU",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/tv/256726-cheoncheonhi-ganglyeolhage/watch?locale=US",
+        "flatrate": [
+          {
+            "provider_id": 8,
+            "provider_name": "Netflix",
+            "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+            "display_priority": 2,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 1796,
+            "provider_name": "Netflix Standard with Ads",
+            "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+            "display_priority": 155,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 220542,
+      "media_type": "tv",
+      "date": "",
+      "title": "The Apothecary Diaries",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Drama"
+      ],
+      "rating": 8.68,
+      "popularity": 117.8216,
+      "overview": "Maomao lived a peaceful life with her apothecary father. Until one day, she's sold as a lowly servant to the emperor's palace. But she wasn't meant for a compliant life among royalty. So when imperial heirs fall ill, she decides to step in and find a cure! This catches the eye of Jinshi, a handsome palace official who promotes her. Now, she's making a name for herself solving medical mysteries!",
+      "poster": "https://image.tmdb.org/t/p/w342/sJZcy8QsOPuRPiCfoCWVB3r9Ohg.jpg",
+      "trailer_key": "3lfb_KeqdEM",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/tv/220542-yao-wu-nohitorigoto/watch?locale=US",
+        "flatrate": [
+          {
+            "provider_id": 8,
+            "provider_name": "Netflix",
+            "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+            "display_priority": 2,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 15,
+            "provider_name": "Hulu",
+            "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+            "display_priority": 9,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 283,
+            "provider_name": "Crunchyroll",
+            "logo_path": "/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png",
+            "display_priority": 17,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 1968,
+            "provider_name": "Crunchyroll Amazon Channel",
+            "logo_path": "/qHLLmKo7udRgiSnIASVTwP2IxfJ.png",
+            "display_priority": 27,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 1796,
+            "provider_name": "Netflix Standard with Ads",
+            "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+            "display_priority": 155,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [],
+        "buy": [
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+            "display_priority": 11,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+            "display_priority": 12,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 3,
+            "provider_name": "Google Play Movies",
+            "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+            "display_priority": 25,
+            "affiliate_url": null
+          }
+        ],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 1549,
+      "media_type": "tv",
+      "date": "",
+      "title": "WWE Friday Night SmackDown",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Reality"
+      ],
+      "rating": 7.4,
+      "popularity": 107.6622,
+      "overview": "The superstars of World Wrestling Entertainment's \"SmackDown\" brand collide each and every Friday on WWE Friday Night SmackDown.",
+      "poster": "https://image.tmdb.org/t/p/w342/nO1dO7DjG9A3FyiJWSMo0GoaKQW.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/tv/1549-wwe-friday-night-smackdown/watch?locale=US",
+        "flatrate": [
+          {
+            "provider_id": 257,
+            "provider_name": "fuboTV",
+            "logo_path": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png",
+            "display_priority": 13,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 386,
+            "provider_name": "Peacock Premium",
+            "logo_path": "/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png",
+            "display_priority": 21,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 322,
+            "provider_name": "USA Network",
+            "logo_path": "/7Z4egOqWISqraA0SS5CldDzRyh3.png",
+            "display_priority": 99,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 387,
+            "provider_name": "Peacock Premium Plus",
+            "logo_path": "/yrEwyMzEKdqAoGhaWUARtIxByol.png",
+            "display_priority": 216,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 63452,
+      "media_type": "tv",
+      "date": "",
+      "title": "Wer weiß denn sowas?",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Reality",
+        "Family"
+      ],
+      "rating": 7.4,
+      "popularity": 77.3222,
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w342/abKjah96esLWObidBcWmvKJv61E.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
     }
   ],
   "DE": [
@@ -26407,6 +29630,167 @@
         ],
         "rent": [],
         "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 299534,
+      "media_type": "movie",
+      "date": "2026-09-24",
+      "title": "Avengers: Endgame",
+      "type": "CINEMA",
+      "platform": "Avengers Endgame: Encore",
+      "genres": [
+        "Adventure",
+        "Science Fiction",
+        "Action"
+      ],
+      "rating": 8.245,
+      "popularity": 58.4985,
+      "overview": "After the devastating events of Avengers: Infinity War, the universe is in ruins due to the efforts of the Mad Titan, Thanos. With the help of remaining allies, the Avengers must assemble once more in order to undo Thanos' actions and restore order to the universe once and for all, no matter what consequences may be in store.",
+      "poster": "https://image.tmdb.org/t/p/w342/jtDv3lCnST0fZRvdYFwR5CVwK2x.jpg",
+      "trailer_key": "L2NAh3CIdig",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/movie/299534-avengers-endgame/watch?locale=DE",
+        "flatrate": [
+          {
+            "provider_id": 337,
+            "provider_name": "Disney Plus",
+            "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+            "display_priority": 5,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+            "display_priority": 7,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+            "display_priority": 9,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 192,
+            "provider_name": "YouTube",
+            "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+            "display_priority": 13,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 178,
+            "provider_name": "MagentaTV",
+            "logo_path": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png",
+            "display_priority": 18,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 20,
+            "provider_name": "maxdome Store",
+            "logo_path": "/mjB4eyswPoC0XeJPUd1W1oitOlh.png",
+            "display_priority": 21,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 130,
+            "provider_name": "Sky Store",
+            "logo_path": "/nNkZ1JKe6vNhzti14KiKEUWHE6H.png",
+            "display_priority": 23,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 35,
+            "provider_name": "Rakuten TV",
+            "logo_path": "/872dfVu1biZISJ8rO143CZZutPR.png",
+            "display_priority": 25,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 133,
+            "provider_name": "Videobuster",
+            "logo_path": "/oSAgKUlwEg10oKl8CI9poUAlafz.png",
+            "display_priority": 26,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 1993,
+            "provider_name": "Videoload",
+            "logo_path": "/kWgg0b4wHDr4pwSyOXVK8nAsNKB.png",
+            "display_priority": 105,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2209,
+            "provider_name": "Freenet meinVOD",
+            "logo_path": "/iUGee0WhY5ZSBZZuCunNt0K7au2.png",
+            "display_priority": 127,
+            "affiliate_url": null
+          }
+        ],
+        "buy": [
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+            "display_priority": 7,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+            "display_priority": 9,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 192,
+            "provider_name": "YouTube",
+            "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+            "display_priority": 13,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 178,
+            "provider_name": "MagentaTV",
+            "logo_path": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png",
+            "display_priority": 18,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 20,
+            "provider_name": "maxdome Store",
+            "logo_path": "/mjB4eyswPoC0XeJPUd1W1oitOlh.png",
+            "display_priority": 21,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 130,
+            "provider_name": "Sky Store",
+            "logo_path": "/nNkZ1JKe6vNhzti14KiKEUWHE6H.png",
+            "display_priority": 23,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 35,
+            "provider_name": "Rakuten TV",
+            "logo_path": "/872dfVu1biZISJ8rO143CZZutPR.png",
+            "display_priority": 25,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 1993,
+            "provider_name": "Videoload",
+            "logo_path": "/kWgg0b4wHDr4pwSyOXVK8nAsNKB.png",
+            "display_priority": 105,
+            "affiliate_url": null
+          }
+        ],
         "free": []
       }
     },
@@ -27093,6 +30477,146 @@
         ],
         "rent": [],
         "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 969681,
+      "media_type": "movie",
+      "date": "2026-10-06",
+      "title": "Spider-Man: Brand New Day",
+      "type": "VOD",
+      "platform": "Netflix",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "rating": 8.411,
+      "popularity": 227.732,
+      "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
+      "poster": "https://image.tmdb.org/t/p/w342/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+      "trailer_key": "P3uI5sLosKU",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=DE",
+        "flatrate": [
+          {
+            "provider_id": 8,
+            "provider_name": "Netflix",
+            "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+            "display_priority": 1,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 1796,
+            "provider_name": "Netflix Standard with Ads",
+            "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+            "display_priority": 86,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+            "display_priority": 7,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+            "display_priority": 9,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 178,
+            "provider_name": "MagentaTV",
+            "logo_path": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png",
+            "display_priority": 18,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 20,
+            "provider_name": "maxdome Store",
+            "logo_path": "/mjB4eyswPoC0XeJPUd1W1oitOlh.png",
+            "display_priority": 21,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 130,
+            "provider_name": "Sky Store",
+            "logo_path": "/nNkZ1JKe6vNhzti14KiKEUWHE6H.png",
+            "display_priority": 23,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 35,
+            "provider_name": "Rakuten TV",
+            "logo_path": "/872dfVu1biZISJ8rO143CZZutPR.png",
+            "display_priority": 25,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 1993,
+            "provider_name": "Videoload",
+            "logo_path": "/kWgg0b4wHDr4pwSyOXVK8nAsNKB.png",
+            "display_priority": 105,
+            "affiliate_url": null
+          }
+        ],
+        "buy": [
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+            "display_priority": 7,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+            "display_priority": 9,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 178,
+            "provider_name": "MagentaTV",
+            "logo_path": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png",
+            "display_priority": 18,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 20,
+            "provider_name": "maxdome Store",
+            "logo_path": "/mjB4eyswPoC0XeJPUd1W1oitOlh.png",
+            "display_priority": 21,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 130,
+            "provider_name": "Sky Store",
+            "logo_path": "/nNkZ1JKe6vNhzti14KiKEUWHE6H.png",
+            "display_priority": 23,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 35,
+            "provider_name": "Rakuten TV",
+            "logo_path": "/872dfVu1biZISJ8rO143CZZutPR.png",
+            "display_priority": 25,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 1993,
+            "provider_name": "Videoload",
+            "logo_path": "/kWgg0b4wHDr4pwSyOXVK8nAsNKB.png",
+            "display_priority": 105,
+            "affiliate_url": null
+          }
+        ],
         "free": []
       }
     },
@@ -27846,7 +31370,7 @@
         "Thriller",
         "Science Fiction"
       ],
-      "rating": 7.725,
+      "rating": 7.726,
       "popularity": 143.6291,
       "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
       "poster": "https://image.tmdb.org/t/p/w342/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
@@ -28675,7 +32199,7 @@
         "Adventure",
         "Fantasy"
       ],
-      "rating": 7.4,
+      "rating": 7.366,
       "popularity": 100.6797,
       "overview": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
       "poster": "https://image.tmdb.org/t/p/w342/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
@@ -28857,7 +32381,7 @@
         "Fantasy",
         "Adventure"
       ],
-      "rating": 8.3,
+      "rating": 8.259,
       "popularity": 80.275,
       "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
       "poster": "https://image.tmdb.org/t/p/w342/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
@@ -29185,7 +32709,7 @@
         "Action",
         "Adventure"
       ],
-      "rating": 7.6,
+      "rating": 7.576,
       "popularity": 143.6439,
       "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
       "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
@@ -29538,7 +33062,7 @@
         "Drama",
         "History"
       ],
-      "rating": 8.139,
+      "rating": 8.138,
       "popularity": 89.2159,
       "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
       "poster": "https://image.tmdb.org/t/p/w342/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
@@ -29862,7 +33386,7 @@
       "genres": [
         "Comedy"
       ],
-      "rating": 6.769,
+      "rating": 6.786,
       "popularity": 71.6707,
       "overview": "Two families who first crossed paths amid the chaos of a wedding years ago find themselves caught up in chaos once again.",
       "poster": "https://image.tmdb.org/t/p/w342/IBJ6cot7bAAsq1TTnJmKMDffBT.jpg",
@@ -30469,7 +33993,7 @@
       "genres": [
         "Comedy"
       ],
-      "rating": 6.121,
+      "rating": 6.124,
       "popularity": 164.6193,
       "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
       "poster": "https://image.tmdb.org/t/p/w342/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
@@ -30723,7 +34247,7 @@
         "Action",
         "Adventure"
       ],
-      "rating": 6.732,
+      "rating": 6.727,
       "popularity": 1623.595,
       "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
       "poster": "https://image.tmdb.org/t/p/w342/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
@@ -30824,7 +34348,7 @@
         "Science Fiction",
         "Adventure"
       ],
-      "rating": 7.289,
+      "rating": 7.28,
       "popularity": 384.7677,
       "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
       "poster": "https://image.tmdb.org/t/p/w342/glt0v4I89rMWstDNCaFXc5SNyO1.jpg",
@@ -30834,6 +34358,146 @@
         "flatrate": [],
         "rent": [],
         "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 969681,
+      "media_type": "movie",
+      "date": "2026-12-17",
+      "title": "Spider-Man: Brand New Day",
+      "type": "BLURAY",
+      "platform": "4K Ultra HD / Blu-ray / DVD",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "rating": 8.411,
+      "popularity": 227.732,
+      "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
+      "poster": "https://image.tmdb.org/t/p/w342/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+      "trailer_key": "P3uI5sLosKU",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=DE",
+        "flatrate": [
+          {
+            "provider_id": 8,
+            "provider_name": "Netflix",
+            "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+            "display_priority": 1,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 1796,
+            "provider_name": "Netflix Standard with Ads",
+            "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+            "display_priority": 86,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+            "display_priority": 7,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+            "display_priority": 9,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 178,
+            "provider_name": "MagentaTV",
+            "logo_path": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png",
+            "display_priority": 18,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 20,
+            "provider_name": "maxdome Store",
+            "logo_path": "/mjB4eyswPoC0XeJPUd1W1oitOlh.png",
+            "display_priority": 21,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 130,
+            "provider_name": "Sky Store",
+            "logo_path": "/nNkZ1JKe6vNhzti14KiKEUWHE6H.png",
+            "display_priority": 23,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 35,
+            "provider_name": "Rakuten TV",
+            "logo_path": "/872dfVu1biZISJ8rO143CZZutPR.png",
+            "display_priority": 25,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 1993,
+            "provider_name": "Videoload",
+            "logo_path": "/kWgg0b4wHDr4pwSyOXVK8nAsNKB.png",
+            "display_priority": 105,
+            "affiliate_url": null
+          }
+        ],
+        "buy": [
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+            "display_priority": 7,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+            "display_priority": 9,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 178,
+            "provider_name": "MagentaTV",
+            "logo_path": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png",
+            "display_priority": 18,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 20,
+            "provider_name": "maxdome Store",
+            "logo_path": "/mjB4eyswPoC0XeJPUd1W1oitOlh.png",
+            "display_priority": 21,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 130,
+            "provider_name": "Sky Store",
+            "logo_path": "/nNkZ1JKe6vNhzti14KiKEUWHE6H.png",
+            "display_priority": 23,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 35,
+            "provider_name": "Rakuten TV",
+            "logo_path": "/872dfVu1biZISJ8rO143CZZutPR.png",
+            "display_priority": 25,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 1993,
+            "provider_name": "Videoload",
+            "logo_path": "/kWgg0b4wHDr4pwSyOXVK8nAsNKB.png",
+            "display_priority": 105,
+            "affiliate_url": null
+          }
+        ],
         "free": []
       }
     },
@@ -31934,6 +35598,33 @@
       }
     },
     {
+      "tmdb_id": 107116,
+      "media_type": "tv",
+      "date": "2026-12-21",
+      "title": "Supreme God Emperor",
+      "type": "TV",
+      "platform": "Tencent Video",
+      "episode_info": "S01E668 — Episode 668",
+      "genres": [
+        "Animation",
+        "Sci-Fi & Fantasy",
+        "Drama",
+        "Action & Adventure"
+      ],
+      "rating": 7.2,
+      "popularity": 70.0814,
+      "overview": "Ten thousand years after his betrayal, Immortal King Mu Yun awakens in the body of a \"useless\" young man. With hidden alchemy skills and the Slaughter Immortal Diagram, he cures Qin Mengyao, uncovering her Ice Phoenix spirit. As their bond grows, jealous rival Dongfang Yu seeks revenge. Mu Yun embarks on a training journey—unaware assassins await their chance to strike.",
+      "poster": "https://image.tmdb.org/t/p/w342/jRVxGrTpUY1dOM1Yf5gt86YjQ46.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
       "tmdb_id": 130853,
       "media_type": "tv",
       "date": "2026-12-22",
@@ -32082,7 +35773,7 @@
       "genres": [
         "Drama"
       ],
-      "rating": 8.7,
+      "rating": 8.697,
       "popularity": 1729.527,
       "overview": "Fleeing a bloody incident in Cyprus with his friend Kadir, Eşref Tek opens Istanbul's highest-stakes secret casino to buy a $1M classic car, the last memory of his childhood love, Rüya. Crossing paths with The Orphans and facing a tough test when gambling baron Tayfun's daughter, Derin, falls in love with him, Eşref enters a major war against Istanbul's dark underworld.",
       "poster": "https://image.tmdb.org/t/p/w342/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
@@ -35279,6 +38970,146 @@
       }
     },
     {
+      "tmdb_id": 969681,
+      "media_type": "movie",
+      "date": "2027-01-28",
+      "title": "Spider-Man: Brand New Day",
+      "type": "CINEMA",
+      "platform": "Extended version",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "rating": 8.411,
+      "popularity": 227.732,
+      "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
+      "poster": "https://image.tmdb.org/t/p/w342/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+      "trailer_key": "P3uI5sLosKU",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=DE",
+        "flatrate": [
+          {
+            "provider_id": 8,
+            "provider_name": "Netflix",
+            "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+            "display_priority": 1,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 1796,
+            "provider_name": "Netflix Standard with Ads",
+            "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+            "display_priority": 86,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+            "display_priority": 7,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+            "display_priority": 9,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 178,
+            "provider_name": "MagentaTV",
+            "logo_path": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png",
+            "display_priority": 18,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 20,
+            "provider_name": "maxdome Store",
+            "logo_path": "/mjB4eyswPoC0XeJPUd1W1oitOlh.png",
+            "display_priority": 21,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 130,
+            "provider_name": "Sky Store",
+            "logo_path": "/nNkZ1JKe6vNhzti14KiKEUWHE6H.png",
+            "display_priority": 23,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 35,
+            "provider_name": "Rakuten TV",
+            "logo_path": "/872dfVu1biZISJ8rO143CZZutPR.png",
+            "display_priority": 25,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 1993,
+            "provider_name": "Videoload",
+            "logo_path": "/kWgg0b4wHDr4pwSyOXVK8nAsNKB.png",
+            "display_priority": 105,
+            "affiliate_url": null
+          }
+        ],
+        "buy": [
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+            "display_priority": 7,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+            "display_priority": 9,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 178,
+            "provider_name": "MagentaTV",
+            "logo_path": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png",
+            "display_priority": 18,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 20,
+            "provider_name": "maxdome Store",
+            "logo_path": "/mjB4eyswPoC0XeJPUd1W1oitOlh.png",
+            "display_priority": 21,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 130,
+            "provider_name": "Sky Store",
+            "logo_path": "/nNkZ1JKe6vNhzti14KiKEUWHE6H.png",
+            "display_priority": 23,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 35,
+            "provider_name": "Rakuten TV",
+            "logo_path": "/872dfVu1biZISJ8rO143CZZutPR.png",
+            "display_priority": 25,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 1993,
+            "provider_name": "Videoload",
+            "logo_path": "/kWgg0b4wHDr4pwSyOXVK8nAsNKB.png",
+            "display_priority": 105,
+            "affiliate_url": null
+          }
+        ],
+        "free": []
+      }
+    },
+    {
       "tmdb_id": 111474,
       "media_type": "tv",
       "date": "2027-02-01",
@@ -35401,7 +39232,7 @@
         "Fantasy",
         "Adventure"
       ],
-      "rating": 8.3,
+      "rating": 8.259,
       "popularity": 80.275,
       "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
       "poster": "https://image.tmdb.org/t/p/w342/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
@@ -36042,7 +39873,7 @@
         "Fantasy",
         "Adventure"
       ],
-      "rating": 8.3,
+      "rating": 8.259,
       "popularity": 80.275,
       "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
       "poster": "https://image.tmdb.org/t/p/w342/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
@@ -36429,6 +40260,603 @@
       "overview": "Hunted by Miguel O'Hara's Spider Society and uncertain whether he can trust the friends who once stood beside him, Miles finds himself trapped in a universe where he comes face-to-face with the Prowler - an alternate version of himself who never became Spider-Man. With his father's life at stake, Miles has to find his way home and fight to change a future he refuses to believe is already written.",
       "poster": "https://image.tmdb.org/t/p/w342/jsMslDmt9Epo7Psq1JQph6Wukm3.jpg",
       "trailer_key": "pDFKv81BxFU",
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 1003598,
+      "media_type": "movie",
+      "date": "",
+      "title": "Avengers: Secret Wars",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "rating": 0.0,
+      "popularity": 68.3236,
+      "overview": "An upcoming film in Phase Six of the Marvel Cinematic Universe (MCU) and the finale of The Multiverse Saga. TBA.",
+      "poster": "https://image.tmdb.org/t/p/w342/f0YBuh4hyiAheXhh4JnJWoKi9g5.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 15226,
+      "media_type": "tv",
+      "date": "",
+      "title": "C.I.D.",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Action & Adventure",
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "rating": 5.389,
+      "popularity": 242.1746,
+      "overview": "A team of dedicated men and women in the Crime Investigation Department will risk everything to solve Mumbai's toughest, most complicated crimes.",
+      "poster": "https://image.tmdb.org/t/p/w342/3UymnlLfLMKxG8OcFhSnAlnhQfZ.jpg",
+      "trailer_key": "7FzohPmliGs",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/tv/15226-siaidi/watch?locale=DE",
+        "flatrate": [
+          {
+            "provider_id": 8,
+            "provider_name": "Netflix",
+            "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+            "display_priority": 1,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 1434,
+      "media_type": "tv",
+      "date": "",
+      "title": "Family Guy",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Animation",
+        "Comedy"
+      ],
+      "rating": 7.418,
+      "popularity": 331.8695,
+      "overview": "Sick, twisted, politically incorrect and Freakin' Sweet animated series featuring the adventures of the dysfunctional Griffin family. Bumbling Peter and long-suffering Lois have three kids. Stewie (a brilliant but sadistic baby bent on killing his mother and taking over the world), Meg (the oldest, and is the most unpopular girl in town) and Chris (the middle kid, he's not very bright but has a passion for movies). The final member of the family is Brian - a talking dog and much more than a pet, he keeps Stewie in check whilst sipping Martinis and sorting through his own life issues.",
+      "poster": "https://image.tmdb.org/t/p/w342/3PFsEuAiyLkWsP4GG6dIV37Q6gu.jpg",
+      "trailer_key": "x-jJ41Qhqb0",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/tv/1434-family-guy/watch?locale=DE",
+        "flatrate": [
+          {
+            "provider_id": 337,
+            "provider_name": "Disney Plus",
+            "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+            "display_priority": 5,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [],
+        "buy": [
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+            "display_priority": 9,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 178,
+            "provider_name": "MagentaTV",
+            "logo_path": "/f1uWfExJA6DSAvuTL0YJ9Kyftfg.png",
+            "display_priority": 18,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 20,
+            "provider_name": "maxdome Store",
+            "logo_path": "/mjB4eyswPoC0XeJPUd1W1oitOlh.png",
+            "display_priority": 21,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 1993,
+            "provider_name": "Videoload",
+            "logo_path": "/kWgg0b4wHDr4pwSyOXVK8nAsNKB.png",
+            "display_priority": 105,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2209,
+            "provider_name": "Freenet meinVOD",
+            "logo_path": "/iUGee0WhY5ZSBZZuCunNt0K7au2.png",
+            "display_priority": 127,
+            "affiliate_url": null
+          }
+        ],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 296244,
+      "media_type": "tv",
+      "date": "",
+      "title": "Frisco King",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Comedy"
+      ],
+      "rating": 9.3,
+      "popularity": 10.6401,
+      "overview": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
+      "poster": "https://image.tmdb.org/t/p/w342/os92rN7yuta5okrQGldDIfWDJHk.jpg",
+      "trailer_key": "s3EPaBCzwXM",
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 65701,
+      "media_type": "tv",
+      "date": "",
+      "title": "Good Mythical Morning",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Comedy"
+      ],
+      "rating": 6.887,
+      "popularity": 237.169,
+      "overview": "Two \"Internetainers\" (Rhett & Link) go far out and do the weirdest things, giving you a daily dose of casual comedy every Monday-Friday.",
+      "poster": "https://image.tmdb.org/t/p/w342/jMpBQr2aNOFAI6wsC47zsOG6qOh.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/tv/65701-good-mythical-morning/watch?locale=DE",
+        "flatrate": [
+          {
+            "provider_id": 8,
+            "provider_name": "Netflix",
+            "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+            "display_priority": 1,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 188,
+            "provider_name": "YouTube Premium",
+            "logo_path": "/eWHpKZihdiY617s5LipWJWvN28U.png",
+            "display_priority": 27,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 1796,
+            "provider_name": "Netflix Standard with Ads",
+            "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+            "display_priority": 86,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 65282,
+      "media_type": "tv",
+      "date": "",
+      "title": "Home Alone",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Reality"
+      ],
+      "rating": 7.2,
+      "popularity": 222.7026,
+      "overview": "It can be a badge of honor to be “single.” “I Live Alone” is a documentary-style South Korean reality series that follows the members of a self-formed club called Rainbow, which is comprised of  celebrities who are single and live alone.",
+      "poster": "https://image.tmdb.org/t/p/w342/1hqGagr94soBq70Lq7tPHvNmmxy.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/tv/65282-na-honja-sanda/watch?locale=DE",
+        "flatrate": [
+          {
+            "provider_id": 344,
+            "provider_name": "Rakuten Viki",
+            "logo_path": "/AoNsevRecTdVv4xQEf1oLRGO2yh.png",
+            "display_priority": 41,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 464,
+            "provider_name": "Kocowa",
+            "logo_path": "/tUXhi1QnIhdoPOTFUKKTrshUuiV.png",
+            "display_priority": 195,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 65278,
+      "media_type": "tv",
+      "date": "",
+      "title": "Inkigayo",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Reality",
+        "Family"
+      ],
+      "rating": 7.5,
+      "popularity": 305.6458,
+      "overview": "The program is a weekly music show that features and introduces viewers to the most popular artists in Korea. Every week, they ask viewers to vote and select the most popular song of the week.",
+      "poster": "https://image.tmdb.org/t/p/w342/hvY5NH73JRvfJI714MF6Ja4TM3.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/tv/65278-sbs/watch?locale=DE",
+        "flatrate": [
+          {
+            "provider_id": 464,
+            "provider_name": "Kocowa",
+            "logo_path": "/tUXhi1QnIhdoPOTFUKKTrshUuiV.png",
+            "display_priority": 195,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 273801,
+      "media_type": "tv",
+      "date": "",
+      "title": "It's Florida, Man.",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "rating": 5.5,
+      "popularity": 15.7802,
+      "overview": "This irreverent late-night comedy series brings to life unbelievable, ripped-from-the-headlines tales of the Sunshine State. Featuring interviews with everyday Floridians and playful recreations starring a rotating cast of actors and comedians, this hilarious and outrageous series sheds light on the viral, wacky, and weird.",
+      "poster": "https://image.tmdb.org/t/p/w342/yrGQwoY9XUglAlCDzsIlr3ws4pM.jpg",
+      "trailer_key": "TAkBkyTA5Eo",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/tv/273801-it-s-florida-man/watch?locale=DE",
+        "flatrate": [
+          {
+            "provider_id": 1899,
+            "provider_name": "HBO Max",
+            "logo_path": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+            "display_priority": 216,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 1825,
+            "provider_name": "HBO Max Amazon Channel",
+            "logo_path": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png",
+            "display_priority": 217,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 2912,
+      "media_type": "tv",
+      "date": "",
+      "title": "Jeopardy!",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Reality",
+        "Family"
+      ],
+      "rating": 6.922,
+      "popularity": 215.5567,
+      "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
+      "poster": "https://image.tmdb.org/t/p/w342/11rWvQOEZBouD7wet0sWHwu7NDs.jpg",
+      "trailer_key": "UNiCrolP7hA",
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 8426,
+      "media_type": "tv",
+      "date": "",
+      "title": "MTV Roadies",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Reality",
+        "Action & Adventure"
+      ],
+      "rating": 6.75,
+      "popularity": 30.5673,
+      "overview": "MTV Roadies is a youth-based popular reality television show. It is an Indian version of the original show, Road Rules. In this show, a group of contestants travel to different destinations and participate in various tasks that challenge their physical, social and mental strength.",
+      "poster": "https://image.tmdb.org/t/p/w342/fhkhgqyRL5qSsOrjxk0xzGCUNwL.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 301376,
+      "media_type": "tv",
+      "date": "",
+      "title": "Páginas da Vida",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Drama"
+      ],
+      "rating": 0.0,
+      "popularity": 17.3826,
+      "overview": "Nanda dies after giving birth to twins, Francisco and Clara. Marta, the maternal grandmother, agrees to keep the boy, but gives the girl, who has Down syndrome, up for adoption. Helena, the doctor who delivers the baby, becomes attached to the child and secretly adopts her. Years later, Leo returns to Portugal and discovers he is a father. In an attempt to regain custody of the children, he relies on Marta's opportunistic support. But Helena is determined to fight him for Clara's guardianship.\n\nRemake of the Brazilian telenovela of the same name.",
+      "poster": "https://image.tmdb.org/t/p/w342/3oUZgvok5DDQEjY92ckvS9mJ52K.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 1401586,
+      "media_type": "movie",
+      "date": "",
+      "title": "Sonic the Hedgehog 4",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Comedy",
+        "Action",
+        "Family",
+        "Science Fiction"
+      ],
+      "rating": 0.0,
+      "popularity": 27.4122,
+      "overview": "Just when life in Green Hills seems back to normal, a mysterious hammer-wielding hedgehog named Amy arrives to deliver a warning; Sonic's arch nemesis Dr. Robotnik is alive and planning to rewrite history in order to rule the world. Now it's up to Sonic and his friends, along with Shadow, to embark on a high-speed thrill ride through time to stop Robotnik and his seemingly unstoppable new creation.",
+      "poster": "https://image.tmdb.org/t/p/w342/fszzCq8FHAw0Z5aTu9EuRtcpDuP.jpg",
+      "trailer_key": "lbnbHkpQRPw",
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 71026,
+      "media_type": "tv",
+      "date": "",
+      "title": "Super Wings",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Animation",
+        "Kids"
+      ],
+      "rating": 6.3,
+      "popularity": 83.8335,
+      "overview": "An action-packed preschool series about an adorable jet plane named Jett who travels the world delivering packages to children. On every delivery, Jett encounters a new problem that the he and his friends the Super Wings must work together to solve!",
+      "poster": "https://image.tmdb.org/t/p/w342/lu2DNsIQgn1Jb6djHvrqJSUQXXl.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/tv/71026-chuldong-syupeowingseu/watch?locale=DE",
+        "flatrate": [
+          {
+            "provider_id": 2750,
+            "provider_name": "RTL+",
+            "logo_path": "/er0P3HwuVruKgnOqF8CoNdAAPPD.png",
+            "display_priority": 22,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2578,
+            "provider_name": "RTL+ Max Amazon Channel",
+            "logo_path": "/4a1AfcgwF3QeEmRkgbpFj3QZdJn.png",
+            "display_priority": 24,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [],
+        "buy": [
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+            "display_priority": 9,
+            "affiliate_url": null
+          }
+        ],
+        "free": [
+          {
+            "provider_id": 2081,
+            "provider_name": "KiKA",
+            "logo_path": "/duwuE5tiQeoLsFEAVWUTwpfnBJw.png",
+            "display_priority": 112,
+            "affiliate_url": null
+          }
+        ]
+      }
+    },
+    {
+      "tmdb_id": 256726,
+      "media_type": "tv",
+      "date": "",
+      "title": "Tantara",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Drama"
+      ],
+      "rating": 7.8,
+      "popularity": 66.6614,
+      "overview": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
+      "poster": "https://image.tmdb.org/t/p/w342/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+      "trailer_key": "jotnnMcKTBU",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/tv/256726-cheoncheonhi-ganglyeolhage/watch?locale=DE",
+        "flatrate": [
+          {
+            "provider_id": 8,
+            "provider_name": "Netflix",
+            "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+            "display_priority": 1,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 1796,
+            "provider_name": "Netflix Standard with Ads",
+            "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+            "display_priority": 86,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 220542,
+      "media_type": "tv",
+      "date": "",
+      "title": "The Apothecary Diaries",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Animation",
+        "Mystery",
+        "Drama"
+      ],
+      "rating": 8.68,
+      "popularity": 117.8216,
+      "overview": "Maomao lived a peaceful life with her apothecary father. Until one day, she's sold as a lowly servant to the emperor's palace. But she wasn't meant for a compliant life among royalty. So when imperial heirs fall ill, she decides to step in and find a cure! This catches the eye of Jinshi, a handsome palace official who promotes her. Now, she's making a name for herself solving medical mysteries!",
+      "poster": "https://image.tmdb.org/t/p/w342/sJZcy8QsOPuRPiCfoCWVB3r9Ohg.jpg",
+      "trailer_key": "3lfb_KeqdEM",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/tv/220542-yao-wu-nohitorigoto/watch?locale=DE",
+        "flatrate": [
+          {
+            "provider_id": 8,
+            "provider_name": "Netflix",
+            "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+            "display_priority": 1,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 283,
+            "provider_name": "Crunchyroll",
+            "logo_path": "/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png",
+            "display_priority": 8,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 1796,
+            "provider_name": "Netflix Standard with Ads",
+            "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+            "display_priority": 86,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 1968,
+            "provider_name": "Crunchyroll Amazon Channel",
+            "logo_path": "/qHLLmKo7udRgiSnIASVTwP2IxfJ.png",
+            "display_priority": 175,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 1549,
+      "media_type": "tv",
+      "date": "",
+      "title": "WWE Friday Night SmackDown",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Reality"
+      ],
+      "rating": 7.4,
+      "popularity": 107.6622,
+      "overview": "The superstars of World Wrestling Entertainment's \"SmackDown\" brand collide each and every Friday on WWE Friday Night SmackDown.",
+      "poster": "https://image.tmdb.org/t/p/w342/nO1dO7DjG9A3FyiJWSMo0GoaKQW.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/tv/1549-wwe-friday-night-smackdown/watch?locale=DE",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 63452,
+      "media_type": "tv",
+      "date": "",
+      "title": "Wer weiß denn sowas?",
+      "type": "TBA",
+      "platform": "Release date not announced",
+      "genres": [
+        "Reality",
+        "Family"
+      ],
+      "rating": 7.4,
+      "popularity": 77.3222,
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w342/abKjah96esLWObidBcWmvKJv61E.jpg",
+      "trailer_key": null,
       "watch_providers": {
         "watch_url": "",
         "flatrate": [],
