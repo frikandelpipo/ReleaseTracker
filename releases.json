@@ -3077,6 +3077,31 @@
       }
     },
     {
+      "tmdb_id": 63452,
+      "media_type": "tv",
+      "date": "2026-12-21",
+      "title": "Wer weiß denn sowas?",
+      "type": "TV",
+      "platform": "Das Erste",
+      "episode_info": "S12E36 — Episode 36",
+      "genres": [
+        "Reality",
+        "Family"
+      ],
+      "rating": 7.4,
+      "popularity": 77.3222,
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w342/abKjah96esLWObidBcWmvKJv61E.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
       "tmdb_id": 130853,
       "media_type": "tv",
       "date": "2026-12-22",
@@ -3152,7 +3177,7 @@
       "genres": [
         "Drama"
       ],
-      "rating": 8.697,
+      "rating": 8.7,
       "popularity": 1729.527,
       "overview": "Fleeing a bloody incident in Cyprus with his friend Kadir, Eşref Tek opens Istanbul's highest-stakes secret casino to buy a $1M classic car, the last memory of his childhood love, Rüya. Crossing paths with The Orphans and facing a tough test when gambling baron Tayfun's daughter, Derin, falls in love with him, Eşref enters a major war against Istanbul's dark underworld.",
       "poster": "https://image.tmdb.org/t/p/w342/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
@@ -3721,6 +3746,38 @@
       "watch_providers": {
         "watch_url": "",
         "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 65282,
+      "media_type": "tv",
+      "date": "2026-12-25",
+      "title": "Home Alone",
+      "type": "TV",
+      "platform": "MBC",
+      "episode_info": "S01E679 — Episode 679",
+      "genres": [
+        "Reality"
+      ],
+      "rating": 7.2,
+      "popularity": 222.7026,
+      "overview": "It can be a badge of honor to be “single.” “I Live Alone” is a documentary-style South Korean reality series that follows the members of a self-formed club called Rainbow, which is comprised of  celebrities who are single and live alone.",
+      "poster": "https://image.tmdb.org/t/p/w342/1hqGagr94soBq70Lq7tPHvNmmxy.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/tv/65282-na-honja-sanda/watch?locale=NL",
+        "flatrate": [
+          {
+            "provider_id": 464,
+            "provider_name": "Kocowa",
+            "logo_path": "/tUXhi1QnIhdoPOTFUKKTrshUuiV.png",
+            "display_priority": 58,
+            "affiliate_url": null
+          }
+        ],
         "rent": [],
         "buy": [],
         "free": []
@@ -5627,31 +5684,6 @@
       }
     },
     {
-      "tmdb_id": 296244,
-      "media_type": "tv",
-      "date": "",
-      "title": "Frisco King",
-      "type": "TBA",
-      "platform": "Release date not announced",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Comedy"
-      ],
-      "rating": 9.3,
-      "popularity": 10.6401,
-      "overview": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
-      "poster": "https://image.tmdb.org/t/p/w342/os92rN7yuta5okrQGldDIfWDJHk.jpg",
-      "trailer_key": "s3EPaBCzwXM",
-      "watch_providers": {
-        "watch_url": "",
-        "flatrate": [],
-        "rent": [],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
       "tmdb_id": 1288438,
       "media_type": "movie",
       "date": "",
@@ -5694,37 +5726,6 @@
       "watch_providers": {
         "watch_url": "",
         "flatrate": [],
-        "rent": [],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
-      "tmdb_id": 65282,
-      "media_type": "tv",
-      "date": "",
-      "title": "Home Alone",
-      "type": "TBA",
-      "platform": "Release date not announced",
-      "genres": [
-        "Reality"
-      ],
-      "rating": 7.2,
-      "popularity": 222.7026,
-      "overview": "It can be a badge of honor to be “single.” “I Live Alone” is a documentary-style South Korean reality series that follows the members of a self-formed club called Rainbow, which is comprised of  celebrities who are single and live alone.",
-      "poster": "https://image.tmdb.org/t/p/w342/1hqGagr94soBq70Lq7tPHvNmmxy.jpg",
-      "trailer_key": null,
-      "watch_providers": {
-        "watch_url": "https://www.themoviedb.org/tv/65282-na-honja-sanda/watch?locale=NL",
-        "flatrate": [
-          {
-            "provider_id": 464,
-            "provider_name": "Kocowa",
-            "logo_path": "/tUXhi1QnIhdoPOTFUKKTrshUuiV.png",
-            "display_priority": 58,
-            "affiliate_url": null
-          }
-        ],
         "rent": [],
         "buy": [],
         "free": []
@@ -6127,30 +6128,6 @@
             "affiliate_url": null
           }
         ],
-        "rent": [],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
-      "tmdb_id": 63452,
-      "media_type": "tv",
-      "date": "",
-      "title": "Wer weiß denn sowas?",
-      "type": "TBA",
-      "platform": "Release date not announced",
-      "genres": [
-        "Reality",
-        "Family"
-      ],
-      "rating": 7.4,
-      "popularity": 77.3222,
-      "overview": "",
-      "poster": "https://image.tmdb.org/t/p/w342/abKjah96esLWObidBcWmvKJv61E.jpg",
-      "trailer_key": null,
-      "watch_providers": {
-        "watch_url": "",
-        "flatrate": [],
         "rent": [],
         "buy": [],
         "free": []
@@ -6765,6 +6742,31 @@
       }
     },
     {
+      "tmdb_id": 63452,
+      "media_type": "tv",
+      "date": "2026-12-21",
+      "title": "Wer weiß denn sowas?",
+      "type": "TV",
+      "platform": "Das Erste",
+      "episode_info": "S12E36 — Episode 36",
+      "genres": [
+        "Reality",
+        "Family"
+      ],
+      "rating": 7.4,
+      "popularity": 77.3222,
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w342/abKjah96esLWObidBcWmvKJv61E.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
       "tmdb_id": 130853,
       "media_type": "tv",
       "date": "2026-12-22",
@@ -6825,7 +6827,7 @@
       "genres": [
         "Drama"
       ],
-      "rating": 8.697,
+      "rating": 8.7,
       "popularity": 1729.527,
       "overview": "Fleeing a bloody incident in Cyprus with his friend Kadir, Eşref Tek opens Istanbul's highest-stakes secret casino to buy a $1M classic car, the last memory of his childhood love, Rüya. Crossing paths with The Orphans and facing a tough test when gambling baron Tayfun's daughter, Derin, falls in love with him, Eşref enters a major war against Istanbul's dark underworld.",
       "poster": "https://image.tmdb.org/t/p/w342/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
@@ -7181,6 +7183,30 @@
       "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
       "poster": "https://image.tmdb.org/t/p/w342/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
       "trailer_key": "5wUzpKCAD6k",
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 65282,
+      "media_type": "tv",
+      "date": "2026-12-25",
+      "title": "Home Alone",
+      "type": "TV",
+      "platform": "MBC",
+      "episode_info": "S01E679 — Episode 679",
+      "genres": [
+        "Reality"
+      ],
+      "rating": 7.2,
+      "popularity": 222.7026,
+      "overview": "It can be a badge of honor to be “single.” “I Live Alone” is a documentary-style South Korean reality series that follows the members of a self-formed club called Rainbow, which is comprised of  celebrities who are single and live alone.",
+      "poster": "https://image.tmdb.org/t/p/w342/1hqGagr94soBq70Lq7tPHvNmmxy.jpg",
+      "trailer_key": null,
       "watch_providers": {
         "watch_url": "",
         "flatrate": [],
@@ -8396,31 +8422,6 @@
       }
     },
     {
-      "tmdb_id": 296244,
-      "media_type": "tv",
-      "date": "",
-      "title": "Frisco King",
-      "type": "TBA",
-      "platform": "Release date not announced",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Comedy"
-      ],
-      "rating": 9.3,
-      "popularity": 10.6401,
-      "overview": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
-      "poster": "https://image.tmdb.org/t/p/w342/os92rN7yuta5okrQGldDIfWDJHk.jpg",
-      "trailer_key": "s3EPaBCzwXM",
-      "watch_providers": {
-        "watch_url": "",
-        "flatrate": [],
-        "rent": [],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
       "tmdb_id": 1288438,
       "media_type": "movie",
       "date": "",
@@ -8459,29 +8460,6 @@
       "popularity": 237.169,
       "overview": "Two \"Internetainers\" (Rhett & Link) go far out and do the weirdest things, giving you a daily dose of casual comedy every Monday-Friday.",
       "poster": "https://image.tmdb.org/t/p/w342/jMpBQr2aNOFAI6wsC47zsOG6qOh.jpg",
-      "trailer_key": null,
-      "watch_providers": {
-        "watch_url": "",
-        "flatrate": [],
-        "rent": [],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
-      "tmdb_id": 65282,
-      "media_type": "tv",
-      "date": "",
-      "title": "Home Alone",
-      "type": "TBA",
-      "platform": "Release date not announced",
-      "genres": [
-        "Reality"
-      ],
-      "rating": 7.2,
-      "popularity": 222.7026,
-      "overview": "It can be a badge of honor to be “single.” “I Live Alone” is a documentary-style South Korean reality series that follows the members of a self-formed club called Rainbow, which is comprised of  celebrities who are single and live alone.",
-      "poster": "https://image.tmdb.org/t/p/w342/1hqGagr94soBq70Lq7tPHvNmmxy.jpg",
       "trailer_key": null,
       "watch_providers": {
         "watch_url": "",
@@ -8874,30 +8852,6 @@
       "popularity": 107.6622,
       "overview": "The superstars of World Wrestling Entertainment's \"SmackDown\" brand collide each and every Friday on WWE Friday Night SmackDown.",
       "poster": "https://image.tmdb.org/t/p/w342/nO1dO7DjG9A3FyiJWSMo0GoaKQW.jpg",
-      "trailer_key": null,
-      "watch_providers": {
-        "watch_url": "",
-        "flatrate": [],
-        "rent": [],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
-      "tmdb_id": 63452,
-      "media_type": "tv",
-      "date": "",
-      "title": "Wer weiß denn sowas?",
-      "type": "TBA",
-      "platform": "Release date not announced",
-      "genres": [
-        "Reality",
-        "Family"
-      ],
-      "rating": 7.4,
-      "popularity": 77.3222,
-      "overview": "",
-      "poster": "https://image.tmdb.org/t/p/w342/abKjah96esLWObidBcWmvKJv61E.jpg",
       "trailer_key": null,
       "watch_providers": {
         "watch_url": "",
@@ -22230,6 +22184,31 @@
       }
     },
     {
+      "tmdb_id": 63452,
+      "media_type": "tv",
+      "date": "2026-12-21",
+      "title": "Wer weiß denn sowas?",
+      "type": "TV",
+      "platform": "Das Erste",
+      "episode_info": "S12E36 — Episode 36",
+      "genres": [
+        "Reality",
+        "Family"
+      ],
+      "rating": 7.4,
+      "popularity": 77.3222,
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w342/abKjah96esLWObidBcWmvKJv61E.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
       "tmdb_id": 130853,
       "media_type": "tv",
       "date": "2026-12-22",
@@ -22425,7 +22404,7 @@
       "genres": [
         "Drama"
       ],
-      "rating": 8.697,
+      "rating": 8.7,
       "popularity": 1729.527,
       "overview": "Fleeing a bloody incident in Cyprus with his friend Kadir, Eşref Tek opens Istanbul's highest-stakes secret casino to buy a $1M classic car, the last memory of his childhood love, Rüya. Crossing paths with The Orphans and facing a tough test when gambling baron Tayfun's daughter, Derin, falls in love with him, Eşref enters a major war against Istanbul's dark underworld.",
       "poster": "https://image.tmdb.org/t/p/w342/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
@@ -23430,6 +23409,59 @@
       "watch_providers": {
         "watch_url": "",
         "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 65282,
+      "media_type": "tv",
+      "date": "2026-12-25",
+      "title": "Home Alone",
+      "type": "TV",
+      "platform": "Amazon Prime Video",
+      "episode_info": "S01E679 — Episode 679",
+      "genres": [
+        "Reality"
+      ],
+      "rating": 7.2,
+      "popularity": 222.7026,
+      "overview": "It can be a badge of honor to be “single.” “I Live Alone” is a documentary-style South Korean reality series that follows the members of a self-formed club called Rainbow, which is comprised of  celebrities who are single and live alone.",
+      "poster": "https://image.tmdb.org/t/p/w342/1hqGagr94soBq70Lq7tPHvNmmxy.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/tv/65282-na-honja-sanda/watch?locale=US",
+        "flatrate": [
+          {
+            "provider_id": 344,
+            "provider_name": "Rakuten Viki",
+            "logo_path": "/AoNsevRecTdVv4xQEf1oLRGO2yh.png",
+            "display_priority": 102,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 575,
+            "provider_name": "OnDemandKorea",
+            "logo_path": "/t4tushezwJkXCposaC73oZTwF5a.png",
+            "display_priority": 140,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2413,
+            "provider_name": "Kocowa Amazon Channel",
+            "logo_path": "/aH7G4UQLcj4DQwK5mVhXfVTUzR2.png",
+            "display_priority": 265,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 464,
+            "provider_name": "Kocowa",
+            "logo_path": "/tUXhi1QnIhdoPOTFUKKTrshUuiV.png",
+            "display_priority": 331,
+            "affiliate_url": null
+          }
+        ],
         "rent": [],
         "buy": [],
         "free": []
@@ -29006,31 +29038,6 @@
       }
     },
     {
-      "tmdb_id": 296244,
-      "media_type": "tv",
-      "date": "",
-      "title": "Frisco King",
-      "type": "TBA",
-      "platform": "Release date not announced",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Comedy"
-      ],
-      "rating": 9.3,
-      "popularity": 10.6401,
-      "overview": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
-      "poster": "https://image.tmdb.org/t/p/w342/os92rN7yuta5okrQGldDIfWDJHk.jpg",
-      "trailer_key": "s3EPaBCzwXM",
-      "watch_providers": {
-        "watch_url": "",
-        "flatrate": [],
-        "rent": [],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
       "tmdb_id": 65701,
       "media_type": "tv",
       "date": "",
@@ -29067,58 +29074,6 @@
             "provider_name": "Netflix Standard with Ads",
             "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
             "display_priority": 155,
-            "affiliate_url": null
-          }
-        ],
-        "rent": [],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
-      "tmdb_id": 65282,
-      "media_type": "tv",
-      "date": "",
-      "title": "Home Alone",
-      "type": "TBA",
-      "platform": "Release date not announced",
-      "genres": [
-        "Reality"
-      ],
-      "rating": 7.2,
-      "popularity": 222.7026,
-      "overview": "It can be a badge of honor to be “single.” “I Live Alone” is a documentary-style South Korean reality series that follows the members of a self-formed club called Rainbow, which is comprised of  celebrities who are single and live alone.",
-      "poster": "https://image.tmdb.org/t/p/w342/1hqGagr94soBq70Lq7tPHvNmmxy.jpg",
-      "trailer_key": null,
-      "watch_providers": {
-        "watch_url": "https://www.themoviedb.org/tv/65282-na-honja-sanda/watch?locale=US",
-        "flatrate": [
-          {
-            "provider_id": 344,
-            "provider_name": "Rakuten Viki",
-            "logo_path": "/AoNsevRecTdVv4xQEf1oLRGO2yh.png",
-            "display_priority": 102,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 575,
-            "provider_name": "OnDemandKorea",
-            "logo_path": "/t4tushezwJkXCposaC73oZTwF5a.png",
-            "display_priority": 140,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 2413,
-            "provider_name": "Kocowa Amazon Channel",
-            "logo_path": "/aH7G4UQLcj4DQwK5mVhXfVTUzR2.png",
-            "display_priority": 265,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 464,
-            "provider_name": "Kocowa",
-            "logo_path": "/tUXhi1QnIhdoPOTFUKKTrshUuiV.png",
-            "display_priority": 331,
             "affiliate_url": null
           }
         ],
@@ -29563,30 +29518,6 @@
             "affiliate_url": null
           }
         ],
-        "rent": [],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
-      "tmdb_id": 63452,
-      "media_type": "tv",
-      "date": "",
-      "title": "Wer weiß denn sowas?",
-      "type": "TBA",
-      "platform": "Release date not announced",
-      "genres": [
-        "Reality",
-        "Family"
-      ],
-      "rating": 7.4,
-      "popularity": 77.3222,
-      "overview": "",
-      "poster": "https://image.tmdb.org/t/p/w342/abKjah96esLWObidBcWmvKJv61E.jpg",
-      "trailer_key": null,
-      "watch_providers": {
-        "watch_url": "",
-        "flatrate": [],
         "rent": [],
         "buy": [],
         "free": []
@@ -35625,6 +35556,31 @@
       }
     },
     {
+      "tmdb_id": 63452,
+      "media_type": "tv",
+      "date": "2026-12-21",
+      "title": "Wer weiß denn sowas?",
+      "type": "TV",
+      "platform": "Das Erste",
+      "episode_info": "S12E36 — Episode 36",
+      "genres": [
+        "Reality",
+        "Family"
+      ],
+      "rating": 7.4,
+      "popularity": 77.3222,
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w342/abKjah96esLWObidBcWmvKJv61E.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
       "tmdb_id": 130853,
       "media_type": "tv",
       "date": "2026-12-22",
@@ -35773,7 +35729,7 @@
       "genres": [
         "Drama"
       ],
-      "rating": 8.697,
+      "rating": 8.7,
       "popularity": 1729.527,
       "overview": "Fleeing a bloody incident in Cyprus with his friend Kadir, Eşref Tek opens Istanbul's highest-stakes secret casino to buy a $1M classic car, the last memory of his childhood love, Rüya. Crossing paths with The Orphans and facing a tough test when gambling baron Tayfun's daughter, Derin, falls in love with him, Eşref enters a major war against Istanbul's dark underworld.",
       "poster": "https://image.tmdb.org/t/p/w342/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
@@ -36491,6 +36447,45 @@
       "watch_providers": {
         "watch_url": "",
         "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 65282,
+      "media_type": "tv",
+      "date": "2026-12-25",
+      "title": "Home Alone",
+      "type": "TV",
+      "platform": "MBC",
+      "episode_info": "S01E679 — Episode 679",
+      "genres": [
+        "Reality"
+      ],
+      "rating": 7.2,
+      "popularity": 222.7026,
+      "overview": "It can be a badge of honor to be “single.” “I Live Alone” is a documentary-style South Korean reality series that follows the members of a self-formed club called Rainbow, which is comprised of  celebrities who are single and live alone.",
+      "poster": "https://image.tmdb.org/t/p/w342/1hqGagr94soBq70Lq7tPHvNmmxy.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/tv/65282-na-honja-sanda/watch?locale=DE",
+        "flatrate": [
+          {
+            "provider_id": 344,
+            "provider_name": "Rakuten Viki",
+            "logo_path": "/AoNsevRecTdVv4xQEf1oLRGO2yh.png",
+            "display_priority": 41,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 464,
+            "provider_name": "Kocowa",
+            "logo_path": "/tUXhi1QnIhdoPOTFUKKTrshUuiV.png",
+            "display_priority": 195,
+            "affiliate_url": null
+          }
+        ],
         "rent": [],
         "buy": [],
         "free": []
@@ -40396,31 +40391,6 @@
       }
     },
     {
-      "tmdb_id": 296244,
-      "media_type": "tv",
-      "date": "",
-      "title": "Frisco King",
-      "type": "TBA",
-      "platform": "Release date not announced",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Comedy"
-      ],
-      "rating": 9.3,
-      "popularity": 10.6401,
-      "overview": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
-      "poster": "https://image.tmdb.org/t/p/w342/os92rN7yuta5okrQGldDIfWDJHk.jpg",
-      "trailer_key": "s3EPaBCzwXM",
-      "watch_providers": {
-        "watch_url": "",
-        "flatrate": [],
-        "rent": [],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
       "tmdb_id": 65701,
       "media_type": "tv",
       "date": "",
@@ -40457,44 +40427,6 @@
             "provider_name": "Netflix Standard with Ads",
             "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
             "display_priority": 86,
-            "affiliate_url": null
-          }
-        ],
-        "rent": [],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
-      "tmdb_id": 65282,
-      "media_type": "tv",
-      "date": "",
-      "title": "Home Alone",
-      "type": "TBA",
-      "platform": "Release date not announced",
-      "genres": [
-        "Reality"
-      ],
-      "rating": 7.2,
-      "popularity": 222.7026,
-      "overview": "It can be a badge of honor to be “single.” “I Live Alone” is a documentary-style South Korean reality series that follows the members of a self-formed club called Rainbow, which is comprised of  celebrities who are single and live alone.",
-      "poster": "https://image.tmdb.org/t/p/w342/1hqGagr94soBq70Lq7tPHvNmmxy.jpg",
-      "trailer_key": null,
-      "watch_providers": {
-        "watch_url": "https://www.themoviedb.org/tv/65282-na-honja-sanda/watch?locale=DE",
-        "flatrate": [
-          {
-            "provider_id": 344,
-            "provider_name": "Rakuten Viki",
-            "logo_path": "/AoNsevRecTdVv4xQEf1oLRGO2yh.png",
-            "display_priority": 41,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 464,
-            "provider_name": "Kocowa",
-            "logo_path": "/tUXhi1QnIhdoPOTFUKKTrshUuiV.png",
-            "display_priority": 195,
             "affiliate_url": null
           }
         ],
@@ -40835,30 +40767,6 @@
       "trailer_key": null,
       "watch_providers": {
         "watch_url": "https://www.themoviedb.org/tv/1549-wwe-friday-night-smackdown/watch?locale=DE",
-        "flatrate": [],
-        "rent": [],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
-      "tmdb_id": 63452,
-      "media_type": "tv",
-      "date": "",
-      "title": "Wer weiß denn sowas?",
-      "type": "TBA",
-      "platform": "Release date not announced",
-      "genres": [
-        "Reality",
-        "Family"
-      ],
-      "rating": 7.4,
-      "popularity": 77.3222,
-      "overview": "",
-      "poster": "https://image.tmdb.org/t/p/w342/abKjah96esLWObidBcWmvKJv61E.jpg",
-      "trailer_key": null,
-      "watch_providers": {
-        "watch_url": "",
         "flatrate": [],
         "rent": [],
         "buy": [],
