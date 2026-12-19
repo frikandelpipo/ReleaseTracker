@@ -115,7 +115,7 @@
           <input
             id="searchInput"
             type="text"
-            placeholder="${activeLanguage.search}"
+            placeholder="Search movies, TV series, networks..."
             class="w-full rounded-lg border border-zinc-800 bg-zinc-900/90 pl-8 pr-3 py-2 text-sm text-white placeholder-zinc-500 focus:border-sky-400 focus:outline-none"
           />
         </div>
@@ -1508,6 +1508,8 @@
       ];
       const savedLanguage = safeGetItem("releasestrackers_language_v1", siteLanguage);
       const activeLanguage = languageChoices.find(language => language.code === savedLanguage) || languageChoices.find(language => language.code === siteLanguage) || languageChoices[0];
+      const headerSearchInput = document.getElementById("searchInput");
+      if (headerSearchInput) headerSearchInput.placeholder = activeLanguage.search;
       const heroLayout = document.createElement("div");
       heroLayout.className = "relative w-full";
 
