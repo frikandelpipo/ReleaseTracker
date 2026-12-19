@@ -143,6 +143,36 @@ jobs:
           movie_genres = {g["id"]: g["name"] for g in tmdb_get("/genre/movie/list").get("genres", [])}
           tv_genres = {g["id"]: g["name"] for g in tmdb_get("/genre/tv/list").get("genres", [])}
 
+          localized_genres = {}
+          for lang in ("nl", "de", "es", "fr"):
+              localized_genres[lang] = {
+                  "movie": {g["id"]: g["name"] for g in tmdb_get("/genre/movie/list", {"language": lang}).get("genres", [])},
+                  "tv": {g["id"]: g["name"] for g in tmdb_get("/genre/tv/list", {"language": lang}).get("genres", [])}
+              }
+
+          def build_localized_data(translation_results, media_type, original_title, original_overview, genre_ids):
+              title_field = "title" if media_type == "movie" else "name"
+              base_genres = movie_genres if media_type == "movie" else tv_genres
+              localized = {
+                  "en": {
+                      "title": original_title,
+                      "overview": original_overview,
+                      "genres": [base_genres.get(gid) for gid in genre_ids if base_genres.get(gid)]
+                  }
+              }
+              preferred_countries = {"nl": "NL", "de": "DE", "es": "ES", "fr": "FR"}
+              for lang, country in preferred_countries.items():
+                  candidates = [entry for entry in (translation_results or []) if entry.get("iso_639_1") == lang]
+                  candidates.sort(key=lambda entry: 0 if entry.get("iso_3166_1") == country else 1)
+                  data = candidates[0].get("data", {}) if candidates else {}
+                  genre_map = localized_genres.get(lang, {}).get(media_type, {})
+                  localized[lang] = {
+                      "title": data.get(title_field) or original_title,
+                      "overview": data.get("overview") or original_overview,
+                      "genres": [genre_map.get(gid) or base_genres.get(gid) for gid in genre_ids if genre_map.get(gid) or base_genres.get(gid)]
+                  }
+              return localized
+
           movies_map = {}
           for page in range(1, 8):
               data = tmdb_get("/discover/movie", {
@@ -212,7 +242,7 @@ jobs:
 
           for mid, m in movies_map.items():
               try:
-                  details = tmdb_get(f"/movie/{mid}", {"append_to_response": "release_dates,videos,watch/providers"})
+                  details = tmdb_get(f"/movie/{mid}", {"append_to_response": "release_dates,videos,watch/providers,translations"})
               except Exception:
                   continue
 
@@ -228,6 +258,7 @@ jobs:
               popularity = float(m.get("popularity") or 0)
               overview = m.get("overview") or ""
               title = m.get("title") or "Untitled"
+              localized = build_localized_data(details.get("translations", {}).get("translations", []), "movie", title, overview, m.get("genre_ids", []))
 
               rel_countries = {c["iso_3166_1"]: c["release_dates"] for c in details.get("release_dates", {}).get("results", [])}
               wp_results = details.get("watch/providers", {}).get("results", {})
@@ -249,7 +280,7 @@ jobs:
                           "title": title, "type": "TBA",
                           "platform": "Release date not announced",
                           "genres": genres, "rating": rating, "popularity": popularity,
-                          "overview": overview, "poster": poster, "trailer_key": trailer_key,
+                          "overview": overview, "localized": localized, "poster": poster, "trailer_key": trailer_key,
                           "watch_providers": build_watch_provider_data(region_wp)
                       })
                       continue
@@ -297,6 +328,7 @@ jobs:
                           "rating": rating,
                           "popularity": popularity,
                           "overview": overview,
+                          "localized": localized,
                           "poster": poster,
                           "trailer_key": trailer_key,
                           "watch_providers": build_watch_provider_data(region_wp)
@@ -304,7 +336,7 @@ jobs:
 
           for tid, t in tv_map.items():
               try:
-                  details = tmdb_get(f"/tv/{tid}", {"append_to_response": "videos,watch/providers"})
+                  details = tmdb_get(f"/tv/{tid}", {"append_to_response": "videos,watch/providers,translations"})
               except Exception:
                   continue
 
@@ -334,6 +366,7 @@ jobs:
                       rating = float(t.get("vote_average") or 0)
                       overview = t.get("overview") or ""
                       title = t.get("name") or "Untitled Series"
+                      localized = build_localized_data(details.get("translations", {}).get("translations", []), "tv", title, overview, t.get("genre_ids", []))
                       for region in ["US", "UK"]:
                           tmdb_region = tmdb_region_for_site[region]
                           region_wp = wp_results.get(tmdb_region, {})
@@ -342,7 +375,7 @@ jobs:
                               "title": title, "type": "TBA",
                               "platform": "Release date not announced",
                               "genres": genres, "rating": rating, "popularity": popularity,
-                              "overview": overview, "poster": poster, "trailer_key": trailer_key,
+                              "overview": overview, "localized": localized, "poster": poster, "trailer_key": trailer_key,
                               "watch_providers": build_watch_provider_data(region_wp)
                           })
                   continue
@@ -374,6 +407,7 @@ jobs:
               rating = float(t.get("vote_average") or 0)
               overview = t.get("overview") or ""
               title = t.get("name") or "Untitled Series"
+              localized = build_localized_data(details.get("translations", {}).get("translations", []), "tv", title, overview, t.get("genre_ids", []))
               ep_info = ""
               if next_ep and air_date == next_ep_date:
                   ep_info = f"S{next_ep.get('season_number', 1):02d}E{next_ep.get('episode_number', 1):02d} — {next_ep.get('name', '')}".strip(" —")
@@ -405,6 +439,7 @@ jobs:
                       "rating": rating,
                       "popularity": popularity,
                       "overview": overview,
+                      "localized": localized,
                       "poster": poster,
                       "trailer_key": trailer_key,
                       "watch_providers": build_watch_provider_data(region_wp)
