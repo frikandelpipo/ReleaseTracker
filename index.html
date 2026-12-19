@@ -339,7 +339,7 @@
       </div>
 
       <div class="rounded-xl border border-zinc-800 bg-zinc-900/60 p-3 text-[11px] text-zinc-400">
-        For cross-device sync and email alerts, you can connect this later to a cloud database (such as Cloudflare D1) and an auth provider.
+        Your favorites sync with your account and stay available when you sign in on another device.
       </div>
 
       <button id="closeAccountDoneBtn" class="w-full rounded-lg bg-zinc-800 py-2 text-xs font-semibold text-white hover:bg-zinc-700">
@@ -957,6 +957,29 @@
       return `${item.media_type}_${item.tmdb_id}`;
     }
 
+    async function persistFavoriteToSupabase(item, isFavorite) {
+      if (!currentAuthUser?.id) return;
+      const userId = currentAuthUser.id;
+      let result;
+      if (isFavorite) {
+        result = await supabaseClient.from("favorites").upsert({
+          user_id: userId,
+          tmdb_id: Number(item.tmdb_id),
+          media_type: item.media_type
+        }, { onConflict: "user_id,tmdb_id,media_type" });
+      } else {
+        result = await supabaseClient.from("favorites")
+          .delete()
+          .eq("user_id", userId)
+          .eq("tmdb_id", Number(item.tmdb_id))
+          .eq("media_type", item.media_type);
+      }
+      if (result.error) {
+        console.error("Could not sync favorite:", result.error.message);
+        setAuthMessage("Your favorite was changed on this device, but cloud sync failed. Please try signing in again.", true);
+      }
+    }
+
     function toggleFavorite(item) {
       const k = getFavKey(item);
       const wasFav = favorites.has(k);
@@ -968,6 +991,7 @@
         syncLikeDelta(item, 1);
       }
       saveFavorites();
+      if (currentAuthUser?.id) persistFavoriteToSupabase(item, !wasFav);
       render();
     }
 
@@ -2323,17 +2347,65 @@
       el.classList.toggle("text-sky-300", !isError);
     }
 
+    async function syncFavoritesWithSupabase() {
+      if (!currentAuthUser?.id) return;
+      const userId = currentAuthUser.id;
+
+      const localRows = [...favorites].map(key => {
+        const separator = key.lastIndexOf("_");
+        if (separator <= 0) return null;
+        const mediaType = key.slice(0, separator);
+        const tmdbId = Number(key.slice(separator + 1));
+        if (!["movie", "tv"].includes(mediaType) || !Number.isInteger(tmdbId) || tmdbId <= 0) return null;
+        return { user_id: userId, tmdb_id: tmdbId, media_type: mediaType };
+      }).filter(Boolean);
+
+      if (localRows.length) {
+        const { error: uploadError } = await supabaseClient
+          .from("favorites")
+          .upsert(localRows, { onConflict: "user_id,tmdb_id,media_type" });
+        if (uploadError) throw uploadError;
+      }
+
+      const { data, error } = await supabaseClient
+        .from("favorites")
+        .select("tmdb_id, media_type")
+        .eq("user_id", userId);
+      if (error) throw error;
+
+      favorites = new Set((data || []).map(row => `${row.media_type}_${row.tmdb_id}`));
+      saveFavorites();
+      renderAccountModal();
+      render();
+    }
+
     async function initializeSupabaseAuth() {
       const { data, error } = await supabaseClient.auth.getSession();
       if (error) console.error("Could not restore Supabase session:", error.message);
       currentAuthUser = data?.session?.user || null;
       currentUserEmail = currentAuthUser?.email || "";
+
+      if (currentAuthUser) {
+        try {
+          await syncFavoritesWithSupabase();
+        } catch (syncError) {
+          console.error("Could not sync account favorites:", syncError.message);
+        }
+      }
       renderAccountModal();
 
       supabaseClient.auth.onAuthStateChange((_event, session) => {
         currentAuthUser = session?.user || null;
         currentUserEmail = currentAuthUser?.email || "";
         renderAccountModal();
+        if (currentAuthUser) {
+          window.setTimeout(() => {
+            syncFavoritesWithSupabase().catch(syncError => {
+              console.error("Could not sync account favorites:", syncError.message);
+              setAuthMessage("Your account is signed in, but favorites could not be synced. Please refresh and try again.", true);
+            });
+          }, 0);
+        }
       });
     }
 
