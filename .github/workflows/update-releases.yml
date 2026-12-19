@@ -144,10 +144,11 @@ jobs:
           tv_genres = {g["id"]: g["name"] for g in tmdb_get("/genre/tv/list").get("genres", [])}
 
           localized_genres = {}
-          for lang in ("nl", "de", "es", "fr"):
+          localized_locales = {"nl": "nl-NL", "de": "de-DE", "es": "es-ES", "fr": "fr-FR"}
+          for lang, locale in localized_locales.items():
               localized_genres[lang] = {
-                  "movie": {g["id"]: g["name"] for g in tmdb_get("/genre/movie/list", {"language": lang}).get("genres", [])},
-                  "tv": {g["id"]: g["name"] for g in tmdb_get("/genre/tv/list", {"language": lang}).get("genres", [])}
+                  "movie": {g["id"]: g["name"] for g in tmdb_get("/genre/movie/list", {"language": locale}).get("genres", [])},
+                  "tv": {g["id"]: g["name"] for g in tmdb_get("/genre/tv/list", {"language": locale}).get("genres", [])}
               }
 
           def build_localized_data(translation_results, media_type, original_title, original_overview, genre_ids):
