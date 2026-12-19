@@ -1682,17 +1682,7 @@
       });
 
       timelineEl.querySelectorAll(".jump-cal-btn").forEach(btn => {
-        btn.addEventListener("click", () => {
-          currentView = "CALENDAR";
-          calendarNeedsTodayScroll = true;
-          document.querySelectorAll(".view-btn").forEach(b => {
-            const active = b.dataset.view === "CALENDAR";
-            b.className = active
-              ? `${VIEW_BTN_BASE} bg-gradient-to-r from-sky-400 via-indigo-400 to-purple-500 text-zinc-950 font-extrabold shadow-lg shadow-purple-500/20`
-              : `${VIEW_BTN_BASE} text-zinc-400 hover:text-white`;
-          });
-          render();
-        });
+        btn.addEventListener("click", () => navigateToView("CALENDAR"));
       });
 
       if (!anyCat) {
@@ -1856,6 +1846,23 @@
         return;
       }
 
+      if (currentView === "CALENDAR") {
+        const calendarHome = document.createElement("div");
+        calendarHome.className = "mb-5 flex items-center justify-between gap-3 rounded-xl border border-white/10 bg-[#111520]/80 px-4 py-3";
+        calendarHome.innerHTML = `
+          <div class="min-w-0">
+            <p class="text-sm font-bold text-white">Release Calendar</p>
+            <p class="text-xs text-zinc-400">Browse releases by date</p>
+          </div>
+          <button type="button" id="calendarHomeBtn" class="inline-flex shrink-0 items-center gap-2 rounded-lg bg-sky-400 px-3.5 py-2 text-xs font-bold text-zinc-950 transition hover:bg-sky-300">
+            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7"/><path d="M5 9v11h14V9"/><path d="M9 20v-6h6v6"/></svg>
+            Home
+          </button>
+        `;
+        calendarHome.querySelector("#calendarHomeBtn").addEventListener("click", () => navigateToView("HOME"));
+        timelineEl.appendChild(calendarHome);
+      }
+
       dates.forEach(date => {
         const section = document.createElement("section");
         section.id = `calendar-date-${date}`;
@@ -1951,6 +1958,7 @@
       currentRegion = nextRegion;
       if (currentView === "CALENDAR") calendarNeedsTodayScroll = true;
       safeSetItem(REGION_STORAGE_KEY, currentRegion);
+      pushAppHistoryStep();
       selectedPlatforms.clear();
       selectedGenres.clear();
       syncRegionButtons();
@@ -1968,25 +1976,69 @@
     });
 
     const VIEW_BTN_BASE = "view-btn min-h-[40px] w-full flex items-center justify-start gap-2.5 rounded-xl px-3.5 py-2 text-sm font-semibold";
-    document.getElementById("viewModeSwitch").addEventListener("click", (e) => {
-      const btn = e.target.closest(".view-btn");
-      if (!btn) return;
-      currentView = btn.dataset.view;
+
+    function getAppHistorySnapshot() {
+      return {
+        releasesTrackerApp: true,
+        view: currentView,
+        region: currentRegion,
+        formats: Array.from(selectedFormats),
+        platforms: Array.from(selectedPlatforms),
+        genres: Array.from(selectedGenres),
+        search: searchQuery,
+        scrollY: window.scrollY
+      };
+    }
+
+    function pushAppHistoryStep() {
+      window.history.pushState(getAppHistorySnapshot(), "", window.location.href);
+    }
+
+    function syncViewButtonState() {
+      document.querySelectorAll(".view-btn").forEach(btn => {
+        btn.className = btn.dataset.view === currentView
+          ? `${VIEW_BTN_BASE} bg-gradient-to-r from-sky-400 via-indigo-400 to-purple-500 text-zinc-950 font-extrabold shadow-lg shadow-purple-500/20`
+          : `${VIEW_BTN_BASE} text-zinc-400 hover:text-white`;
+      });
+    }
+
+    function navigateToView(nextView) {
+      if (!nextView || nextView === currentView) return;
+      currentView = nextView;
       setMobileMenuOpen(false);
-      // TBA is a standalone discovery view; don\x27t let an old search hide its titles.
       if (currentView === "TBA") {
         searchQuery = "";
         const searchInput = document.getElementById("searchInput");
         if (searchInput) searchInput.value = "";
-        const homeQuickSearch = document.getElementById("homeQuickSearch");
-        if (homeQuickSearch) homeQuickSearch.value = "";
       }
       if (currentView === "CALENDAR") calendarNeedsTodayScroll = true;
-      document.querySelectorAll(".view-btn").forEach(b => {
-        b.className = `${VIEW_BTN_BASE} text-zinc-400 hover:text-white`;
-      });
-      btn.className = `${VIEW_BTN_BASE} bg-gradient-to-r from-sky-400 via-indigo-400 to-purple-500 text-zinc-950 font-extrabold shadow-lg shadow-purple-500/20`;
+      syncViewButtonState();
+      pushAppHistoryStep();
       render();
+    }
+
+    window.addEventListener("popstate", event => {
+      const state = event.state;
+      if (!state || !state.releasesTrackerApp) return;
+      currentView = state.view || "HOME";
+      currentRegion = ["US", "UK"].includes(state.region) ? state.region : "US";
+      selectedFormats = new Set(Array.isArray(state.formats) ? state.formats : ["CINEMA", "TV", "VOD", "BLURAY"]);
+      selectedPlatforms = new Set(Array.isArray(state.platforms) ? state.platforms : []);
+      selectedGenres = new Set(Array.isArray(state.genres) ? state.genres : []);
+      searchQuery = typeof state.search === "string" ? state.search : "";
+      const searchInput = document.getElementById("searchInput");
+      if (searchInput) searchInput.value = searchQuery;
+      syncRegionButtons();
+      syncViewButtonState();
+      buildSidebarFilters();
+      calendarNeedsTodayScroll = false;
+      render();
+      window.scrollTo({ top: Number(state.scrollY) || 0, behavior: "auto" });
+    });
+    document.getElementById("viewModeSwitch").addEventListener("click", (e) => {
+      const btn = e.target.closest(".view-btn");
+      if (!btn) return;
+      navigateToView(btn.dataset.view);
     });
 
     const TOP_PILL_BASE = "top-type-btn min-h-[38px] w-full inline-flex items-center justify-center rounded-full px-4 py-1.5 text-sm";
@@ -2020,6 +2072,7 @@
           }
         });
       }
+      pushAppHistoryStep();
 
       document.querySelectorAll(".fmt-cb").forEach(cb => {
         cb.checked = selectedFormats.has(cb.value);
@@ -2312,6 +2365,7 @@
       });
     });
 
+    window.history.replaceState(getAppHistorySnapshot(), "", window.location.href);
     initCookieBanner();
     updateAccountHeaderLabel();
     syncMobileFilterVisibility();
