@@ -1824,6 +1824,9 @@
 
       const sorted = filtered.sort((a, b) => {
         if (a.date !== b.date) return a.date.localeCompare(b.date);
+        // Community favorites always outrank TMDB popularity and IMDb ratings.
+        const likeDiff = getLikeCount(b) - getLikeCount(a);
+        if (likeDiff !== 0) return likeDiff;
         const popDiff = getEffectivePopularity(b) - getEffectivePopularity(a);
         if (popDiff !== 0) return popDiff;
         return a.title.localeCompare(b.title);
