@@ -1427,7 +1427,6 @@
       const b = badgeInfo(item.type);
       const where = getWhereBadge(item);
       const isFav = favorites.has(getFavKey(item));
-      const hot = getHotBadge(item);
       const likes = getLikeCount(item);
       const synopsis = getDisplayOverview(item).trim();
 
@@ -1451,7 +1450,6 @@
           <div class="flex items-center justify-between gap-2 pt-0.5">
             <div class="flex items-center gap-1.5 min-w-0">
               <span class="rounded border px-1.5 py-0.5 text-[10px] font-extrabold ${b.cls}">${b.label.replace(/^[^ ]+ /, "")}</span>
-              ${hot ? `<span class="inline-flex items-center gap-1 rounded border px-1.5 py-0.5 text-[10px] font-bold ${hot.cls}">${hot.html}</span>` : ""}
             </div>
             <span class="ml-auto mr-1 whitespace-nowrap text-[10px] font-semibold text-sky-300/90 transition group-hover:text-sky-200">${translateUiText("Discover more")} →</span>
             <button type="button" title="${isFav ? "Remove from Favorites" : "Add to Favorites"}"
