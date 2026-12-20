@@ -2722,7 +2722,16 @@
       if (Notification.permission === "denied") {
         button.disabled = true;
         button.textContent = "Notifications blocked";
-        status.textContent = "Notifications are blocked in your browser settings. Change the site permission there to enable alerts.";
+        let permissionApiState = "unavailable";
+        try {
+          if (navigator.permissions?.query) {
+            const permissionStatus = await navigator.permissions.query({ name: "notifications" });
+            permissionApiState = permissionStatus.state;
+          }
+        } catch (_) {
+          permissionApiState = "not supported";
+        }
+        status.textContent = "The browser currently reports notification permission as denied (Notification.permission: denied; Permissions API: " + permissionApiState + "). This is the browser's reported state, not proof that the site setting itself is off.";
         return;
       }
 
@@ -2744,6 +2753,7 @@
       const status = document.getElementById("pushNotificationsStatus");
       if (!button) return;
       let pushSetupError = null;
+      let pushSetupStage = "checking browser support";
       button.disabled = true;
       status.textContent = "Updating your browser notification settings…";
 
@@ -2755,14 +2765,19 @@
         // Request permission immediately within the button click. Waiting for
         // serviceWorker.ready first can consume the browser's user activation.
         let permission = Notification.permission;
-        if (permission === "default") permission = await Notification.requestPermission();
+        if (permission === "default") {
+          pushSetupStage = "requesting notification permission";
+          permission = await Notification.requestPermission();
+        }
         if (permission !== "granted") {
           throw new Error(permission === "denied"
             ? "Notifications are blocked in your browser settings."
             : "You did not allow browser notifications.");
         }
 
+        pushSetupStage = "waiting for the service worker";
         const registration = await navigator.serviceWorker.ready;
+        pushSetupStage = "checking for an existing push subscription";
         let subscription = await registration.pushManager.getSubscription();
 
         if (subscription) {
@@ -2776,10 +2791,12 @@
           await subscription.unsubscribe();
           status.textContent = "Browser notifications have been turned off on this device.";
         } else {
+          pushSetupStage = "registering with the browser push service";
           subscription = await registration.pushManager.subscribe({
             userVisibleOnly: true,
             applicationServerKey: urlBase64ToUint8Array(VAPID_PUBLIC_KEY)
           });
+          pushSetupStage = "saving the subscription to ReleasesTracker";
           const saved = await sendPushSubscriptionToServer(subscription);
           status.textContent = saved.linkedToAccount
             ? "Browser notifications are enabled and linked to your account."
@@ -2787,11 +2804,11 @@
         }
       } catch (error) {
         pushSetupError = error;
-        console.error("ReleasesTracker push setup failed:", error);
+        console.error("ReleasesTracker push setup failed during " + pushSetupStage + ":", error);
       } finally {
         await updatePushNotificationsUI();
         if (pushSetupError) {
-          status.textContent = pushSetupError.message || "Something went wrong while updating notifications.";
+          status.textContent = "Push setup failed while " + pushSetupStage + ": " + (pushSetupError.name ? pushSetupError.name + ": " : "") + (pushSetupError.message || "Unknown error.");
         }
       }
     }
