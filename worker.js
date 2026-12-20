@@ -1,4 +1,8 @@
 
+export default {
+  async fetch(request, env) {
+    const url = new URL(request.url);
+
     if (url.pathname === "/api/location") {
       return new Response(
         JSON.stringify({ country: request.cf?.country || null }),
