@@ -1448,7 +1448,7 @@
 
       card.innerHTML = `
         <div class="relative aspect-[2/3] sm:aspect-auto sm:w-52 md:w-60 shrink-0 overflow-hidden bg-zinc-900">
-          <img src="${item.poster}" alt="${getDisplayTitle(item)}" width="500" height="750" loading="lazy" decoding="async" class="h-full w-full object-cover transition duration-300 group-hover:scale-105" />
+          <img src="${item.poster}" alt="${getDisplayTitle(item)}" width="500" height="750" loading="eager" fetchpriority="high" decoding="async" class="h-full w-full object-cover transition duration-300 group-hover:scale-105" />
           <span class="absolute left-2.5 top-2.5 rounded border px-2 py-0.5 text-[10px] font-extrabold tracking-wide ${b.cls}">
             ${b.label}
           </span>
