@@ -2815,8 +2815,11 @@
               applicationServerKey
             });
           } catch (subscribeError) {
-            subscribeError.message = (subscribeError.message || "Push subscription failed.") + " [" + pushRegistrationDiagnostics + "]";
-            throw subscribeError;
+            const diagnosticError = new Error(
+              (subscribeError.message || "Push subscription failed.") + " [" + pushRegistrationDiagnostics + "]"
+            );
+            diagnosticError.name = subscribeError.name || "Error";
+            throw diagnosticError;
           }
           pushSetupStage = "saving the subscription to ReleasesTracker";
           const saved = await sendPushSubscriptionToServer(subscription);
