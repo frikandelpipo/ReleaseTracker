@@ -444,7 +444,6 @@
     // US is the reliable default for new visitors or visitors without a saved preference.
     let currentRegion = ["US", "UK"].includes(savedRegion) ? savedRegion : "US";
     let currentView = "HOME";
-    let lcpPosterAssigned = false;
     let calendarNeedsTodayScroll = false;
     let majorOnly = true;
     let searchQuery = "";
@@ -1242,8 +1241,6 @@
 
     function createCardElement(item, options = {}) {
       const { showDateOnCard = false, isSpotlight = false } = options;
-      const isLcpPoster = !lcpPosterAssigned;
-      if (isLcpPoster) lcpPosterAssigned = true;
       const b = badgeInfo(item.type);
       const where = getWhereBadge(item);
       const affUrl = getAmazonUrl(item.title, item.type, item.release_region || currentRegion);
@@ -1262,7 +1259,7 @@
 
       card.innerHTML = `
         <div class="${posterWrapperClass}">
-          <img src="${item.poster}" alt="${getDisplayTitle(item)}" width="500" height="750" loading="${isLcpPoster ? "eager" : "lazy"}" ${isLcpPoster ? 'fetchpriority="high"' : ""} decoding="async" class="h-full w-full object-cover transition duration-300 group-hover:scale-105" />
+          <img src="${item.poster}" alt="${getDisplayTitle(item)}" width="500" height="750" loading="lazy" decoding="async" class="h-full w-full object-cover transition duration-300 group-hover:scale-105" />
           <span class="absolute left-2 top-2 rounded border px-2 py-0.5 text-[10px] font-extrabold tracking-wide ${b.cls}">
             ${b.label}
           </span>
@@ -1829,7 +1826,6 @@
 
     function render() {
       try {
-      lcpPosterAssigned = false;
       const today = getTodayLocalISO();
       const items = currentView === "TBA"
         ? (rawData[currentRegion] || []).filter(item => item.type === "TBA")
