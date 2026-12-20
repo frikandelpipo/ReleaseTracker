@@ -1709,7 +1709,11 @@
         translateUiTree(document.body);
       });
       const headerControls = document.getElementById("regionSwitch")?.parentElement;
-      if (headerControls) headerControls.insertBefore(languageControl, document.getElementById("regionSwitch"));
+      if (headerControls) {
+        headerControls.querySelector("#languageControl")?.remove();
+        languageControl.id = "languageControl";
+        headerControls.insertBefore(languageControl, document.getElementById("regionSwitch"));
+      }
       heroLayout.appendChild(heroBox);
       timelineEl.appendChild(heroLayout);
 
