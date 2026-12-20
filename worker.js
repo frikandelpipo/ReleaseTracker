@@ -77,7 +77,7 @@ async function getAuthenticatedUser(accessToken) {
 }
 
 
-const VAPID_PUBLIC_KEY = "BL_Info3NH-yKyAhgM-d4RqBX4S_dN9_cXtC0Or8Y4n3MuWsAXpf1El-C2qucGnFisl31ebktDbw4z0D_nPrlCY";
+const VAPID_PUBLIC_KEY = "BIkUzixq2OazUqivm6W-INWPrpt68pp4WDBssvArRMgdKF_fSGom6E_dVS9rW3CkfGICUbZkyTIw5evJtzkdOV8";
 const VAPID_SUBJECT = "https://releasestracker.com";
 
 function bytesToBase64Url(bytes) {
