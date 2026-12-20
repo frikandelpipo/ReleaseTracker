@@ -297,7 +297,7 @@
 
       <div id="signedOutView" class="space-y-3">
         <p class="text-xs leading-relaxed text-zinc-300">
-          Sign in with your email address to activate a personal profile and view or export (.ics) your saved favorites as a personal calendar/watchlist. Hearts also work right away without signing in.
+          Sign in to keep your favorites and personal watchlist saved to your account, so they are there when you return or use another device.
         </p>
         <form id="signInForm" class="space-y-2">
           <input id="signInEmailInput" type="email" required autocomplete="email" placeholder="you@example.com"
@@ -338,18 +338,8 @@
         </div>
       </div>
 
-      <div class="rounded-xl border border-sky-500/30 bg-sky-500/5 p-3 space-y-2">
-        <div>
-          <h3 class="text-xs font-bold uppercase tracking-wider text-sky-300">Release alerts</h3>
-          <p class="mt-1 text-[11px] leading-relaxed text-zinc-300">Get browser notifications about release dates for titles you have saved with the heart button. You can turn alerts off at any time.</p>
-        </div>
-        <button type="button" id="pushNotificationsBtn" class="w-full rounded-lg border border-sky-400/40 bg-sky-400/10 px-3 py-2 text-xs font-semibold text-sky-200 hover:bg-sky-400/20">Enable browser notifications</button>
-        <button type="button" id="pushTestBtn" class="hidden w-full rounded-lg border border-zinc-700 bg-zinc-800 px-3 py-2 text-xs font-semibold text-zinc-200 hover:bg-zinc-700">Send test notification</button>
-        <p id="pushNotificationsStatus" role="status" aria-live="polite" class="text-[11px] leading-relaxed text-zinc-400">Browser alerts are optional and require your permission.</p>
-      </div>
-
       <div class="rounded-xl border border-zinc-800 bg-zinc-900/60 p-3 text-[11px] text-zinc-400">
-        Your favorites sync with your account and stay available when you sign in on another device.
+        Your watchlist is saved to your account and stays available when you sign in on another device.
       </div>
 
       <button id="closeAccountDoneBtn" class="w-full rounded-lg bg-zinc-800 py-2 text-xs font-semibold text-white hover:bg-zinc-700">
@@ -397,7 +387,6 @@
   <script>
     const SUPABASE_URL = "https://xjixxnjndqrgvvieunlv.supabase.co";
     const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_Ngp50C3_8hW7OmD6W5f3vg_PuRONudH";
-    const VAPID_PUBLIC_KEY = "BIkUzixq2OazUqivm6W-INWPrpt68pp4WDBssvArRMgdKF_fSGom6E_dVS9rW3CkfGICUbZkyTIw5evJtzkdOV8";
     const supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY);
 
     const AMAZON_TAG_US = "releasestrackers-20";
@@ -496,8 +485,7 @@
         "Where to buy": "Waar te koop",
         "Where to watch in":"Waar te bekijken in","Availability can change":"Beschikbaarheid kan veranderen","Select a provider to view regional availability. Links open the TMDB watch page.":"Kies een aanbieder om de regionale beschikbaarheid te bekijken. Links openen de TMDB-kijkpagina.","All Releases":"Alle releases","Same Date / Formats":"Zelfde datum / formaten","Remove from Favorites":"Verwijderen uit favorieten","Add to Favorites":"Toevoegen aan favorieten","Pre-order Disc":"Disc vooruitbestellen","Check Amazon":"Bekijk op Amazon","Pre-order 4K":"4K vooruitbestellen","Watch / VOD on Amazon":"Bekijken / VOD op Amazon","View Series on Amazon":"Bekijk serie op Amazon","Check on Amazon":"Bekijk op Amazon","TODAY":"VANDAAG","TOMORROW":"MORGEN","Active profile":"Actief profiel","You haven't saved any favorites yet. Click the heart icon on any title to add it to your calendar.":"Je hebt nog geen favorieten opgeslagen. Klik op het hartje bij een titel om deze aan je kalender toe te voegen.","End of scheduled 6-month feed — updated daily.":"Einde van de geplande feed van 6 maanden — dagelijks bijgewerkt.","Waiting for initial releases.json feed...":"Wachten op de eerste releases.json-feed...","Weekly highlights across Movies, TV Series & VOD — with a personal watchlist and release calendar.":"Wekelijkse hoogtepunten van films, series en VOD — met persoonlijke kijklijst en releasekalender.","Search movies, TV series, networks...":"Zoek films, series en zenders...","Choose language":"Kies taal","Spotlight":"Uitgelicht","All Upcoming Release Windows":"Alle aankomende releaseperiodes","Release date not announced yet":"Releasedatum nog niet bekend","Season 1 — Series Premiere":"Seizoen 1 — première van de serie",
         "DVD's, Blu-ray & 4K Blu-ray": "Dvd's, Blu-ray en 4K Blu-ray",
-        "Sign in with your email address to activate a personal profile and view or export (.ics) your saved favorites as a personal calendar/watchlist. Hearts also work right away without signing in.": "Log in met je e-mailadres om een profiel te activeren en je opgeslagen favorieten als persoonlijke kalender/kijklijst te bekijken of te exporteren (.ics). Hartjes werken ook zonder in te loggen.",
-        "For cross-device sync and email alerts, you can connect this later to a cloud database (such as Cloudflare D1) and an auth provider.": "Synchronisatie tussen apparaten en e-mailmeldingen kunnen later worden toegevoegd via een clouddatabase en inlogdienst.",
+        "Sign in to keep your favorites and personal watchlist saved to your account, so they are there when you return or use another device.": "Log in met je e-mailadres om een profiel te activeren en je opgeslagen favorieten als persoonlijke kalender/kijklijst te bekijken of te exporteren (.ics). Hartjes werken ook zonder in te loggen.",
         "We use functional browser storage for your favorites and calendar preferences. Affiliate links and future ads (such as AdSense) may also set tracking cookies if you consent.": "We gebruiken browseropslag voor je favorieten en kalenderinstellingen. Affiliate-links en toekomstige advertenties kunnen trackingcookies plaatsen als je daarvoor toestemming geeft.",
         "Affiliate disclosure: As an Amazon Associate, ReleasesTracker may earn from qualifying purchases made through Amazon links. ·": "Affiliatevermelding: Als Amazon-partner kan ReleasesTracker verdienen aan in aanmerking komende aankopen via Amazon-links. ·",
 
@@ -568,8 +556,7 @@
         "Where to buy": "Wo kaufen",
         "Where to watch in":"Wo ansehen in","Availability can change":"Verfügbarkeit kann sich ändern","Select a provider to view regional availability. Links open the TMDB watch page.":"Wähle einen Anbieter, um die regionale Verfügbarkeit zu sehen. Links öffnen die TMDB-Seite.","All Releases":"Alle Veröffentlichungen","Same Date / Formats":"Gleiches Datum / Formate","Remove from Favorites":"Aus Favoriten entfernen","Add to Favorites":"Zu Favoriten hinzufügen","Pre-order Disc":"Disc vorbestellen","Check Amazon":"Auf Amazon ansehen","Pre-order 4K":"4K vorbestellen","Watch / VOD on Amazon":"Auf Amazon ansehen / VOD","View Series on Amazon":"Serie auf Amazon ansehen","Check on Amazon":"Auf Amazon ansehen","TODAY":"HEUTE","TOMORROW":"MORGEN","Active profile":"Aktives Profil","You haven't saved any favorites yet. Click the heart icon on any title to add it to your calendar.":"Du hast noch keine Favoriten gespeichert. Klicke auf das Herz bei einem Titel, um ihn deinem Kalender hinzuzufügen.","End of scheduled 6-month feed — updated daily.":"Ende des 6-Monats-Veröffentlichungsplans — tägliche Aktualisierung.","Waiting for initial releases.json feed...":"Warte auf den ersten releases.json-Feed...","Weekly highlights across Movies, TV Series & VOD — with a personal watchlist and release calendar.":"Wöchentliche Highlights aus Filmen, Serien und VOD — mit persönlicher Merkliste und Veröffentlichungskalender.","Search movies, TV series, networks...":"Filme, Serien und Sender suchen...","Choose language":"Sprache wählen","Spotlight":"Im Fokus","All Upcoming Release Windows":"Alle kommenden Veröffentlichungszeiträume","Release date not announced yet":"Veröffentlichungsdatum noch nicht bekannt","Season 1 — Series Premiere":"Staffel 1 — Serienpremiere",
         "DVD's, Blu-ray & 4K Blu-ray": "DVDs, Blu-ray und 4K Blu-ray",
-        "Sign in with your email address to activate a personal profile and view or export (.ics) your saved favorites as a personal calendar/watchlist. Hearts also work right away without signing in.": "Melde dich mit deiner E-Mail-Adresse an, um ein persönliches Profil zu aktivieren und deine Favoriten als Kalender/Merkliste anzusehen oder zu exportieren (.ics). Herzen funktionieren auch ohne Anmeldung.",
-        "For cross-device sync and email alerts, you can connect this later to a cloud database (such as Cloudflare D1) and an auth provider.": "Synchronisierung zwischen Geräten und E-Mail-Benachrichtigungen können später über eine Cloud-Datenbank und einen Authentifizierungsdienst ergänzt werden.",
+        "Sign in to keep your favorites and personal watchlist saved to your account, so they are there when you return or use another device.": "Melde dich mit deiner E-Mail-Adresse an, um ein persönliches Profil zu aktivieren und deine Favoriten als Kalender/Merkliste anzusehen oder zu exportieren (.ics). Herzen funktionieren auch ohne Anmeldung.",
         "We use functional browser storage for your favorites and calendar preferences. Affiliate links and future ads (such as AdSense) may also set tracking cookies if you consent.": "Wir verwenden Browser-Speicher für Favoriten und Kalendereinstellungen. Affiliate-Links und zukünftige Werbung können bei Zustimmung Tracking-Cookies setzen.",
         "Affiliate disclosure: As an Amazon Associate, ReleasesTracker may earn from qualifying purchases made through Amazon links. ·": "Affiliate-Hinweis: Als Amazon-Partner verdient ReleasesTracker möglicherweise an qualifizierten Käufen über Amazon-Links. ·",
 
@@ -640,8 +627,7 @@
         "Where to buy": "Dónde comprar",
         "Where to watch in":"Dónde verla en","Availability can change":"La disponibilidad puede cambiar","Select a provider to view regional availability. Links open the TMDB watch page.":"Selecciona un proveedor para consultar la disponibilidad regional. Los enlaces abren la página de TMDB.","All Releases":"Todos los estrenos","Same Date / Formats":"Misma fecha / formatos","Remove from Favorites":"Quitar de favoritos","Add to Favorites":"Añadir a favoritos","Pre-order Disc":"Reservar disco","Check Amazon":"Ver en Amazon","Pre-order 4K":"Reservar 4K","Watch / VOD on Amazon":"Ver / VOD en Amazon","View Series on Amazon":"Ver serie en Amazon","Check on Amazon":"Consultar en Amazon","TODAY":"HOY","TOMORROW":"MAÑANA","Active profile":"Perfil activo","You haven't saved any favorites yet. Click the heart icon on any title to add it to your calendar.":"Aún no has guardado favoritos. Pulsa el corazón de un título para añadirlo a tu calendario.","End of scheduled 6-month feed — updated daily.":"Fin del calendario de 6 meses — actualizado a diario.","Waiting for initial releases.json feed...":"Esperando el primer feed de releases.json...","Weekly highlights across Movies, TV Series & VOD — with a personal watchlist and release calendar.":"Lo más destacado de películas, series y VOD — con lista personal y calendario de estrenos.","Search movies, TV series, networks...":"Buscar películas, series y cadenas...","Choose language":"Elegir idioma","Spotlight":"Destacado","All Upcoming Release Windows":"Todas las próximas fechas de estreno","Release date not announced yet":"Fecha de estreno aún no anunciada","Season 1 — Series Premiere":"Temporada 1 — estreno de la serie",
         "DVD's, Blu-ray & 4K Blu-ray": "DVD, Blu-ray y 4K Blu-ray",
-        "Sign in with your email address to activate a personal profile and view or export (.ics) your saved favorites as a personal calendar/watchlist. Hearts also work right away without signing in.": "Inicia sesión con tu correo para activar un perfil y consultar o exportar (.ics) tus favoritos como calendario o lista personal. También puedes usar los corazones sin iniciar sesión.",
-        "For cross-device sync and email alerts, you can connect this later to a cloud database (such as Cloudflare D1) and an auth provider.": "La sincronización entre dispositivos y las alertas por correo podrán añadirse más adelante mediante una base de datos en la nube y un proveedor de autenticación.",
+        "Sign in to keep your favorites and personal watchlist saved to your account, so they are there when you return or use another device.": "Inicia sesión con tu correo para activar un perfil y consultar o exportar (.ics) tus favoritos como calendario o lista personal. También puedes usar los corazones sin iniciar sesión.",
         "We use functional browser storage for your favorites and calendar preferences. Affiliate links and future ads (such as AdSense) may also set tracking cookies if you consent.": "Usamos el almacenamiento del navegador para tus favoritos y preferencias del calendario. Los enlaces de afiliados y futuros anuncios pueden usar cookies de seguimiento si das tu consentimiento.",
         "Affiliate disclosure: As an Amazon Associate, ReleasesTracker may earn from qualifying purchases made through Amazon links. ·": "Aviso de afiliación: como asociado de Amazon, ReleasesTracker puede obtener ingresos por compras que cumplan los requisitos a través de enlaces de Amazon. ·",
 
@@ -712,8 +698,7 @@
         "Where to buy": "Où acheter",
         "Where to watch in":"Où regarder dans","Availability can change":"La disponibilité peut changer","Select a provider to view regional availability. Links open the TMDB watch page.":"Choisissez un service pour voir sa disponibilité régionale. Les liens ouvrent la page TMDB.","All Releases":"Toutes les sorties","Same Date / Formats":"Même date / formats","Remove from Favorites":"Retirer des favoris","Add to Favorites":"Ajouter aux favoris","Pre-order Disc":"Précommander le disque","Check Amazon":"Voir sur Amazon","Pre-order 4K":"Précommander en 4K","Watch / VOD on Amazon":"Regarder / VOD sur Amazon","View Series on Amazon":"Voir la série sur Amazon","Check on Amazon":"Voir sur Amazon","TODAY":"AUJOURD'HUI","TOMORROW":"DEMAIN","Active profile":"Profil actif","You haven't saved any favorites yet. Click the heart icon on any title to add it to your calendar.":"Vous n'avez pas encore enregistré de favoris. Cliquez sur le cœur d'un titre pour l'ajouter à votre calendrier.","End of scheduled 6-month feed — updated daily.":"Fin du calendrier des 6 prochains mois — mis à jour quotidiennement.","Waiting for initial releases.json feed...":"En attente du premier flux releases.json...","Weekly highlights across Movies, TV Series & VOD — with a personal watchlist and release calendar.":"Les temps forts des films, séries et VOD — avec liste personnelle et calendrier des sorties.","Search movies, TV series, networks...":"Rechercher films, séries et chaînes...","Choose language":"Choisir la langue","Spotlight":"À la une","All Upcoming Release Windows":"Toutes les prochaines fenêtres de sortie","Release date not announced yet":"Date de sortie pas encore annoncée","Season 1 — Series Premiere":"Saison 1 — première de la série",
         "DVD's, Blu-ray & 4K Blu-ray": "DVD, Blu-ray et 4K Blu-ray",
-        "Sign in with your email address to activate a personal profile and view or export (.ics) your saved favorites as a personal calendar/watchlist. Hearts also work right away without signing in.": "Connectez-vous avec votre adresse e-mail pour activer un profil et consulter ou exporter (.ics) vos favoris dans un calendrier ou une liste personnelle. Les cœurs fonctionnent aussi sans connexion.",
-        "For cross-device sync and email alerts, you can connect this later to a cloud database (such as Cloudflare D1) and an auth provider.": "La synchronisation entre appareils et les alertes e-mail pourront être ajoutées ultérieurement via une base de données cloud et un service d'authentification.",
+        "Sign in to keep your favorites and personal watchlist saved to your account, so they are there when you return or use another device.": "Connectez-vous avec votre adresse e-mail pour activer un profil et consulter ou exporter (.ics) vos favoris dans un calendrier ou une liste personnelle. Les cœurs fonctionnent aussi sans connexion.",
         "We use functional browser storage for your favorites and calendar preferences. Affiliate links and future ads (such as AdSense) may also set tracking cookies if you consent.": "Nous utilisons le stockage du navigateur pour vos favoris et préférences de calendrier. Les liens affiliés et les futures publicités peuvent déposer des cookies de suivi si vous y consentez.",
         "Affiliate disclosure: As an Amazon Associate, ReleasesTracker may earn from qualifying purchases made through Amazon links. ·": "Mention d'affiliation : en tant que partenaire Amazon, ReleasesTracker peut percevoir une commission sur les achats éligibles effectués via les liens Amazon. ·",
 
@@ -1003,7 +988,6 @@
       }
       saveFavorites();
       if (currentAuthUser?.id) persistFavoriteToSupabase(item, !wasFav);
-      refreshPushSubscriptionLink().catch(error => console.warn("Could not update push favorite list:", error.message));
       render();
     }
 
@@ -2414,16 +2398,12 @@
           window.setTimeout(async () => {
             try {
               await syncFavoritesWithSupabase();
-              await refreshPushSubscriptionLink();
             } catch (syncError) {
-              console.error("Could not sync account favorites or push subscription:", syncError.message);
+              console.error("Could not sync account favorites:", syncError.message);
               setAuthMessage("Your account is signed in, but some saved data could not be synced. Please refresh and try again.", true);
             }
           }, 0);
         } else {
-          window.setTimeout(() => {
-            refreshPushSubscriptionLink().catch(error => console.warn("Could not refresh guest push favorites:", error.message));
-          }, 0);
         }
       });
     }
@@ -2485,9 +2465,6 @@
       const listEl = document.getElementById("personalCalendarList");
 
       updateAccountHeaderLabel();
-      const pushTestButton = document.getElementById("pushTestBtn");
-      if (pushTestButton) pushTestButton.classList.toggle("hidden", !currentUserEmail);
-
       if (!currentUserEmail) {
         signedOutEl.classList.remove("hidden");
         signedInEl.classList.add("hidden");
@@ -2642,237 +2619,7 @@
       });
     });
 
-    let releasesTrackerServiceWorkerRegistration = null;
-
-    function registerServiceWorker() {
-      if (!("serviceWorker" in navigator) || !window.isSecureContext) return null;
-
-      releasesTrackerServiceWorkerRegistration = navigator.serviceWorker.register("/service-worker.js")
-        .catch(error => {
-          console.warn("ReleasesTracker service worker registration failed:", error);
-          return null;
-        });
-      return releasesTrackerServiceWorkerRegistration;
-    }
-
-    function urlBase64ToUint8Array(base64String) {
-      const padding = "=".repeat((4 - base64String.length % 4) % 4);
-      const base64 = (base64String + padding).replace(/-/g, "+").replace(/_/g, "/");
-      const raw = window.atob(base64);
-      return Uint8Array.from(raw, char => char.charCodeAt(0));
-    }
-
-    function getFavoriteItemsForPush() {
-      return [...favorites].map(key => {
-        const separator = key.lastIndexOf("_");
-        if (separator <= 0) return null;
-        const mediaType = key.slice(0, separator);
-        const tmdbId = Number(key.slice(separator + 1));
-        if (!["movie", "tv"].includes(mediaType) || !Number.isSafeInteger(tmdbId) || tmdbId <= 0) return null;
-        return { tmdb_id: tmdbId, media_type: mediaType };
-      }).filter(Boolean).slice(0, 200);
-    }
-
-    async function sendPushSubscriptionToServer(subscription) {
-      const { data, error: sessionError } = await supabaseClient.auth.getSession();
-      if (sessionError) throw sessionError;
-      const accessToken = data?.session?.access_token || null;
-      if (currentAuthUser?.id && !accessToken) {
-        throw new Error("Your account session has expired. Please sign in again.");
-      }
-
-      const response = await fetch("/api/push/subscribe", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          endpoint: subscription.endpoint,
-          keys: subscription.toJSON().keys,
-          items: getFavoriteItemsForPush(),
-          accessToken
-        })
-      });
-      const result = await response.json().catch(() => ({}));
-      if (!response.ok || !result.ok) {
-        throw new Error(result.error || "Could not save your browser notification settings.");
-      }
-      return result;
-    }
-
-    async function refreshPushSubscriptionLink() {
-      if (!("serviceWorker" in navigator) || !("PushManager" in window)) return;
-      const registration = await navigator.serviceWorker.ready;
-      const subscription = await registration.pushManager.getSubscription();
-      if (subscription && Notification.permission === "granted") {
-        await sendPushSubscriptionToServer(subscription);
-      }
-    }
-
-    async function updatePushNotificationsUI() {
-      const button = document.getElementById("pushNotificationsBtn");
-      const status = document.getElementById("pushNotificationsStatus");
-      if (!button || !status) return;
-
-      if (!("Notification" in window) || !("serviceWorker" in navigator) || !("PushManager" in window)) {
-        button.disabled = true;
-        button.textContent = "Browser notifications unavailable";
-        status.textContent = "This browser does not support web push notifications.";
-        return;
-      }
-
-      if (Notification.permission === "denied") {
-        button.disabled = true;
-        button.textContent = "Notifications blocked";
-        let permissionApiState = "unavailable";
-        try {
-          if (navigator.permissions?.query) {
-            const permissionStatus = await navigator.permissions.query({ name: "notifications" });
-            permissionApiState = permissionStatus.state;
-          }
-        } catch (_) {
-          permissionApiState = "not supported";
-        }
-        status.textContent = "The browser currently reports notification permission as denied (Notification.permission: denied; Permissions API: " + permissionApiState + "). This is the browser's reported state, not proof that the site setting itself is off.";
-        return;
-      }
-
-      let subscription = null;
-      try {
-        const registration = await navigator.serviceWorker.ready;
-        subscription = await registration.pushManager.getSubscription();
-      } catch (_) {}
-
-      button.disabled = false;
-      button.textContent = subscription ? "Turn off browser notifications" : "Enable browser notifications";
-      status.textContent = subscription
-        ? "Browser notifications are enabled on this device. Release alerts will arrive when the alert service is activated."
-        : "Browser alerts are optional and require your permission. Your saved favorites will be used to select alerts.";
-    }
-
-    async function togglePushNotifications() {
-      const button = document.getElementById("pushNotificationsBtn");
-      const status = document.getElementById("pushNotificationsStatus");
-      if (!button) return;
-      let pushSetupError = null;
-      let pushSetupStage = "checking browser support";
-      button.disabled = true;
-      status.textContent = "Updating your browser notification settings…";
-
-      try {
-        if (!("Notification" in window) || !("serviceWorker" in navigator) || !("PushManager" in window)) {
-          throw new Error("This browser does not support web push notifications.");
-        }
-
-        // Request permission immediately within the button click. Waiting for
-        // serviceWorker.ready first can consume the browser's user activation.
-        let permission = Notification.permission;
-        if (permission === "default") {
-          pushSetupStage = "requesting notification permission";
-          permission = await Notification.requestPermission();
-        }
-        if (permission !== "granted") {
-          throw new Error(permission === "denied"
-            ? "Notifications are blocked in your browser settings."
-            : "You did not allow browser notifications.");
-        }
-
-        pushSetupStage = "waiting for the service worker";
-        const registration = await navigator.serviceWorker.ready;
-        pushSetupStage = "checking for an existing push subscription";
-        let subscription = await registration.pushManager.getSubscription();
-
-        if (subscription) {
-          const response = await fetch("/api/push/unsubscribe", {
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ endpoint: subscription.endpoint })
-          });
-          const result = await response.json().catch(() => ({}));
-          if (!response.ok || !result.ok) throw new Error(result.error || "Could not turn off browser notifications.");
-          await subscription.unsubscribe();
-          status.textContent = "Browser notifications have been turned off on this device.";
-        } else {
-          pushSetupStage = "registering with the browser push service";
-          const applicationServerKey = urlBase64ToUint8Array(VAPID_PUBLIC_KEY);
-          const activeWorker = registration.active;
-          const waitingWorker = registration.waiting;
-          const installingWorker = registration.installing;
-          const pushRegistrationDiagnostics = [
-            "permission=" + Notification.permission,
-            "scope=" + registration.scope,
-            "activeWorker=" + (activeWorker ? activeWorker.state : "none"),
-            "waitingWorker=" + (waitingWorker ? waitingWorker.state : "none"),
-            "installingWorker=" + (installingWorker ? installingWorker.state : "none"),
-            "controller=" + Boolean(navigator.serviceWorker.controller),
-            "vapidKeyBytes=" + applicationServerKey.length,
-            "vapidKeyFormat=" + (applicationServerKey.length === 65 && applicationServerKey[0] === 4 ? "uncompressed-P256" : "unexpected")
-          ].join("; ");
-          if (applicationServerKey.length !== 65 || applicationServerKey[0] !== 4) {
-            throw new Error("The VAPID public key has an invalid format (" + pushRegistrationDiagnostics + ").");
-          }
-          try {
-            subscription = await registration.pushManager.subscribe({
-              userVisibleOnly: true,
-              applicationServerKey
-            });
-          } catch (subscribeError) {
-            const diagnosticError = new Error(
-              (subscribeError.message || "Push subscription failed.") + " [" + pushRegistrationDiagnostics + "]"
-            );
-            diagnosticError.name = subscribeError.name || "Error";
-            throw diagnosticError;
-          }
-          pushSetupStage = "saving the subscription to ReleasesTracker";
-          const saved = await sendPushSubscriptionToServer(subscription);
-          status.textContent = saved.linkedToAccount
-            ? "Browser notifications are enabled and linked to your account."
-            : "Browser notifications are enabled on this device.";
-        }
-      } catch (error) {
-        pushSetupError = error;
-        console.error("ReleasesTracker push setup failed during " + pushSetupStage + ":", error);
-      } finally {
-        await updatePushNotificationsUI();
-        if (pushSetupError) {
-          status.textContent = "Push setup failed while " + pushSetupStage + ": " + (pushSetupError.name ? pushSetupError.name + ": " : "") + (pushSetupError.message || "Unknown error.");
-        }
-      }
-    }
-
-    async function sendTestPushNotification() {
-      const button = document.getElementById("pushTestBtn");
-      const status = document.getElementById("pushNotificationsStatus");
-      button.disabled = true;
-      status.textContent = "Sending a test notification…";
-      try {
-        const { data, error } = await supabaseClient.auth.getSession();
-        if (error || !data?.session?.access_token) {
-          throw new Error("Please sign in again before sending a test notification.");
-        }
-        const response = await fetch("/api/push/test", {
-          method: "POST",
-          headers: {
-            "Content-Type": "application/json",
-            "Authorization": "Bearer " + data.session.access_token
-          },
-          body: "{}"
-        });
-        const result = await response.json().catch(() => ({}));
-        if (!response.ok || !result.ok) {
-          throw new Error(result.error || "The test notification could not be sent.");
-        }
-        status.textContent = "Test notification sent. Check your browser or device notification center.";
-      } catch (error) {
-        status.textContent = error.message || "Could not send the test notification.";
-      } finally {
-        button.disabled = false;
-      }
-    }
-
-    document.getElementById("pushNotificationsBtn").addEventListener("click", togglePushNotifications);
-    document.getElementById("pushTestBtn").addEventListener("click", sendTestPushNotification);
-
     (async () => {
-      registerServiceWorker();
       if (!safeGetItem("releasestrackers_language_v1")) {
         siteLanguage = await detectInitialLanguage();
       }
@@ -2880,7 +2627,6 @@
       initCookieBanner();
       await initializeSupabaseAuth();
       updateAccountHeaderLabel();
-      updatePushNotificationsUI();
       syncMobileFilterVisibility();
       startUiTranslation();
       init();
