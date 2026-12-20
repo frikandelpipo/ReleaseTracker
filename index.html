@@ -2072,7 +2072,7 @@
 
       if (currentView === "CALENDAR" && calendarNeedsTodayScroll) {
         calendarNeedsTodayScroll = false;
-        const todayTarget = dates.includes(today) ? today : null;
+        const todayTarget = dates.find(date => date >= today && grouped[date]?.length) || (dates.includes(today) ? today : dates[0] || null);
         if (todayTarget) {
           requestAnimationFrame(() => {
             const todaySection = document.getElementById(`calendar-date-${todayTarget}`);
@@ -2234,6 +2234,8 @@
       targetBtn.className = `${TOP_PILL_BASE} bg-sky-400 text-zinc-950 font-semibold`;
 
       selectedPlatforms.clear();
+      // Re-anchor the calendar after every type change, including TV series.
+      if (currentView === "CALENDAR") calendarNeedsTodayScroll = true;
 
       if (chosen === "ALL") {
         selectedFormats = new Set(["CINEMA", "TV", "VOD", "BLURAY"]);
