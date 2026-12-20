@@ -330,6 +330,7 @@ async function handlePushSubscribe(request, env) {
     }
     return jsonResponse({ ok: true, linkedToAccount: Boolean(user) });
   } catch (error) {
+    console.error("ReleasesTracker push subscription save failed:", error?.message || error);
     return jsonResponse({ ok: false, error: "Could not save push subscription" }, 500);
   }
 }
