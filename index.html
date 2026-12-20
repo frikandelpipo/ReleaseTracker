@@ -843,17 +843,24 @@
       if (!itemsList || itemsList.length === 0) return;
       const uniqueKeys = [...new Set(itemsList.map(getFavKey))];
       if (uniqueKeys.length === 0) return;
-      // Load every release in batches of 120 keys (the likes endpoint limit).
+      // Load batches in parallel so community likes never delay the initial page render.
+      const batches = [];
       for (let i = 0; i < uniqueKeys.length; i += 120) {
-        const batch = uniqueKeys.slice(i, i + 120);
+        batches.push(uniqueKeys.slice(i, i + 120));
+      }
+      const results = await Promise.all(batches.map(async batch => {
         try {
           const res = await fetch("/api/likes?keys=" + encodeURIComponent(batch.join(",")));
-          if (!res.ok) continue;
-          const data = await res.json();
-          if (data.counts && typeof data.counts === "object") {
-            globalLikes = { ...globalLikes, ...data.counts };
-          }
-        } catch (_) {}
+          if (!res.ok) return null;
+          return await res.json();
+        } catch (_) {
+          return null;
+        }
+      }));
+      for (const data of results) {
+        if (data?.counts && typeof data.counts === "object") {
+          globalLikes = { ...globalLikes, ...data.counts };
+        }
       }
     }
 
@@ -2037,7 +2044,7 @@
     async function init() {
       saveFavorites();
       try {
-        const res = await fetch("/releases.json?v=" + Date.now());
+        const res = await fetch("/releases.json");
         if (!res.ok) throw new Error("Could not load releases.json");
         const data = await res.json();
         rawData = {
@@ -2046,10 +2053,13 @@
         };
         syncRegionButtons();
         buildSidebarFilters();
-        const allCombined = Object.values(rawData).flat();
-        await fetchLikesForItems(allCombined);
+
+        // Show the release feed immediately; community likes load in the background.
         render();
         sentinelEl.textContent = "End of scheduled 6-month feed — updated daily.";
+
+        const allCombined = Object.values(rawData).flat();
+        fetchLikesForItems(allCombined).then(() => render());
       } catch (err) {
         statusBannerEl.textContent = "Waiting for initial releases.json feed...";
         sentinelEl.textContent = err.message;
