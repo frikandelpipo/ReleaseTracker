@@ -137,7 +137,10 @@
 
       <!-- Region Switcher + Account Button on the right -->
       <div class="md:col-span-4 order-3 flex items-center justify-end gap-2 shrink-0">
-        
+        <div id="regionSwitch" class="inline-flex items-center rounded-lg border border-zinc-800 bg-zinc-900 p-0.5 text-xs font-semibold" role="group" aria-label="Region">
+          <button type="button" data-region="US" aria-label="United States" title="United States" class="region-btn rounded-md px-2 py-1 text-zinc-300 hover:text-white transition">US</button>
+          <button type="button" data-region="UK" aria-label="United Kingdom" title="United Kingdom" class="region-btn rounded-md px-2 py-1 text-zinc-300 hover:text-white transition">UK</button>
+        </div>
         <button id="accountBtn" class="flex items-center gap-1.5 rounded-lg border border-zinc-800 bg-zinc-900 px-3 py-1.5 text-xs font-medium text-zinc-300 hover:border-zinc-700 hover:text-white">
           <span class="text-sky-400 flex items-center"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span> <span class="hidden md:inline">Sign in</span>
         </button>
@@ -150,13 +153,6 @@
 
     <!-- Compact release-guide navigation on the left -->
     <aside class="w-full shrink-0 space-y-3 lg:sticky lg:top-28 lg:w-52 lg:self-start">
-      <div class="rounded-xl border border-white/10 bg-[#111520]/90 p-3">
-        <h2 class="mb-2 text-[11px] font-semibold uppercase tracking-wider text-zinc-400">Region</h2>
-        <div id="regionSwitch" class="inline-flex items-center rounded-lg border border-zinc-800 bg-zinc-900 p-0.5 text-xs font-semibold" role="group" aria-label="Region">
-          <button type="button" data-region="US" aria-label="United States" title="United States" class="region-btn rounded-md px-2 py-1 text-zinc-300 hover:text-white transition">US</button>
-          <button type="button" data-region="UK" aria-label="United Kingdom" title="United Kingdom" class="region-btn rounded-md px-2 py-1 text-zinc-300 hover:text-white transition">UK</button>
-        </div>
-      </div>
       <section aria-labelledby="release-guides-title" class="rounded-xl border border-white/10 bg-[#111520]/90 p-3">
         <h1 id="release-guides-title" class="text-sm font-extrabold leading-snug tracking-tight text-white">Movie &amp; TV Release Calendar</h1>
         <p class="mt-1.5 mb-3 text-[11px] leading-relaxed text-zinc-400">Browse release dates, cinema premieres, digital releases and TV schedules.</p>
