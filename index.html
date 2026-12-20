@@ -2743,6 +2743,7 @@
       const button = document.getElementById("pushNotificationsBtn");
       const status = document.getElementById("pushNotificationsStatus");
       if (!button) return;
+      let pushSetupError = null;
       button.disabled = true;
       status.textContent = "Updating your browser notification settings…";
 
@@ -2785,9 +2786,13 @@
             : "Browser notifications are enabled on this device.";
         }
       } catch (error) {
-        status.textContent = error.message || "Something went wrong while updating notifications.";
+        pushSetupError = error;
+        console.error("ReleasesTracker push setup failed:", error);
       } finally {
         await updatePushNotificationsUI();
+        if (pushSetupError) {
+          status.textContent = pushSetupError.message || "Something went wrong while updating notifications.";
+        }
       }
     }
 
