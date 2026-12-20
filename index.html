@@ -2029,10 +2029,12 @@
         const todayTarget = dates.includes(today) ? today : null;
         if (todayTarget) {
           requestAnimationFrame(() => {
-            document.getElementById(`calendar-date-${todayTarget}`)?.scrollIntoView({
-              behavior: "smooth",
-              block: "start"
-            });
+            const todaySection = document.getElementById(`calendar-date-${todayTarget}`);
+            if (!todaySection) return;
+            const stickyHeader = document.querySelector("body > header");
+            const headerHeight = stickyHeader?.getBoundingClientRect().height || 0;
+            const targetTop = todaySection.getBoundingClientRect().top + window.scrollY - headerHeight - 12;
+            window.scrollTo({ top: Math.max(0, targetTop), behavior: "auto" });
           });
         }
       }
