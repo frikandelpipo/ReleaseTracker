@@ -2142,6 +2142,9 @@
       syncViewButtonState();
       pushAppHistoryStep();
       render();
+      if (currentView !== "CALENDAR") {
+        requestAnimationFrame(() => window.scrollTo({ top: 0, behavior: "auto" }));
+      }
     }
 
     window.addEventListener("popstate", event => {
@@ -2207,6 +2210,9 @@
       });
       buildSidebarFilters();
       render();
+      if (currentView !== "CALENDAR") {
+        requestAnimationFrame(() => window.scrollTo({ top: 0, behavior: "auto" }));
+      }
     });
 
     document.getElementById("formatCheckboxes").addEventListener("change", (e) => {
