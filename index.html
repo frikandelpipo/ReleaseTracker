@@ -137,10 +137,7 @@
 
       <!-- Region Switcher + Account Button on the right -->
       <div class="md:col-span-4 order-3 flex items-center justify-end gap-2 shrink-0">
-        <div id="regionSwitch" class="inline-flex items-center rounded-lg border border-zinc-800 bg-zinc-900 p-0.5 text-xs font-semibold" role="group" aria-label="Region">
-          <button type="button" data-region="US" aria-label="United States" title="United States" class="region-btn rounded-md px-2 py-1 text-zinc-300 hover:text-white transition">US</button>
-          <button type="button" data-region="UK" aria-label="United Kingdom" title="United Kingdom" class="region-btn rounded-md px-2 py-1 text-zinc-300 hover:text-white transition">UK</button>
-        </div>
+        
         <button id="accountBtn" class="flex items-center gap-1.5 rounded-lg border border-zinc-800 bg-zinc-900 px-3 py-1.5 text-xs font-medium text-zinc-300 hover:border-zinc-700 hover:text-white">
           <span class="text-sky-400 flex items-center"><svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span> <span class="hidden md:inline">Sign in</span>
         </button>
@@ -148,45 +145,56 @@
     </div>
   </header>
 
-  <!-- Main Content + Right Filter Sidebar -->
-  <div class="mx-auto flex w-full max-w-[1720px] flex-1 flex-col lg:flex-row gap-6 px-4 sm:px-6 py-6">
+  <!-- Main Content + Navigation + Right Filter Sidebar -->
+  <div class="mx-auto flex w-full max-w-[1720px] flex-1 flex-col lg:flex-row lg:items-start gap-4 lg:gap-5 px-4 sm:px-6 py-6">
 
-    <!-- Left / Center Chronological Timeline OR Hot View -->
-    <main class="min-w-0 flex-1">
-      <section aria-labelledby="release-guides-title" class="mb-6 rounded-2xl border border-white/10 bg-[#111520]/80 p-4 sm:p-5">
-        <h1 id="release-guides-title" class="text-lg sm:text-xl font-extrabold tracking-tight text-white">Movie &amp; TV Release Calendar</h1>
-        <p class="mt-1.5 max-w-3xl text-sm leading-relaxed text-zinc-400">Browse upcoming movie release dates, cinema premieres, digital releases and TV series schedules. Compare the United States and United Kingdom, discover where to watch, and keep your favourites in one place.</p>
-        <nav aria-label="Movie and TV release guides" class="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-2">
-          <a href="/new-movies-this-week" class="rounded-xl border border-zinc-800 bg-zinc-900/70 p-3 transition hover:border-sky-400/60">
-            <span class="block text-sm font-bold text-sky-300">New Movies This Week</span>
-            <span class="mt-1 block text-xs leading-relaxed text-zinc-400">See this week’s cinema and digital movie releases.</span>
+    <!-- Compact release-guide navigation on the left -->
+    <aside class="w-full shrink-0 space-y-3 lg:sticky lg:top-28 lg:w-52 lg:self-start">
+      <div class="rounded-xl border border-white/10 bg-[#111520]/90 p-3">
+        <h2 class="mb-2 text-[11px] font-semibold uppercase tracking-wider text-zinc-400">Region</h2>
+        <div id="regionSwitch" class="inline-flex items-center rounded-lg border border-zinc-800 bg-zinc-900 p-0.5 text-xs font-semibold" role="group" aria-label="Region">
+          <button type="button" data-region="US" aria-label="United States" title="United States" class="region-btn rounded-md px-2 py-1 text-zinc-300 hover:text-white transition">US</button>
+          <button type="button" data-region="UK" aria-label="United Kingdom" title="United Kingdom" class="region-btn rounded-md px-2 py-1 text-zinc-300 hover:text-white transition">UK</button>
+        </div>
+      </div>
+      <section aria-labelledby="release-guides-title" class="rounded-xl border border-white/10 bg-[#111520]/90 p-3">
+        <h1 id="release-guides-title" class="text-sm font-extrabold leading-snug tracking-tight text-white">Movie &amp; TV Release Calendar</h1>
+        <p class="mt-1.5 mb-3 text-[11px] leading-relaxed text-zinc-400">Browse release dates, cinema premieres, digital releases and TV schedules.</p>
+        <nav aria-label="Movie and TV release guides" class="space-y-1.5">
+          <a href="/new-movies-this-week" class="group block rounded-lg border border-zinc-800/90 bg-zinc-900/60 px-3 py-2 transition hover:border-sky-400/60 hover:bg-zinc-800/80">
+            <span class="block text-xs font-bold leading-snug text-sky-300 group-hover:text-sky-200">New Movies This Week</span>
+            <span class="mt-0.5 block text-[10px] leading-snug text-zinc-400">See this week’s cinema and digital movie releases.</span>
           </a>
-          <a href="/movies-in-theaters-this-week" class="rounded-xl border border-zinc-800 bg-zinc-900/70 p-3 transition hover:border-sky-400/60">
-            <span class="block text-sm font-bold text-sky-300">Movies in Theaters This Week</span>
-            <span class="mt-1 block text-xs leading-relaxed text-zinc-400">See this week’s US and UK cinema premieres.</span>
+          <a href="/movies-in-theaters-this-week" class="group block rounded-lg border border-zinc-800/90 bg-zinc-900/60 px-3 py-2 transition hover:border-sky-400/60 hover:bg-zinc-800/80">
+            <span class="block text-xs font-bold leading-snug text-sky-300 group-hover:text-sky-200">Movies in Theaters This Week</span>
+            <span class="mt-0.5 block text-[10px] leading-snug text-zinc-400">See this week’s US and UK cinema premieres.</span>
           </a>
-          <a href="/where-to-watch" class="rounded-xl border border-zinc-800 bg-zinc-900/70 p-3 transition hover:border-sky-400/60">
-            <span class="block text-sm font-bold text-sky-300">Where to Watch</span>
-            <span class="mt-1 block text-xs leading-relaxed text-zinc-400">Search streaming, free, rental and purchase availability.</span>
+          <a href="/where-to-watch" class="group block rounded-lg border border-zinc-800/90 bg-zinc-900/60 px-3 py-2 transition hover:border-sky-400/60 hover:bg-zinc-800/80">
+            <span class="block text-xs font-bold leading-snug text-sky-300 group-hover:text-sky-200">Where to Watch</span>
+            <span class="mt-0.5 block text-[10px] leading-snug text-zinc-400">Search streaming, free, rental and purchase availability.</span>
           </a>
-          <a href="/movie-release-calendar" class="rounded-xl border border-zinc-800 bg-zinc-900/70 p-3 transition hover:border-sky-400/60">
-            <span class="block text-sm font-bold text-sky-300">Movie Release Calendar</span>
-            <span class="mt-1 block text-xs leading-relaxed text-zinc-400">Browse film and TV release dates up to 12 months ahead.</span>
+          <a href="/movie-release-calendar" class="group block rounded-lg border border-zinc-800/90 bg-zinc-900/60 px-3 py-2 transition hover:border-sky-400/60 hover:bg-zinc-800/80">
+            <span class="block text-xs font-bold leading-snug text-sky-300 group-hover:text-sky-200">Movie Release Calendar</span>
+            <span class="mt-0.5 block text-[10px] leading-snug text-zinc-400">Browse film and TV release dates up to 12 months ahead.</span>
           </a>
-          <a href="/upcoming-movies" class="rounded-xl border border-zinc-800 bg-zinc-900/70 p-3 transition hover:border-sky-400/60">
-            <span class="block text-sm font-bold text-sky-300">Upcoming Movies</span>
-            <span class="mt-1 block text-xs leading-relaxed text-zinc-400">Discover upcoming films and their release dates.</span>
+          <a href="/upcoming-movies" class="group block rounded-lg border border-zinc-800/90 bg-zinc-900/60 px-3 py-2 transition hover:border-sky-400/60 hover:bg-zinc-800/80">
+            <span class="block text-xs font-bold leading-snug text-sky-300 group-hover:text-sky-200">Upcoming Movies</span>
+            <span class="mt-0.5 block text-[10px] leading-snug text-zinc-400">Discover upcoming films and their release dates.</span>
           </a>
-          <a href="/upcoming-tv-series" class="rounded-xl border border-zinc-800 bg-zinc-900/70 p-3 transition hover:border-sky-400/60">
-            <span class="block text-sm font-bold text-sky-300">Upcoming TV Series</span>
-            <span class="mt-1 block text-xs leading-relaxed text-zinc-400">Find new series, season premieres and episode dates.</span>
+          <a href="/upcoming-tv-series" class="group block rounded-lg border border-zinc-800/90 bg-zinc-900/60 px-3 py-2 transition hover:border-sky-400/60 hover:bg-zinc-800/80">
+            <span class="block text-xs font-bold leading-snug text-sky-300 group-hover:text-sky-200">Upcoming TV Series</span>
+            <span class="mt-0.5 block text-[10px] leading-snug text-zinc-400">Find new series, season premieres and episode dates.</span>
           </a>
-          <a href="/movies-coming-out-this-month" class="rounded-xl border border-zinc-800 bg-zinc-900/70 p-3 transition hover:border-sky-400/60">
-            <span class="block text-sm font-bold text-sky-300">Movies Coming Out This Month</span>
-            <span class="mt-1 block text-xs leading-relaxed text-zinc-400">Browse this month’s cinema and digital movie release dates.</span>
+          <a href="/movies-coming-out-this-month" class="group block rounded-lg border border-zinc-800/90 bg-zinc-900/60 px-3 py-2 transition hover:border-sky-400/60 hover:bg-zinc-800/80">
+            <span class="block text-xs font-bold leading-snug text-sky-300 group-hover:text-sky-200">Movies Coming Out This Month</span>
+            <span class="mt-0.5 block text-[10px] leading-snug text-zinc-400">Browse this month’s cinema and digital movie release dates.</span>
           </a>
         </nav>
       </section>
+    </aside>
+
+    <!-- Main chronological timeline OR Hot View -->
+    <main class="min-w-0 flex-1">
       <div id="timeline" class="space-y-9"></div>
 
       <div id="sentinel" class="py-10 text-center text-xs text-zinc-500"></div>
