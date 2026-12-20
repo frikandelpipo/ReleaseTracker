@@ -545,7 +545,7 @@ jobs:
                   if placeholder not in page_html:
                       raise RuntimeError(f"Could not find release-list placeholder in {filename}")
                   page_html = page_html.replace(placeholder, '<div id="list" class="grid" aria-live="polite">' + marker_start + marker_end + '</div>', 1)
-              static_html = marker_start + "\\n".join(cards) + marker_end
+              static_html = marker_start + "\n".join(cards) + marker_end
               page_html, replacements = re.subn(re.escape(marker_start) + r".*?" + re.escape(marker_end), lambda match: static_html, page_html, count=1, flags=re.S)
               if replacements != 1:
                   raise RuntimeError(f"Could not update static release preview in {filename}")
@@ -563,7 +563,7 @@ jobs:
               ("https://releasestracker.com/movies-in-theaters-this-week", "daily", "0.8"),
               ("https://releasestracker.com/where-to-watch", "daily", "0.8"),
           ]
-          sitemap_entries = "\\n".join(
+          sitemap_entries = "\n".join(
               f"  <url><loc>{url}</loc><lastmod>{today_str}</lastmod><changefreq>{frequency}</changefreq><priority>{priority}</priority></url>"
               for url, frequency, priority in sitemap_urls
           )
@@ -573,7 +573,7 @@ jobs:
           </urlset>
           """
           with open("sitemap.xml", "w", encoding="utf-8") as f:
-              f.write("\\n".join(line.lstrip() for line in sitemap.strip().splitlines()) + "\\n")
+              f.write("\n".join(line.lstrip() for line in sitemap.strip().splitlines()) + "\n")
 
           robots = "User-agent: *\nAllow: /\nSitemap: https://releasestracker.com/sitemap.xml\n"
           with open("robots.txt", "w", encoding="utf-8") as f:
