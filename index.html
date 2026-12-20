@@ -2572,11 +2572,14 @@
       }
       window.history.replaceState(getAppHistorySnapshot(), "", window.location.href);
       initCookieBanner();
-      await initializeSupabaseAuth();
       updateAccountHeaderLabel();
       syncMobileFilterVisibility();
       startUiTranslation();
+
+      // Start loading the release feed before waiting for account/session sync.
+      // Supabase will update the favorites view once the account data is ready.
       init();
+      await initializeSupabaseAuth();
     })();
   </script>
 </body>
