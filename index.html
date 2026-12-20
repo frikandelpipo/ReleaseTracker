@@ -2792,10 +2792,32 @@
           status.textContent = "Browser notifications have been turned off on this device.";
         } else {
           pushSetupStage = "registering with the browser push service";
-          subscription = await registration.pushManager.subscribe({
-            userVisibleOnly: true,
-            applicationServerKey: urlBase64ToUint8Array(VAPID_PUBLIC_KEY)
-          });
+          const applicationServerKey = urlBase64ToUint8Array(VAPID_PUBLIC_KEY);
+          const activeWorker = registration.active;
+          const waitingWorker = registration.waiting;
+          const installingWorker = registration.installing;
+          const pushRegistrationDiagnostics = [
+            "permission=" + Notification.permission,
+            "scope=" + registration.scope,
+            "activeWorker=" + (activeWorker ? activeWorker.state : "none"),
+            "waitingWorker=" + (waitingWorker ? waitingWorker.state : "none"),
+            "installingWorker=" + (installingWorker ? installingWorker.state : "none"),
+            "controller=" + Boolean(navigator.serviceWorker.controller),
+            "vapidKeyBytes=" + applicationServerKey.length,
+            "vapidKeyFormat=" + (applicationServerKey.length === 65 && applicationServerKey[0] === 4 ? "uncompressed-P256" : "unexpected")
+          ].join("; ");
+          if (applicationServerKey.length !== 65 || applicationServerKey[0] !== 4) {
+            throw new Error("The VAPID public key has an invalid format (" + pushRegistrationDiagnostics + ").");
+          }
+          try {
+            subscription = await registration.pushManager.subscribe({
+              userVisibleOnly: true,
+              applicationServerKey
+            });
+          } catch (subscribeError) {
+            subscribeError.message = (subscribeError.message || "Push subscription failed.") + " [" + pushRegistrationDiagnostics + "]";
+            throw subscribeError;
+          }
           pushSetupStage = "saving the subscription to ReleasesTracker";
           const saved = await sendPushSubscriptionToServer(subscription);
           status.textContent = saved.linkedToAccount
