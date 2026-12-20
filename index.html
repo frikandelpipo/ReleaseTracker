@@ -329,10 +329,7 @@
 
         <div class="space-y-2">
           <div class="flex items-center justify-between">
-            <h3 class="text-xs font-bold uppercase tracking-wider text-sky-400">Your saved release calendar</h3>
-            <button type="button" id="exportCalendarBtn" class="rounded-md bg-sky-400/15 border border-sky-400/40 px-2.5 py-1 text-[11px] font-semibold text-sky-300 hover:bg-sky-400/25">
-              Download .ics calendar
-            </button>
+            <h3 class="text-xs font-bold uppercase tracking-wider text-sky-400">Personal release calendar</h3>
           </div>
           <div id="personalCalendarList" class="space-y-1.5 max-h-52 overflow-y-auto custom-scroll pr-1"></div>
         </div>
@@ -2497,64 +2494,6 @@
       `).join("");
     }
 
-    function foldIcsLine(line) {
-      if (line.length <= 75) return line;
-      const chunks = [];
-      for (let i = 0; i < line.length; i += 74) {
-        chunks.push((i === 0 ? "" : " ") + line.slice(i, i + 74));
-      }
-      return chunks.join("\r\n");
-    }
-
-    function escapeIcsText(str) {
-      return String(str || "")
-        .replace(/\\/g, "\\\\")
-        .replace(/\r?\n/g, "\\n")
-        .replace(/[,;]/g, " ")
-        .trim();
-    }
-
-    function exportFavoritesToIcs() {
-      const favItems = getActiveItems()
-        .filter(item => favorites.has(getFavKey(item)))
-        .sort((a, b) => a.date.localeCompare(b.date));
-
-      if (favItems.length === 0) return;
-
-      const dtStamp = new Date().toISOString().replace(/[-:]/g, "").replace(/\.\d{3}Z$/, "Z");
-      const lines = [
-        "BEGIN:VCALENDAR",
-        "VERSION:2.0",
-        "CALSCALE:GREGORIAN",
-        "PRODID:-//ReleasesTracker//Personal Calendar//EN"
-      ];
-
-      favItems.forEach((item, idx) => {
-        const dtStart = (item.date || "").replace(/[^0-9]/g, "");
-        if (dtStart.length !== 8) return;
-        const safeSummary = escapeIcsText(item.title || "Release");
-        const safeDesc = escapeIcsText(`${item.type || "RELEASE"} - ${item.platform || ""}`);
-        lines.push("BEGIN:VEVENT");
-        lines.push(foldIcsLine(`UID:${getFavKey(item)}-${idx}@releasestracker.com`));
-        lines.push(`DTSTAMP:${dtStamp}`);
-        lines.push(`DTSTART;VALUE=DATE:${dtStart}`);
-        lines.push(foldIcsLine(`SUMMARY:${safeSummary}`));
-        lines.push(foldIcsLine(`DESCRIPTION:${safeDesc}`));
-        lines.push("END:VEVENT");
-      });
-
-      lines.push("END:VCALENDAR");
-      const blob = new Blob([lines.join("\r\n") + "\r\n"], { type: "text/calendar;charset=utf-8" });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement("a");
-      a.href = url;
-      a.download = "releasetracker-calendar.ics";
-      document.body.appendChild(a);
-      a.click();
-      document.body.removeChild(a);
-      URL.revokeObjectURL(url);
-    }
-
     document.getElementById("cookieAcceptBtn").addEventListener("click", () => applyConsentState("all"));
     document.getElementById("cookieRejectBtn").addEventListener("click", () => applyConsentState("functional"));
     document.getElementById("openCookieSettingsBtn").addEventListener("click", () => {
@@ -2608,8 +2547,6 @@
       const { error } = await supabaseClient.auth.signOut();
       if (error) setAuthMessage(error.message, true);
     });
-
-    document.getElementById("exportCalendarBtn").addEventListener("click", exportFavoritesToIcs);
 
     ["closeAccountBtn", "closeAccountDoneBtn"].forEach(id => {
       document.getElementById(id).addEventListener("click", () => {
