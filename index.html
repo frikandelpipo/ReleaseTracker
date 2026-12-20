@@ -1660,7 +1660,7 @@
       heroLayout.className = "relative w-full";
 
       const languageControl = document.createElement("div");
-      languageControl.className = "flex justify-center mb-3 lg:absolute lg:left-0 lg:top-5 lg:z-20 lg:mb-0 lg:justify-start";
+      languageControl.className = "flex items-center shrink-0";
       languageControl.innerHTML = `
         <label class="relative shrink-0" aria-label="Choose language">
           <span class="sr-only">Choose language</span>
@@ -1708,7 +1708,8 @@
         renderAccountModal();
         translateUiTree(document.body);
       });
-      heroLayout.appendChild(languageControl);
+      const headerControls = document.getElementById("regionSwitch")?.parentElement;
+      if (headerControls) headerControls.insertBefore(languageControl, document.getElementById("regionSwitch"));
       heroLayout.appendChild(heroBox);
       timelineEl.appendChild(heroLayout);
 
