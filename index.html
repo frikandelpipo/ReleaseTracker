@@ -1988,7 +1988,7 @@
       dates.forEach(date => {
         const section = document.createElement("section");
         section.id = `calendar-date-${date}`;
-        section.className = "scroll-mt-28 space-y-3 pb-4";
+        section.className = "scroll-mt-0 space-y-3 pb-4";
 
         const header = document.createElement("div");
         header.className = "sticky top-28 z-20 grid grid-cols-[1fr_auto_1fr] items-center gap-3 bg-[#090b10]/95 py-2.5 backdrop-blur-md";
@@ -2161,9 +2161,11 @@
       syncRegionButtons();
       syncViewButtonState();
       buildSidebarFilters();
-      calendarNeedsTodayScroll = false;
+      calendarNeedsTodayScroll = currentView === "CALENDAR";
       render();
-      window.scrollTo({ top: Number(state.scrollY) || 0, behavior: "auto" });
+      if (currentView !== "CALENDAR") {
+        window.scrollTo({ top: 0, behavior: "auto" });
+      }
     });
     document.getElementById("viewModeSwitch").addEventListener("click", (e) => {
       const btn = e.target.closest(".view-btn");
