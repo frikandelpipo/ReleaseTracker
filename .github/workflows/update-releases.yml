@@ -25,7 +25,7 @@ jobs:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
         run: |
           python - << 'EOF'
-          import os, json, urllib.request, urllib.parse
+          import os, json, re, html, urllib.request, urllib.parse
           from datetime import datetime, timedelta, timezone
 
           api_key = os.environ.get("TMDB_API_KEY", "").strip()
@@ -461,7 +461,121 @@ jobs:
           with open("releases.json", "w", encoding="utf-8") as f:
               json.dump(releases, f, ensure_ascii=False, indent=2)
 
+          # Pre-render a useful first page of releases into each landing page.
+          # The browser replaces this preview with the full interactive regional list.
+          static_pages = {
+              "upcoming-movies.html": "movies",
+              "upcoming-tv-series.html": "tv",
+              "new-movies-this-week.html": "week",
+              "movie-release-calendar.html": "calendar",
+              "movies-coming-out-this-month.html": "month",
+              "movies-in-theaters-this-week.html": "cinema-week",
+              "where-to-watch.html": "watch",
+          }
+          week_start = today_dt - timedelta(days=today_dt.weekday())
+          week_end = week_start + timedelta(days=7)
+          month_start = today_dt.replace(day=1)
+          if month_start.month == 12:
+              next_month = month_start.replace(year=month_start.year + 1, month=1)
+          else:
+              next_month = month_start.replace(month=month_start.month + 1)
+          for filename, page_kind in static_pages.items():
+              rows = []
+              for item in releases["US"]:
+                  raw_date = item.get("date") or ""
+                  if not raw_date:
+                      continue
+                  try:
+                      release_date = datetime.strptime(raw_date, "%Y-%m-%d").date()
+                  except ValueError:
+                      continue
+                  if release_date < today_dt:
+                      continue
+                  if page_kind == "movies" and not (item.get("media_type") == "movie" and item.get("type") in ("CINEMA", "VOD")):
+                      continue
+                  if page_kind == "tv" and not (item.get("media_type") == "tv" and item.get("type") == "TV"):
+                      continue
+                  if page_kind == "week" and not (item.get("media_type") == "movie" and item.get("type") in ("CINEMA", "VOD") and week_start <= release_date < week_end):
+                      continue
+                  if page_kind == "cinema-week" and not (item.get("media_type") == "movie" and item.get("type") == "CINEMA" and week_start <= release_date < week_end):
+                      continue
+                  if page_kind == "month" and not (item.get("media_type") == "movie" and item.get("type") in ("CINEMA", "VOD") and month_start <= release_date < next_month):
+                      continue
+                  if page_kind == "calendar" and release_date > today_dt + timedelta(days=60):
+                      continue
+                  if page_kind == "watch":
+                      providers = item.get("watch_providers") or {}
+                      if not any(providers.get(group) for group in ("flatrate", "free", "rent", "buy")):
+                          continue
+                  rows.append(item)
+              rows.sort(key=lambda item: (item.get("date", ""), item.get("title", "")))
+              cards = []
+              for item in rows[:24]:
+                  localized = (item.get("localized") or {}).get("en") or {}
+                  title = html.escape(str(localized.get("title") or item.get("title") or "Untitled"))
+                  raw_poster = str(item.get("poster") or "")
+                  poster = raw_poster if raw_poster.startswith("https://") else "https://placehold.co/342x513/18181b/a1a1aa?text=No+Poster"
+                  poster = html.escape(poster, quote=True)
+                  release_type = item.get("type")
+                  label = {"CINEMA": "Cinema", "VOD": "Digital", "BLURAY": "Blu-ray", "TV": "TV"}.get(release_type, "Release")
+                  date_label = html.escape(release_date.strftime("%Y-%m-%d")) if False else html.escape(str(item.get("date") or ""))
+                  watch = item.get("watch_providers") or {}
+                  def provider_names(group):
+                      return list(dict.fromkeys(str(provider.get("provider_name") or "") for provider in (watch.get(group) or []) if provider.get("provider_name")))[:3]
+                  streamers = provider_names("flatrate")
+                  free_services = provider_names("free")
+                  rentals = list(dict.fromkeys(provider_names("rent") + provider_names("buy")))[:3]
+                  provider_html = ""
+                  if streamers:
+                      provider_html += '<div class="muted" style="margin-top:6px">Subscription: ' + html.escape(", ".join(streamers)) + '</div>'
+                  if free_services:
+                      provider_html += '<div class="muted" style="margin-top:4px">Free: ' + html.escape(", ".join(free_services)) + '</div>'
+                  if rentals:
+                      provider_html += '<div class="muted" style="margin-top:4px">Rent / buy: ' + html.escape(", ".join(rentals)) + '</div>'
+                  cards.append('<article class="item"><img loading="lazy" src="' + poster + '" alt="Poster for ' + title + '"><div class="info"><strong class="notranslate">' + title + '</strong><div class="date">' + date_label + '</div><span class="tag">' + label + '</span>' + provider_html + '</div></article>')
+              if not cards:
+                  cards.append('<div class="empty">No matching dated releases are currently available for this region.</div>')
+              page_path = filename
+              with open(page_path, "r", encoding="utf-8") as page_file:
+                  page_html = page_file.read()
+              marker_start = "<!-- STATIC_RELEASES_START -->"
+              marker_end = "<!-- STATIC_RELEASES_END -->"
+              if marker_start not in page_html or marker_end not in page_html:
+                  placeholder = '<div id="list" class="grid" aria-live="polite"><div class="empty">Loading releases…</div></div>'
+                  if placeholder not in page_html:
+                      raise RuntimeError(f"Could not find release-list placeholder in {filename}")
+                  page_html = page_html.replace(placeholder, '<div id="list" class="grid" aria-live="polite">' + marker_start + marker_end + '</div>', 1)
+              static_html = marker_start + "\\n".join(cards) + marker_end
+              page_html, replacements = re.subn(re.escape(marker_start) + r".*?" + re.escape(marker_end), lambda match: static_html, page_html, count=1, flags=re.S)
+              if replacements != 1:
+                  raise RuntimeError(f"Could not update static release preview in {filename}")
+              with open(page_path, "w", encoding="utf-8") as page_file:
+                  page_file.write(page_html)
+              print(f"Pre-rendered {min(len(rows), 24)} of {len(rows)} US releases in {filename}")
+
           sitemap_urls = [
+              ("https://releasestracker.com/", "daily", "1.0"),
+              ("https://releasestracker.com/upcoming-movies", "daily", "0.9"),
+              ("https://releasestracker.com/movie-release-calendar", "daily", "0.9"),
+              ("https://releasestracker.com/new-movies-this-week", "daily", "0.8"),
+              ("https://releasestracker.com/upcoming-tv-series", "daily", "0.8"),
+              ("https://releasestracker.com/movies-coming-out-this-month", "daily", "0.8"),
+              ("https://releasestracker.com/movies-in-theaters-this-week", "daily", "0.8"),
+              ("https://releasestracker.com/where-to-watch", "daily", "0.8"),
+          ]
+          sitemap_entries = "\\n".join(
+              f"  <url><loc>{url}</loc><lastmod>{today_str}</lastmod><changefreq>{frequency}</changefreq><priority>{priority}</priority></url>"
+              for url, frequency, priority in sitemap_urls
+          )
+          sitemap = f"""<?xml version="1.0" encoding="UTF-8"?>
+          <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+          {sitemap_entries}
+          </urlset>
+          """
+          with open("sitemap.xml", "w", encoding="utf-8") as f:
+              f.write("\\n".join(line.lstrip() for line in sitemap.strip().splitlines()) + "\\n")
+
+
               ("https://releasestracker.com/", "daily", "1.0"),
               ("https://releasestracker.com/upcoming-movies.html", "daily", "0.9"),
               ("https://releasestracker.com/movie-release-calendar.html", "daily", "0.9"),
