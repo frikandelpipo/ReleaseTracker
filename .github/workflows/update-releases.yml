@@ -464,7 +464,7 @@ jobs:
           with open("releases.json", "w", encoding="utf-8") as f:
               json.dump(releases, f, ensure_ascii=False, indent=2)
 
-          # Pre-render a useful first page of releases into each landing page.
+          # Pre-render fresh release previews into every landing page on each refresh.
           # The browser replaces this preview with the full interactive regional list.
           static_pages = {
               "upcoming-movies.html": "movies",
