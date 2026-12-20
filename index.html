@@ -1259,7 +1259,7 @@
 
       card.innerHTML = `
         <div class="${posterWrapperClass}">
-          <img src="${item.poster}" alt="${getDisplayTitle(item)}" loading="lazy" class="h-full w-full object-cover transition duration-300 group-hover:scale-105" />
+          <img src="${item.poster}" alt="${getDisplayTitle(item)}" width="500" height="750" loading="lazy" decoding="async" class="h-full w-full object-cover transition duration-300 group-hover:scale-105" />
           <span class="absolute left-2 top-2 rounded border px-2 py-0.5 text-[10px] font-extrabold tracking-wide ${b.cls}">
             ${b.label}
           </span>
@@ -1374,7 +1374,7 @@
         const buttons = providers.map(provider => {
           const name = escapeProviderText(provider.provider_name);
           const logo = typeof provider.logo_path === "string" && provider.logo_path.startsWith("/")
-            ? `<img src="https://image.tmdb.org/t/p/w185${provider.logo_path}" alt="${name}" loading="lazy" class="h-12 w-12 rounded-xl object-contain">`
+            ? `<img src="https://image.tmdb.org/t/p/w185${provider.logo_path}" alt="${name}" width="48" height="48" loading="lazy" decoding="async" class="h-12 w-12 rounded-xl object-contain">`
             : `<span class="flex h-12 w-12 items-center justify-center rounded-xl bg-zinc-800 text-sm font-bold text-zinc-300">${name.slice(0, 1)}</span>`;
           const affiliateTarget = typeof provider.affiliate_url === "string" && /^https:\/\//i.test(provider.affiliate_url)
             ? provider.affiliate_url
@@ -1392,7 +1392,7 @@
 
       body.innerHTML = `
         <div class="flex flex-col sm:flex-row gap-4">
-          <img src="${item.poster}" alt="${getDisplayTitle(item)}" class="h-44 w-32 shrink-0 rounded-xl object-cover bg-zinc-800 border border-zinc-800" />
+          <img src="${item.poster}" alt="${getDisplayTitle(item)}" width="500" height="750" decoding="async" class="h-44 w-32 shrink-0 rounded-xl object-cover bg-zinc-800 border border-zinc-800" />
           <div class="space-y-2.5 flex-1">
             <div class="flex flex-wrap items-center justify-between gap-2">
               <div class="flex items-center gap-2">
@@ -1448,7 +1448,7 @@
 
       card.innerHTML = `
         <div class="relative aspect-[2/3] sm:aspect-auto sm:w-52 md:w-60 shrink-0 overflow-hidden bg-zinc-900">
-          <img src="${item.poster}" alt="${getDisplayTitle(item)}" loading="lazy" class="h-full w-full object-cover transition duration-300 group-hover:scale-105" />
+          <img src="${item.poster}" alt="${getDisplayTitle(item)}" width="500" height="750" loading="lazy" decoding="async" class="h-full w-full object-cover transition duration-300 group-hover:scale-105" />
           <span class="absolute left-2.5 top-2.5 rounded border px-2 py-0.5 text-[10px] font-extrabold tracking-wide ${b.cls}">
             ${b.label}
           </span>
@@ -1508,7 +1508,7 @@
 
       row.innerHTML = `
         <div class="relative w-24 sm:w-28 shrink-0 self-stretch min-h-[118px] overflow-hidden rounded-lg bg-zinc-800">
-          <img src="${item.poster}" alt="${getDisplayTitle(item)}" loading="lazy" class="h-full w-full object-cover transition duration-300 group-hover:scale-105" />
+          <img src="${item.poster}" alt="${getDisplayTitle(item)}" width="500" height="750" loading="lazy" decoding="async" class="h-full w-full object-cover transition duration-300 group-hover:scale-105" />
           ${likes > 0 ? `<span title="${likes} ${translateUiText("community favorites")}" class="absolute right-1.5 top-1.5 inline-flex items-center gap-1 rounded-full border border-rose-400/25 bg-black/85 px-1.5 py-1 text-[10px] font-bold text-rose-200 shadow-lg backdrop-blur-md"><svg class="h-3 w-3 shrink-0 fill-current text-rose-400" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>${likes}</span>` : ""}
           ${item.rating && item.rating > 0 ? `<span class="absolute bottom-1.5 left-1.5 rounded bg-black/85 px-1.5 py-0.5 text-[10px] font-bold text-amber-300">★ ${item.rating.toFixed(1)}</span>` : ""}
         </div>
