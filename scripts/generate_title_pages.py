@@ -189,6 +189,7 @@ def page_for(key, items, all_titles):
         ],
     }
     og_image_html = '<meta property="og:image" content="' + esc(poster) + '">' if poster else ""
+    twitter_image_html = '<meta name="twitter:image" content="' + esc(poster) + '">' if poster else ""
     genres_html = '<p class="genres">' + esc(" · ".join(genres)) + '</p>' if genres else ""
     rows_html = "".join(rows) if rows else "<p>Release dates have not yet been confirmed.</p>"
     schema_json = json.dumps(schema, ensure_ascii=False).replace("</", "<\\/")
@@ -210,7 +211,7 @@ def page_for(key, items, all_titles):
 <meta name="twitter:title" content="{esc(title)} Release Date | ReleasesTracker">
 <meta name="twitter:description" content="{esc(description[:300])}">
 {og_image_html}
-{"<meta name=\"twitter:image\" content=\"" + esc(poster) + "\">" if poster else ""}
+{twitter_image_html}
 <link rel="icon" href="/favicon.png">
 <script type="application/ld+json">{schema_json}</script>
 <script type="application/ld+json">{breadcrumb_json}</script>
