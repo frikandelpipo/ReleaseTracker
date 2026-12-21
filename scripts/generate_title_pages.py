@@ -207,7 +207,7 @@ def main():
     urls = []
     for key, items in grouped.items():
         route, content = page_for(key, items)
-        path = ROOT / route.lstrip("/")
+        path = ROOT / (route.lstrip("/") + ".html")
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(content, encoding="utf-8")
         generated.add(path.resolve())
