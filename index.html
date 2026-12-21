@@ -1308,7 +1308,8 @@
 
     function getTitlePageUrl(item) {
       if (!item || !item.tmdb_id || !["movie", "tv"].includes(item.media_type)) return "";
-      const slug = String(getDisplayTitle(item) || "")
+      const canonicalTitle = item.localized?.en?.title || item.title || getDisplayTitle(item);
+      const slug = String(canonicalTitle || "")
         .normalize("NFKD")
         .replace(/[\\u0300-\\u036f]/g, "")
         .toLowerCase()
