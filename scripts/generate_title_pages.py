@@ -121,11 +121,11 @@ def page_for(key, items):
                     f'<span><b>{esc(label)}</b>: {esc(", ".join(names[:4]))}</span>'
                     for label, names in groups
                 ) + "</div>"
+            platform_html = f'<span class="platform">{platform}</span>' if platform else ""
             rows.append(
                 f'<li><time datetime="{date_text}">{date_text}</time>'
                 f'<span class="kind">{label}</span>'
-                f'{f"<span class=\"platform\">{platform}</span>" if platform else ""}'
-                f'{provider_html}</li>'
+                f'{platform_html}{provider_html}</li>'
             )
         rows.append("</ul></section>")
 
@@ -185,7 +185,7 @@ def main():
                 release_date = date.fromisoformat(raw_date)
             except ValueError:
                 continue
-            if release_date < TODAY or release_date > WINDOW_END:
+            if release_date < TODAY - timedelta(days=365) or release_date > WINDOW_END:
                 continue
             if raw.get("type") == "TBA" or raw.get("media_type") not in ("movie", "tv"):
                 continue
@@ -227,6 +227,19 @@ def main():
     sitemap_path = ROOT / "sitemap.xml"
     tree = ET.parse(sitemap_path)
     root = tree.getroot()
+    existing = {
+        node.find(f"{{{SITEMAP_NS}}}loc").text
+        for node in root.findall(f"{{{SITEMAP_NS}}}url")
+        if node.find(f"{{{SITEMAP_NS}}}loc") is not None
+    }
+    # Remove stale URLs only from the two generated title-page namespaces.
+    for node in list(root.findall(f"{{{SITEMAP_NS}}}url")):
+        loc_node = node.find(f"{{{SITEMAP_NS}}}loc")
+        if loc_node is not None and loc_node.text and (
+            loc_node.text.startswith(BASE + "/movie/") or loc_node.text.startswith(BASE + "/tv/")
+        ) and loc_node.text not in urls:
+            root.remove(node)
+
     existing = {
         node.find(f"{{{SITEMAP_NS}}}loc").text
         for node in root.findall(f"{{{SITEMAP_NS}}}url")
