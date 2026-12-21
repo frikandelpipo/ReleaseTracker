@@ -4065,7 +4065,7 @@
         "Mystery",
         "Thriller"
       ],
-      "rating": 7.221,
+      "rating": 7.22,
       "popularity": 24.4448,
       "overview": "Trying to escape her past, Millie Calloway accepts a job as a live-in housemaid for the wealthy Nina and Andrew Winchester. But what begins as a dream job quickly unravels into something far more dangerous—a sexy, seductive game of secrets, scandal, and power.",
       "localized": {
@@ -38282,6 +38282,172 @@
         "flatrate": [],
         "rent": [],
         "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 1124,
+      "media_type": "movie",
+      "date": "2027-01-29",
+      "title": "The Prestige",
+      "type": "CINEMA",
+      "platform": "70mm and IMAX 20th anniversary re-release",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Science Fiction"
+      ],
+      "rating": 8.213,
+      "popularity": 25.4184,
+      "overview": "A mysterious story of two magicians whose intense rivalry leads them on a life-long battle for supremacy -- full of obsession, deceit and jealousy with dangerous and deadly consequences.",
+      "localized": {
+        "en": {
+          "title": "The Prestige",
+          "overview": "A mysterious story of two magicians whose intense rivalry leads them on a life-long battle for supremacy -- full of obsession, deceit and jealousy with dangerous and deadly consequences.",
+          "genres": [
+            "Drama",
+            "Mystery",
+            "Science Fiction"
+          ]
+        },
+        "nl": {
+          "title": "The Prestige",
+          "overview": "Rupert Angier en Alfred Borden zijn al van jongs af aan, toen ze nog lerende goochelaars waren, elkaars rivalen geweest. Nu, rond 1900, zijn ze beiden volleerde illusionisten en is hun rivaliteit tot immense proporties gegroeid.",
+          "genres": [
+            "Drama",
+            "Mysterie",
+            "Sciencefiction"
+          ]
+        },
+        "de": {
+          "title": "Prestige - Die Meister der Magie",
+          "overview": "Im viktorianischen Zeitalter, zur Zeit der Jahrhundertwende, lernen sich die konkurrierenden Magier Robert Angier und Alfred Borden kennen. Aus freundschaftlicher, jugendlicher Konkurrenz erwächst jedoch bald etwas wesentlich Schlimmeres, denn nicht nur neidet jeder dem Anderen das Talent, Roberts Frau stirbt auch bei einem von Alfreds risikobewehrten Tricks. Über Jahre belauern und bekämpfen sie sich gegenseitig und reißen damit ihr gesamtes Umfeld in die Tiefe, nur um hinter die Tricks des jeweils anderen zu kommen. Dabei schrecken die beiden am Ende nicht einmal vor Mord zurück, denn das \"Prestige\", der unglaubliche letzte Teil eines perfekten Zaubertricks, ist jeden Einsatz wert...",
+          "genres": [
+            "Drama",
+            "Mystery",
+            "Science Fiction"
+          ]
+        },
+        "es": {
+          "title": "El truco final (El prestigio)",
+          "overview": "Robert Angier es un ilusionista respetado que se obsesiona con uno de los trucos de su rival Alfred Borden. Para conseguir el truco hará todo lo posible, sin saber hasta qué punto cambiará su vida...",
+          "genres": [
+            "Drama",
+            "Misterio",
+            "Ciencia ficción"
+          ]
+        },
+        "fr": {
+          "title": "Le Prestige",
+          "overview": "Londres, au début du siècle dernier… Robert Angier et Alfred Borden sont deux magiciens surdoués, promis dès leur plus jeune âge à un glorieux avenir. Une compétition amicale les oppose d'abord l'un à l'autre, mais l'émulation tourne vite à la jalousie, puis à la haine. Devenus de farouches ennemis, les deux rivaux vont s'efforcer de se détruire l'un l'autre en usant des plus noirs secrets de leur art. Cette obsession aura pour leur entourage des conséquences dramatiques…",
+          "genres": [
+            "Drame",
+            "Mystère",
+            "Science-Fiction"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/Ag2B2KHKQPukjH7WutmgnnSNurZ.jpg",
+      "trailer_key": "evIumJkQ8c4",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/movie/1124-the-prestige/watch?locale=US",
+        "flatrate": [
+          {
+            "provider_id": 8,
+            "provider_name": "Netflix",
+            "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+            "display_priority": 3,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 15,
+            "provider_name": "Hulu",
+            "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+            "display_priority": 10,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 1796,
+            "provider_name": "Netflix Standard with Ads",
+            "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+            "display_priority": 155,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+            "display_priority": 12,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+            "display_priority": 13,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 3,
+            "provider_name": "Google Play Movies",
+            "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+            "display_priority": 26,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 192,
+            "provider_name": "YouTube",
+            "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+            "display_priority": 27,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 7,
+            "provider_name": "Fandango At Home",
+            "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+            "display_priority": 43,
+            "affiliate_url": null
+          }
+        ],
+        "buy": [
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+            "display_priority": 12,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+            "display_priority": 13,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 3,
+            "provider_name": "Google Play Movies",
+            "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+            "display_priority": 26,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 192,
+            "provider_name": "YouTube",
+            "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+            "display_priority": 27,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 7,
+            "provider_name": "Fandango At Home",
+            "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+            "display_priority": 43,
+            "affiliate_url": null
+          }
+        ],
         "free": []
       }
     },
