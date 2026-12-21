@@ -108,7 +108,16 @@ def page_for(key, items, all_titles):
     ]
     if cinema_release_dates:
         schema["datePublished"] = min(cinema_release_dates)
-
+    elif media_type == "tv":
+        premiere_dates = [
+            item.get("date") for item in items
+            if item.get("date") and item.get("type") == "TV"
+        ]
+        if premiere_dates:
+            schema["datePublished"] = min(premiere_dates)
+    schema["sameAs"] = [
+        f"https://www.themoviedb.org/{media_type}/{tmdb_id}"
+    ]
 
     # Link to genuinely related, already-generated titles to strengthen crawl paths.
     current_genres = {str(g).lower() for g in genres}
@@ -168,12 +177,14 @@ def page_for(key, items, all_titles):
 
     poster_html = f'<img class="poster" src="{esc(poster)}" alt="Poster for {esc(title)}" width="342" height="513">' if poster else ""
     trailer_html = f'<p><a class="trailer" href="https://www.youtube.com/watch?v={quote(trailer_key)}" rel="nofollow">Watch the trailer</a></p>' if re.fullmatch(r"[A-Za-z0-9_-]{6,20}", trailer_key) else ""
+    guide_route = "/upcoming-movies" if media_type == "movie" else "/upcoming-tv-series"
+    guide_name = "Upcoming movies" if media_type == "movie" else "Upcoming TV series"
     breadcrumb = {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": BASE + "/"},
-            {"@type": "ListItem", "position": 2, "name": "Release calendar", "item": BASE + "/movie-release-calendar"},
+            {"@type": "ListItem", "position": 2, "name": guide_name, "item": BASE + guide_route},
             {"@type": "ListItem", "position": 3, "name": title, "item": canonical},
         ],
     }
@@ -195,7 +206,11 @@ def page_for(key, items, all_titles):
 <meta property="og:title" content="{esc(title)} Release Date | ReleasesTracker">
 <meta property="og:description" content="{esc(description[:300])}">
 <meta property="og:url" content="{esc(canonical)}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{esc(title)} Release Date | ReleasesTracker">
+<meta name="twitter:description" content="{esc(description[:300])}">
 {og_image_html}
+{"<meta name=\"twitter:image\" content=\"" + esc(poster) + "\">" if poster else ""}
 <link rel="icon" href="/favicon.png">
 <script type="application/ld+json">{schema_json}</script>
 <script type="application/ld+json">{breadcrumb_json}</script>
