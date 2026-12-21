@@ -223,30 +223,9 @@ def main():
         generated.add(path.resolve())
         urls.append(BASE + route)
 
-    # Remove only pages previously created by this generator; never touch other files.
-    for folder in (ROOT / "movie", ROOT / "tv"):
-        if not folder.exists():
-            continue
-        for path in folder.glob("*.html"):
-            try:
-                first = path.read_text(encoding="utf-8")[:500]
-            except OSError:
-                continue
-            if MARKER in first and path.resolve() not in generated:
-                path.unlink()
-
     sitemap_path = ROOT / "sitemap.xml"
     tree = ET.parse(sitemap_path)
     root = tree.getroot()
-    # Remove stale URLs only from the generated movie and TV namespaces.
-    current_urls = set(urls)
-    for node in list(root.findall(f"{{{SITEMAP_NS}}}url")):
-        loc_node = node.find(f"{{{SITEMAP_NS}}}loc")
-        if loc_node is not None and loc_node.text and (
-            loc_node.text.startswith(BASE + "/movie/") or loc_node.text.startswith(BASE + "/tv/")
-        ) and loc_node.text not in current_urls:
-            root.remove(node)
-
     existing_nodes = {}
     for node in root.findall(f"{{{SITEMAP_NS}}}url"):
         loc_node = node.find(f"{{{SITEMAP_NS}}}loc")
