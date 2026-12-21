@@ -507,7 +507,7 @@
     const requestedView = (initialUrlParams.get("view") || "").toUpperCase();
     if (["HOME", "HOT", "FAVORITES", "CALENDAR"].includes(requestedView)) currentView = requestedView;
     const requestedType = (initialUrlParams.get("type") || "").toLowerCase();
-    const deepLinkFormats = { all: ["CINEMA", "TV", "VOD", "BLURAY"], movies: ["CINEMA", "VOD", "BLURAY"], tv: ["TV"], cinema: ["CINEMA"], streaming: ["VOD"], bluray: ["BLURAY"] };
+    const deepLinkFormats = { all: ["CINEMA", "TV", "VOD", "BLURAY"], movies: ["CINEMA"], tv: ["TV"], cinema: ["CINEMA"], streaming: ["VOD"], bluray: ["BLURAY"] };
     if (deepLinkFormats[requestedType]) {
       selectedFormats = new Set(deepLinkFormats[requestedType]);
       if (currentView === "HOME" && requestedType !== "all") currentView = "CALENDAR";
@@ -2123,6 +2123,8 @@
           UK: Array.isArray(data.UK) ? data.UK : []
         };
         syncRegionButtons();
+        syncViewButtonState();
+        syncTopTypeButtons();
         buildSidebarFilters();
 
         // Show the release feed immediately; community likes load in the background.
@@ -2193,7 +2195,7 @@
       const allFormats = ["CINEMA", "TV", "VOD", "BLURAY"];
       const activeFormats = allFormats.filter(format => selectedFormats.has(format));
       if (activeFormats.length === 1) {
-        params.set("type", activeFormats[0] === "TV" ? "tv" : activeFormats[0] === "CINEMA" ? "cinema" : activeFormats[0] === "VOD" ? "streaming" : "bluray");
+        params.set("type", activeFormats[0] === "TV" ? "tv" : activeFormats[0] === "CINEMA" ? "movies" : activeFormats[0] === "VOD" ? "streaming" : "bluray");
       } else if (activeFormats.length === 3 && !selectedFormats.has("TV")) {
         params.set("type", "movies");
       } else if (activeFormats.length !== allFormats.length) {
@@ -2259,6 +2261,22 @@
     });
 
     const TOP_PILL_BASE = "top-type-btn min-h-[38px] w-full inline-flex items-center justify-center rounded-full px-4 py-1.5 text-sm";
+
+    function syncTopTypeButtons() {
+      document.querySelectorAll(".top-type-btn").forEach(btn => {
+        const type = btn.dataset.type;
+        const active = type === "ALL"
+          ? selectedFormats.size === 4
+          : type === "CINEMA" ? selectedFormats.size === 1 && selectedFormats.has("CINEMA")
+          : type === "TV" ? selectedFormats.size === 1 && selectedFormats.has("TV")
+          : type === "VOD" ? selectedFormats.size === 1 && selectedFormats.has("VOD")
+          : type === "BLURAY" ? selectedFormats.size === 1 && selectedFormats.has("BLURAY")
+          : false;
+        btn.className = active
+          ? `${TOP_PILL_BASE} bg-sky-400 text-zinc-950 font-semibold`
+          : `${TOP_PILL_BASE} bg-zinc-800/90 text-zinc-200 font-medium hover:bg-zinc-700`;
+      });
+    }
     document.getElementById("topTypePills").addEventListener("click", (e) => {
       const targetBtn = e.target.closest(".top-type-btn");
       if (!targetBtn) return;
@@ -2310,6 +2328,7 @@
       else selectedFormats.delete(e.target.value);
       if (currentView === "CALENDAR") calendarNeedsTodayScroll = true;
       selectedPlatforms.clear();
+      syncTopTypeButtons();
       pushAppHistoryStep();
       buildSidebarFilters();
       render();
@@ -2349,6 +2368,7 @@
           : `${TOP_PILL_BASE} bg-zinc-800/90 text-zinc-200 font-medium hover:bg-zinc-700`;
       });
       buildSidebarFilters();
+      syncTopTypeButtons();
       pushAppHistoryStep();
       render();
     });
