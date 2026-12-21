@@ -168,9 +168,9 @@ def page_for(key, items):
 <div class="hero">{poster_html}<div class="details"><p class="intro">{esc(overview)}</p>
 {f'<p class="genres">{esc(" · ".join(genres))}</p>' if genres else ''}
 {trailer_html}</div></div>
-<h2>Upcoming {("movie" if media_type == "movie" else "TV series")} release dates in the US and UK</h2>
+<h2>{("Movie" if media_type == "movie" else "TV series")} release dates in the US and UK</h2>
 {''.join(rows) if rows else '<p>Release dates have not yet been confirmed.</p>'}
-<p class="note">Release dates and availability can change. ReleasesTracker combines currently listed release information for the US and UK. Streaming and store availability may vary by location.</p>
+<p class="note">Release dates and availability can change. ReleasesTracker combines currently listed release information for the US and UK. Streaming and store availability may vary by location. Data powered by <a href="https://www.themoviedb.org/" rel="nofollow">TMDB</a>; this product is not endorsed or certified by TMDB.</p>
 <a class="back" href="/movie-release-calendar">← Back to the release calendar</a>
 </main></body></html>
 """
@@ -228,30 +228,22 @@ def main():
     sitemap_path = ROOT / "sitemap.xml"
     tree = ET.parse(sitemap_path)
     root = tree.getroot()
-    existing = {
-        node.find(f"{{{SITEMAP_NS}}}loc").text
-        for node in root.findall(f"{{{SITEMAP_NS}}}url")
-        if node.find(f"{{{SITEMAP_NS}}}loc") is not None
-    }
-    # Remove stale URLs only from the two generated title-page namespaces.
-    for node in list(root.findall(f"{{{SITEMAP_NS}}}url")):
+    existing_nodes = {}
+    for node in root.findall(f"{{{SITEMAP_NS}}}url"):
         loc_node = node.find(f"{{{SITEMAP_NS}}}loc")
-        if loc_node is not None and loc_node.text and (
-            loc_node.text.startswith(BASE + "/movie/") or loc_node.text.startswith(BASE + "/tv/")
-        ) and loc_node.text not in urls:
-            root.remove(node)
-
-    existing = {
-        node.find(f"{{{SITEMAP_NS}}}loc").text
-        for node in root.findall(f"{{{SITEMAP_NS}}}url")
-        if node.find(f"{{{SITEMAP_NS}}}loc") is not None
-    }
+        if loc_node is not None and loc_node.text:
+            existing_nodes[loc_node.text] = node
     for url in sorted(urls):
-        if url in existing:
+        if url in existing_nodes:
+            lastmod = existing_nodes[url].find(f"{{{SITEMAP_NS}}}lastmod")
+            if lastmod is None:
+                lastmod = ET.SubElement(existing_nodes[url], f"{{{SITEMAP_NS}}}lastmod")
+            lastmod.text = TODAY.isoformat()
             continue
         node = ET.SubElement(root, f"{{{SITEMAP_NS}}}url")
         ET.SubElement(node, f"{{{SITEMAP_NS}}}loc").text = url
         ET.SubElement(node, f"{{{SITEMAP_NS}}}lastmod").text = TODAY.isoformat()
+
     ET.indent(tree, space="  ")
     tree.write(sitemap_path, encoding="utf-8", xml_declaration=True)
 
