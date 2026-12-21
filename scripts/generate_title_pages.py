@@ -58,7 +58,7 @@ def provider_groups(item):
     return result
 
 
-def page_for(key, items):
+def page_for(key, items, all_titles):
     media_type, tmdb_id = key.split(":", 1)
     primary = max(items, key=lambda x: (len((x.get("overview") or "")), float(x.get("popularity") or 0)))
     localized = (primary.get("localized") or {}).get("en") or {}
@@ -109,6 +109,37 @@ def page_for(key, items):
     if cinema_release_dates:
         schema["datePublished"] = min(cinema_release_dates)
 
+
+    # Link to genuinely related, already-generated titles to strengthen crawl paths.
+    current_genres = {str(g).lower() for g in genres}
+    related = []
+    for other_key, other_items in all_titles.items():
+        if other_key == key:
+            continue
+        other_primary = max(other_items, key=lambda x: (len((x.get("overview") or "")), float(x.get("popularity") or 0)))
+        other_localized = (other_primary.get("localized") or {}).get("en") or {}
+        other_title = str(other_localized.get("title") or other_primary.get("title") or "Untitled")
+        other_genres = {
+            str(g).lower()
+            for item in other_items
+            for g in ((item.get("localized") or {}).get("en") or {}).get("genres", item.get("genres") or [])
+            if g
+        }
+        overlap = len(current_genres.intersection(other_genres))
+        if overlap < 1:
+            continue
+        other_media = other_key.split(":", 1)[0]
+        other_id = other_key.split(":", 1)[1]
+        other_route = f"/{other_media}/{slugify(other_title)}-{other_id}"
+        popularity = max(float(x.get("popularity") or 0) for x in other_items)
+        related.append((overlap, popularity, other_title, other_route))
+    related.sort(key=lambda x: (x[0], x[1]), reverse=True)
+    related_html = ""
+    if related:
+        related_html = '<section class="related"><h2>Related movies and series</h2><ul>' + "".join(
+            f'<li><a href="{esc(route)}">{esc(name)}</a></li>'
+            for _, _, name, route in related[:6]
+        ) + '</ul></section>'
 
     rows = []
     for region in ("US", "UK"):
@@ -169,7 +200,7 @@ def page_for(key, items):
 <script type="application/ld+json">{schema_json}</script>
 <script type="application/ld+json">{breadcrumb_json}</script>
 <style>
-*{{box-sizing:border-box}}body{{margin:0;background:#09090b;color:#e4e4e7;font:16px/1.65 system-ui,-apple-system,Segoe UI,sans-serif}}main{{max-width:980px;margin:0 auto;padding:28px 20px 60px}}a{{color:#7dd3fc}}.crumb{{font-size:14px;color:#a1a1aa;margin-bottom:24px}}.crumb a{{color:#a1a1aa}}h1{{font-size:clamp(28px,5vw,44px);line-height:1.12;margin:0 0 12px}}h2{{font-size:22px;margin:28px 0 12px}}.intro{{color:#d4d4d8;max-width:760px}}.hero{{display:flex;gap:24px;align-items:flex-start;margin:22px 0 30px}}.poster{{width:190px;max-width:36%;height:auto;border-radius:12px;background:#27272a}}.details{{flex:1;min-width:0}}.genres{{color:#a1a1aa;font-size:14px}}.region{{border:1px solid #27272a;border-radius:12px;padding:4px 18px 14px;margin:16px 0;background:#18181b}}ul{{list-style:none;padding:0;margin:0}}li{{padding:14px 0;border-bottom:1px solid #27272a}}li:last-child{{border:0}}time{{font-weight:750;margin-right:10px}}.kind{{display:inline-block;background:#27272a;border-radius:5px;padding:2px 8px;font-size:12px;margin-right:8px}}.platform{{color:#a1a1aa;font-size:14px}}.providers{{font-size:13px;color:#a1a1aa;margin-top:5px}}.trailer{{display:inline-block;padding:8px 13px;border-radius:8px;background:#27272a;text-decoration:none}}.note{{color:#a1a1aa;font-size:13px;margin-top:26px}}.back{{display:inline-block;margin-top:24px;text-decoration:none}}@media(max-width:600px){{.hero{{gap:14px}}.poster{{width:118px}}}}
+*{{box-sizing:border-box}}body{{margin:0;background:#09090b;color:#e4e4e7;font:16px/1.65 system-ui,-apple-system,Segoe UI,sans-serif}}main{{max-width:980px;margin:0 auto;padding:28px 20px 60px}}a{{color:#7dd3fc}}.crumb{{font-size:14px;color:#a1a1aa;margin-bottom:24px}}.crumb a{{color:#a1a1aa}}h1{{font-size:clamp(28px,5vw,44px);line-height:1.12;margin:0 0 12px}}h2{{font-size:22px;margin:28px 0 12px}}.intro{{color:#d4d4d8;max-width:760px}}.hero{{display:flex;gap:24px;align-items:flex-start;margin:22px 0 30px}}.poster{{width:190px;max-width:36%;height:auto;border-radius:12px;background:#27272a}}.details{{flex:1;min-width:0}}.genres{{color:#a1a1aa;font-size:14px}}.region{{border:1px solid #27272a;border-radius:12px;padding:4px 18px 14px;margin:16px 0;background:#18181b}}ul{{list-style:none;padding:0;margin:0}}li{{padding:14px 0;border-bottom:1px solid #27272a}}li:last-child{{border:0}}time{{font-weight:750;margin-right:10px}}.kind{{display:inline-block;background:#27272a;border-radius:5px;padding:2px 8px;font-size:12px;margin-right:8px}}.platform{{color:#a1a1aa;font-size:14px}}.providers{{font-size:13px;color:#a1a1aa;margin-top:5px}}.trailer{{display:inline-block;padding:8px 13px;border-radius:8px;background:#27272a;text-decoration:none}}.note{{color:#a1a1aa;font-size:13px;margin-top:26px}}.related{{border:1px solid #27272a;border-radius:12px;padding:4px 18px 14px;margin:20px 0;background:#18181b}}.related li{{padding:8px 0}}.back{{display:inline-block;margin-top:24px;text-decoration:none}}@media(max-width:600px){{.hero{{gap:14px}}.poster{{width:118px}}}}
 </style>
 </head>
 <body><main>
@@ -180,6 +211,7 @@ def page_for(key, items):
 {trailer_html}</div></div>
 <h2>{("Movie" if media_type == "movie" else "TV series")} release dates in the US and UK</h2>
 {rows_html}
+{related_html}
 <p class="note">Release dates and availability can change. ReleasesTracker combines currently listed release information for the US and UK. Streaming and store availability may vary by location. Data powered by <a href="https://www.themoviedb.org/" rel="nofollow">TMDB</a>; this product is not endorsed or certified by TMDB.</p>
 <a class="back" href="/movie-release-calendar">← Back to the release calendar</a>
 </main></body></html>
@@ -216,7 +248,7 @@ def main():
     generated = set()
     urls = []
     for key, items in grouped.items():
-        route, content = page_for(key, items)
+        route, content = page_for(key, items, grouped)
         path = ROOT / (route.lstrip("/") + ".html")
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(content, encoding="utf-8")
