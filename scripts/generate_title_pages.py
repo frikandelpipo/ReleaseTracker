@@ -1,0 +1,248 @@
+#!/usr/bin/env python3
+"""Generate useful, static movie and TV release detail pages from releases.json."""
+import html
+import json
+import re
+import shutil
+import xml.etree.ElementTree as ET
+from datetime import date, timedelta
+from pathlib import Path
+from urllib.parse import quote
+
+ROOT = Path(".")
+MARKER = "<!-- RELEASESTRACKER_GENERATED_TITLE_PAGE -->"
+TODAY = date.today()
+WINDOW_END = TODAY + timedelta(days=180)
+BASE = "https://releasestracker.com"
+SITEMAP_NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
+ET.register_namespace("", SITEMAP_NS)
+
+
+def slugify(value):
+    value = str(value or "").lower()
+    value = re.sub(r"[^a-z0-9]+", "-", value).strip("-")
+    return value[:80].strip("-") or "title"
+
+
+def esc(value):
+    return html.escape(str(value or ""), quote=True)
+
+
+def release_label(item):
+    return {
+        "CINEMA": "Cinema",
+        "VOD": "Digital / VOD",
+        "BLURAY": "Blu-ray",
+        "TV": "TV episode / premiere",
+    }.get(item.get("type"), "Release")
+
+
+def provider_groups(item):
+    groups = item.get("watch_providers") or {}
+    labels = [
+        ("Subscription", "flatrate"),
+        ("Free", "free"),
+        ("Rent", "rent"),
+        ("Buy", "buy"),
+    ]
+    result = []
+    for label, key in labels:
+        names = list(dict.fromkeys(
+            str(p.get("provider_name") or "").strip()
+            for p in (groups.get(key) or [])
+            if p.get("provider_name")
+        ))
+        if names:
+            result.append((label, names))
+    return result
+
+
+def page_for(key, items):
+    media_type, tmdb_id = key.split(":", 1)
+    primary = max(items, key=lambda x: (len((x.get("overview") or "")), float(x.get("popularity") or 0)))
+    localized = (primary.get("localized") or {}).get("en") or {}
+    title = str(localized.get("title") or primary.get("title") or "Untitled")
+    overview = str(localized.get("overview") or primary.get("overview") or "").strip()
+    genres = list(dict.fromkeys(
+        g for item in items for g in ((item.get("localized") or {}).get("en") or {}).get("genres", item.get("genres") or [])
+        if g
+    ))
+    poster = str(primary.get("poster") or "")
+    poster = poster if poster.startswith("https://") else ""
+    trailer_key = str(primary.get("trailer_key") or "")
+    slug = slugify(title) + "-" + str(tmdb_id)
+    route = f"/{media_type}/{slug}"
+    canonical = BASE + route
+    earliest = min((x.get("date") for x in items if x.get("date")), default="")
+    all_dates = sorted(items, key=lambda x: (x.get("date") or "9999-99-99", x.get("type") or "", x.get("platform") or ""))
+    unique = []
+    seen = set()
+    for item in all_dates:
+        region = item.get("_region", "")
+        signature = (region, item.get("date"), item.get("type"), item.get("platform"))
+        if signature not in seen:
+            seen.add(signature)
+            unique.append(item)
+
+    meta_date = earliest or "upcoming"
+    description = f"Find {title} release dates in the US and UK, including cinema, streaming, digital and physical releases."
+    if overview:
+        description = f"{title}: release dates in the US and UK. {overview[:135].rstrip()}"
+
+    schema_type = "Movie" if media_type == "movie" else "TVSeries"
+    schema = {
+        "@context": "https://schema.org",
+        "@type": schema_type,
+        "name": title,
+        "description": overview,
+        "url": canonical,
+    }
+    if poster:
+        schema["image"] = poster
+    if genres:
+        schema["genre"] = genres
+    if media_type == "movie" and earliest:
+        schema["datePublished"] = earliest
+
+    rows = []
+    for region in ("US", "UK"):
+        regional = [x for x in unique if x.get("_region") == region]
+        if not regional:
+            continue
+        rows.append(f'<section class="region"><h2>{region} release dates</h2><ul>')
+        for item in regional:
+            date_text = esc(item.get("date") or "Date TBA")
+            label = esc(release_label(item))
+            platform = esc(item.get("platform") or "")
+            provider_html = ""
+            groups = provider_groups(item)
+            if groups:
+                provider_html = '<div class="providers">' + " · ".join(
+                    f'<span><b>{esc(label)}</b>: {esc(", ".join(names[:4]))}</span>'
+                    for label, names in groups
+                ) + "</div>"
+            rows.append(
+                f'<li><time datetime="{date_text}">{date_text}</time>'
+                f'<span class="kind">{label}</span>'
+                f'{f"<span class=\"platform\">{platform}</span>" if platform else ""}'
+                f'{provider_html}</li>'
+            )
+        rows.append("</ul></section>")
+
+    poster_html = f'<img class="poster" src="{esc(poster)}" alt="Poster for {esc(title)}" width="342" height="513">' if poster else ""
+    trailer_html = f'<p><a class="trailer" href="https://www.youtube.com/watch?v={quote(trailer_key)}" rel="nofollow">Watch the trailer</a></p>' if re.fullmatch(r"[A-Za-z0-9_-]{6,20}", trailer_key) else ""
+    breadcrumb = {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": BASE + "/"},
+            {"@type": "ListItem", "position": 2, "name": "Release calendar", "item": BASE + "/movie-release-calendar"},
+            {"@type": "ListItem", "position": 3, "name": title, "item": canonical},
+        ],
+    }
+    return route, f"""<!doctype html>
+<html lang="en">
+<head>
+{MARKER}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{esc(title)} Release Date &amp; Where to Watch | ReleasesTracker</title>
+<meta name="description" content="{esc(description[:300])}">
+<link rel="canonical" href="{esc(canonical)}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{esc(title)} Release Date | ReleasesTracker">
+<meta property="og:description" content="{esc(description[:300])}">
+<meta property="og:url" content="{esc(canonical)}">
+{f'<meta property="og:image" content="{esc(poster)}">' if poster else ''}
+<link rel="icon" href="/favicon.png">
+<script type="application/ld+json">{json.dumps(schema, ensure_ascii=False).replace("</", "<\\/")}</script>
+<script type="application/ld+json">{json.dumps(breadcrumb, ensure_ascii=False).replace("</", "<\\/")}</script>
+<style>
+*{{box-sizing:border-box}}body{{margin:0;background:#09090b;color:#e4e4e7;font:16px/1.65 system-ui,-apple-system,Segoe UI,sans-serif}}main{{max-width:980px;margin:0 auto;padding:28px 20px 60px}}a{{color:#7dd3fc}}.crumb{{font-size:14px;color:#a1a1aa;margin-bottom:24px}}.crumb a{{color:#a1a1aa}}h1{{font-size:clamp(28px,5vw,44px);line-height:1.12;margin:0 0 12px}}h2{{font-size:22px;margin:28px 0 12px}}.intro{{color:#d4d4d8;max-width:760px}}.hero{{display:flex;gap:24px;align-items:flex-start;margin:22px 0 30px}}.poster{{width:190px;max-width:36%;height:auto;border-radius:12px;background:#27272a}}.details{{flex:1;min-width:0}}.genres{{color:#a1a1aa;font-size:14px}}.region{{border:1px solid #27272a;border-radius:12px;padding:4px 18px 14px;margin:16px 0;background:#18181b}}ul{{list-style:none;padding:0;margin:0}}li{{padding:14px 0;border-bottom:1px solid #27272a}}li:last-child{{border:0}}time{{font-weight:750;margin-right:10px}}.kind{{display:inline-block;background:#27272a;border-radius:5px;padding:2px 8px;font-size:12px;margin-right:8px}}.platform{{color:#a1a1aa;font-size:14px}}.providers{{font-size:13px;color:#a1a1aa;margin-top:5px}}.trailer{{display:inline-block;padding:8px 13px;border-radius:8px;background:#27272a;text-decoration:none}}.note{{color:#a1a1aa;font-size:13px;margin-top:26px}}.back{{display:inline-block;margin-top:24px;text-decoration:none}}@media(max-width:600px){{.hero{{gap:14px}}.poster{{width:118px}}}}
+</style>
+</head>
+<body><main>
+<nav class="crumb"><a href="/">Home</a> / <a href="/movie-release-calendar">Release calendar</a> / {esc(title)}</nav>
+<h1>{esc(title)} release dates</h1>
+<div class="hero">{poster_html}<div class="details"><p class="intro">{esc(overview)}</p>
+{f'<p class="genres">{esc(" · ".join(genres))}</p>' if genres else ''}
+{trailer_html}</div></div>
+<h2>Upcoming {("movie" if media_type == "movie" else "TV series")} release dates in the US and UK</h2>
+{''.join(rows) if rows else '<p>Release dates have not yet been confirmed.</p>'}
+<p class="note">Release dates and availability can change. ReleasesTracker combines currently listed release information for the US and UK. Streaming and store availability may vary by location.</p>
+<a class="back" href="/movie-release-calendar">← Back to the release calendar</a>
+</main></body></html>
+"""
+
+
+def main():
+    data = json.loads((ROOT / "releases.json").read_text(encoding="utf-8"))
+    grouped = {}
+    for region in ("US", "UK"):
+        for raw in data.get(region, []):
+            raw_date = raw.get("date") or ""
+            try:
+                release_date = date.fromisoformat(raw_date)
+            except ValueError:
+                continue
+            if release_date < TODAY or release_date > WINDOW_END:
+                continue
+            if raw.get("type") == "TBA" or raw.get("media_type") not in ("movie", "tv"):
+                continue
+            if not raw.get("tmdb_id") or not raw.get("poster") or len((raw.get("overview") or "").strip()) < 100:
+                continue
+            popularity = float(raw.get("popularity") or 0)
+            if popularity < 1:
+                continue
+            genres = {str(g).lower() for g in (raw.get("genres") or [])}
+            if raw.get("media_type") == "tv" and genres.intersection({"reality", "talk", "news"}):
+                continue
+            item = dict(raw)
+            item["_region"] = region
+            key = f'{raw["media_type"]}:{raw["tmdb_id"]}'
+            grouped.setdefault(key, []).append(item)
+
+    generated = set()
+    urls = []
+    for key, items in grouped.items():
+        route, content = page_for(key, items)
+        path = ROOT / route.lstrip("/")
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(content, encoding="utf-8")
+        generated.add(path.resolve())
+        urls.append(BASE + route)
+
+    # Remove only pages previously created by this generator; never touch other files.
+    for folder in (ROOT / "movie", ROOT / "tv"):
+        if not folder.exists():
+            continue
+        for path in folder.glob("*.html"):
+            try:
+                first = path.read_text(encoding="utf-8")[:500]
+            except OSError:
+                continue
+            if MARKER in first and path.resolve() not in generated:
+                path.unlink()
+
+    sitemap_path = ROOT / "sitemap.xml"
+    tree = ET.parse(sitemap_path)
+    root = tree.getroot()
+    existing = {
+        node.find(f"{{{SITEMAP_NS}}}loc").text
+        for node in root.findall(f"{{{SITEMAP_NS}}}url")
+        if node.find(f"{{{SITEMAP_NS}}}loc") is not None
+    }
+    for url in sorted(urls):
+        if url in existing:
+            continue
+        node = ET.SubElement(root, f"{{{SITEMAP_NS}}}url")
+        ET.SubElement(node, f"{{{SITEMAP_NS}}}loc").text = url
+        ET.SubElement(node, f"{{{SITEMAP_NS}}}lastmod").text = TODAY.isoformat()
+    ET.indent(tree, space="  ")
+    tree.write(sitemap_path, encoding="utf-8", xml_declaration=True)
+
+    print(f"Generated {len(generated)} title pages (movies and TV series); sitemap now contains {len(root)} URLs.")
+
+
+if __name__ == "__main__":
+    main()
