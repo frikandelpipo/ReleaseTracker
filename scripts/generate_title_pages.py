@@ -102,12 +102,13 @@ def page_for(key, items):
         schema["image"] = poster
     if genres:
         schema["genre"] = genres
-    primary_release_dates = [
+    cinema_release_dates = [
         item.get("date") for item in items
-        if item.get("date") and item.get("type") == ("CINEMA" if media_type == "movie" else "TV")
+        if media_type == "movie" and item.get("date") and item.get("type") == "CINEMA"
     ]
-    if primary_release_dates:
-        schema["datePublished"] = min(primary_release_dates)
+    if cinema_release_dates:
+        schema["datePublished"] = min(cinema_release_dates)
+
 
     rows = []
     for region in ("US", "UK"):
