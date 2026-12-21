@@ -12,6 +12,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: releases-data-refresh
+  cancel-in-progress: false
+
 jobs:
   update-json:
     runs-on: ubuntu-latest
@@ -602,4 +606,13 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add releases.json sitemap.xml robots.txt *.html movie tv scripts/generate_title_pages.py
           git diff --staged --quiet || git commit -m "Update releases.json and SEO files for releasestracker.com"
-          git push
+          for attempt in 1 2 3 4 5; do
+            git pull --rebase origin main
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "Push attempt ${attempt} failed; retrying after fetching the latest main branch."
+            sleep 5
+          done
+          echo "Could not publish release data after five attempts."
+          exit 1
