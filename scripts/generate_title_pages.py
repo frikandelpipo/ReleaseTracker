@@ -29,6 +29,33 @@ def esc(value):
     return html.escape(str(value or ""), quote=True)
 
 
+def trim_words(value, limit):
+    """Keep metadata within a character limit without cutting a word in half."""
+    value = re.sub(r"\\s+", " ", str(value or "")).strip()
+    if len(value) <= limit:
+        return value
+    shortened = value[:limit + 1].rsplit(" ", 1)[0].rstrip(" ,;:-")
+    return shortened + "…"
+
+
+def metadata_for(title, overview):
+    """Create concise, readable search metadata for each title page."""
+    title_candidate = f"{title} Release Date"
+    if len(title_candidate) <= 60:
+        seo_title = title_candidate
+        if len(seo_title) + len(" | ReleasesTracker") <= 60:
+            seo_title += " | ReleasesTracker"
+    else:
+        seo_title = trim_words(title_candidate, 60)
+
+    description = f"{title} release dates in the US and UK."
+    if overview:
+        description += f" {overview}"
+    else:
+        description += " Find cinema, streaming, digital and physical release information."
+    return seo_title, trim_words(description, 155)
+
+
 def release_label(item):
     return {
         "CINEMA": "Cinema",
@@ -86,9 +113,7 @@ def page_for(key, items, all_titles):
             unique.append(item)
 
     meta_date = earliest or "upcoming"
-    description = f"Find {title} release dates in the US and UK, including cinema, streaming, digital and physical releases."
-    if overview:
-        description = f"{title}: release dates in the US and UK. {overview[:135].rstrip()}"
+    seo_title, description = metadata_for(title, overview)
 
     schema_type = "Movie" if media_type == "movie" else "TVSeries"
     schema = {
@@ -200,16 +225,16 @@ def page_for(key, items, all_titles):
 {MARKER}
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{esc(title)} Release Date &amp; Where to Watch | ReleasesTracker</title>
-<meta name="description" content="{esc(description[:300])}">
+<title>{esc(seo_title)}</title>
+<meta name="description" content="{esc(description)}">
 <link rel="canonical" href="{esc(canonical)}">
 <meta property="og:type" content="website">
-<meta property="og:title" content="{esc(title)} Release Date | ReleasesTracker">
-<meta property="og:description" content="{esc(description[:300])}">
+<meta property="og:title" content="{esc(seo_title)}">
+<meta property="og:description" content="{esc(description)}">
 <meta property="og:url" content="{esc(canonical)}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="{esc(title)} Release Date | ReleasesTracker">
-<meta name="twitter:description" content="{esc(description[:300])}">
+<meta name="twitter:title" content="{esc(seo_title)}">
+<meta name="twitter:description" content="{esc(description)}">
 {og_image_html}
 {twitter_image_html}
 <link rel="icon" href="/favicon.png">
