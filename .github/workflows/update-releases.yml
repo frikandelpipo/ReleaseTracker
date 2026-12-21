@@ -7,6 +7,7 @@ on:
   push:
     paths:
       - '.github/workflows/update-releases.yml'
+      - 'scripts/generate_title_pages.py'
 
 permissions:
   contents: write
@@ -515,7 +516,10 @@ jobs:
               cards = []
               for item in rows[:24]:
                   localized = (item.get("localized") or {}).get("en") or {}
-                  title = html.escape(str(localized.get("title") or item.get("title") or "Untitled"))
+                  title_text = str(localized.get("title") or item.get("title") or "Untitled")
+                  title = html.escape(title_text)
+                  title_slug = re.sub(r"[^a-z0-9]+", "-", title_text.lower()).strip("-")[:80].strip("-") or "title"
+                  detail_url = "/" + str(item.get("media_type")) + "/" + title_slug + "-" + str(item.get("tmdb_id")) if item.get("tmdb_id") and item.get("media_type") in ("movie", "tv") else ""
                   raw_poster = str(item.get("poster") or "")
                   poster = raw_poster if raw_poster.startswith("https://") else "https://placehold.co/342x513/18181b/a1a1aa?text=No+Poster"
                   poster = html.escape(poster, quote=True)
@@ -535,7 +539,8 @@ jobs:
                       provider_html += '<div class="muted" style="margin-top:4px">Free: ' + html.escape(", ".join(free_services)) + '</div>'
                   if rentals:
                       provider_html += '<div class="muted" style="margin-top:4px">Rent / buy: ' + html.escape(", ".join(rentals)) + '</div>'
-                  cards.append('<article class="item"><img loading="lazy" src="' + poster + '" alt="Poster for ' + title + '"><div class="info"><strong class="notranslate">' + title + '</strong><div class="date">' + date_label + '</div><span class="tag">' + label + '</span>' + provider_html + '</div></article>')
+                  title_html = '<a href="' + detail_url + '">' + title + '</a>' if detail_url else title
+                  cards.append('<article class="item"><img loading="lazy" src="' + poster + '" alt="Poster for ' + title + '"><div class="info"><strong class="notranslate">' + title_html + '</strong><div class="date">' + date_label + '</div><span class="tag">' + label + '</span>' + provider_html + '</div></article>')
               if not cards:
                   cards.append('<div class="empty">No matching dated releases are currently available for this region.</div>')
               page_path = filename
