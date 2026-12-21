@@ -1306,6 +1306,19 @@
         `).join("");
     }
 
+    function getTitlePageUrl(item) {
+      if (!item || !item.tmdb_id || !["movie", "tv"].includes(item.media_type)) return "";
+      const slug = String(getDisplayTitle(item) || "")
+        .normalize("NFKD")
+        .replace(/[\\u0300-\\u036f]/g, "")
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, "-")
+        .replace(/^-+|-+$/g, "")
+        .slice(0, 80)
+        .replace(/-+$/g, "") || "title";
+      return `/${item.media_type}/${slug}-${item.tmdb_id}`;
+    }
+
     function createCardElement(item, options = {}) {
       const { showDateOnCard = false, isSpotlight = false } = options;
       const b = badgeInfo(item.type);
@@ -1345,7 +1358,7 @@
 
               ${isSpotlight ? `<span class="text-[10px] font-bold uppercase tracking-wider text-amber-300">Top Pick</span>` : ""}
             </div>
-            <h3 class="${isSpotlight ? "text-base sm:text-lg" : "text-xs"} font-bold text-white group-hover:text-sky-400 line-clamp-2 notranslate" title="${getDisplayTitle(item)}">${getDisplayTitle(item)}</h3>
+            <h3 class="${isSpotlight ? "text-base sm:text-lg" : "text-xs"} font-bold text-white group-hover:text-sky-400 line-clamp-2 notranslate" title="${getDisplayTitle(item)}">${getTitlePageUrl(item) ? `<a href="${getTitlePageUrl(item)}" onclick="event.stopPropagation()" class="text-inherit no-underline">${getDisplayTitle(item)}</a>` : getDisplayTitle(item)}</h3>
             ${item.episode_info ? `<p class="text-[11px] font-medium text-purple-300 ${isSpotlight ? "" : "line-clamp-1"}">${item.episode_info}</p>` : ""}
             <div class="flex items-center gap-1.5 text-[11px] font-medium text-sky-300">
               <span>${where.icon}</span>
