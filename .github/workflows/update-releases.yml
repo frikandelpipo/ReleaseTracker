@@ -29,7 +29,7 @@ jobs:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
         run: |
           python - << 'EOF'
-          import os, json, re, html, urllib.request, urllib.parse
+          import os, json, re, html, unicodedata, urllib.request, urllib.parse
           from datetime import datetime, timedelta, timezone
 
           api_key = os.environ.get("TMDB_API_KEY", "").strip()
@@ -518,7 +518,8 @@ jobs:
                   localized = (item.get("localized") or {}).get("en") or {}
                   title_text = str(localized.get("title") or item.get("title") or "Untitled")
                   title = html.escape(title_text)
-                  title_slug = re.sub(r"[^a-z0-9]+", "-", title_text.lower()).strip("-")[:80].strip("-") or "title"
+                  normalized_title = unicodedata.normalize("NFKD", title_text.lower()).encode("ascii", "ignore").decode("ascii")
+                  title_slug = re.sub(r"[^a-z0-9]+", "-", normalized_title).strip("-")[:80].strip("-") or "title"
                   detail_url = "/" + str(item.get("media_type")) + "/" + title_slug + "-" + str(item.get("tmdb_id")) if item.get("tmdb_id") and item.get("media_type") in ("movie", "tv") else ""
                   raw_poster = str(item.get("poster") or "")
                   poster = raw_poster if raw_poster.startswith("https://") else "https://placehold.co/342x513/18181b/a1a1aa?text=No+Poster"
