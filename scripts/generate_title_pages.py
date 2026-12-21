@@ -232,6 +232,15 @@ def main():
     sitemap_path = ROOT / "sitemap.xml"
     tree = ET.parse(sitemap_path)
     root = tree.getroot()
+    # Remove stale URLs only from the generated movie and TV namespaces.
+    current_urls = set(urls)
+    for node in list(root.findall(f"{{{SITEMAP_NS}}}url")):
+        loc_node = node.find(f"{{{SITEMAP_NS}}}loc")
+        if loc_node is not None and loc_node.text and (
+            loc_node.text.startswith(BASE + "/movie/") or loc_node.text.startswith(BASE + "/tv/")
+        ) and loc_node.text not in current_urls:
+            root.remove(node)
+
     existing_nodes = {}
     for node in root.findall(f"{{{SITEMAP_NS}}}url"):
         loc_node = node.find(f"{{{SITEMAP_NS}}}loc")
