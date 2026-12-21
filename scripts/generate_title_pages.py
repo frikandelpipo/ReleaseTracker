@@ -146,6 +146,9 @@ def page_for(key, items):
             {"@type": "ListItem", "position": 3, "name": title, "item": canonical},
         ],
     }
+    og_image_html = '<meta property="og:image" content="' + esc(poster) + '">' if poster else ""
+    genres_html = '<p class="genres">' + esc(" · ".join(genres)) + '</p>' if genres else ""
+    rows_html = "".join(rows) if rows else "<p>Release dates have not yet been confirmed.</p>"
     schema_json = json.dumps(schema, ensure_ascii=False).replace("</", "<\\/")
     breadcrumb_json = json.dumps(breadcrumb, ensure_ascii=False).replace("</", "<\\/")
     return route, f"""<!doctype html>
@@ -161,7 +164,7 @@ def page_for(key, items):
 <meta property="og:title" content="{esc(title)} Release Date | ReleasesTracker">
 <meta property="og:description" content="{esc(description[:300])}">
 <meta property="og:url" content="{esc(canonical)}">
-{f'<meta property="og:image" content="{esc(poster)}">' if poster else ''}
+{og_image_html}
 <link rel="icon" href="/favicon.png">
 <script type="application/ld+json">{schema_json}</script>
 <script type="application/ld+json">{breadcrumb_json}</script>
@@ -173,10 +176,10 @@ def page_for(key, items):
 <nav class="crumb"><a href="/">Home</a> / <a href="/movie-release-calendar">Release calendar</a> / {esc(title)}</nav>
 <h1>{esc(title)} release dates</h1>
 <div class="hero">{poster_html}<div class="details"><p class="intro">{esc(overview)}</p>
-{f'<p class="genres">{esc(" · ".join(genres))}</p>' if genres else ''}
+{genres_html}
 {trailer_html}</div></div>
 <h2>{("Movie" if media_type == "movie" else "TV series")} release dates in the US and UK</h2>
-{''.join(rows) if rows else '<p>Release dates have not yet been confirmed.</p>'}
+{rows_html}
 <p class="note">Release dates and availability can change. ReleasesTracker combines currently listed release information for the US and UK. Streaming and store availability may vary by location. Data powered by <a href="https://www.themoviedb.org/" rel="nofollow">TMDB</a>; this product is not endorsed or certified by TMDB.</p>
 <a class="back" href="/movie-release-calendar">← Back to the release calendar</a>
 </main></body></html>
