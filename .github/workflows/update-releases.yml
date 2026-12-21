@@ -587,10 +587,13 @@ jobs:
               print(f"Saved {len(releases[region])} {region} releases ({bluray_count} BLURAY)")
           EOF
 
+      - name: Generate static movie and TV title pages
+        run: python scripts/generate_title_pages.py
+
       - name: Commit updated releases.json and SEO files
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add releases.json sitemap.xml robots.txt *.html
+          git add releases.json sitemap.xml robots.txt *.html movie tv scripts/generate_title_pages.py
           git diff --staged --quiet || git commit -m "Update releases.json and SEO files for releasestracker.com"
           git push
