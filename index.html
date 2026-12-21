@@ -454,8 +454,6 @@
     const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_Ngp50C3_8hW7OmD6W5f3vg_PuRONudH";
     const supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY);
 
-    const AMAZON_TAG_US = "releasestrackers-20";
-    const AMAZON_TAG_UK = "releasestrackers-21"; // Vervang door je echte Amazon UK Associates-tag
     const FAV_STORAGE_KEY = "releasestrackers_favorites_v1";
     const REGION_STORAGE_KEY = "releasestrackers_region_v1";
 
@@ -1017,7 +1015,7 @@
       const variants = getReleaseVariants(item, pool);
       if (!variants || variants.length <= 1) return "";
       const pills = variants.map(v => {
-        const vb = badgeInfo(v.type);
+        const vb = badgeInfo(v.type, v.platform);
         const vWhere = getWhereBadge(v);
         const shortPlat = (v.platform || vWhere.text || v.type || "").replace(/^Cinema \((.*)\)$/, "$1");
         const sameDay = v.date === item.date;
@@ -1151,34 +1149,46 @@
       return dateObj.toLocaleDateString(getDateLocale(), { month: "short", day: "numeric" });
     }
 
-    function getAmazonUrl(title, type, releaseRegion = currentRegion) {
-      const amazonMarkets = {
-        UK: { domain: "https://www.amazon.co.uk/s", tag: AMAZON_TAG_UK },
-        US: { domain: "https://www.amazon.com/s", tag: AMAZON_TAG_US }
-      };
-      const market = amazonMarkets[releaseRegion] || amazonMarkets.US;
-      const cleanTitle = (title || "").replace(/\s*\(\d{4}\)\s*$/, "").trim();
-      let suffix = "movie";
-      if (type === "BLURAY") suffix = "4K UHD Blu-ray";
-      else if (type === "TV") suffix = "TV series";
-      else if (type === "VOD") suffix = "Prime Video";
-      else if (type === "CINEMA") suffix = "movie";
-      const params = new URLSearchParams({ k: `${cleanTitle} ${suffix}`.trim() });
-      if (market.tag) params.set("tag", market.tag);
-      return `${market.domain}?${params.toString()}`;
+    function getDiscFormat(platform = "") {
+      const value = String(platform || "").toLowerCase();
+      const has4k = /\\b4k\\b|ultra\\s*hd/.test(value);
+      const hasBluray = /blu[ -]?ray/.test(value);
+      const hasDvd = /\\bdvd\\b/.test(value);
+      if (has4k && hasBluray && hasDvd) return { label: "4K / BLU-RAY / DVD", query: "4K UHD Blu-ray", cta: "Check disc editions" };
+      if (has4k && hasBluray) return { label: "4K UHD", query: "4K UHD Blu-ray", cta: "Check 4K UHD" };
+      if (has4k) return { label: "4K UHD", query: "4K Ultra HD", cta: "Check 4K UHD" };
+      if (hasBluray && hasDvd) return { label: "BLU-RAY / DVD", query: "Blu-ray DVD", cta: "Check Blu-ray / DVD" };
+      if (hasBluray) return { label: "BLU-RAY", query: "Blu-ray", cta: "Check Blu-ray" };
+      if (hasDvd) return { label: "DVD", query: "DVD", cta: "Check DVD" };
+      return { label: "DISC", query: "DVD Blu-ray", cta: "Check disc editions" };
     }
 
-    function getAffiliateCtaText(type) {
-      if (type === "BLURAY") return "Pre-order 4K";
+    function getAmazonUrl(title, type, releaseRegion = currentRegion, platform = "") {
+      const amazonMarkets = {
+        UK: "https://www.amazon.co.uk/s",
+        US: "https://www.amazon.com/s"
+      };
+      const domain = amazonMarkets[releaseRegion] || amazonMarkets.US;
+      const cleanTitle = (title || "").replace(/\\s*\\(\\d{4}\\)\\s*$/, "").trim();
+      let suffix = "movie";
+      if (type === "BLURAY") suffix = getDiscFormat(platform).query;
+      else if (type === "TV") suffix = "TV series";
+      else if (type === "VOD") suffix = "Prime Video";
+      const params = new URLSearchParams({ k: `${cleanTitle} ${suffix}`.trim() });
+      return `${domain}?${params.toString()}`;
+    }
+
+    function getAffiliateCtaText(type, platform = "") {
+      if (type === "BLURAY") return getDiscFormat(platform).cta;
       if (type === "VOD") return "Watch / VOD on Amazon";
       if (type === "TV") return "View Series on Amazon";
       return "Check on Amazon";
     }
 
-    function badgeInfo(type) {
+    function badgeInfo(type, platform = "") {
       if (type === "CINEMA") return { label: "CINEMA", cls: "bg-rose-600 text-white border-rose-400/60 shadow-sm" };
       if (type === "TV") return { label: "TV SERIES", cls: "bg-purple-600 text-white border-purple-400/60 shadow-sm" };
-      if (type === "BLURAY") return { label: "4K BLU-RAY", cls: "bg-amber-500 text-zinc-950 border-amber-300/80 shadow-sm" };
+      if (type === "BLURAY") return { label: getDiscFormat(platform).label, cls: "bg-amber-500 text-zinc-950 border-amber-300/80 shadow-sm" };
       if (type === "TBA") return { label: "TBA", cls: "bg-amber-500/15 text-amber-200 border-amber-400/40" };
       return { label: "VOD", cls: "bg-sky-500 text-zinc-950 border-sky-300/80 shadow-sm" };
     }
@@ -1191,7 +1201,7 @@
       }
       if (item.type === "BLURAY") {
         const marketLabel = { UK: translateUiText("United Kingdom"), US: translateUiText("United States") }[item.release_region];
-        const discText = plat && plat !== "4K Ultra HD / Blu-ray" ? plat : "4K Blu-ray / Disc";
+        const discText = plat || "Physical media";
         return { icon: `<svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/></svg>`, text: marketLabel ? `${discText} · ${marketLabel} ${translateUiText("release")}` : discText };
       }
       if (item.type === "VOD") {
@@ -1334,10 +1344,10 @@
 
     function createCardElement(item, options = {}) {
       const { showDateOnCard = false, isSpotlight = false } = options;
-      const b = badgeInfo(item.type);
+      const b = badgeInfo(item.type, item.platform);
       const where = getWhereBadge(item);
-      const affUrl = getAmazonUrl(item.title, item.type, item.release_region || currentRegion);
-      const ctaText = getAffiliateCtaText(item.type);
+      const affUrl = getAmazonUrl(item.title, item.type, item.release_region || currentRegion, item.platform);
+      const ctaText = getAffiliateCtaText(item.type, item.platform);
       const isFav = favorites.has(getFavKey(item));
       const hot = getHotBadge(item);
 
@@ -1431,9 +1441,9 @@
         .join("");
 
       const datesListHtml = relatedReleases.map(rel => {
-        const b = badgeInfo(rel.type);
+        const b = badgeInfo(rel.type, rel.platform);
         const where = getWhereBadge(rel);
-        const aff = getAmazonUrl(rel.title, rel.type, rel.release_region || currentRegion);
+        const aff = getAmazonUrl(rel.title, rel.type, rel.release_region || currentRegion, rel.platform);
         return `
           <div class="flex flex-wrap items-center justify-between gap-2 rounded-lg border border-zinc-800 bg-zinc-900/70 px-3 py-2 text-xs">
             <div class="flex items-center gap-2">
