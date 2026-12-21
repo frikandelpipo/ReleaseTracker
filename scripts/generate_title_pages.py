@@ -3,6 +3,7 @@
 import html
 import json
 import re
+import unicodedata
 import shutil
 import xml.etree.ElementTree as ET
 from datetime import date, timedelta
@@ -19,7 +20,7 @@ ET.register_namespace("", SITEMAP_NS)
 
 
 def slugify(value):
-    value = str(value or "").lower()
+    value = unicodedata.normalize("NFKD", str(value or "").lower()).encode("ascii", "ignore").decode("ascii")
     value = re.sub(r"[^a-z0-9]+", "-", value).strip("-")
     return value[:80].strip("-") or "title"
 
