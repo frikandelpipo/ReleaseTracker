@@ -506,6 +506,8 @@
     const savedRegion = safeGetItem(REGION_STORAGE_KEY);
     // US is the reliable default for new visitors or visitors without a saved preference.
     let currentRegion = ["US", "UK"].includes(savedRegion) ? savedRegion : "US";
+    // Amazon destination follows the visitor country, not the selected release-data region.
+    let visitorCountryCode = "";
     let currentView = "HOME";
     let calendarNeedsTodayScroll = false;
     let majorOnly = true;
@@ -1163,12 +1165,30 @@
       return { label: "DISC", query: "DVD Blu-ray", cta: "Check disc editions" };
     }
 
-    function getAmazonUrl(title, type, releaseRegion = currentRegion, platform = "") {
+    async function detectVisitorCountry() {
+      try {
+        const response = await fetch("/api/location", { cache: "no-store" });
+        if (!response.ok) return "";
+        const data = await response.json();
+        return String(data.country || "").trim().toUpperCase();
+      } catch (_) {
+        return "";
+      }
+    }
+
+    function getAmazonMarket() {
+      if (visitorCountryCode === "UK") return "UK";
+      if (visitorCountryCode === "DE") return "DE";
+      return "US";
+    }
+
+    function getAmazonUrl(title, type, _releaseRegion = currentRegion, platform = "") {
       const amazonMarkets = {
         UK: "https://www.amazon.co.uk/s",
+        DE: "https://www.amazon.de/s",
         US: "https://www.amazon.com/s"
       };
-      const domain = amazonMarkets[releaseRegion] || amazonMarkets.US;
+      const domain = amazonMarkets[getAmazonMarket()];
       const cleanTitle = (title || "").replace(/\\s*\\(\\d{4}\\)\\s*$/, "").trim();
       let suffix = "movie";
       if (type === "BLURAY") suffix = getDiscFormat(platform).query;
@@ -1193,7 +1213,9 @@
         item_name: item?.title || "",
         media_type: item?.media_type || "unknown",
         release_type: item?.type || "unknown",
-        region: releaseRegion || currentRegion,
+        region: getAmazonMarket(),
+        release_region: releaseRegion || currentRegion,
+        visitor_country: visitorCountryCode || "unknown",
         format: platform || ""
       });
     }
@@ -2178,6 +2200,7 @@
 
     async function init() {
       saveFavorites();
+      const visitorCountryPromise = detectVisitorCountry();
       try {
         const res = await fetch("/releases.json");
         if (!res.ok) throw new Error("Could not load releases.json");
@@ -2194,6 +2217,13 @@
         // Show the release feed immediately; community likes load in the background.
         render();
         sentinelEl.textContent = "End of scheduled 6-month feed — updated daily.";
+
+        // Refresh Amazon destinations once Cloudflare has identified the visitor's country.
+        visitorCountryPromise.then(country => {
+          if (!country || country === visitorCountryCode) return;
+          visitorCountryCode = country;
+          render();
+        });
 
         const allCombined = Object.values(rawData).flat();
         fetchLikesForItems(allCombined).then(() => render());
