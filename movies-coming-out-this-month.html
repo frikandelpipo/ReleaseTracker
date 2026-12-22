@@ -73,8 +73,8 @@ function pageSafeSet(key,value){try{window.localStorage.setItem(key,value)}catch
 const savedPageLanguage=pageSafeGet(PAGE_LANGUAGE_KEY);
 const browserPageLanguage=(Array.isArray(navigator.languages)&&navigator.languages.length?navigator.languages:[navigator.language||"en"]).map(v=>String(v||"").toLowerCase().split(/[-_]/)[0]).find(v=>PAGE_LANGS.includes(v));
 let pageLanguage=PAGE_LANGS.includes(savedPageLanguage)?savedPageLanguage:(browserPageLanguage||"en");
-function pageLangIndex(){return Math.max(0,PAGE_LANGS.indexOf(pageLanguage)-1)}
-function pageText(key){const i=pageLangIndex();return (PAGE_SPECIFIC[key]&&PAGE_SPECIFIC[key][i])||(PAGE_COMMON[key]&&PAGE_COMMON[key][i])||key}
+function pageLangIndex(){return PAGE_LANGS.indexOf(pageLanguage)-1}
+function pageText(key){if(pageLanguage==="en")return key;const i=pageLangIndex();return (PAGE_SPECIFIC[key]&&PAGE_SPECIFIC[key][i])||(PAGE_COMMON[key]&&PAGE_COMMON[key][i])||key}
 function releaseTrackerFlagSvg(code){
   const common='class="block h-4 w-6 rounded-[2px] shadow-sm" viewBox="0 0 24 16" xmlns="http://www.w3.org/2000/svg"';
   const flags={
