@@ -32,7 +32,12 @@ export default {
       if (request.method === "GET") {
         const rawKeys = (url.searchParams.get("keys") || "").trim();
         const keys = rawKeys
-          ? [...new Set(rawKeys.split(",").map((k) => k.trim()).filter(Boolean))].slice(0, 120)
+          ? [...new Set(
+              rawKeys
+                .split(",")
+                .map((k) => k.trim())
+                .filter((key) => /^(movie|tv)_[0-9]+$/.test(key))
+            )].slice(0, 120)
           : [];
 
         const counts = {};
