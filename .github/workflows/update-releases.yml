@@ -524,7 +524,22 @@ jobs:
                   title = html.escape(title_text)
                   normalized_title = unicodedata.normalize("NFKD", title_text.lower()).encode("ascii", "ignore").decode("ascii")
                   title_slug = re.sub(r"[^a-z0-9]+", "-", normalized_title).strip("-")[:80].strip("-") or "title"
-                  detail_url = "/" + str(item.get("media_type")) + "/" + title_slug + "-" + str(item.get("tmdb_id")) if item.get("tmdb_id") and item.get("media_type") in ("movie", "tv") else ""
+                  # Only link to detail pages that generate_title_pages.py will actually create.
+                  overview_text = str(item.get("overview") or "").strip()
+                  genres_for_page = {str(g).lower() for g in (item.get("genres") or [])}
+                  detail_page_eligible = (
+                      bool(item.get("tmdb_id"))
+                      and item.get("media_type") in ("movie", "tv")
+                      and item.get("type") != "TBA"
+                      and bool(item.get("poster"))
+                      and len(overview_text) >= 100
+                      and float(item.get("popularity") or 0) >= 1
+                      and not (
+                          item.get("media_type") == "tv"
+                          and genres_for_page.intersection({"reality", "talk", "news"})
+                      )
+                  )
+                  detail_url = "/" + str(item.get("media_type")) + "/" + title_slug + "-" + str(item.get("tmdb_id")) if detail_page_eligible else ""
                   raw_poster = str(item.get("poster") or "")
                   poster = raw_poster if raw_poster.startswith("https://") else "https://placehold.co/342x513/18181b/a1a1aa?text=No+Poster"
                   poster = html.escape(poster, quote=True)
