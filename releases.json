@@ -343,7 +343,7 @@
         "Adventure",
         "Thriller"
       ],
-      "rating": 7.907,
+      "rating": 7.906,
       "popularity": 48.8105,
       "overview": "After a harrowing plane crash, Special Forces officer James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements.",
       "localized": {
@@ -437,10 +437,17 @@
             "affiliate_url": null
           },
           {
+            "provider_id": 331,
+            "provider_name": "FlixFling",
+            "logo_path": "/hkw2s2Su8EyifB9EbbQP64Fj1xA.png",
+            "display_priority": 101,
+            "affiliate_url": null
+          },
+          {
             "provider_id": 538,
             "provider_name": "Plex",
             "logo_path": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
-            "display_priority": 130,
+            "display_priority": 131,
             "affiliate_url": null
           }
         ],
@@ -577,7 +584,7 @@
             "provider_id": 538,
             "provider_name": "Plex",
             "logo_path": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
-            "display_priority": 130,
+            "display_priority": 131,
             "affiliate_url": null
           }
         ],
@@ -813,7 +820,7 @@
         "Family",
         "Animation"
       ],
-      "rating": 8.07,
+      "rating": 8.069,
       "popularity": 36.0821,
       "overview": "After Acme products fail him one too many times in his dogged pursuit of the Roadrunner, Wile E. Coyote decides to hire a billboard lawyer to sue the Acme Corporation.",
       "localized": {
@@ -1333,8 +1340,8 @@
         "Drama",
         "Science Fiction"
       ],
-      "rating": 7.463,
-      "popularity": 29.0158,
+      "rating": 7.464,
+      "popularity": 31.1961,
       "overview": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
       "localized": {
         "en": {
@@ -2164,7 +2171,7 @@
         "Action",
         "Adventure"
       ],
-      "rating": 8.404,
+      "rating": 8.403,
       "popularity": 250.1847,
       "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
       "localized": {
@@ -2553,7 +2560,7 @@
       "genres": [
         "Drama"
       ],
-      "rating": 7.3,
+      "rating": 7.294,
       "popularity": 26.449,
       "overview": "Following the deaths of Mihai's parents, Mihai and Lisbet Gheorghiu leave their life behind in Romania and move with their children to a remote village in Norway, hoping to rebuild their lives near Lisbet's family. There, they grow close to their neighbors, the Halbergs, whose warmth gives them hope for a fresh start. But the fragile peace begins to unravel when the Gheorghiu family’s young daughter, Elia, arrives at school covered in bruises.",
       "localized": {
@@ -2752,7 +2759,7 @@
       "genres": [
         "Horror"
       ],
-      "rating": 6.588,
+      "rating": 6.592,
       "popularity": 29.5349,
       "overview": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
       "localized": {
@@ -3150,21 +3157,21 @@
             "provider_id": 1794,
             "provider_name": "Starz Amazon Channel",
             "logo_path": "/adymMNlhhLlJl5xccRCrsh3OehD.png",
-            "display_priority": 94,
+            "display_priority": 95,
             "affiliate_url": null
           },
           {
             "provider_id": 1899,
             "provider_name": "HBO Max",
             "logo_path": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
-            "display_priority": 156,
+            "display_priority": 157,
             "affiliate_url": null
           },
           {
             "provider_id": 1855,
             "provider_name": "Starz Apple TV channel",
             "logo_path": "/lgxDo2a3iGr617vm1rf0k5Hc8jz.png",
-            "display_priority": 205,
+            "display_priority": 206,
             "affiliate_url": null
           }
         ],
@@ -3208,7 +3215,7 @@
             "provider_id": 538,
             "provider_name": "Plex",
             "logo_path": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
-            "display_priority": 130,
+            "display_priority": 131,
             "affiliate_url": null
           }
         ],
@@ -3402,7 +3409,7 @@
         "Mystery",
         "Action"
       ],
-      "rating": 7.088,
+      "rating": 7.1,
       "popularity": 47.9151,
       "overview": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
       "localized": {
@@ -3518,7 +3525,7 @@
         "Comedy",
         "Thriller"
       ],
-      "rating": 8.055,
+      "rating": 8.053,
       "popularity": 31.1153,
       "overview": "A former soldier is thrown into a brutal race against time when a critical medical delivery makes him and his unlikely partner the targets of a ruthless cartel. As the mission spirals into a deadly manhunt, every detour, delay, and bullet pushes them closer to failure. With betrayal closing in from every side, they must survive the chase and deliver their cargo to save the life of a little girl.",
       "localized": {
@@ -3927,14 +3934,14 @@
             "provider_id": 8,
             "provider_name": "Netflix",
             "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-            "display_priority": 3,
+            "display_priority": 2,
             "affiliate_url": null
           },
           {
             "provider_id": 1796,
             "provider_name": "Netflix Standard with Ads",
             "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
-            "display_priority": 155,
+            "display_priority": 156,
             "affiliate_url": null
           }
         ],
@@ -3978,7 +3985,7 @@
             "provider_id": 331,
             "provider_name": "FlixFling",
             "logo_path": "/hkw2s2Su8EyifB9EbbQP64Fj1xA.png",
-            "display_priority": 100,
+            "display_priority": 101,
             "affiliate_url": null
           }
         ],
@@ -4207,8 +4214,8 @@
         "Drama",
         "War"
       ],
-      "rating": 7.759,
-      "popularity": 39.1456,
+      "rating": 7.76,
+      "popularity": 39.8986,
       "overview": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
       "localized": {
         "en": {
@@ -4342,7 +4349,7 @@
             "provider_id": 2100,
             "provider_name": "Amazon Prime Video with Ads",
             "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
-            "display_priority": 204,
+            "display_priority": 205,
             "affiliate_url": null
           }
         ],
@@ -4362,8 +4369,8 @@
         "Action",
         "Fantasy"
       ],
-      "rating": 6.547,
-      "popularity": 38.9105,
+      "rating": 6.549,
+      "popularity": 38.329,
       "overview": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
       "localized": {
         "en": {
@@ -4638,7 +4645,7 @@
         "Thriller",
         "Crime"
       ],
-      "rating": 7.101,
+      "rating": 7.108,
       "popularity": 40.7554,
       "overview": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
       "localized": {
@@ -4754,8 +4761,8 @@
         "Drama",
         "Horror"
       ],
-      "rating": 7.185,
-      "popularity": 28.2171,
+      "rating": 7.177,
+      "popularity": 28.1029,
       "overview": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
       "localized": {
         "en": {
@@ -5469,7 +5476,7 @@
         "Thriller",
         "Science Fiction"
       ],
-      "rating": 7.723,
+      "rating": 7.727,
       "popularity": 81.8788,
       "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
       "localized": {
@@ -5677,7 +5684,7 @@
       "genres": [
         "Drama"
       ],
-      "rating": 7.3,
+      "rating": 7.294,
       "popularity": 26.449,
       "overview": "Following the deaths of Mihai's parents, Mihai and Lisbet Gheorghiu leave their life behind in Romania and move with their children to a remote village in Norway, hoping to rebuild their lives near Lisbet's family. There, they grow close to their neighbors, the Halbergs, whose warmth gives them hope for a fresh start. But the fragile peace begins to unravel when the Gheorghiu family’s young daughter, Elia, arrives at school covered in bruises.",
       "localized": {
@@ -6029,7 +6036,7 @@
             "provider_id": 538,
             "provider_name": "Plex",
             "logo_path": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
-            "display_priority": 130,
+            "display_priority": 131,
             "affiliate_url": null
           }
         ],
@@ -6230,7 +6237,7 @@
         "Thriller",
         "Crime"
       ],
-      "rating": 7.101,
+      "rating": 7.108,
       "popularity": 40.7554,
       "overview": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
       "localized": {
@@ -6557,7 +6564,7 @@
         "Fantasy",
         "Adventure"
       ],
-      "rating": 8.3,
+      "rating": 8.262,
       "popularity": 62.4138,
       "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
       "localized": {
@@ -7076,151 +7083,6 @@
       }
     },
     {
-      "tmdb_id": 1496696,
-      "media_type": "movie",
-      "date": "2026-10-28",
-      "title": "Breeder",
-      "type": "CINEMA",
-      "platform": "In Theaters",
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "rating": 7.0,
-      "popularity": 14.0243,
-      "overview": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
-      "localized": {
-        "en": {
-          "title": "Breeder",
-          "overview": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
-          "genres": [
-            "Horror",
-            "Thriller"
-          ]
-        },
-        "nl": {
-          "title": "Breeder",
-          "overview": "Een excentrieke poedelfokker lokt een blutte student naar haar afgelegen ranch met de belofte van onderzoeksfinanciering. Maar, zo ontdekt hij al snel, er zit een addertje onder het gras.",
-          "genres": [
-            "Horror",
-            "Thriller"
-          ]
-        },
-        "de": {
-          "title": "Breeder",
-          "overview": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
-          "genres": [
-            "Horror",
-            "Thriller"
-          ]
-        },
-        "es": {
-          "title": "Breeder",
-          "overview": "Un excéntrica criadora de caniches atrae a un estudiante universitario en quiebra a su remoto rancho con la promesa de fondos para la investigación. Pero pronto se da cuenta de que hay una trampa.",
-          "genres": [
-            "Terror",
-            "Suspense"
-          ]
-        },
-        "fr": {
-          "title": "Breeder",
-          "overview": "Une éleveuse de caniches excentrique attire un étudiant fauché dans son ranch isolé en lui promettant de financer ses recherches. Mais, comme il s'en rend vite compte, il y a un hic.",
-          "genres": [
-            "Horreur",
-            "Thriller"
-          ]
-        }
-      },
-      "poster": "https://image.tmdb.org/t/p/w342/32zZGBCz4p8gIqcP5yLQxKDQcpP.jpg",
-      "trailer_key": "9MeILB0M274",
-      "watch_providers": {
-        "watch_url": "https://www.themoviedb.org/movie/1496696-breeder/watch?locale=US",
-        "flatrate": [],
-        "rent": [
-          {
-            "provider_id": 10,
-            "provider_name": "Amazon Video",
-            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
-            "display_priority": 13,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 2,
-            "provider_name": "Apple TV Store",
-            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
-            "display_priority": 14,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 3,
-            "provider_name": "Google Play Movies",
-            "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
-            "display_priority": 27,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 192,
-            "provider_name": "YouTube",
-            "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
-            "display_priority": 28,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 7,
-            "provider_name": "Fandango At Home",
-            "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
-            "display_priority": 44,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 538,
-            "provider_name": "Plex",
-            "logo_path": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
-            "display_priority": 130,
-            "affiliate_url": null
-          }
-        ],
-        "buy": [
-          {
-            "provider_id": 10,
-            "provider_name": "Amazon Video",
-            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
-            "display_priority": 13,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 2,
-            "provider_name": "Apple TV Store",
-            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
-            "display_priority": 14,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 3,
-            "provider_name": "Google Play Movies",
-            "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
-            "display_priority": 27,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 192,
-            "provider_name": "YouTube",
-            "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
-            "display_priority": 28,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 7,
-            "provider_name": "Fandango At Home",
-            "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
-            "display_priority": 44,
-            "affiliate_url": null
-          }
-        ],
-        "free": []
-      }
-    },
-    {
       "tmdb_id": 1596275,
       "media_type": "movie",
       "date": "2026-10-28",
@@ -7480,8 +7342,8 @@
         "Drama",
         "War"
       ],
-      "rating": 7.759,
-      "popularity": 39.1456,
+      "rating": 7.76,
+      "popularity": 39.8986,
       "overview": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
       "localized": {
         "en": {
@@ -7554,7 +7416,7 @@
         "Action",
         "Thriller"
       ],
-      "rating": 6.61,
+      "rating": 6.6,
       "popularity": 18.5261,
       "overview": "A falsely accused war hero with nothing to lose leads police on an epic televised cross-country car chase, helped by members of his former Special Forces Army battalion and closely monitored by a fascinated public rooting for his safe getaway.",
       "localized": {
@@ -7774,7 +7636,7 @@
         "Thriller",
         "Crime"
       ],
-      "rating": 7.101,
+      "rating": 7.108,
       "popularity": 40.7554,
       "overview": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
       "localized": {
@@ -7956,7 +7818,7 @@
             "provider_id": 1899,
             "provider_name": "HBO Max",
             "logo_path": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
-            "display_priority": 156,
+            "display_priority": 157,
             "affiliate_url": null
           }
         ],
@@ -7978,7 +7840,7 @@
         "Family",
         "Animation"
       ],
-      "rating": 8.07,
+      "rating": 8.069,
       "popularity": 36.0821,
       "overview": "After Acme products fail him one too many times in his dogged pursuit of the Roadrunner, Wile E. Coyote decides to hire a billboard lawyer to sue the Acme Corporation.",
       "localized": {
@@ -8414,7 +8276,7 @@
         "Action",
         "Thriller"
       ],
-      "rating": 7.5,
+      "rating": 7.526,
       "popularity": 34.5331,
       "overview": "After witnessing his billionaire boss' murder and being framed for the crime, Cole Reed boards a cargo ship on a one-man crusade to avenge his boss' death only to discover an international conspiracy.",
       "localized": {
@@ -8475,28 +8337,28 @@
             "provider_id": 1794,
             "provider_name": "Starz Amazon Channel",
             "logo_path": "/adymMNlhhLlJl5xccRCrsh3OehD.png",
-            "display_priority": 94,
+            "display_priority": 95,
             "affiliate_url": null
           },
           {
             "provider_id": 43,
             "provider_name": "Starz",
             "logo_path": "/h25xjouKmiSmFiiqw0aDXbxGZo7.png",
-            "display_priority": 168,
+            "display_priority": 169,
             "affiliate_url": null
           },
           {
             "provider_id": 1855,
             "provider_name": "Starz Apple TV channel",
             "logo_path": "/lgxDo2a3iGr617vm1rf0k5Hc8jz.png",
-            "display_priority": 205,
+            "display_priority": 206,
             "affiliate_url": null
           },
           {
             "provider_id": 634,
             "provider_name": "Starz Roku Premium Channel",
             "logo_path": "/tKembbxL7cYdDvFK70xBecbN0G8.png",
-            "display_priority": 352,
+            "display_priority": 353,
             "affiliate_url": null
           }
         ],
@@ -8526,14 +8388,14 @@
             "provider_id": 331,
             "provider_name": "FlixFling",
             "logo_path": "/hkw2s2Su8EyifB9EbbQP64Fj1xA.png",
-            "display_priority": 100,
+            "display_priority": 101,
             "affiliate_url": null
           },
           {
             "provider_id": 538,
             "provider_name": "Plex",
             "logo_path": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
-            "display_priority": 130,
+            "display_priority": 131,
             "affiliate_url": null
           }
         ],
@@ -8577,7 +8439,7 @@
         "War"
       ],
       "rating": 6.7,
-      "popularity": 39.7335,
+      "popularity": 35.928,
       "overview": "A Hungarian doctor's story intertwines with soldiers' sacrificial fight and desperate refugees' escape from a war-torn city.",
       "localized": {
         "en": {
@@ -8764,7 +8626,7 @@
             "provider_id": 538,
             "provider_name": "Plex",
             "logo_path": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
-            "display_priority": 130,
+            "display_priority": 131,
             "affiliate_url": null
           }
         ],
@@ -8806,7 +8668,7 @@
         "Science Fiction",
         "Adventure"
       ],
-      "rating": 7.499,
+      "rating": 7.497,
       "popularity": 72.0106,
       "overview": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
       "localized": {
@@ -9707,7 +9569,7 @@
         "Adventure",
         "Fantasy"
       ],
-      "rating": 7.341,
+      "rating": 7.414,
       "popularity": 99.2567,
       "overview": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
       "localized": {
@@ -9860,7 +9722,7 @@
         "Comedy"
       ],
       "rating": 7.9,
-      "popularity": 41.9419,
+      "popularity": 54.7718,
       "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
       "localized": {
         "en": {
@@ -9949,7 +9811,7 @@
             "provider_id": 538,
             "provider_name": "Plex",
             "logo_path": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
-            "display_priority": 130,
+            "display_priority": 131,
             "affiliate_url": null
           }
         ],
@@ -10266,7 +10128,7 @@
         "Drama",
         "History"
       ],
-      "rating": 8.1,
+      "rating": 8.067,
       "popularity": 77.4236,
       "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
       "localized": {
@@ -10507,8 +10369,8 @@
         "Drama",
         "War"
       ],
-      "rating": 7.759,
-      "popularity": 39.1456,
+      "rating": 7.76,
+      "popularity": 39.8986,
       "overview": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
       "localized": {
         "en": {
@@ -10810,7 +10672,7 @@
         "Family",
         "Comedy"
       ],
-      "rating": 6.892,
+      "rating": 6.9,
       "popularity": 81.2394,
       "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
       "localized": {
@@ -11123,7 +10985,7 @@
         "Crime",
         "Thriller"
       ],
-      "rating": 7.907,
+      "rating": 7.91,
       "popularity": 17.5097,
       "overview": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
       "localized": {
@@ -11194,7 +11056,7 @@
         "Adventure",
         "Thriller"
       ],
-      "rating": 7.907,
+      "rating": 7.906,
       "popularity": 48.8105,
       "overview": "After a harrowing plane crash, Special Forces officer James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements.",
       "localized": {
@@ -11288,10 +11150,17 @@
             "affiliate_url": null
           },
           {
+            "provider_id": 331,
+            "provider_name": "FlixFling",
+            "logo_path": "/hkw2s2Su8EyifB9EbbQP64Fj1xA.png",
+            "display_priority": 101,
+            "affiliate_url": null
+          },
+          {
             "provider_id": 538,
             "provider_name": "Plex",
             "logo_path": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
-            "display_priority": 130,
+            "display_priority": 131,
             "affiliate_url": null
           }
         ],
@@ -11345,7 +11214,7 @@
       "genres": [
         "Horror"
       ],
-      "rating": 6.588,
+      "rating": 6.592,
       "popularity": 29.5349,
       "overview": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
       "localized": {
@@ -11450,7 +11319,7 @@
         "Action",
         "Thriller"
       ],
-      "rating": 8.3,
+      "rating": 8.319,
       "popularity": 49.7959,
       "overview": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
       "localized": {
@@ -11984,14 +11853,14 @@
             "provider_id": 8,
             "provider_name": "Netflix",
             "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-            "display_priority": 3,
+            "display_priority": 2,
             "affiliate_url": null
           },
           {
             "provider_id": 1796,
             "provider_name": "Netflix Standard with Ads",
             "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
-            "display_priority": 155,
+            "display_priority": 156,
             "affiliate_url": null
           }
         ],
@@ -12012,7 +11881,7 @@
         "Comedy"
       ],
       "rating": 7.9,
-      "popularity": 41.9419,
+      "popularity": 54.7718,
       "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
       "localized": {
         "en": {
@@ -12101,7 +11970,7 @@
             "provider_id": 538,
             "provider_name": "Plex",
             "logo_path": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
-            "display_priority": 130,
+            "display_priority": 131,
             "affiliate_url": null
           }
         ],
@@ -12539,7 +12408,7 @@
         "Fantasy",
         "Comedy"
       ],
-      "rating": 7.497,
+      "rating": 7.513,
       "popularity": 60.6932,
       "overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
       "localized": {
@@ -12687,7 +12556,7 @@
         "Crime",
         "Thriller"
       ],
-      "rating": 6.7,
+      "rating": 6.715,
       "popularity": 31.2312,
       "overview": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
       "localized": {
@@ -12837,7 +12706,7 @@
         "Drama",
         "History"
       ],
-      "rating": 8.1,
+      "rating": 8.067,
       "popularity": 77.4236,
       "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
       "localized": {
@@ -13100,7 +12969,7 @@
         "Drama",
         "Thriller"
       ],
-      "rating": 7.068,
+      "rating": 7.088,
       "popularity": 48.3011,
       "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
       "localized": {
@@ -13388,7 +13257,7 @@
         "Horror",
         "Thriller"
       ],
-      "rating": 6.344,
+      "rating": 6.3,
       "popularity": 22.592,
       "overview": "When eccentric young governess Winifred Notty arrives at a remote Gothic manor, a string of unsettling events leads the household to suspect she isn't who she claims to be—but the truth may be far more dangerous than they imagine.",
       "localized": {
@@ -13703,14 +13572,14 @@
             "provider_id": 8,
             "provider_name": "Netflix",
             "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-            "display_priority": 3,
+            "display_priority": 2,
             "affiliate_url": null
           },
           {
             "provider_id": 1796,
             "provider_name": "Netflix Standard with Ads",
             "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
-            "display_priority": 155,
+            "display_priority": 156,
             "affiliate_url": null
           }
         ],
@@ -13754,7 +13623,7 @@
             "provider_id": 331,
             "provider_name": "FlixFling",
             "logo_path": "/hkw2s2Su8EyifB9EbbQP64Fj1xA.png",
-            "display_priority": 100,
+            "display_priority": 101,
             "affiliate_url": null
           }
         ],
@@ -13810,7 +13679,7 @@
         "Comedy",
         "Thriller"
       ],
-      "rating": 8.055,
+      "rating": 8.053,
       "popularity": 31.1153,
       "overview": "A former soldier is thrown into a brutal race against time when a critical medical delivery makes him and his unlikely partner the targets of a ruthless cartel. As the mission spirals into a deadly manhunt, every detour, delay, and bullet pushes them closer to failure. With betrayal closing in from every side, they must survive the chase and deliver their cargo to save the life of a little girl.",
       "localized": {
@@ -14079,7 +13948,7 @@
         "Action",
         "Fantasy"
       ],
-      "rating": 8.0,
+      "rating": 8.044,
       "popularity": 141.4629,
       "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
       "localized": {
@@ -14209,7 +14078,7 @@
         "Action",
         "Fantasy"
       ],
-      "rating": 8.0,
+      "rating": 8.044,
       "popularity": 141.4629,
       "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
       "localized": {
@@ -14722,14 +14591,14 @@
             "provider_id": 8,
             "provider_name": "Netflix",
             "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-            "display_priority": 3,
+            "display_priority": 2,
             "affiliate_url": null
           },
           {
             "provider_id": 1796,
             "provider_name": "Netflix Standard with Ads",
             "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
-            "display_priority": 155,
+            "display_priority": 156,
             "affiliate_url": null
           }
         ],
@@ -14809,7 +14678,7 @@
         "Drama",
         "History"
       ],
-      "rating": 8.1,
+      "rating": 8.067,
       "popularity": 77.4236,
       "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
       "localized": {
@@ -15067,8 +14936,8 @@
         "Adventure",
         "Fantasy"
       ],
-      "rating": 7.463,
-      "popularity": 29.1602,
+      "rating": 7.454,
+      "popularity": 28.3642,
       "overview": "After being blamed for disrupting the Royal Ball with a stolen magic wand, a misunderstood stepsister accidentally turns her sister into a frog and must team up with Cinderella and an unlikely ally to save the kingdom and rewrite their fairytale ending.",
       "localized": {
         "en": {
@@ -15173,8 +15042,8 @@
         "Adventure",
         "Fantasy"
       ],
-      "rating": 7.463,
-      "popularity": 29.1602,
+      "rating": 7.454,
+      "popularity": 28.3642,
       "overview": "After being blamed for disrupting the Royal Ball with a stolen magic wand, a misunderstood stepsister accidentally turns her sister into a frog and must team up with Cinderella and an unlikely ally to save the kingdom and rewrite their fairytale ending.",
       "localized": {
         "en": {
@@ -15277,7 +15146,7 @@
         "Action",
         "Adventure"
       ],
-      "rating": 7.583,
+      "rating": 7.6,
       "popularity": 121.3499,
       "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
       "localized": {
@@ -15515,7 +15384,7 @@
         "Romance",
         "Comedy"
       ],
-      "rating": 6.1,
+      "rating": 6.093,
       "popularity": 16.6522,
       "overview": "Rival publishing editors Ryan Mitchell and Hannah Hendricks are stranded by a holiday snowstorm and forced to share a rental car to New York, where a career-saving deal awaits them both. As roadside mishaps and small-town detours pile up, the holiday spirit begins to melt their fierce rivalry into something unexpected.",
       "localized": {
@@ -15586,151 +15455,6 @@
       }
     },
     {
-      "tmdb_id": 1496696,
-      "media_type": "movie",
-      "date": "2026-11-24",
-      "title": "Breeder",
-      "type": "VOD",
-      "platform": "Digital / VOD",
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "rating": 7.0,
-      "popularity": 14.0243,
-      "overview": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
-      "localized": {
-        "en": {
-          "title": "Breeder",
-          "overview": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
-          "genres": [
-            "Horror",
-            "Thriller"
-          ]
-        },
-        "nl": {
-          "title": "Breeder",
-          "overview": "Een excentrieke poedelfokker lokt een blutte student naar haar afgelegen ranch met de belofte van onderzoeksfinanciering. Maar, zo ontdekt hij al snel, er zit een addertje onder het gras.",
-          "genres": [
-            "Horror",
-            "Thriller"
-          ]
-        },
-        "de": {
-          "title": "Breeder",
-          "overview": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
-          "genres": [
-            "Horror",
-            "Thriller"
-          ]
-        },
-        "es": {
-          "title": "Breeder",
-          "overview": "Un excéntrica criadora de caniches atrae a un estudiante universitario en quiebra a su remoto rancho con la promesa de fondos para la investigación. Pero pronto se da cuenta de que hay una trampa.",
-          "genres": [
-            "Terror",
-            "Suspense"
-          ]
-        },
-        "fr": {
-          "title": "Breeder",
-          "overview": "Une éleveuse de caniches excentrique attire un étudiant fauché dans son ranch isolé en lui promettant de financer ses recherches. Mais, comme il s'en rend vite compte, il y a un hic.",
-          "genres": [
-            "Horreur",
-            "Thriller"
-          ]
-        }
-      },
-      "poster": "https://image.tmdb.org/t/p/w342/32zZGBCz4p8gIqcP5yLQxKDQcpP.jpg",
-      "trailer_key": "9MeILB0M274",
-      "watch_providers": {
-        "watch_url": "https://www.themoviedb.org/movie/1496696-breeder/watch?locale=US",
-        "flatrate": [],
-        "rent": [
-          {
-            "provider_id": 10,
-            "provider_name": "Amazon Video",
-            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
-            "display_priority": 13,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 2,
-            "provider_name": "Apple TV Store",
-            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
-            "display_priority": 14,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 3,
-            "provider_name": "Google Play Movies",
-            "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
-            "display_priority": 27,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 192,
-            "provider_name": "YouTube",
-            "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
-            "display_priority": 28,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 7,
-            "provider_name": "Fandango At Home",
-            "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
-            "display_priority": 44,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 538,
-            "provider_name": "Plex",
-            "logo_path": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
-            "display_priority": 130,
-            "affiliate_url": null
-          }
-        ],
-        "buy": [
-          {
-            "provider_id": 10,
-            "provider_name": "Amazon Video",
-            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
-            "display_priority": 13,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 2,
-            "provider_name": "Apple TV Store",
-            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
-            "display_priority": 14,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 3,
-            "provider_name": "Google Play Movies",
-            "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
-            "display_priority": 27,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 192,
-            "provider_name": "YouTube",
-            "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
-            "display_priority": 28,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 7,
-            "provider_name": "Fandango At Home",
-            "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
-            "display_priority": 44,
-            "affiliate_url": null
-          }
-        ],
-        "free": []
-      }
-    },
-    {
       "tmdb_id": 1401459,
       "media_type": "movie",
       "date": "2026-11-24",
@@ -15740,7 +15464,7 @@
       "genres": [
         "Drama"
       ],
-      "rating": 7.3,
+      "rating": 7.294,
       "popularity": 26.449,
       "overview": "Following the deaths of Mihai's parents, Mihai and Lisbet Gheorghiu leave their life behind in Romania and move with their children to a remote village in Norway, hoping to rebuild their lives near Lisbet's family. There, they grow close to their neighbors, the Halbergs, whose warmth gives them hope for a fresh start. But the fragile peace begins to unravel when the Gheorghiu family’s young daughter, Elia, arrives at school covered in bruises.",
       "localized": {
@@ -16073,7 +15797,7 @@
             "provider_id": 2243,
             "provider_name": "Apple TV Amazon Channel",
             "logo_path": "/giKLP7saeUA0WykEPRyZUcOVv92.png",
-            "display_priority": 218,
+            "display_priority": 219,
             "affiliate_url": null
           }
         ],
@@ -16401,7 +16125,7 @@
         "History",
         "Romance"
       ],
-      "rating": 8.203,
+      "rating": 8.197,
       "popularity": 12.7768,
       "overview": "Based on the life of Milton Hershey, founder of the iconic Hershey chocolate company. Milton's grit and determination to conquer the world of candy-making propel him from bankruptcy to monumental success, and the love of his life, Kitty, helps him build a legacy sweeter than any candy bar. But when Kitty falls ill, Milton’s wild optimism teeters on the edge of destruction, and she sparks an even bolder dream: to leave their fortune in the hands of America’s children in need.",
       "localized": {
@@ -16527,8 +16251,8 @@
         "Family",
         "Comedy"
       ],
-      "rating": 6.485,
-      "popularity": 37.2905,
+      "rating": 6.489,
+      "popularity": 36.9796,
       "overview": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
       "localized": {
         "en": {
@@ -16609,7 +16333,7 @@
         "Drama",
         "Thriller"
       ],
-      "rating": 7.068,
+      "rating": 7.088,
       "popularity": 48.3011,
       "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
       "localized": {
@@ -16732,8 +16456,8 @@
         "Comedy",
         "Drama"
       ],
-      "rating": 7.6,
-      "popularity": 28.3103,
+      "rating": 7.5,
+      "popularity": 141.8471,
       "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
       "localized": {
         "en": {
@@ -17125,7 +16849,7 @@
         "Comedy",
         "Thriller"
       ],
-      "rating": 8.055,
+      "rating": 8.053,
       "popularity": 31.1153,
       "overview": "A former soldier is thrown into a brutal race against time when a critical medical delivery makes him and his unlikely partner the targets of a ruthless cartel. As the mission spirals into a deadly manhunt, every detour, delay, and bullet pushes them closer to failure. With betrayal closing in from every side, they must survive the chase and deliver their cargo to save the life of a little girl.",
       "localized": {
@@ -17669,7 +17393,7 @@
         "Family",
         "Animation"
       ],
-      "rating": 8.07,
+      "rating": 8.069,
       "popularity": 36.0821,
       "overview": "After Acme products fail him one too many times in his dogged pursuit of the Roadrunner, Wile E. Coyote decides to hire a billboard lawyer to sue the Acme Corporation.",
       "localized": {
@@ -17985,7 +17709,7 @@
         "Action",
         "Thriller"
       ],
-      "rating": 7.5,
+      "rating": 7.526,
       "popularity": 34.5331,
       "overview": "After witnessing his billionaire boss' murder and being framed for the crime, Cole Reed boards a cargo ship on a one-man crusade to avenge his boss' death only to discover an international conspiracy.",
       "localized": {
@@ -18046,28 +17770,28 @@
             "provider_id": 1794,
             "provider_name": "Starz Amazon Channel",
             "logo_path": "/adymMNlhhLlJl5xccRCrsh3OehD.png",
-            "display_priority": 94,
+            "display_priority": 95,
             "affiliate_url": null
           },
           {
             "provider_id": 43,
             "provider_name": "Starz",
             "logo_path": "/h25xjouKmiSmFiiqw0aDXbxGZo7.png",
-            "display_priority": 168,
+            "display_priority": 169,
             "affiliate_url": null
           },
           {
             "provider_id": 1855,
             "provider_name": "Starz Apple TV channel",
             "logo_path": "/lgxDo2a3iGr617vm1rf0k5Hc8jz.png",
-            "display_priority": 205,
+            "display_priority": 206,
             "affiliate_url": null
           },
           {
             "provider_id": 634,
             "provider_name": "Starz Roku Premium Channel",
             "logo_path": "/tKembbxL7cYdDvFK70xBecbN0G8.png",
-            "display_priority": 352,
+            "display_priority": 353,
             "affiliate_url": null
           }
         ],
@@ -18097,14 +17821,14 @@
             "provider_id": 331,
             "provider_name": "FlixFling",
             "logo_path": "/hkw2s2Su8EyifB9EbbQP64Fj1xA.png",
-            "display_priority": 100,
+            "display_priority": 101,
             "affiliate_url": null
           },
           {
             "provider_id": 538,
             "provider_name": "Plex",
             "logo_path": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
-            "display_priority": 130,
+            "display_priority": 131,
             "affiliate_url": null
           }
         ],
@@ -18147,8 +17871,8 @@
         "Adventure",
         "Science Fiction"
       ],
-      "rating": 8.343,
-      "popularity": 39.3895,
+      "rating": 8.342,
+      "popularity": 38.9864,
       "overview": "After reuniting with Gwen Stacy, Brooklyn’s full-time, friendly neighborhood Spider-Man is catapulted across the Multiverse, where he encounters the Spider Society, a team of Spider-People charged with protecting the Multiverse's very existence. But when the heroes clash on how to handle a new threat, Miles finds himself pitted against the other Spiders and must set out on his own to save those he loves most.",
       "localized": {
         "en": {
@@ -18352,8 +18076,8 @@
         "Action",
         "Fantasy"
       ],
-      "rating": 6.547,
-      "popularity": 38.9105,
+      "rating": 6.549,
+      "popularity": 38.329,
       "overview": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
       "localized": {
         "en": {
@@ -18775,8 +18499,8 @@
         "Drama",
         "Horror"
       ],
-      "rating": 7.185,
-      "popularity": 28.2171,
+      "rating": 7.177,
+      "popularity": 28.1029,
       "overview": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
       "localized": {
         "en": {
@@ -18977,8 +18701,8 @@
         "Drama",
         "War"
       ],
-      "rating": 7.759,
-      "popularity": 39.1456,
+      "rating": 7.76,
+      "popularity": 39.8986,
       "overview": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
       "localized": {
         "en": {
@@ -19053,7 +18777,7 @@
         "Action",
         "Fantasy"
       ],
-      "rating": 6.508,
+      "rating": 6.518,
       "popularity": 47.0708,
       "overview": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
       "localized": {
@@ -19891,7 +19615,7 @@
         "Crime",
         "Mystery"
       ],
-      "rating": 7.9,
+      "rating": 7.866,
       "popularity": 193.9487,
       "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
       "localized": {
@@ -19983,7 +19707,7 @@
         "Action",
         "Adventure"
       ],
-      "rating": 8.404,
+      "rating": 8.403,
       "popularity": 250.1847,
       "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
       "localized": {
@@ -20563,7 +20287,7 @@
         "Thriller",
         "Science Fiction"
       ],
-      "rating": 7.723,
+      "rating": 7.727,
       "popularity": 81.8788,
       "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
       "localized": {
@@ -20831,7 +20555,7 @@
         "Crime",
         "Thriller"
       ],
-      "rating": 6.7,
+      "rating": 6.715,
       "popularity": 31.2312,
       "overview": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
       "localized": {
@@ -21092,7 +20816,7 @@
         "Fantasy",
         "Adventure"
       ],
-      "rating": 8.3,
+      "rating": 8.262,
       "popularity": 62.4138,
       "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
       "localized": {
@@ -21482,14 +21206,14 @@
             "provider_id": 8,
             "provider_name": "Netflix",
             "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-            "display_priority": 3,
+            "display_priority": 2,
             "affiliate_url": null
           },
           {
             "provider_id": 1796,
             "provider_name": "Netflix Standard with Ads",
             "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
-            "display_priority": 155,
+            "display_priority": 156,
             "affiliate_url": null
           }
         ],
@@ -21683,7 +21407,7 @@
       "genres": [
         "Comedy"
       ],
-      "rating": 6.189,
+      "rating": 6.194,
       "popularity": 63.1311,
       "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
       "localized": {
@@ -21732,14 +21456,14 @@
             "provider_id": 8,
             "provider_name": "Netflix",
             "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-            "display_priority": 3,
+            "display_priority": 2,
             "affiliate_url": null
           },
           {
             "provider_id": 1796,
             "provider_name": "Netflix Standard with Ads",
             "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
-            "display_priority": 155,
+            "display_priority": 156,
             "affiliate_url": null
           }
         ],
@@ -22103,7 +21827,7 @@
             "provider_id": 2100,
             "provider_name": "Amazon Prime Video with Ads",
             "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
-            "display_priority": 204,
+            "display_priority": 205,
             "affiliate_url": null
           }
         ],
@@ -22325,7 +22049,7 @@
         "Thriller",
         "Crime"
       ],
-      "rating": 7.857,
+      "rating": 7.838,
       "popularity": 179.9859,
       "overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
       "localized": {
@@ -22547,8 +22271,8 @@
         "Comedy",
         "Drama"
       ],
-      "rating": 7.6,
-      "popularity": 28.3103,
+      "rating": 7.5,
+      "popularity": 141.8471,
       "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
       "localized": {
         "en": {
@@ -22690,7 +22414,7 @@
         "Comedy",
         "Romance"
       ],
-      "rating": 7.1,
+      "rating": 7.099,
       "popularity": 36.5504,
       "overview": "Two women, one American and one British, swap homes at Christmastime following bad breakups. Each woman finds romance with a local man but realizes that the imminent return home may end the relationship.",
       "localized": {
@@ -22978,7 +22702,7 @@
             "provider_id": 387,
             "provider_name": "Peacock Premium Plus",
             "logo_path": "/yrEwyMzEKdqAoGhaWUARtIxByol.png",
-            "display_priority": 216,
+            "display_priority": 217,
             "affiliate_url": null
           }
         ],
@@ -23387,7 +23111,7 @@
         "History",
         "Romance"
       ],
-      "rating": 8.203,
+      "rating": 8.197,
       "popularity": 12.7768,
       "overview": "Based on the life of Milton Hershey, founder of the iconic Hershey chocolate company. Milton's grit and determination to conquer the world of candy-making propel him from bankruptcy to monumental success, and the love of his life, Kitty, helps him build a legacy sweeter than any candy bar. But when Kitty falls ill, Milton’s wild optimism teeters on the edge of destruction, and she sparks an even bolder dream: to leave their fortune in the hands of America’s children in need.",
       "localized": {
@@ -23510,7 +23234,7 @@
         "Drama",
         "History"
       ],
-      "rating": 8.1,
+      "rating": 8.067,
       "popularity": 77.4236,
       "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
       "localized": {
@@ -23773,7 +23497,7 @@
         "Drama",
         "Thriller"
       ],
-      "rating": 7.068,
+      "rating": 7.088,
       "popularity": 48.3011,
       "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
       "localized": {
@@ -23896,7 +23620,7 @@
         "Action",
         "Adventure"
       ],
-      "rating": 8.404,
+      "rating": 8.403,
       "popularity": 250.1847,
       "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
       "localized": {
@@ -24189,7 +23913,7 @@
         "Thriller",
         "Crime"
       ],
-      "rating": 7.101,
+      "rating": 7.108,
       "popularity": 40.7554,
       "overview": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
       "localized": {
@@ -24450,7 +24174,7 @@
         "Horror",
         "Thriller"
       ],
-      "rating": 6.344,
+      "rating": 6.3,
       "popularity": 22.592,
       "overview": "When eccentric young governess Winifred Notty arrives at a remote Gothic manor, a string of unsettling events leads the household to suspect she isn't who she claims to be—but the truth may be far more dangerous than they imagine.",
       "localized": {
@@ -24737,7 +24461,7 @@
       "genres": [
         "Drama"
       ],
-      "rating": 7.689,
+      "rating": 7.701,
       "popularity": 40.6683,
       "overview": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpected.",
       "localized": {
@@ -24867,14 +24591,14 @@
             "provider_id": 8,
             "provider_name": "Netflix",
             "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-            "display_priority": 3,
+            "display_priority": 2,
             "affiliate_url": null
           },
           {
             "provider_id": 1796,
             "provider_name": "Netflix Standard with Ads",
             "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
-            "display_priority": 155,
+            "display_priority": 156,
             "affiliate_url": null
           }
         ],
@@ -25040,7 +24764,7 @@
         "Action",
         "Adventure"
       ],
-      "rating": 6.616,
+      "rating": 6.621,
       "popularity": 1389.5947,
       "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
       "localized": {
@@ -25113,7 +24837,7 @@
         "Family",
         "Animation"
       ],
-      "rating": 8.07,
+      "rating": 8.069,
       "popularity": 36.0821,
       "overview": "After Acme products fail him one too many times in his dogged pursuit of the Roadrunner, Wile E. Coyote decides to hire a billboard lawyer to sue the Acme Corporation.",
       "localized": {
@@ -25338,7 +25062,7 @@
         "Drama",
         "Action"
       ],
-      "rating": 7.466,
+      "rating": 7.5,
       "popularity": 372.0352,
       "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
       "localized": {
@@ -26001,7 +25725,7 @@
         "Crime",
         "Mystery"
       ],
-      "rating": 7.9,
+      "rating": 7.866,
       "popularity": 193.9487,
       "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
       "localized": {
@@ -26093,7 +25817,7 @@
         "Comedy"
       ],
       "rating": 7.9,
-      "popularity": 41.9419,
+      "popularity": 54.7718,
       "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
       "localized": {
         "en": {
@@ -26182,7 +25906,7 @@
             "provider_id": 538,
             "provider_name": "Plex",
             "logo_path": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
-            "display_priority": 130,
+            "display_priority": 131,
             "affiliate_url": null
           }
         ],
@@ -26238,7 +25962,7 @@
         "Mystery",
         "Action"
       ],
-      "rating": 7.088,
+      "rating": 7.1,
       "popularity": 47.9151,
       "overview": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
       "localized": {
@@ -26480,7 +26204,7 @@
         "Family",
         "Comedy"
       ],
-      "rating": 6.892,
+      "rating": 6.9,
       "popularity": 81.2394,
       "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
       "localized": {
@@ -26693,8 +26417,8 @@
         "Comedy",
         "Drama"
       ],
-      "rating": 7.6,
-      "popularity": 28.3103,
+      "rating": 7.5,
+      "popularity": 141.8471,
       "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
       "localized": {
         "en": {
@@ -26768,7 +26492,7 @@
         "Science Fiction"
       ],
       "rating": 6.4,
-      "popularity": 36.1995,
+      "popularity": 42.8164,
       "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
       "localized": {
         "en": {
@@ -27076,7 +26800,7 @@
         "Adventure",
         "Thriller"
       ],
-      "rating": 7.907,
+      "rating": 7.906,
       "popularity": 48.8105,
       "overview": "After a harrowing plane crash, Special Forces officer James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements.",
       "localized": {
@@ -27170,10 +26894,17 @@
             "affiliate_url": null
           },
           {
+            "provider_id": 331,
+            "provider_name": "FlixFling",
+            "logo_path": "/hkw2s2Su8EyifB9EbbQP64Fj1xA.png",
+            "display_priority": 101,
+            "affiliate_url": null
+          },
+          {
             "provider_id": 538,
             "provider_name": "Plex",
             "logo_path": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
-            "display_priority": 130,
+            "display_priority": 131,
             "affiliate_url": null
           }
         ],
@@ -27214,6 +26945,95 @@
             "affiliate_url": null
           }
         ],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 2912,
+      "media_type": "tv",
+      "date": "2026-12-24",
+      "title": "Jeopardy!",
+      "type": "TV",
+      "platform": "Hulu",
+      "episode_info": "S43E74 — Show #9689",
+      "genres": [
+        "Reality",
+        "Family"
+      ],
+      "rating": 6.9,
+      "popularity": 151.6661,
+      "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
+      "localized": {
+        "en": {
+          "title": "Jeopardy!",
+          "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
+          "genres": [
+            "Reality",
+            "Family"
+          ]
+        },
+        "nl": {
+          "title": "Jeopardy!",
+          "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
+          "genres": [
+            "Reality",
+            "Familie"
+          ]
+        },
+        "de": {
+          "title": "Jeopardy!",
+          "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
+          "genres": [
+            "Reality",
+            "Familie"
+          ]
+        },
+        "es": {
+          "title": "Jeopardy!",
+          "overview": "Jeopardy! es un concurso de televisión estadounidense creado por Merv Griffin. Es un concurso de conocimientos con preguntas sobre numerosos temas como historia, idiomas, literatura, cultura popular, bellas artes, ciencia, geografía, y deportes. Consiste en que uno de los tres concursantes elige uno de los paneles del tablero de juego, el cual, al ser descubierto, revela una pista en forma de respuesta; los concursantes entonces tienen que dar sus respuestas en forma de una pregunta.",
+          "genres": [
+            "Reality",
+            "Familia"
+          ]
+        },
+        "fr": {
+          "title": "Jeopardy!",
+          "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
+          "genres": [
+            "Reality",
+            "Familial"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/11rWvQOEZBouD7wet0sWHwu7NDs.jpg",
+      "trailer_key": "UNiCrolP7hA",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/tv/2912-jeopardy/watch?locale=US",
+        "flatrate": [
+          {
+            "provider_id": 15,
+            "provider_name": "Hulu",
+            "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+            "display_priority": 11,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2383,
+            "provider_name": "Philo",
+            "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+            "display_priority": 24,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 387,
+            "provider_name": "Peacock Premium Plus",
+            "logo_path": "/yrEwyMzEKdqAoGhaWUARtIxByol.png",
+            "display_priority": 216,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [],
+        "buy": [],
         "free": []
       }
     },
@@ -27296,7 +27116,7 @@
             "provider_id": 2243,
             "provider_name": "Apple TV Amazon Channel",
             "logo_path": "/giKLP7saeUA0WykEPRyZUcOVv92.png",
-            "display_priority": 218,
+            "display_priority": 219,
             "affiliate_url": null
           }
         ],
@@ -27762,7 +27582,7 @@
       "title": "Frisco King",
       "type": "TV",
       "platform": "Paramount+",
-      "episode_info": "S01E03 — Episode 3",
+      "episode_info": "S01E03 — Givers, Takers, and Take-Awayers",
       "genres": [
         "Crime",
         "Drama",
@@ -28145,7 +27965,7 @@
         "Fantasy",
         "Action"
       ],
-      "rating": 7.6,
+      "rating": 7.717,
       "popularity": 80.6963,
       "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
       "localized": {
@@ -29096,14 +28916,14 @@
             "provider_id": 575,
             "provider_name": "OnDemandKorea",
             "logo_path": "/t4tushezwJkXCposaC73oZTwF5a.png",
-            "display_priority": 140,
+            "display_priority": 141,
             "affiliate_url": null
           },
           {
             "provider_id": 464,
             "provider_name": "Kocowa",
             "logo_path": "/tUXhi1QnIhdoPOTFUKKTrshUuiV.png",
-            "display_priority": 331,
+            "display_priority": 332,
             "affiliate_url": null
           }
         ],
@@ -29760,7 +29580,7 @@
         "Comedy",
         "Reality"
       ],
-      "rating": 8.1,
+      "rating": 8.026,
       "popularity": 678.1939,
       "overview": "These days, as variety shows are gradually disappearing, this is one of Korea’s representative variety shows that has been responsible for Sunday evenings for over 10 years. This program features numerous stars and members going around various places, playing games, and completing missions. In particular, among the many fun elements of variety shows, this one focuses solely on laughter.\n\nOpen your eyes! Big fun is coming in!\n\nOpen your mouth! Big laughter is coming in!\n\nOpen your heart! Useful lessons are coming in!",
       "localized": {
@@ -30225,7 +30045,7 @@
         "Action",
         "Adventure"
       ],
-      "rating": 7.583,
+      "rating": 7.6,
       "popularity": 121.3499,
       "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
       "localized": {
@@ -30513,8 +30333,8 @@
         "Drama",
         "Science Fiction"
       ],
-      "rating": 7.463,
-      "popularity": 29.0158,
+      "rating": 7.464,
+      "popularity": 31.1961,
       "overview": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
       "localized": {
         "en": {
@@ -30584,7 +30404,7 @@
         "Fantasy",
         "Comedy"
       ],
-      "rating": 7.497,
+      "rating": 7.513,
       "popularity": 60.6932,
       "overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
       "localized": {
@@ -30779,7 +30599,7 @@
         "Mystery",
         "Crime"
       ],
-      "rating": 8.387,
+      "rating": 8.388,
       "popularity": 219.9899,
       "overview": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
       "localized": {
@@ -30857,7 +30677,7 @@
       "genres": [
         "Horror"
       ],
-      "rating": 6.588,
+      "rating": 6.592,
       "popularity": 29.5349,
       "overview": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
       "localized": {
@@ -30963,7 +30783,7 @@
         "Science Fiction",
         "Adventure"
       ],
-      "rating": 7.499,
+      "rating": 7.497,
       "popularity": 72.0106,
       "overview": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
       "localized": {
@@ -31114,7 +30934,7 @@
         "Action",
         "Adventure"
       ],
-      "rating": 8.404,
+      "rating": 8.403,
       "popularity": 250.1847,
       "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
       "localized": {
@@ -31355,7 +31175,7 @@
         "Action",
         "Adventure"
       ],
-      "rating": 7.583,
+      "rating": 7.6,
       "popularity": 121.3499,
       "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
       "localized": {
@@ -31988,14 +31808,14 @@
             "provider_id": 2622,
             "provider_name": "Thirteen",
             "logo_path": "/dQKjAyrGlA3HPbDs4hp8RyaXUiK.png",
-            "display_priority": 351,
+            "display_priority": 352,
             "affiliate_url": null
           },
           {
             "provider_id": 2657,
             "provider_name": "WETA+",
             "logo_path": "/fwzxYZXp5T57T2WaazFhzArAmYd.png",
-            "display_priority": 353,
+            "display_priority": 354,
             "affiliate_url": null
           }
         ],
@@ -32013,7 +31833,7 @@
             "provider_id": 2657,
             "provider_name": "WETA+",
             "logo_path": "/fwzxYZXp5T57T2WaazFhzArAmYd.png",
-            "display_priority": 353,
+            "display_priority": 354,
             "affiliate_url": null
           }
         ]
@@ -33320,7 +33140,7 @@
       "genres": [
         "Drama"
       ],
-      "rating": 8.197,
+      "rating": 8.196,
       "popularity": 210.653,
       "overview": "Follows the personal and professional lives of a group of doctors at Seattle's Grey Sloan Memorial Hospital.",
       "localized": {
@@ -33501,7 +33321,7 @@
             "provider_id": 8,
             "provider_name": "Netflix",
             "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-            "display_priority": 3,
+            "display_priority": 2,
             "affiliate_url": null
           },
           {
@@ -33550,14 +33370,14 @@
             "provider_id": 1796,
             "provider_name": "Netflix Standard with Ads",
             "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
-            "display_priority": 155,
+            "display_priority": 156,
             "affiliate_url": null
           },
           {
             "provider_id": 387,
             "provider_name": "Peacock Premium Plus",
             "logo_path": "/yrEwyMzEKdqAoGhaWUARtIxByol.png",
-            "display_priority": 216,
+            "display_priority": 217,
             "affiliate_url": null
           }
         ],
@@ -33814,7 +33634,7 @@
             "provider_id": 1899,
             "provider_name": "HBO Max",
             "logo_path": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
-            "display_priority": 156,
+            "display_priority": 157,
             "affiliate_url": null
           }
         ],
@@ -34179,7 +33999,7 @@
         "Thriller",
         "Science Fiction"
       ],
-      "rating": 7.723,
+      "rating": 7.727,
       "popularity": 81.8788,
       "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
       "localized": {
@@ -34634,8 +34454,8 @@
         "Drama",
         "Horror"
       ],
-      "rating": 7.185,
-      "popularity": 28.2171,
+      "rating": 7.177,
+      "popularity": 28.1029,
       "overview": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
       "localized": {
         "en": {
@@ -34750,7 +34570,7 @@
         "Fantasy",
         "Adventure"
       ],
-      "rating": 8.3,
+      "rating": 8.262,
       "popularity": 62.4138,
       "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
       "localized": {
@@ -35175,14 +34995,14 @@
             "provider_id": 8,
             "provider_name": "Netflix",
             "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-            "display_priority": 3,
+            "display_priority": 2,
             "affiliate_url": null
           },
           {
             "provider_id": 1796,
             "provider_name": "Netflix Standard with Ads",
             "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
-            "display_priority": 155,
+            "display_priority": 156,
             "affiliate_url": null
           }
         ],
@@ -35723,7 +35543,7 @@
         "Crime",
         "Thriller"
       ],
-      "rating": 6.7,
+      "rating": 6.715,
       "popularity": 31.2312,
       "overview": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
       "localized": {
@@ -36566,151 +36386,6 @@
       }
     },
     {
-      "tmdb_id": 1496696,
-      "media_type": "movie",
-      "date": "2027-01-22",
-      "title": "Breeder",
-      "type": "VOD",
-      "platform": "Shudder",
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "rating": 7.0,
-      "popularity": 14.0243,
-      "overview": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
-      "localized": {
-        "en": {
-          "title": "Breeder",
-          "overview": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
-          "genres": [
-            "Horror",
-            "Thriller"
-          ]
-        },
-        "nl": {
-          "title": "Breeder",
-          "overview": "Een excentrieke poedelfokker lokt een blutte student naar haar afgelegen ranch met de belofte van onderzoeksfinanciering. Maar, zo ontdekt hij al snel, er zit een addertje onder het gras.",
-          "genres": [
-            "Horror",
-            "Thriller"
-          ]
-        },
-        "de": {
-          "title": "Breeder",
-          "overview": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
-          "genres": [
-            "Horror",
-            "Thriller"
-          ]
-        },
-        "es": {
-          "title": "Breeder",
-          "overview": "Un excéntrica criadora de caniches atrae a un estudiante universitario en quiebra a su remoto rancho con la promesa de fondos para la investigación. Pero pronto se da cuenta de que hay una trampa.",
-          "genres": [
-            "Terror",
-            "Suspense"
-          ]
-        },
-        "fr": {
-          "title": "Breeder",
-          "overview": "Une éleveuse de caniches excentrique attire un étudiant fauché dans son ranch isolé en lui promettant de financer ses recherches. Mais, comme il s'en rend vite compte, il y a un hic.",
-          "genres": [
-            "Horreur",
-            "Thriller"
-          ]
-        }
-      },
-      "poster": "https://image.tmdb.org/t/p/w342/32zZGBCz4p8gIqcP5yLQxKDQcpP.jpg",
-      "trailer_key": "9MeILB0M274",
-      "watch_providers": {
-        "watch_url": "https://www.themoviedb.org/movie/1496696-breeder/watch?locale=US",
-        "flatrate": [],
-        "rent": [
-          {
-            "provider_id": 10,
-            "provider_name": "Amazon Video",
-            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
-            "display_priority": 13,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 2,
-            "provider_name": "Apple TV Store",
-            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
-            "display_priority": 14,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 3,
-            "provider_name": "Google Play Movies",
-            "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
-            "display_priority": 27,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 192,
-            "provider_name": "YouTube",
-            "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
-            "display_priority": 28,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 7,
-            "provider_name": "Fandango At Home",
-            "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
-            "display_priority": 44,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 538,
-            "provider_name": "Plex",
-            "logo_path": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
-            "display_priority": 130,
-            "affiliate_url": null
-          }
-        ],
-        "buy": [
-          {
-            "provider_id": 10,
-            "provider_name": "Amazon Video",
-            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
-            "display_priority": 13,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 2,
-            "provider_name": "Apple TV Store",
-            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
-            "display_priority": 14,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 3,
-            "provider_name": "Google Play Movies",
-            "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
-            "display_priority": 27,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 192,
-            "provider_name": "YouTube",
-            "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
-            "display_priority": 28,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 7,
-            "provider_name": "Fandango At Home",
-            "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
-            "display_priority": 44,
-            "affiliate_url": null
-          }
-        ],
-        "free": []
-      }
-    },
-    {
       "tmdb_id": 1058424,
       "media_type": "movie",
       "date": "2027-01-22",
@@ -36722,7 +36397,7 @@
         "Mystery",
         "Action"
       ],
-      "rating": 7.088,
+      "rating": 7.1,
       "popularity": 47.9151,
       "overview": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
       "localized": {
@@ -37141,7 +36816,7 @@
         "Crime",
         "Thriller"
       ],
-      "rating": 6.7,
+      "rating": 6.715,
       "popularity": 31.2312,
       "overview": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
       "localized": {
@@ -37373,7 +37048,7 @@
             "provider_id": 538,
             "provider_name": "Plex",
             "logo_path": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
-            "display_priority": 130,
+            "display_priority": 131,
             "affiliate_url": null
           }
         ],
@@ -37516,7 +37191,7 @@
             "provider_id": 538,
             "provider_name": "Plex",
             "logo_path": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
-            "display_priority": 130,
+            "display_priority": 131,
             "affiliate_url": null
           }
         ],
@@ -37637,7 +37312,7 @@
         "Adventure",
         "Thriller"
       ],
-      "rating": 7.907,
+      "rating": 7.906,
       "popularity": 48.8105,
       "overview": "After a harrowing plane crash, Special Forces officer James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements.",
       "localized": {
@@ -37731,10 +37406,17 @@
             "affiliate_url": null
           },
           {
+            "provider_id": 331,
+            "provider_name": "FlixFling",
+            "logo_path": "/hkw2s2Su8EyifB9EbbQP64Fj1xA.png",
+            "display_priority": 101,
+            "affiliate_url": null
+          },
+          {
             "provider_id": 538,
             "provider_name": "Plex",
             "logo_path": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
-            "display_priority": 130,
+            "display_priority": 131,
             "affiliate_url": null
           }
         ],
@@ -37943,7 +37625,7 @@
             "provider_id": 538,
             "provider_name": "Plex",
             "logo_path": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
-            "display_priority": 130,
+            "display_priority": 131,
             "affiliate_url": null
           }
         ],
@@ -38910,8 +38592,8 @@
         "Action",
         "Fantasy"
       ],
-      "rating": 6.547,
-      "popularity": 38.9105,
+      "rating": 6.549,
+      "popularity": 38.329,
       "overview": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
       "localized": {
         "en": {
@@ -39739,7 +39421,7 @@
             "provider_id": 2243,
             "provider_name": "Apple TV Amazon Channel",
             "logo_path": "/giKLP7saeUA0WykEPRyZUcOVv92.png",
-            "display_priority": 218,
+            "display_priority": 219,
             "affiliate_url": null
           }
         ],
@@ -40300,7 +39982,7 @@
         "Animation",
         "Comedy"
       ],
-      "rating": 7.4,
+      "rating": 7.418,
       "popularity": 210.5161,
       "overview": "Sick, twisted, politically incorrect and Freakin' Sweet animated series featuring the adventures of the dysfunctional Griffin family. Bumbling Peter and long-suffering Lois have three kids. Stewie (a brilliant but sadistic baby bent on killing his mother and taking over the world), Meg (the oldest, and is the most unpopular girl in town) and Chris (the middle kid, he's not very bright but has a passion for movies). The final member of the family is Brian - a talking dog and much more than a pet, he keeps Stewie in check whilst sipping Martinis and sorting through his own life issues.",
       "localized": {
@@ -41149,7 +40831,7 @@
         "Mystery",
         "Drama"
       ],
-      "rating": 8.7,
+      "rating": 8.678,
       "popularity": 102.6092,
       "overview": "Maomao lived a peaceful life with her apothecary father. Until one day, she's sold as a lowly servant to the emperor's palace. But she wasn't meant for a compliant life among royalty. So when imperial heirs fall ill, she decides to step in and find a cure! This catches the eye of Jinshi, a handsome palace official who promotes her. Now, she's making a name for herself solving medical mysteries!",
       "localized": {
@@ -41279,8 +40961,8 @@
         "Drama",
         "Science Fiction"
       ],
-      "rating": 7.463,
-      "popularity": 29.0158,
+      "rating": 7.464,
+      "popularity": 31.1961,
       "overview": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
       "localized": {
         "en": {
@@ -41782,8 +41464,7 @@
       "platform": "In Theaters",
       "genres": [
         "Horror",
-        "Comedy",
-        "Fantasy"
+        "Comedy"
       ],
       "rating": 0.0,
       "popularity": 14.9272,
@@ -41794,8 +41475,7 @@
           "overview": "When a group of fame-seeking wannabe \"ghosthunters\" find themselves in over their heads, things spiral wildly and terrifyingly out of control.",
           "genres": [
             "Horror",
-            "Comedy",
-            "Fantasy"
+            "Comedy"
           ]
         },
         "nl": {
@@ -41803,8 +41483,7 @@
           "overview": "When a group of fame-seeking wannabe \"ghosthunters\" find themselves in over their heads, things spiral wildly and terrifyingly out of control.",
           "genres": [
             "Horror",
-            "Komedie",
-            "Fantasie"
+            "Komedie"
           ]
         },
         "de": {
@@ -41812,8 +41491,7 @@
           "overview": "When a group of fame-seeking wannabe \"ghosthunters\" find themselves in over their heads, things spiral wildly and terrifyingly out of control.",
           "genres": [
             "Horror",
-            "Komödie",
-            "Fantasy"
+            "Komödie"
           ]
         },
         "es": {
@@ -41821,8 +41499,7 @@
           "overview": "Cuando un grupo de aspirantes a «cazafantasmas» que buscan fama se ve superado por la situación, las cosas se descontrolan de manera salvaje y aterradora.",
           "genres": [
             "Terror",
-            "Comedia",
-            "Fantasía"
+            "Comedia"
           ]
         },
         "fr": {
@@ -41830,8 +41507,7 @@
           "overview": "Lorsqu’un groupe de chasseurs de fantômes amateurs, prêts à tout pour devenir célèbres, se retrouve dépassé par les événements, la situation prend une tournure aussi terrifiante qu’incontrôlable.",
           "genres": [
             "Horreur",
-            "Comédie",
-            "Fantastique"
+            "Comédie"
           ]
         }
       },
@@ -42298,7 +41974,7 @@
         },
         "de": {
           "title": "C.I.D.",
-          "overview": "A team of dedicated men and women in the Crime Investigation Department will risk everything to solve Mumbai's toughest, most complicated crimes.",
+          "overview": "Ein engagiertes Ermittlerteam riskiert alles, um die schwierigsten, kompliziertesten Fälle Mumbais zu lösen.",
           "genres": [
             "Action & Adventure",
             "Krimi",
@@ -42936,255 +42612,21 @@
             "provider_id": 575,
             "provider_name": "OnDemandKorea",
             "logo_path": "/t4tushezwJkXCposaC73oZTwF5a.png",
-            "display_priority": 140,
+            "display_priority": 141,
             "affiliate_url": null
           },
           {
             "provider_id": 2413,
             "provider_name": "Kocowa Amazon Channel",
             "logo_path": "/aH7G4UQLcj4DQwK5mVhXfVTUzR2.png",
-            "display_priority": 265,
+            "display_priority": 266,
             "affiliate_url": null
           },
           {
             "provider_id": 464,
             "provider_name": "Kocowa",
             "logo_path": "/tUXhi1QnIhdoPOTFUKKTrshUuiV.png",
-            "display_priority": 331,
-            "affiliate_url": null
-          }
-        ],
-        "rent": [],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
-      "tmdb_id": 95479,
-      "media_type": "tv",
-      "date": "",
-      "title": "JUJUTSU KAISEN",
-      "type": "TBA",
-      "tba_category": "TV Series",
-      "platform": "Release date not announced",
-      "genres": [
-        "Animation",
-        "Sci-Fi & Fantasy",
-        "Action & Adventure"
-      ],
-      "rating": 8.573,
-      "popularity": 89.9447,
-      "overview": "Yuji Itadori is a boy with tremendous physical strength, though he lives a completely ordinary high school life. One day, to save a classmate who has been attacked by curses, he eats the finger of Ryomen Sukuna, taking the curse into his own soul. From then on, he shares one body with Ryomen Sukuna. Guided by the most powerful of sorcerers, Satoru Gojo, Itadori is admitted to Tokyo Jujutsu High School, an organization that fights the curses... and thus begins the heroic tale of a boy who became a curse to exorcise a curse, a life from which he could never turn back.",
-      "localized": {
-        "en": {
-          "title": "JUJUTSU KAISEN",
-          "overview": "Yuji Itadori is a boy with tremendous physical strength, though he lives a completely ordinary high school life. One day, to save a classmate who has been attacked by curses, he eats the finger of Ryomen Sukuna, taking the curse into his own soul. From then on, he shares one body with Ryomen Sukuna. Guided by the most powerful of sorcerers, Satoru Gojo, Itadori is admitted to Tokyo Jujutsu High School, an organization that fights the curses... and thus begins the heroic tale of a boy who became a curse to exorcise a curse, a life from which he could never turn back.",
-          "genres": [
-            "Animation",
-            "Sci-Fi & Fantasy",
-            "Action & Adventure"
-          ]
-        },
-        "nl": {
-          "title": "Jujutsu Kaisen",
-          "overview": "Nu zijn dagen geteld zijn, besluit middelbare scholier Yuji op jacht te gaan en de resterende 19 vingers van een dodelijke vloek te consumeren, zodat deze met hem kan sterven.",
-          "genres": [
-            "Animatie",
-            "Sci-Fi & Fantasy",
-            "Action & Adventure"
-          ]
-        },
-        "de": {
-          "title": "JUJUTSU KAISEN",
-          "overview": "Mühsal, Reue, Schmach: Die negativen Gefühle, die den Herzen der Menschen entspringen, werden zu Flüchen, die sich in unser aller Leben einnisten. Und das Einzige, was einen Fluch austreiben kann, ist ein anderer Fluch. Yūji verbringt seine Tage wie jeder andere Schüler. Doch eines Tages wird sein Freund von Flüchen angegriffen und um ihn zu retten, isst er den Finger des Zwiegesichts Sukuna. Fortan teilt er sich seinen Körper mit ihm und tritt der Jujutsu-Akademie bei, um gegen Flüche zu kämpfen. So beginnt die Geschichte des Jungen, der zum Fluch wurde, um einen Fluch auszutreiben.",
-          "genres": [
-            "Animation",
-            "Sci-Fi & Fantasy",
-            "Action & Adventure"
-          ]
-        },
-        "es": {
-          "title": "Jujutsu Kaisen",
-          "overview": "La vida de Itadori cambia para siempre cuando, para salvar a un compañero de clase, se come el dedo de Ryomen Sukuna y absorbe una poderosa maldición.",
-          "genres": [
-            "Animación",
-            "Sci-Fi & Fantasy",
-            "Action & Adventure"
-          ]
-        },
-        "fr": {
-          "title": "Jujutsu Kaisen",
-          "overview": "Souffrance, regrets, humiliations... les sentiments négatifs que ressentent les humains se transforment peu à peu en fléaux se cachant dans notre existence. Sévissant dans le monde entier, ils sont capables d'entraîner les gens dans de terribles malheurs et, parfois même, jusqu'à la mort. De plus, ces créatures ne peuvent être exorcisées que par un autre fléau.\n\nLycéen ordinaire, Yuji Itadori est toutefois doté d'une force physique hors du commun. Un jour, pour sauver un ami attaqué par un fléau, il mange un des doigts du démon à deux visages, devenant à son tour un fléau. Dès lors, il partage son corps avec le démon...",
-          "genres": [
-            "Animation",
-            "Science-Fiction & Fantastique",
-            "Action & Adventure"
-          ]
-        }
-      },
-      "poster": "https://image.tmdb.org/t/p/w342/fHpKWq9ayzSk8nSwqRuaAUemRKh.jpg",
-      "trailer_key": "VpO6APNqY1c",
-      "watch_providers": {
-        "watch_url": "https://www.themoviedb.org/tv/95479-zhou-shu-hui-zhan/watch?locale=US",
-        "flatrate": [
-          {
-            "provider_id": 8,
-            "provider_name": "Netflix",
-            "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-            "display_priority": 3,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 9,
-            "provider_name": "Amazon Prime Video",
-            "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
-            "display_priority": 8,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 15,
-            "provider_name": "Hulu",
-            "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
-            "display_priority": 11,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 283,
-            "provider_name": "Crunchyroll",
-            "logo_path": "/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png",
-            "display_priority": 19,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 1968,
-            "provider_name": "Crunchyroll Amazon Channel",
-            "logo_path": "/qHLLmKo7udRgiSnIASVTwP2IxfJ.png",
-            "display_priority": 29,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 1796,
-            "provider_name": "Netflix Standard with Ads",
-            "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
-            "display_priority": 155,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 2100,
-            "provider_name": "Amazon Prime Video with Ads",
-            "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
-            "display_priority": 204,
-            "affiliate_url": null
-          }
-        ],
-        "rent": [],
-        "buy": [
-          {
-            "provider_id": 10,
-            "provider_name": "Amazon Video",
-            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
-            "display_priority": 13,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 2,
-            "provider_name": "Apple TV Store",
-            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
-            "display_priority": 14,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 3,
-            "provider_name": "Google Play Movies",
-            "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
-            "display_priority": 27,
-            "affiliate_url": null
-          }
-        ],
-        "free": []
-      }
-    },
-    {
-      "tmdb_id": 2912,
-      "media_type": "tv",
-      "date": "",
-      "title": "Jeopardy!",
-      "type": "TBA",
-      "tba_category": "TV Series",
-      "platform": "Release date not announced",
-      "genres": [
-        "Reality",
-        "Family"
-      ],
-      "rating": 6.9,
-      "popularity": 151.6661,
-      "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
-      "localized": {
-        "en": {
-          "title": "Jeopardy!",
-          "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
-          "genres": [
-            "Reality",
-            "Family"
-          ]
-        },
-        "nl": {
-          "title": "Jeopardy!",
-          "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
-          "genres": [
-            "Reality",
-            "Familie"
-          ]
-        },
-        "de": {
-          "title": "Jeopardy!",
-          "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
-          "genres": [
-            "Reality",
-            "Familie"
-          ]
-        },
-        "es": {
-          "title": "Jeopardy!",
-          "overview": "Jeopardy! es un concurso de televisión estadounidense creado por Merv Griffin. Es un concurso de conocimientos con preguntas sobre numerosos temas como historia, idiomas, literatura, cultura popular, bellas artes, ciencia, geografía, y deportes. Consiste en que uno de los tres concursantes elige uno de los paneles del tablero de juego, el cual, al ser descubierto, revela una pista en forma de respuesta; los concursantes entonces tienen que dar sus respuestas en forma de una pregunta.",
-          "genres": [
-            "Reality",
-            "Familia"
-          ]
-        },
-        "fr": {
-          "title": "Jeopardy!",
-          "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
-          "genres": [
-            "Reality",
-            "Familial"
-          ]
-        }
-      },
-      "poster": "https://image.tmdb.org/t/p/w342/11rWvQOEZBouD7wet0sWHwu7NDs.jpg",
-      "trailer_key": "UNiCrolP7hA",
-      "watch_providers": {
-        "watch_url": "https://www.themoviedb.org/tv/2912-jeopardy/watch?locale=US",
-        "flatrate": [
-          {
-            "provider_id": 15,
-            "provider_name": "Hulu",
-            "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
-            "display_priority": 11,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 2383,
-            "provider_name": "Philo",
-            "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
-            "display_priority": 24,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 387,
-            "provider_name": "Peacock Premium Plus",
-            "logo_path": "/yrEwyMzEKdqAoGhaWUARtIxByol.png",
-            "display_priority": 216,
+            "display_priority": 332,
             "affiliate_url": null
           }
         ],
@@ -43498,7 +42940,7 @@
             "provider_id": 8,
             "provider_name": "Netflix",
             "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-            "display_priority": 3,
+            "display_priority": 2,
             "affiliate_url": null
           },
           {
@@ -43526,14 +42968,14 @@
             "provider_id": 508,
             "provider_name": "DisneyNOW",
             "logo_path": "/3Zp05yizjTStDH4AhEBPzEsf9jv.png",
-            "display_priority": 128,
+            "display_priority": 129,
             "affiliate_url": null
           },
           {
             "provider_id": 1796,
             "provider_name": "Netflix Standard with Ads",
             "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
-            "display_priority": 155,
+            "display_priority": 156,
             "affiliate_url": null
           }
         ],
@@ -43554,7 +42996,7 @@
         "Crime",
         "Drama"
       ],
-      "rating": 8.677,
+      "rating": 8.675,
       "popularity": 102.8038,
       "overview": "Two mob families clash in a war that threatens to topple empires and lives.",
       "localized": {
@@ -44099,7 +43541,7 @@
             "provider_id": 8,
             "provider_name": "Netflix",
             "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-            "display_priority": 3,
+            "display_priority": 2,
             "affiliate_url": null
           },
           {
@@ -44169,28 +43611,28 @@
             "provider_id": 1796,
             "provider_name": "Netflix Standard with Ads",
             "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
-            "display_priority": 155,
+            "display_priority": 156,
             "affiliate_url": null
           },
           {
             "provider_id": 1899,
             "provider_name": "HBO Max",
             "logo_path": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
-            "display_priority": 156,
+            "display_priority": 157,
             "affiliate_url": null
           },
           {
             "provider_id": 1890,
             "provider_name": "Hopster Amazon Channel",
             "logo_path": "/p8eXYvEvVt78uSORrGhKbZG9jlS.png",
-            "display_priority": 260,
+            "display_priority": 261,
             "affiliate_url": null
           },
           {
             "provider_id": 2415,
             "provider_name": "Kidstream Amazon Channel",
             "logo_path": "/k7qXZrDOnkpdvfmZemRSp6DQ14f.png",
-            "display_priority": 267,
+            "display_priority": 268,
             "affiliate_url": null
           }
         ],
@@ -44237,7 +43679,7 @@
             "provider_id": 486,
             "provider_name": "Spectrum On Demand",
             "logo_path": "/6qPtM96UZkt3Bu4ZFPsDeHFWUZ2.png",
-            "display_priority": 125,
+            "display_priority": 126,
             "affiliate_url": null
           }
         ]
@@ -44621,7 +44063,7 @@
         "Sci-Fi & Fantasy",
         "Action & Adventure"
       ],
-      "rating": 8.678,
+      "rating": 8.677,
       "popularity": 91.5095,
       "overview": "Follows a sociopathic genius scientist who drags his inherently timid grandson on adventures across the universe.",
       "localized": {
@@ -45543,14 +44985,14 @@
             "provider_id": 486,
             "provider_name": "Spectrum On Demand",
             "logo_path": "/6qPtM96UZkt3Bu4ZFPsDeHFWUZ2.png",
-            "display_priority": 125,
+            "display_priority": 126,
             "affiliate_url": null
           },
           {
             "provider_id": 1899,
             "provider_name": "HBO Max",
             "logo_path": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
-            "display_priority": 156,
+            "display_priority": 157,
             "affiliate_url": null
           }
         ],
@@ -45660,7 +45102,7 @@
             "provider_id": 623,
             "provider_name": "Tencent Video",
             "logo_path": "/oxcvMEkpFb1x4I2xQuRH1yxuJoA.png",
-            "display_priority": 382,
+            "display_priority": 383,
             "affiliate_url": null
           }
         ],
@@ -46189,7 +45631,7 @@
         "Mystery",
         "Action"
       ],
-      "rating": 7.088,
+      "rating": 7.1,
       "popularity": 47.9151,
       "overview": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
       "localized": {
@@ -46472,8 +45914,8 @@
         "Drama",
         "Science Fiction"
       ],
-      "rating": 7.463,
-      "popularity": 29.0158,
+      "rating": 7.464,
+      "popularity": 31.1961,
       "overview": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
       "localized": {
         "en": {
@@ -46778,7 +46220,7 @@
         "Family",
         "Animation"
       ],
-      "rating": 8.07,
+      "rating": 8.069,
       "popularity": 36.0821,
       "overview": "After Acme products fail him one too many times in his dogged pursuit of the Roadrunner, Wile E. Coyote decides to hire a billboard lawyer to sue the Acme Corporation.",
       "localized": {
@@ -47058,7 +46500,7 @@
         "Action",
         "Adventure"
       ],
-      "rating": 8.404,
+      "rating": 8.403,
       "popularity": 250.1847,
       "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
       "localized": {
@@ -47273,7 +46715,7 @@
       "genres": [
         "Horror"
       ],
-      "rating": 6.588,
+      "rating": 6.592,
       "popularity": 29.5349,
       "overview": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
       "localized": {
@@ -47867,8 +47309,8 @@
         "Action",
         "Fantasy"
       ],
-      "rating": 6.547,
-      "popularity": 38.9105,
+      "rating": 6.549,
+      "popularity": 38.329,
       "overview": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
       "localized": {
         "en": {
@@ -48058,8 +47500,8 @@
         "Drama",
         "Horror"
       ],
-      "rating": 7.185,
-      "popularity": 28.2171,
+      "rating": 7.177,
+      "popularity": 28.1029,
       "overview": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
       "localized": {
         "en": {
@@ -48188,7 +47630,7 @@
         "Thriller",
         "Science Fiction"
       ],
-      "rating": 7.723,
+      "rating": 7.727,
       "popularity": 81.8788,
       "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
       "localized": {
@@ -48318,7 +47760,7 @@
         "Thriller",
         "Science Fiction"
       ],
-      "rating": 7.723,
+      "rating": 7.727,
       "popularity": 81.8788,
       "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
       "localized": {
@@ -48857,7 +48299,7 @@
         "Fantasy",
         "Adventure"
       ],
-      "rating": 8.3,
+      "rating": 8.262,
       "popularity": 62.4138,
       "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
       "localized": {
@@ -49819,7 +49261,7 @@
         "Crime",
         "Thriller"
       ],
-      "rating": 7.907,
+      "rating": 7.91,
       "popularity": 17.5097,
       "overview": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
       "localized": {
@@ -50034,7 +49476,7 @@
         "Drama",
         "History"
       ],
-      "rating": 8.1,
+      "rating": 8.067,
       "popularity": 77.4236,
       "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
       "localized": {
@@ -50151,8 +49593,8 @@
         "Drama",
         "War"
       ],
-      "rating": 7.759,
-      "popularity": 39.1456,
+      "rating": 7.76,
+      "popularity": 39.8986,
       "overview": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
       "localized": {
         "en": {
@@ -50300,7 +49742,7 @@
         "Family",
         "Animation"
       ],
-      "rating": 8.07,
+      "rating": 8.069,
       "popularity": 36.0821,
       "overview": "After Acme products fail him one too many times in his dogged pursuit of the Roadrunner, Wile E. Coyote decides to hire a billboard lawyer to sue the Acme Corporation.",
       "localized": {
@@ -50785,7 +50227,7 @@
         "Fantasy",
         "Comedy"
       ],
-      "rating": 7.497,
+      "rating": 7.513,
       "popularity": 60.6932,
       "overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
       "localized": {
@@ -50850,7 +50292,7 @@
       "genres": [
         "Drama"
       ],
-      "rating": 7.3,
+      "rating": 7.294,
       "popularity": 26.449,
       "overview": "Following the deaths of Mihai's parents, Mihai and Lisbet Gheorghiu leave their life behind in Romania and move with their children to a remote village in Norway, hoping to rebuild their lives near Lisbet's family. There, they grow close to their neighbors, the Halbergs, whose warmth gives them hope for a fresh start. But the fragile peace begins to unravel when the Gheorghiu family’s young daughter, Elia, arrives at school covered in bruises.",
       "localized": {
@@ -50993,7 +50435,7 @@
         "Crime",
         "Thriller"
       ],
-      "rating": 6.7,
+      "rating": 6.715,
       "popularity": 31.2312,
       "overview": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
       "localized": {
@@ -51065,7 +50507,7 @@
         "Adventure",
         "Fantasy"
       ],
-      "rating": 7.341,
+      "rating": 7.414,
       "popularity": 99.2567,
       "overview": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
       "localized": {
@@ -51461,7 +50903,7 @@
         "Action",
         "Adventure"
       ],
-      "rating": 7.583,
+      "rating": 7.6,
       "popularity": 121.3499,
       "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
       "localized": {
@@ -51818,8 +51260,8 @@
         "Adventure",
         "Fantasy"
       ],
-      "rating": 7.463,
-      "popularity": 29.1602,
+      "rating": 7.454,
+      "popularity": 28.3642,
       "overview": "After being blamed for disrupting the Royal Ball with a stolen magic wand, a misunderstood stepsister accidentally turns her sister into a frog and must team up with Cinderella and an unlikely ally to save the kingdom and rewrite their fairytale ending.",
       "localized": {
         "en": {
@@ -51924,8 +51366,8 @@
         "Adventure",
         "Fantasy"
       ],
-      "rating": 7.463,
-      "popularity": 29.1602,
+      "rating": 7.454,
+      "popularity": 28.3642,
       "overview": "After being blamed for disrupting the Royal Ball with a stolen magic wand, a misunderstood stepsister accidentally turns her sister into a frog and must team up with Cinderella and an unlikely ally to save the kingdom and rewrite their fairytale ending.",
       "localized": {
         "en": {
@@ -52231,7 +51673,7 @@
         "Romance",
         "Comedy"
       ],
-      "rating": 6.1,
+      "rating": 6.093,
       "popularity": 16.6522,
       "overview": "Rival publishing editors Ryan Mitchell and Hannah Hendricks are stranded by a holiday snowstorm and forced to share a rental car to New York, where a career-saving deal awaits them both. As roadside mishaps and small-town detours pile up, the holiday spirit begins to melt their fierce rivalry into something unexpected.",
       "localized": {
@@ -52379,8 +51821,8 @@
         "Comedy",
         "Drama"
       ],
-      "rating": 7.6,
-      "popularity": 28.3103,
+      "rating": 7.5,
+      "popularity": 141.8471,
       "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
       "localized": {
         "en": {
@@ -52780,7 +52222,7 @@
         "Action",
         "Thriller"
       ],
-      "rating": 8.3,
+      "rating": 8.319,
       "popularity": 49.7959,
       "overview": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
       "localized": {
@@ -52849,8 +52291,8 @@
         "Family",
         "Comedy"
       ],
-      "rating": 6.485,
-      "popularity": 37.2905,
+      "rating": 6.489,
+      "popularity": 36.9796,
       "overview": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
       "localized": {
         "en": {
@@ -53077,8 +52519,8 @@
         "Action",
         "Fantasy"
       ],
-      "rating": 6.547,
-      "popularity": 38.9105,
+      "rating": 6.549,
+      "popularity": 38.329,
       "overview": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
       "localized": {
         "en": {
@@ -53269,7 +52711,7 @@
         "Action",
         "Fantasy"
       ],
-      "rating": 6.508,
+      "rating": 6.518,
       "popularity": 47.0708,
       "overview": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
       "localized": {
@@ -53620,7 +53062,7 @@
         "Crime",
         "Mystery"
       ],
-      "rating": 7.9,
+      "rating": 7.866,
       "popularity": 193.9487,
       "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
       "localized": {
@@ -53714,7 +53156,7 @@
         "Family",
         "Comedy"
       ],
-      "rating": 6.892,
+      "rating": 6.9,
       "popularity": 81.2394,
       "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
       "localized": {
@@ -54532,7 +53974,7 @@
       "genres": [
         "Comedy"
       ],
-      "rating": 6.189,
+      "rating": 6.194,
       "popularity": 63.1311,
       "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
       "localized": {
@@ -54609,7 +54051,7 @@
         "Family",
         "Fantasy"
       ],
-      "rating": 8.28,
+      "rating": 8.3,
       "popularity": 35.4386,
       "overview": "George Bailey has spent his entire life giving to the people of Bedford Falls.  All that prevents rich skinflint Mr. Potter from taking over the entire town is George's modest building and loan company.  But on Christmas Eve the business's $8,000 is lost and George's troubles begin.",
       "localized": {
@@ -55060,7 +54502,7 @@
         "Action",
         "Adventure"
       ],
-      "rating": 8.404,
+      "rating": 8.403,
       "popularity": 250.1847,
       "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
       "localized": {
@@ -55250,7 +54692,7 @@
         "Action",
         "Adventure"
       ],
-      "rating": 6.616,
+      "rating": 6.621,
       "popularity": 1389.5947,
       "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
       "localized": {
@@ -55403,7 +54845,7 @@
         "Drama",
         "Action"
       ],
-      "rating": 7.466,
+      "rating": 7.5,
       "popularity": 372.0352,
       "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
       "localized": {
@@ -55563,7 +55005,7 @@
         "Crime",
         "Mystery"
       ],
-      "rating": 7.9,
+      "rating": 7.866,
       "popularity": 193.9487,
       "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
       "localized": {
@@ -55809,8 +55251,16 @@
       "poster": "https://image.tmdb.org/t/p/w342/gayX49siwXf8eNs16rtk1fI91Ey.jpg",
       "trailer_key": "daZMq0AyOMc",
       "watch_providers": {
-        "watch_url": "",
-        "flatrate": [],
+        "watch_url": "https://www.themoviedb.org/movie/1477104-shaun-the-sheep-the-beast-of-mossy-bottom/watch?locale=GB",
+        "flatrate": [
+          {
+            "provider_id": 29,
+            "provider_name": "Sky Go",
+            "logo_path": "/1Yvl9eP3pmktqChitnFhHJHcBtX.png",
+            "display_priority": 18,
+            "affiliate_url": null
+          }
+        ],
         "rent": [],
         "buy": [],
         "free": []
@@ -55829,7 +55279,7 @@
         "Fantasy",
         "Action"
       ],
-      "rating": 7.6,
+      "rating": 7.717,
       "popularity": 80.6963,
       "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
       "localized": {
@@ -55906,8 +55356,8 @@
         "Comedy",
         "Drama"
       ],
-      "rating": 7.6,
-      "popularity": 28.3103,
+      "rating": 7.5,
+      "popularity": 141.8471,
       "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
       "localized": {
         "en": {
@@ -55981,7 +55431,7 @@
         "Science Fiction"
       ],
       "rating": 6.4,
-      "popularity": 36.1995,
+      "popularity": 42.8164,
       "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
       "localized": {
         "en": {
@@ -56127,6 +55577,73 @@
             "affiliate_url": null
           }
         ],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 2912,
+      "media_type": "tv",
+      "date": "2026-12-24",
+      "title": "Jeopardy!",
+      "type": "TV",
+      "platform": "Syndication",
+      "episode_info": "S43E74 — Show #9689",
+      "genres": [
+        "Reality",
+        "Family"
+      ],
+      "rating": 6.9,
+      "popularity": 151.6661,
+      "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
+      "localized": {
+        "en": {
+          "title": "Jeopardy!",
+          "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
+          "genres": [
+            "Reality",
+            "Family"
+          ]
+        },
+        "nl": {
+          "title": "Jeopardy!",
+          "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
+          "genres": [
+            "Reality",
+            "Familie"
+          ]
+        },
+        "de": {
+          "title": "Jeopardy!",
+          "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
+          "genres": [
+            "Reality",
+            "Familie"
+          ]
+        },
+        "es": {
+          "title": "Jeopardy!",
+          "overview": "Jeopardy! es un concurso de televisión estadounidense creado por Merv Griffin. Es un concurso de conocimientos con preguntas sobre numerosos temas como historia, idiomas, literatura, cultura popular, bellas artes, ciencia, geografía, y deportes. Consiste en que uno de los tres concursantes elige uno de los paneles del tablero de juego, el cual, al ser descubierto, revela una pista en forma de respuesta; los concursantes entonces tienen que dar sus respuestas en forma de una pregunta.",
+          "genres": [
+            "Reality",
+            "Familia"
+          ]
+        },
+        "fr": {
+          "title": "Jeopardy!",
+          "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
+          "genres": [
+            "Reality",
+            "Familial"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/11rWvQOEZBouD7wet0sWHwu7NDs.jpg",
+      "trailer_key": "UNiCrolP7hA",
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
         "rent": [],
         "buy": [],
         "free": []
@@ -56616,7 +56133,7 @@
       "title": "Frisco King",
       "type": "TV",
       "platform": "Paramount+",
-      "episode_info": "S01E03 — Episode 3",
+      "episode_info": "S01E03 — Givers, Takers, and Take-Awayers",
       "genres": [
         "Crime",
         "Drama",
@@ -58235,7 +57752,7 @@
         "Comedy",
         "Reality"
       ],
-      "rating": 8.1,
+      "rating": 8.026,
       "popularity": 678.1939,
       "overview": "These days, as variety shows are gradually disappearing, this is one of Korea’s representative variety shows that has been responsible for Sunday evenings for over 10 years. This program features numerous stars and members going around various places, playing games, and completing missions. In particular, among the many fun elements of variety shows, this one focuses solely on laughter.\n\nOpen your eyes! Big fun is coming in!\n\nOpen your mouth! Big laughter is coming in!\n\nOpen your heart! Useful lessons are coming in!",
       "localized": {
@@ -58606,7 +58123,7 @@
         "Mystery",
         "Action"
       ],
-      "rating": 7.088,
+      "rating": 7.1,
       "popularity": 47.9151,
       "overview": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
       "localized": {
@@ -58805,7 +58322,7 @@
         "Science Fiction",
         "Adventure"
       ],
-      "rating": 7.499,
+      "rating": 7.497,
       "popularity": 72.0106,
       "overview": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
       "localized": {
@@ -59151,8 +58668,8 @@
         "Drama",
         "Science Fiction"
       ],
-      "rating": 7.463,
-      "popularity": 29.0158,
+      "rating": 7.464,
+      "popularity": 31.1961,
       "overview": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
       "localized": {
         "en": {
@@ -59300,7 +58817,7 @@
         "Mystery",
         "Crime"
       ],
-      "rating": 8.387,
+      "rating": 8.388,
       "popularity": 219.9899,
       "overview": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
       "localized": {
@@ -60053,7 +59570,7 @@
         "Drama",
         "Thriller"
       ],
-      "rating": 7.068,
+      "rating": 7.088,
       "popularity": 48.3011,
       "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
       "localized": {
@@ -61313,7 +60830,7 @@
       "genres": [
         "Drama"
       ],
-      "rating": 8.197,
+      "rating": 8.196,
       "popularity": 210.653,
       "overview": "Follows the personal and professional lives of a group of doctors at Seattle's Grey Sloan Memorial Hospital.",
       "localized": {
@@ -61694,7 +61211,7 @@
         "Comedy"
       ],
       "rating": 7.9,
-      "popularity": 41.9419,
+      "popularity": 54.7718,
       "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
       "localized": {
         "en": {
@@ -63195,72 +62712,6 @@
       }
     },
     {
-      "tmdb_id": 1496696,
-      "media_type": "movie",
-      "date": "2027-01-22",
-      "title": "Breeder",
-      "type": "VOD",
-      "platform": "Shudder",
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "rating": 7.0,
-      "popularity": 14.0243,
-      "overview": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
-      "localized": {
-        "en": {
-          "title": "Breeder",
-          "overview": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
-          "genres": [
-            "Horror",
-            "Thriller"
-          ]
-        },
-        "nl": {
-          "title": "Breeder",
-          "overview": "Een excentrieke poedelfokker lokt een blutte student naar haar afgelegen ranch met de belofte van onderzoeksfinanciering. Maar, zo ontdekt hij al snel, er zit een addertje onder het gras.",
-          "genres": [
-            "Horror",
-            "Thriller"
-          ]
-        },
-        "de": {
-          "title": "Breeder",
-          "overview": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
-          "genres": [
-            "Horror",
-            "Thriller"
-          ]
-        },
-        "es": {
-          "title": "Breeder",
-          "overview": "Un excéntrica criadora de caniches atrae a un estudiante universitario en quiebra a su remoto rancho con la promesa de fondos para la investigación. Pero pronto se da cuenta de que hay una trampa.",
-          "genres": [
-            "Terror",
-            "Suspense"
-          ]
-        },
-        "fr": {
-          "title": "Breeder",
-          "overview": "Une éleveuse de caniches excentrique attire un étudiant fauché dans son ranch isolé en lui promettant de financer ses recherches. Mais, comme il s'en rend vite compte, il y a un hic.",
-          "genres": [
-            "Horreur",
-            "Thriller"
-          ]
-        }
-      },
-      "poster": "https://image.tmdb.org/t/p/w342/32zZGBCz4p8gIqcP5yLQxKDQcpP.jpg",
-      "trailer_key": "9MeILB0M274",
-      "watch_providers": {
-        "watch_url": "",
-        "flatrate": [],
-        "rent": [],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
       "tmdb_id": 621304,
       "media_type": "movie",
       "date": "2027-01-22",
@@ -63344,7 +62795,7 @@
         "Thriller",
         "Science Fiction"
       ],
-      "rating": 7.723,
+      "rating": 7.727,
       "popularity": 81.8788,
       "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
       "localized": {
@@ -64262,7 +63713,7 @@
         "Thriller",
         "Crime"
       ],
-      "rating": 7.101,
+      "rating": 7.108,
       "popularity": 40.7554,
       "overview": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
       "localized": {
@@ -65217,7 +64668,7 @@
         "Animation",
         "Comedy"
       ],
-      "rating": 7.4,
+      "rating": 7.418,
       "popularity": 210.5161,
       "overview": "Sick, twisted, politically incorrect and Freakin' Sweet animated series featuring the adventures of the dysfunctional Griffin family. Bumbling Peter and long-suffering Lois have three kids. Stewie (a brilliant but sadistic baby bent on killing his mother and taking over the world), Meg (the oldest, and is the most unpopular girl in town) and Chris (the middle kid, he's not very bright but has a passion for movies). The final member of the family is Brian - a talking dog and much more than a pet, he keeps Stewie in check whilst sipping Martinis and sorting through his own life issues.",
       "localized": {
@@ -65661,8 +65112,8 @@
         "Drama",
         "War"
       ],
-      "rating": 7.759,
-      "popularity": 39.1456,
+      "rating": 7.76,
+      "popularity": 39.8986,
       "overview": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
       "localized": {
         "en": {
@@ -66021,7 +65472,7 @@
         "Mystery",
         "Drama"
       ],
-      "rating": 8.7,
+      "rating": 8.678,
       "popularity": 102.6092,
       "overview": "Maomao lived a peaceful life with her apothecary father. Until one day, she's sold as a lowly servant to the emperor's palace. But she wasn't meant for a compliant life among royalty. So when imperial heirs fall ill, she decides to step in and find a cure! This catches the eye of Jinshi, a handsome palace official who promotes her. Now, she's making a name for herself solving medical mysteries!",
       "localized": {
@@ -66802,8 +66253,7 @@
       "platform": "Release date not announced",
       "genres": [
         "Horror",
-        "Comedy",
-        "Fantasy"
+        "Comedy"
       ],
       "rating": 0.0,
       "popularity": 14.9272,
@@ -66814,8 +66264,7 @@
           "overview": "When a group of fame-seeking wannabe \"ghosthunters\" find themselves in over their heads, things spiral wildly and terrifyingly out of control.",
           "genres": [
             "Horror",
-            "Comedy",
-            "Fantasy"
+            "Comedy"
           ]
         },
         "nl": {
@@ -66823,8 +66272,7 @@
           "overview": "When a group of fame-seeking wannabe \"ghosthunters\" find themselves in over their heads, things spiral wildly and terrifyingly out of control.",
           "genres": [
             "Horror",
-            "Komedie",
-            "Fantasie"
+            "Komedie"
           ]
         },
         "de": {
@@ -66832,8 +66280,7 @@
           "overview": "When a group of fame-seeking wannabe \"ghosthunters\" find themselves in over their heads, things spiral wildly and terrifyingly out of control.",
           "genres": [
             "Horror",
-            "Komödie",
-            "Fantasy"
+            "Komödie"
           ]
         },
         "es": {
@@ -66841,8 +66288,7 @@
           "overview": "Cuando un grupo de aspirantes a «cazafantasmas» que buscan fama se ve superado por la situación, las cosas se descontrolan de manera salvaje y aterradora.",
           "genres": [
             "Terror",
-            "Comedia",
-            "Fantasía"
+            "Comedia"
           ]
         },
         "fr": {
@@ -66850,8 +66296,7 @@
           "overview": "Lorsqu’un groupe de chasseurs de fantômes amateurs, prêts à tout pour devenir célèbres, se retrouve dépassé par les événements, la situation prend une tournure aussi terrifiante qu’incontrôlable.",
           "genres": [
             "Horreur",
-            "Comédie",
-            "Fantastique"
+            "Comédie"
           ]
         }
       },
@@ -66978,7 +66423,7 @@
         },
         "de": {
           "title": "C.I.D.",
-          "overview": "A team of dedicated men and women in the Crime Investigation Department will risk everything to solve Mumbai's toughest, most complicated crimes.",
+          "overview": "Ein engagiertes Ermittlerteam riskiert alles, um die schwierigsten, kompliziertesten Fälle Mumbais zu lösen.",
           "genres": [
             "Action & Adventure",
             "Krimi",
@@ -67636,211 +67081,6 @@
       }
     },
     {
-      "tmdb_id": 95479,
-      "media_type": "tv",
-      "date": "",
-      "title": "JUJUTSU KAISEN",
-      "type": "TBA",
-      "tba_category": "TV Series",
-      "platform": "Release date not announced",
-      "genres": [
-        "Animation",
-        "Sci-Fi & Fantasy",
-        "Action & Adventure"
-      ],
-      "rating": 8.573,
-      "popularity": 89.9447,
-      "overview": "Yuji Itadori is a boy with tremendous physical strength, though he lives a completely ordinary high school life. One day, to save a classmate who has been attacked by curses, he eats the finger of Ryomen Sukuna, taking the curse into his own soul. From then on, he shares one body with Ryomen Sukuna. Guided by the most powerful of sorcerers, Satoru Gojo, Itadori is admitted to Tokyo Jujutsu High School, an organization that fights the curses... and thus begins the heroic tale of a boy who became a curse to exorcise a curse, a life from which he could never turn back.",
-      "localized": {
-        "en": {
-          "title": "JUJUTSU KAISEN",
-          "overview": "Yuji Itadori is a boy with tremendous physical strength, though he lives a completely ordinary high school life. One day, to save a classmate who has been attacked by curses, he eats the finger of Ryomen Sukuna, taking the curse into his own soul. From then on, he shares one body with Ryomen Sukuna. Guided by the most powerful of sorcerers, Satoru Gojo, Itadori is admitted to Tokyo Jujutsu High School, an organization that fights the curses... and thus begins the heroic tale of a boy who became a curse to exorcise a curse, a life from which he could never turn back.",
-          "genres": [
-            "Animation",
-            "Sci-Fi & Fantasy",
-            "Action & Adventure"
-          ]
-        },
-        "nl": {
-          "title": "Jujutsu Kaisen",
-          "overview": "Nu zijn dagen geteld zijn, besluit middelbare scholier Yuji op jacht te gaan en de resterende 19 vingers van een dodelijke vloek te consumeren, zodat deze met hem kan sterven.",
-          "genres": [
-            "Animatie",
-            "Sci-Fi & Fantasy",
-            "Action & Adventure"
-          ]
-        },
-        "de": {
-          "title": "JUJUTSU KAISEN",
-          "overview": "Mühsal, Reue, Schmach: Die negativen Gefühle, die den Herzen der Menschen entspringen, werden zu Flüchen, die sich in unser aller Leben einnisten. Und das Einzige, was einen Fluch austreiben kann, ist ein anderer Fluch. Yūji verbringt seine Tage wie jeder andere Schüler. Doch eines Tages wird sein Freund von Flüchen angegriffen und um ihn zu retten, isst er den Finger des Zwiegesichts Sukuna. Fortan teilt er sich seinen Körper mit ihm und tritt der Jujutsu-Akademie bei, um gegen Flüche zu kämpfen. So beginnt die Geschichte des Jungen, der zum Fluch wurde, um einen Fluch auszutreiben.",
-          "genres": [
-            "Animation",
-            "Sci-Fi & Fantasy",
-            "Action & Adventure"
-          ]
-        },
-        "es": {
-          "title": "Jujutsu Kaisen",
-          "overview": "La vida de Itadori cambia para siempre cuando, para salvar a un compañero de clase, se come el dedo de Ryomen Sukuna y absorbe una poderosa maldición.",
-          "genres": [
-            "Animación",
-            "Sci-Fi & Fantasy",
-            "Action & Adventure"
-          ]
-        },
-        "fr": {
-          "title": "Jujutsu Kaisen",
-          "overview": "Souffrance, regrets, humiliations... les sentiments négatifs que ressentent les humains se transforment peu à peu en fléaux se cachant dans notre existence. Sévissant dans le monde entier, ils sont capables d'entraîner les gens dans de terribles malheurs et, parfois même, jusqu'à la mort. De plus, ces créatures ne peuvent être exorcisées que par un autre fléau.\n\nLycéen ordinaire, Yuji Itadori est toutefois doté d'une force physique hors du commun. Un jour, pour sauver un ami attaqué par un fléau, il mange un des doigts du démon à deux visages, devenant à son tour un fléau. Dès lors, il partage son corps avec le démon...",
-          "genres": [
-            "Animation",
-            "Science-Fiction & Fantastique",
-            "Action & Adventure"
-          ]
-        }
-      },
-      "poster": "https://image.tmdb.org/t/p/w342/fHpKWq9ayzSk8nSwqRuaAUemRKh.jpg",
-      "trailer_key": "VpO6APNqY1c",
-      "watch_providers": {
-        "watch_url": "https://www.themoviedb.org/tv/95479-zhou-shu-hui-zhan/watch?locale=GB",
-        "flatrate": [
-          {
-            "provider_id": 8,
-            "provider_name": "Netflix",
-            "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-            "display_priority": 1,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 9,
-            "provider_name": "Amazon Prime Video",
-            "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
-            "display_priority": 4,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 337,
-            "provider_name": "Disney Plus",
-            "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
-            "display_priority": 6,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 283,
-            "provider_name": "Crunchyroll",
-            "logo_path": "/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png",
-            "display_priority": 10,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 1968,
-            "provider_name": "Crunchyroll Amazon Channel",
-            "logo_path": "/qHLLmKo7udRgiSnIASVTwP2IxfJ.png",
-            "display_priority": 19,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 1796,
-            "provider_name": "Netflix Standard with Ads",
-            "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
-            "display_priority": 87,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 2100,
-            "provider_name": "Amazon Prime Video with Ads",
-            "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
-            "display_priority": 99,
-            "affiliate_url": null
-          }
-        ],
-        "rent": [],
-        "buy": [
-          {
-            "provider_id": 2,
-            "provider_name": "Apple TV Store",
-            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
-            "display_priority": 8,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 130,
-            "provider_name": "Sky Store",
-            "logo_path": "/nNkZ1JKe6vNhzti14KiKEUWHE6H.png",
-            "display_priority": 22,
-            "affiliate_url": null
-          }
-        ],
-        "free": []
-      }
-    },
-    {
-      "tmdb_id": 2912,
-      "media_type": "tv",
-      "date": "",
-      "title": "Jeopardy!",
-      "type": "TBA",
-      "tba_category": "TV Series",
-      "platform": "Release date not announced",
-      "genres": [
-        "Reality",
-        "Family"
-      ],
-      "rating": 6.9,
-      "popularity": 151.6661,
-      "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
-      "localized": {
-        "en": {
-          "title": "Jeopardy!",
-          "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
-          "genres": [
-            "Reality",
-            "Family"
-          ]
-        },
-        "nl": {
-          "title": "Jeopardy!",
-          "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
-          "genres": [
-            "Reality",
-            "Familie"
-          ]
-        },
-        "de": {
-          "title": "Jeopardy!",
-          "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
-          "genres": [
-            "Reality",
-            "Familie"
-          ]
-        },
-        "es": {
-          "title": "Jeopardy!",
-          "overview": "Jeopardy! es un concurso de televisión estadounidense creado por Merv Griffin. Es un concurso de conocimientos con preguntas sobre numerosos temas como historia, idiomas, literatura, cultura popular, bellas artes, ciencia, geografía, y deportes. Consiste en que uno de los tres concursantes elige uno de los paneles del tablero de juego, el cual, al ser descubierto, revela una pista en forma de respuesta; los concursantes entonces tienen que dar sus respuestas en forma de una pregunta.",
-          "genres": [
-            "Reality",
-            "Familia"
-          ]
-        },
-        "fr": {
-          "title": "Jeopardy!",
-          "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
-          "genres": [
-            "Reality",
-            "Familial"
-          ]
-        }
-      },
-      "poster": "https://image.tmdb.org/t/p/w342/11rWvQOEZBouD7wet0sWHwu7NDs.jpg",
-      "trailer_key": "UNiCrolP7hA",
-      "watch_providers": {
-        "watch_url": "",
-        "flatrate": [],
-        "rent": [],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
       "tmdb_id": 121513,
       "media_type": "tv",
       "date": "",
@@ -68153,7 +67393,7 @@
         "Crime",
         "Drama"
       ],
-      "rating": 8.677,
+      "rating": 8.675,
       "popularity": 102.8038,
       "overview": "Two mob families clash in a war that threatens to topple empires and lives.",
       "localized": {
@@ -69107,7 +68347,7 @@
         "Sci-Fi & Fantasy",
         "Action & Adventure"
       ],
-      "rating": 8.678,
+      "rating": 8.677,
       "popularity": 91.5095,
       "overview": "Follows a sociopathic genius scientist who drags his inherently timid grandson on adventures across the universe.",
       "localized": {
