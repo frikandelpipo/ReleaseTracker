@@ -245,7 +245,7 @@ def page_for(key, items, all_titles):
 </style>
 </head>
 <body><main>
-<nav class="crumb"><a href="/">Home</a> / <a href="/movie-release-calendar">Release calendar</a> / {esc(title)}</nav>
+<nav class="crumb"><a href="/">Home</a> / <a href="{guide_route}">{esc(guide_name)}</a> / {esc(title)}</nav>
 <h1>{esc(title)} release dates</h1>
 <div class="hero">{poster_html}<div class="details"><p class="intro">{esc(overview)}</p>
 {genres_html}
@@ -254,7 +254,7 @@ def page_for(key, items, all_titles):
 {rows_html}
 {related_html}
 <p class="note">Release dates and availability can change. ReleasesTracker combines currently listed release information for the US and UK. Streaming and store availability may vary by location. Data powered by <a href="https://www.themoviedb.org/" rel="nofollow">TMDB</a>; this product is not endorsed or certified by TMDB.</p>
-<a class="back" href="/movie-release-calendar">← Back to the release calendar</a>
+<a class="back" href="{guide_route}">← Back to {esc(guide_name)}</a>
 </main></body></html>
 """
 
