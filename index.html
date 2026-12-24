@@ -1602,11 +1602,11 @@
       const likes = getLikeCount(item);
 
       const card = document.createElement("article");
-      card.className = "group relative flex flex-col overflow-hidden rounded-xl sm:rounded-2xl border border-sky-400/30 bg-gradient-to-br from-[#161c2e] via-[#121624] to-[#0d1018] shadow-xl transition hover:border-purple-400/60 cursor-pointer";
+      card.className = "group relative flex flex-col overflow-hidden rounded-xl sm:rounded-2xl border border-amber-300/70 bg-gradient-to-br from-[#292313] via-[#171a27] to-[#0d1018] shadow-[0_0_0_1px_rgba(251,191,36,0.18),0_0_28px_rgba(245,158,11,0.16)] transition hover:border-amber-200 hover:shadow-[0_0_0_1px_rgba(251,191,36,0.28),0_0_36px_rgba(245,158,11,0.24)] cursor-pointer";
 
       card.innerHTML = `
         <div class="w-full max-w-[180px] mx-auto flex flex-col gap-2 pt-2">
-          <div class="relative w-full aspect-[2/3] overflow-hidden rounded-lg bg-zinc-900">
+          <div class="relative w-full aspect-[2/3] overflow-hidden rounded-lg bg-zinc-900 ring-1 ring-amber-300/50 shadow-[0_8px_28px_rgba(245,158,11,0.18)]">\n          <div class="absolute left-2 top-2 z-10 inline-flex items-center gap-1.5 rounded-lg border border-amber-200/80 bg-gradient-to-r from-amber-300 via-yellow-400 to-amber-500 px-2.5 py-1.5 text-[10px] font-black uppercase tracking-wider text-zinc-950 shadow-[0_3px_18px_rgba(251,191,36,0.55)]"><svg class="h-3.5 w-3.5 shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 2.4 6.1 6.6.5-5 4.3 1.6 6.4L12 15.8l-5.6 3.5L8 12.9 3 8.6l6.6-.5L12 2z"/></svg>#1 THIS WEEK</div>
           <img src="${item.poster}" alt="${getDisplayTitle(item)}" width="500" height="750" loading="eager" fetchpriority="high" decoding="async" class="h-full w-full object-cover transition duration-300 group-hover:scale-105" />
           <button type="button" title="${isFav ? "Remove from Favorites" : "Add to Favorites"}"
             class="fav-btn absolute right-2.5 top-2.5 flex h-8 w-8 items-center justify-center rounded-full bg-black/80 text-xs backdrop-blur-md transition hover:scale-110 ${isFav ? "text-rose-500" : "text-zinc-300 hover:text-white"}">
@@ -1615,7 +1615,7 @@
           ${item.rating && item.rating > 0 ? `<span class="absolute left-2 bottom-2 rounded bg-black/85 px-1.5 py-0.5 text-[10px] font-bold text-amber-300 backdrop-blur-md">★ ${item.rating.toFixed(1)}</span>` : ""}
           </div>
           <div class="flex flex-col items-start gap-1 text-[10px] sm:text-[11px] leading-snug">
-            <span class="w-fit rounded-md bg-gradient-to-r from-sky-400/20 to-purple-500/20 border border-sky-400/35 px-1.5 py-0.5 font-extrabold uppercase tracking-wide text-sky-300">#1 Spotlight</span>
+            
             ${hot ? `<span class="w-fit inline-flex items-center gap-1 rounded border px-1.5 py-0.5 font-bold ${hot.cls}">${hot.html}</span>` : ""}
             ${likes > 0 ? `<span class="w-fit inline-flex items-center gap-1 rounded border border-rose-500/35 bg-rose-500/15 px-1.5 py-0.5 font-bold text-rose-300">♥ ${likes}</span>` : ""}
             <span class="w-fit rounded-md bg-purple-600/90 px-1.5 py-0.5 font-bold text-white">${formatShortDate(item.date)}</span>
