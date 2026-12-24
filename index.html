@@ -1605,7 +1605,7 @@
       card.className = "group relative flex flex-row sm:flex-row overflow-hidden rounded-xl sm:rounded-2xl border border-sky-400/30 bg-gradient-to-br from-[#161c2e] via-[#121624] to-[#0d1018] shadow-xl transition hover:border-purple-400/60 cursor-pointer";
 
       card.innerHTML = `
-        <div class="relative w-[38%] sm:w-52 md:w-60 shrink-0 self-stretch overflow-hidden bg-zinc-900">
+        <div class="relative w-[44%] aspect-[2/3] sm:aspect-auto sm:w-52 md:w-60 shrink-0 self-start sm:self-stretch overflow-hidden bg-zinc-900">
           <img src="${item.poster}" alt="${getDisplayTitle(item)}" width="500" height="750" loading="eager" fetchpriority="high" decoding="async" class="h-full w-full object-cover transition duration-300 group-hover:scale-105" />
           <span class="absolute left-2.5 top-2.5 rounded border px-2 py-0.5 text-[10px] font-extrabold tracking-wide ${b.cls}">
             ${b.label}
@@ -1901,14 +1901,14 @@
         layoutGrid.className = "grid grid-cols-12 gap-2 sm:gap-4 items-stretch";
 
         const leadCol = document.createElement("div");
-        leadCol.className = "col-span-5 xl:col-span-6 flex min-w-0";
+        leadCol.className = "col-span-6 xl:col-span-6 flex min-w-0";
         const heroCard = createLeadHeroCard(lead);
         heroCard.classList.add("w-full");
         leadCol.appendChild(heroCard);
         layoutGrid.appendChild(leadCol);
 
         const sideCol = document.createElement("div");
-        sideCol.className = "col-span-7 xl:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-2 sm:gap-3 auto-rows-fr min-w-0";
+        sideCol.className = "col-span-6 xl:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-2 sm:gap-3 auto-rows-fr min-w-0";
         rest.forEach(item => sideCol.appendChild(createCompactRowCard(item)));
         layoutGrid.appendChild(sideCol);
 
