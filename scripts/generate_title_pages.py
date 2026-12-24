@@ -31,7 +31,7 @@ def esc(value):
 
 def trim_words(value, limit):
     """Keep metadata within a character limit without cutting a word in half."""
-    value = re.sub(r"\\s+", " ", str(value or "")).strip()
+    value = re.sub(r"\s+", " ", str(value or "")).strip()
     if len(value) <= limit:
         return value
     shortened = value[:limit + 1].rsplit(" ", 1)[0].rstrip(" ,;:-")
