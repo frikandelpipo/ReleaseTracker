@@ -584,7 +584,7 @@
             "provider_id": 538,
             "provider_name": "Plex",
             "logo_path": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
-            "display_priority": 131,
+            "display_priority": 130,
             "affiliate_url": null
           }
         ],
@@ -4349,7 +4349,7 @@
             "provider_id": 2100,
             "provider_name": "Amazon Prime Video with Ads",
             "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
-            "display_priority": 205,
+            "display_priority": 204,
             "affiliate_url": null
           }
         ],
@@ -6564,7 +6564,7 @@
         "Fantasy",
         "Adventure"
       ],
-      "rating": 8.262,
+      "rating": 8.3,
       "popularity": 62.4138,
       "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
       "localized": {
@@ -7083,6 +7083,151 @@
       }
     },
     {
+      "tmdb_id": 1496696,
+      "media_type": "movie",
+      "date": "2026-10-28",
+      "title": "Breeder",
+      "type": "CINEMA",
+      "platform": "In Theaters",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "rating": 7.0,
+      "popularity": 14.0243,
+      "overview": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
+      "localized": {
+        "en": {
+          "title": "Breeder",
+          "overview": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
+          "genres": [
+            "Horror",
+            "Thriller"
+          ]
+        },
+        "nl": {
+          "title": "Breeder",
+          "overview": "Een excentrieke poedelfokker lokt een blutte student naar haar afgelegen ranch met de belofte van onderzoeksfinanciering. Maar, zo ontdekt hij al snel, er zit een addertje onder het gras.",
+          "genres": [
+            "Horror",
+            "Thriller"
+          ]
+        },
+        "de": {
+          "title": "Breeder",
+          "overview": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
+          "genres": [
+            "Horror",
+            "Thriller"
+          ]
+        },
+        "es": {
+          "title": "Breeder",
+          "overview": "Un excéntrica criadora de caniches atrae a un estudiante universitario en quiebra a su remoto rancho con la promesa de fondos para la investigación. Pero pronto se da cuenta de que hay una trampa.",
+          "genres": [
+            "Terror",
+            "Suspense"
+          ]
+        },
+        "fr": {
+          "title": "Breeder",
+          "overview": "Une éleveuse de caniches excentrique attire un étudiant fauché dans son ranch isolé en lui promettant de financer ses recherches. Mais, comme il s'en rend vite compte, il y a un hic.",
+          "genres": [
+            "Horreur",
+            "Thriller"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/32zZGBCz4p8gIqcP5yLQxKDQcpP.jpg",
+      "trailer_key": "9MeILB0M274",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/movie/1496696-breeder/watch?locale=US",
+        "flatrate": [],
+        "rent": [
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+            "display_priority": 13,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+            "display_priority": 14,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 3,
+            "provider_name": "Google Play Movies",
+            "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+            "display_priority": 27,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 192,
+            "provider_name": "YouTube",
+            "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+            "display_priority": 28,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 7,
+            "provider_name": "Fandango At Home",
+            "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+            "display_priority": 44,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 538,
+            "provider_name": "Plex",
+            "logo_path": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+            "display_priority": 130,
+            "affiliate_url": null
+          }
+        ],
+        "buy": [
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+            "display_priority": 13,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+            "display_priority": 14,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 3,
+            "provider_name": "Google Play Movies",
+            "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+            "display_priority": 27,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 192,
+            "provider_name": "YouTube",
+            "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+            "display_priority": 28,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 7,
+            "provider_name": "Fandango At Home",
+            "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+            "display_priority": 44,
+            "affiliate_url": null
+          }
+        ],
+        "free": []
+      }
+    },
+    {
       "tmdb_id": 1596275,
       "media_type": "movie",
       "date": "2026-10-28",
@@ -7416,7 +7561,7 @@
         "Action",
         "Thriller"
       ],
-      "rating": 6.6,
+      "rating": 6.61,
       "popularity": 18.5261,
       "overview": "A falsely accused war hero with nothing to lose leads police on an epic televised cross-country car chase, helped by members of his former Special Forces Army battalion and closely monitored by a fascinated public rooting for his safe getaway.",
       "localized": {
@@ -7818,7 +7963,7 @@
             "provider_id": 1899,
             "provider_name": "HBO Max",
             "logo_path": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
-            "display_priority": 157,
+            "display_priority": 156,
             "affiliate_url": null
           }
         ],
@@ -8337,28 +8482,28 @@
             "provider_id": 1794,
             "provider_name": "Starz Amazon Channel",
             "logo_path": "/adymMNlhhLlJl5xccRCrsh3OehD.png",
-            "display_priority": 95,
+            "display_priority": 94,
             "affiliate_url": null
           },
           {
             "provider_id": 43,
             "provider_name": "Starz",
             "logo_path": "/h25xjouKmiSmFiiqw0aDXbxGZo7.png",
-            "display_priority": 169,
+            "display_priority": 168,
             "affiliate_url": null
           },
           {
             "provider_id": 1855,
             "provider_name": "Starz Apple TV channel",
             "logo_path": "/lgxDo2a3iGr617vm1rf0k5Hc8jz.png",
-            "display_priority": 206,
+            "display_priority": 205,
             "affiliate_url": null
           },
           {
             "provider_id": 634,
             "provider_name": "Starz Roku Premium Channel",
             "logo_path": "/tKembbxL7cYdDvFK70xBecbN0G8.png",
-            "display_priority": 353,
+            "display_priority": 352,
             "affiliate_url": null
           }
         ],
@@ -8388,14 +8533,14 @@
             "provider_id": 331,
             "provider_name": "FlixFling",
             "logo_path": "/hkw2s2Su8EyifB9EbbQP64Fj1xA.png",
-            "display_priority": 101,
+            "display_priority": 100,
             "affiliate_url": null
           },
           {
             "provider_id": 538,
             "provider_name": "Plex",
             "logo_path": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
-            "display_priority": 131,
+            "display_priority": 130,
             "affiliate_url": null
           }
         ],
@@ -8626,7 +8771,7 @@
             "provider_id": 538,
             "provider_name": "Plex",
             "logo_path": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
-            "display_priority": 131,
+            "display_priority": 130,
             "affiliate_url": null
           }
         ],
@@ -8668,7 +8813,7 @@
         "Science Fiction",
         "Adventure"
       ],
-      "rating": 7.497,
+      "rating": 7.499,
       "popularity": 72.0106,
       "overview": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
       "localized": {
@@ -9811,7 +9956,7 @@
             "provider_id": 538,
             "provider_name": "Plex",
             "logo_path": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
-            "display_priority": 131,
+            "display_priority": 130,
             "affiliate_url": null
           }
         ],
@@ -10985,7 +11130,7 @@
         "Crime",
         "Thriller"
       ],
-      "rating": 7.91,
+      "rating": 7.907,
       "popularity": 17.5097,
       "overview": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
       "localized": {
@@ -11970,7 +12115,7 @@
             "provider_id": 538,
             "provider_name": "Plex",
             "logo_path": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
-            "display_priority": 131,
+            "display_priority": 130,
             "affiliate_url": null
           }
         ],
@@ -12408,7 +12553,7 @@
         "Fantasy",
         "Comedy"
       ],
-      "rating": 7.513,
+      "rating": 7.497,
       "popularity": 60.6932,
       "overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
       "localized": {
@@ -12969,7 +13114,7 @@
         "Drama",
         "Thriller"
       ],
-      "rating": 7.088,
+      "rating": 7.068,
       "popularity": 48.3011,
       "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
       "localized": {
@@ -15005,7 +15150,7 @@
             "provider_id": 8,
             "provider_name": "Netflix",
             "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-            "display_priority": 3,
+            "display_priority": 2,
             "affiliate_url": null
           },
           {
@@ -15019,7 +15164,7 @@
             "provider_id": 1796,
             "provider_name": "Netflix Standard with Ads",
             "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
-            "display_priority": 155,
+            "display_priority": 156,
             "affiliate_url": null
           }
         ],
@@ -15111,7 +15256,7 @@
             "provider_id": 8,
             "provider_name": "Netflix",
             "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-            "display_priority": 3,
+            "display_priority": 2,
             "affiliate_url": null
           },
           {
@@ -15125,7 +15270,7 @@
             "provider_id": 1796,
             "provider_name": "Netflix Standard with Ads",
             "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
-            "display_priority": 155,
+            "display_priority": 156,
             "affiliate_url": null
           }
         ],
@@ -15384,7 +15529,7 @@
         "Romance",
         "Comedy"
       ],
-      "rating": 6.093,
+      "rating": 6.1,
       "popularity": 16.6522,
       "overview": "Rival publishing editors Ryan Mitchell and Hannah Hendricks are stranded by a holiday snowstorm and forced to share a rental car to New York, where a career-saving deal awaits them both. As roadside mishaps and small-town detours pile up, the holiday spirit begins to melt their fierce rivalry into something unexpected.",
       "localized": {
@@ -15451,6 +15596,151 @@
         ],
         "rent": [],
         "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 1496696,
+      "media_type": "movie",
+      "date": "2026-11-24",
+      "title": "Breeder",
+      "type": "VOD",
+      "platform": "Digital / VOD",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "rating": 7.0,
+      "popularity": 14.0243,
+      "overview": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
+      "localized": {
+        "en": {
+          "title": "Breeder",
+          "overview": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
+          "genres": [
+            "Horror",
+            "Thriller"
+          ]
+        },
+        "nl": {
+          "title": "Breeder",
+          "overview": "Een excentrieke poedelfokker lokt een blutte student naar haar afgelegen ranch met de belofte van onderzoeksfinanciering. Maar, zo ontdekt hij al snel, er zit een addertje onder het gras.",
+          "genres": [
+            "Horror",
+            "Thriller"
+          ]
+        },
+        "de": {
+          "title": "Breeder",
+          "overview": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
+          "genres": [
+            "Horror",
+            "Thriller"
+          ]
+        },
+        "es": {
+          "title": "Breeder",
+          "overview": "Un excéntrica criadora de caniches atrae a un estudiante universitario en quiebra a su remoto rancho con la promesa de fondos para la investigación. Pero pronto se da cuenta de que hay una trampa.",
+          "genres": [
+            "Terror",
+            "Suspense"
+          ]
+        },
+        "fr": {
+          "title": "Breeder",
+          "overview": "Une éleveuse de caniches excentrique attire un étudiant fauché dans son ranch isolé en lui promettant de financer ses recherches. Mais, comme il s'en rend vite compte, il y a un hic.",
+          "genres": [
+            "Horreur",
+            "Thriller"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/32zZGBCz4p8gIqcP5yLQxKDQcpP.jpg",
+      "trailer_key": "9MeILB0M274",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/movie/1496696-breeder/watch?locale=US",
+        "flatrate": [],
+        "rent": [
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+            "display_priority": 13,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+            "display_priority": 14,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 3,
+            "provider_name": "Google Play Movies",
+            "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+            "display_priority": 27,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 192,
+            "provider_name": "YouTube",
+            "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+            "display_priority": 28,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 7,
+            "provider_name": "Fandango At Home",
+            "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+            "display_priority": 44,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 538,
+            "provider_name": "Plex",
+            "logo_path": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+            "display_priority": 130,
+            "affiliate_url": null
+          }
+        ],
+        "buy": [
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+            "display_priority": 13,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+            "display_priority": 14,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 3,
+            "provider_name": "Google Play Movies",
+            "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+            "display_priority": 27,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 192,
+            "provider_name": "YouTube",
+            "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+            "display_priority": 28,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 7,
+            "provider_name": "Fandango At Home",
+            "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+            "display_priority": 44,
+            "affiliate_url": null
+          }
+        ],
         "free": []
       }
     },
@@ -16125,7 +16415,7 @@
         "History",
         "Romance"
       ],
-      "rating": 8.197,
+      "rating": 8.203,
       "popularity": 12.7768,
       "overview": "Based on the life of Milton Hershey, founder of the iconic Hershey chocolate company. Milton's grit and determination to conquer the world of candy-making propel him from bankruptcy to monumental success, and the love of his life, Kitty, helps him build a legacy sweeter than any candy bar. But when Kitty falls ill, Milton’s wild optimism teeters on the edge of destruction, and she sparks an even bolder dream: to leave their fortune in the hands of America’s children in need.",
       "localized": {
@@ -16333,7 +16623,7 @@
         "Drama",
         "Thriller"
       ],
-      "rating": 7.088,
+      "rating": 7.068,
       "popularity": 48.3011,
       "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
       "localized": {
@@ -17285,14 +17575,14 @@
             "provider_id": 8,
             "provider_name": "Netflix",
             "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-            "display_priority": 3,
+            "display_priority": 2,
             "affiliate_url": null
           },
           {
             "provider_id": 1796,
             "provider_name": "Netflix Standard with Ads",
             "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
-            "display_priority": 155,
+            "display_priority": 156,
             "affiliate_url": null
           }
         ],
@@ -17336,7 +17626,7 @@
             "provider_id": 331,
             "provider_name": "FlixFling",
             "logo_path": "/hkw2s2Su8EyifB9EbbQP64Fj1xA.png",
-            "display_priority": 100,
+            "display_priority": 101,
             "affiliate_url": null
           }
         ],
@@ -17770,28 +18060,28 @@
             "provider_id": 1794,
             "provider_name": "Starz Amazon Channel",
             "logo_path": "/adymMNlhhLlJl5xccRCrsh3OehD.png",
-            "display_priority": 95,
+            "display_priority": 94,
             "affiliate_url": null
           },
           {
             "provider_id": 43,
             "provider_name": "Starz",
             "logo_path": "/h25xjouKmiSmFiiqw0aDXbxGZo7.png",
-            "display_priority": 169,
+            "display_priority": 168,
             "affiliate_url": null
           },
           {
             "provider_id": 1855,
             "provider_name": "Starz Apple TV channel",
             "logo_path": "/lgxDo2a3iGr617vm1rf0k5Hc8jz.png",
-            "display_priority": 206,
+            "display_priority": 205,
             "affiliate_url": null
           },
           {
             "provider_id": 634,
             "provider_name": "Starz Roku Premium Channel",
             "logo_path": "/tKembbxL7cYdDvFK70xBecbN0G8.png",
-            "display_priority": 353,
+            "display_priority": 352,
             "affiliate_url": null
           }
         ],
@@ -17821,14 +18111,14 @@
             "provider_id": 331,
             "provider_name": "FlixFling",
             "logo_path": "/hkw2s2Su8EyifB9EbbQP64Fj1xA.png",
-            "display_priority": 101,
+            "display_priority": 100,
             "affiliate_url": null
           },
           {
             "provider_id": 538,
             "provider_name": "Plex",
             "logo_path": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
-            "display_priority": 131,
+            "display_priority": 130,
             "affiliate_url": null
           }
         ],
@@ -20816,7 +21106,7 @@
         "Fantasy",
         "Adventure"
       ],
-      "rating": 8.262,
+      "rating": 8.3,
       "popularity": 62.4138,
       "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
       "localized": {
@@ -21407,7 +21697,7 @@
       "genres": [
         "Comedy"
       ],
-      "rating": 6.194,
+      "rating": 6.189,
       "popularity": 63.1311,
       "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
       "localized": {
@@ -21456,14 +21746,14 @@
             "provider_id": 8,
             "provider_name": "Netflix",
             "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-            "display_priority": 2,
+            "display_priority": 3,
             "affiliate_url": null
           },
           {
             "provider_id": 1796,
             "provider_name": "Netflix Standard with Ads",
             "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
-            "display_priority": 156,
+            "display_priority": 155,
             "affiliate_url": null
           }
         ],
@@ -21827,7 +22117,7 @@
             "provider_id": 2100,
             "provider_name": "Amazon Prime Video with Ads",
             "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
-            "display_priority": 205,
+            "display_priority": 204,
             "affiliate_url": null
           }
         ],
@@ -23111,7 +23401,7 @@
         "History",
         "Romance"
       ],
-      "rating": 8.197,
+      "rating": 8.203,
       "popularity": 12.7768,
       "overview": "Based on the life of Milton Hershey, founder of the iconic Hershey chocolate company. Milton's grit and determination to conquer the world of candy-making propel him from bankruptcy to monumental success, and the love of his life, Kitty, helps him build a legacy sweeter than any candy bar. But when Kitty falls ill, Milton’s wild optimism teeters on the edge of destruction, and she sparks an even bolder dream: to leave their fortune in the hands of America’s children in need.",
       "localized": {
@@ -23497,7 +23787,7 @@
         "Drama",
         "Thriller"
       ],
-      "rating": 7.088,
+      "rating": 7.068,
       "popularity": 48.3011,
       "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
       "localized": {
@@ -24510,14 +24800,14 @@
             "provider_id": 8,
             "provider_name": "Netflix",
             "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-            "display_priority": 3,
+            "display_priority": 2,
             "affiliate_url": null
           },
           {
             "provider_id": 1796,
             "provider_name": "Netflix Standard with Ads",
             "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
-            "display_priority": 155,
+            "display_priority": 156,
             "affiliate_url": null
           }
         ],
@@ -25906,7 +26196,7 @@
             "provider_id": 538,
             "provider_name": "Plex",
             "logo_path": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
-            "display_priority": 131,
+            "display_priority": 130,
             "affiliate_url": null
           }
         ],
@@ -27116,7 +27406,7 @@
             "provider_id": 2243,
             "provider_name": "Apple TV Amazon Channel",
             "logo_path": "/giKLP7saeUA0WykEPRyZUcOVv92.png",
-            "display_priority": 219,
+            "display_priority": 218,
             "affiliate_url": null
           }
         ],
@@ -27965,7 +28255,7 @@
         "Fantasy",
         "Action"
       ],
-      "rating": 7.717,
+      "rating": 7.6,
       "popularity": 80.6963,
       "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
       "localized": {
@@ -28916,14 +29206,14 @@
             "provider_id": 575,
             "provider_name": "OnDemandKorea",
             "logo_path": "/t4tushezwJkXCposaC73oZTwF5a.png",
-            "display_priority": 141,
+            "display_priority": 140,
             "affiliate_url": null
           },
           {
             "provider_id": 464,
             "provider_name": "Kocowa",
             "logo_path": "/tUXhi1QnIhdoPOTFUKKTrshUuiV.png",
-            "display_priority": 332,
+            "display_priority": 331,
             "affiliate_url": null
           }
         ],
@@ -30017,14 +30307,14 @@
             "provider_id": 8,
             "provider_name": "Netflix",
             "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-            "display_priority": 3,
+            "display_priority": 2,
             "affiliate_url": null
           },
           {
             "provider_id": 1796,
             "provider_name": "Netflix Standard with Ads",
             "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
-            "display_priority": 155,
+            "display_priority": 156,
             "affiliate_url": null
           }
         ],
@@ -30404,7 +30694,7 @@
         "Fantasy",
         "Comedy"
       ],
-      "rating": 7.513,
+      "rating": 7.497,
       "popularity": 60.6932,
       "overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
       "localized": {
@@ -30599,7 +30889,7 @@
         "Mystery",
         "Crime"
       ],
-      "rating": 8.388,
+      "rating": 8.387,
       "popularity": 219.9899,
       "overview": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
       "localized": {
@@ -30783,7 +31073,7 @@
         "Science Fiction",
         "Adventure"
       ],
-      "rating": 7.497,
+      "rating": 7.499,
       "popularity": 72.0106,
       "overview": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
       "localized": {
@@ -31808,14 +32098,14 @@
             "provider_id": 2622,
             "provider_name": "Thirteen",
             "logo_path": "/dQKjAyrGlA3HPbDs4hp8RyaXUiK.png",
-            "display_priority": 352,
+            "display_priority": 351,
             "affiliate_url": null
           },
           {
             "provider_id": 2657,
             "provider_name": "WETA+",
             "logo_path": "/fwzxYZXp5T57T2WaazFhzArAmYd.png",
-            "display_priority": 354,
+            "display_priority": 353,
             "affiliate_url": null
           }
         ],
@@ -31833,7 +32123,7 @@
             "provider_id": 2657,
             "provider_name": "WETA+",
             "logo_path": "/fwzxYZXp5T57T2WaazFhzArAmYd.png",
-            "display_priority": 354,
+            "display_priority": 353,
             "affiliate_url": null
           }
         ]
@@ -33140,7 +33430,7 @@
       "genres": [
         "Drama"
       ],
-      "rating": 8.196,
+      "rating": 8.197,
       "popularity": 210.653,
       "overview": "Follows the personal and professional lives of a group of doctors at Seattle's Grey Sloan Memorial Hospital.",
       "localized": {
@@ -34570,7 +34860,7 @@
         "Fantasy",
         "Adventure"
       ],
-      "rating": 8.262,
+      "rating": 8.3,
       "popularity": 62.4138,
       "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
       "localized": {
@@ -36386,6 +36676,151 @@
       }
     },
     {
+      "tmdb_id": 1496696,
+      "media_type": "movie",
+      "date": "2027-01-22",
+      "title": "Breeder",
+      "type": "VOD",
+      "platform": "Shudder",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "rating": 7.0,
+      "popularity": 14.0243,
+      "overview": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
+      "localized": {
+        "en": {
+          "title": "Breeder",
+          "overview": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
+          "genres": [
+            "Horror",
+            "Thriller"
+          ]
+        },
+        "nl": {
+          "title": "Breeder",
+          "overview": "Een excentrieke poedelfokker lokt een blutte student naar haar afgelegen ranch met de belofte van onderzoeksfinanciering. Maar, zo ontdekt hij al snel, er zit een addertje onder het gras.",
+          "genres": [
+            "Horror",
+            "Thriller"
+          ]
+        },
+        "de": {
+          "title": "Breeder",
+          "overview": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
+          "genres": [
+            "Horror",
+            "Thriller"
+          ]
+        },
+        "es": {
+          "title": "Breeder",
+          "overview": "Un excéntrica criadora de caniches atrae a un estudiante universitario en quiebra a su remoto rancho con la promesa de fondos para la investigación. Pero pronto se da cuenta de que hay una trampa.",
+          "genres": [
+            "Terror",
+            "Suspense"
+          ]
+        },
+        "fr": {
+          "title": "Breeder",
+          "overview": "Une éleveuse de caniches excentrique attire un étudiant fauché dans son ranch isolé en lui promettant de financer ses recherches. Mais, comme il s'en rend vite compte, il y a un hic.",
+          "genres": [
+            "Horreur",
+            "Thriller"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/32zZGBCz4p8gIqcP5yLQxKDQcpP.jpg",
+      "trailer_key": "9MeILB0M274",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/movie/1496696-breeder/watch?locale=US",
+        "flatrate": [],
+        "rent": [
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+            "display_priority": 13,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+            "display_priority": 14,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 3,
+            "provider_name": "Google Play Movies",
+            "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+            "display_priority": 27,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 192,
+            "provider_name": "YouTube",
+            "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+            "display_priority": 28,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 7,
+            "provider_name": "Fandango At Home",
+            "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+            "display_priority": 44,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 538,
+            "provider_name": "Plex",
+            "logo_path": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+            "display_priority": 130,
+            "affiliate_url": null
+          }
+        ],
+        "buy": [
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+            "display_priority": 13,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+            "display_priority": 14,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 3,
+            "provider_name": "Google Play Movies",
+            "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+            "display_priority": 27,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 192,
+            "provider_name": "YouTube",
+            "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+            "display_priority": 28,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 7,
+            "provider_name": "Fandango At Home",
+            "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+            "display_priority": 44,
+            "affiliate_url": null
+          }
+        ],
+        "free": []
+      }
+    },
+    {
       "tmdb_id": 1058424,
       "media_type": "movie",
       "date": "2027-01-22",
@@ -37048,7 +37483,7 @@
             "provider_id": 538,
             "provider_name": "Plex",
             "logo_path": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
-            "display_priority": 131,
+            "display_priority": 130,
             "affiliate_url": null
           }
         ],
@@ -37625,7 +38060,7 @@
             "provider_id": 538,
             "provider_name": "Plex",
             "logo_path": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
-            "display_priority": 131,
+            "display_priority": 130,
             "affiliate_url": null
           }
         ],
@@ -39982,7 +40417,7 @@
         "Animation",
         "Comedy"
       ],
-      "rating": 7.418,
+      "rating": 7.4,
       "popularity": 210.5161,
       "overview": "Sick, twisted, politically incorrect and Freakin' Sweet animated series featuring the adventures of the dysfunctional Griffin family. Bumbling Peter and long-suffering Lois have three kids. Stewie (a brilliant but sadistic baby bent on killing his mother and taking over the world), Meg (the oldest, and is the most unpopular girl in town) and Chris (the middle kid, he's not very bright but has a passion for movies). The final member of the family is Brian - a talking dog and much more than a pet, he keeps Stewie in check whilst sipping Martinis and sorting through his own life issues.",
       "localized": {
@@ -41464,7 +41899,8 @@
       "platform": "In Theaters",
       "genres": [
         "Horror",
-        "Comedy"
+        "Comedy",
+        "Fantasy"
       ],
       "rating": 0.0,
       "popularity": 14.9272,
@@ -41475,7 +41911,8 @@
           "overview": "When a group of fame-seeking wannabe \"ghosthunters\" find themselves in over their heads, things spiral wildly and terrifyingly out of control.",
           "genres": [
             "Horror",
-            "Comedy"
+            "Comedy",
+            "Fantasy"
           ]
         },
         "nl": {
@@ -41483,7 +41920,8 @@
           "overview": "When a group of fame-seeking wannabe \"ghosthunters\" find themselves in over their heads, things spiral wildly and terrifyingly out of control.",
           "genres": [
             "Horror",
-            "Komedie"
+            "Komedie",
+            "Fantasie"
           ]
         },
         "de": {
@@ -41491,7 +41929,8 @@
           "overview": "When a group of fame-seeking wannabe \"ghosthunters\" find themselves in over their heads, things spiral wildly and terrifyingly out of control.",
           "genres": [
             "Horror",
-            "Komödie"
+            "Komödie",
+            "Fantasy"
           ]
         },
         "es": {
@@ -41499,7 +41938,8 @@
           "overview": "Cuando un grupo de aspirantes a «cazafantasmas» que buscan fama se ve superado por la situación, las cosas se descontrolan de manera salvaje y aterradora.",
           "genres": [
             "Terror",
-            "Comedia"
+            "Comedia",
+            "Fantasía"
           ]
         },
         "fr": {
@@ -41507,7 +41947,8 @@
           "overview": "Lorsqu’un groupe de chasseurs de fantômes amateurs, prêts à tout pour devenir célèbres, se retrouve dépassé par les événements, la situation prend une tournure aussi terrifiante qu’incontrôlable.",
           "genres": [
             "Horreur",
-            "Comédie"
+            "Comédie",
+            "Fantastique"
           ]
         }
       },
@@ -42612,26 +43053,171 @@
             "provider_id": 575,
             "provider_name": "OnDemandKorea",
             "logo_path": "/t4tushezwJkXCposaC73oZTwF5a.png",
-            "display_priority": 141,
+            "display_priority": 140,
             "affiliate_url": null
           },
           {
             "provider_id": 2413,
             "provider_name": "Kocowa Amazon Channel",
             "logo_path": "/aH7G4UQLcj4DQwK5mVhXfVTUzR2.png",
-            "display_priority": 266,
+            "display_priority": 265,
             "affiliate_url": null
           },
           {
             "provider_id": 464,
             "provider_name": "Kocowa",
             "logo_path": "/tUXhi1QnIhdoPOTFUKKTrshUuiV.png",
-            "display_priority": 332,
+            "display_priority": 331,
             "affiliate_url": null
           }
         ],
         "rent": [],
         "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 95479,
+      "media_type": "tv",
+      "date": "",
+      "title": "JUJUTSU KAISEN",
+      "type": "TBA",
+      "tba_category": "TV Series",
+      "platform": "Release date not announced",
+      "genres": [
+        "Animation",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
+      ],
+      "rating": 8.573,
+      "popularity": 89.9447,
+      "overview": "Yuji Itadori is a boy with tremendous physical strength, though he lives a completely ordinary high school life. One day, to save a classmate who has been attacked by curses, he eats the finger of Ryomen Sukuna, taking the curse into his own soul. From then on, he shares one body with Ryomen Sukuna. Guided by the most powerful of sorcerers, Satoru Gojo, Itadori is admitted to Tokyo Jujutsu High School, an organization that fights the curses... and thus begins the heroic tale of a boy who became a curse to exorcise a curse, a life from which he could never turn back.",
+      "localized": {
+        "en": {
+          "title": "JUJUTSU KAISEN",
+          "overview": "Yuji Itadori is a boy with tremendous physical strength, though he lives a completely ordinary high school life. One day, to save a classmate who has been attacked by curses, he eats the finger of Ryomen Sukuna, taking the curse into his own soul. From then on, he shares one body with Ryomen Sukuna. Guided by the most powerful of sorcerers, Satoru Gojo, Itadori is admitted to Tokyo Jujutsu High School, an organization that fights the curses... and thus begins the heroic tale of a boy who became a curse to exorcise a curse, a life from which he could never turn back.",
+          "genres": [
+            "Animation",
+            "Sci-Fi & Fantasy",
+            "Action & Adventure"
+          ]
+        },
+        "nl": {
+          "title": "Jujutsu Kaisen",
+          "overview": "Nu zijn dagen geteld zijn, besluit middelbare scholier Yuji op jacht te gaan en de resterende 19 vingers van een dodelijke vloek te consumeren, zodat deze met hem kan sterven.",
+          "genres": [
+            "Animatie",
+            "Sci-Fi & Fantasy",
+            "Action & Adventure"
+          ]
+        },
+        "de": {
+          "title": "JUJUTSU KAISEN",
+          "overview": "Mühsal, Reue, Schmach: Die negativen Gefühle, die den Herzen der Menschen entspringen, werden zu Flüchen, die sich in unser aller Leben einnisten. Und das Einzige, was einen Fluch austreiben kann, ist ein anderer Fluch. Yūji verbringt seine Tage wie jeder andere Schüler. Doch eines Tages wird sein Freund von Flüchen angegriffen und um ihn zu retten, isst er den Finger des Zwiegesichts Sukuna. Fortan teilt er sich seinen Körper mit ihm und tritt der Jujutsu-Akademie bei, um gegen Flüche zu kämpfen. So beginnt die Geschichte des Jungen, der zum Fluch wurde, um einen Fluch auszutreiben.",
+          "genres": [
+            "Animation",
+            "Sci-Fi & Fantasy",
+            "Action & Adventure"
+          ]
+        },
+        "es": {
+          "title": "Jujutsu Kaisen",
+          "overview": "La vida de Itadori cambia para siempre cuando, para salvar a un compañero de clase, se come el dedo de Ryomen Sukuna y absorbe una poderosa maldición.",
+          "genres": [
+            "Animación",
+            "Sci-Fi & Fantasy",
+            "Action & Adventure"
+          ]
+        },
+        "fr": {
+          "title": "Jujutsu Kaisen",
+          "overview": "Souffrance, regrets, humiliations... les sentiments négatifs que ressentent les humains se transforment peu à peu en fléaux se cachant dans notre existence. Sévissant dans le monde entier, ils sont capables d'entraîner les gens dans de terribles malheurs et, parfois même, jusqu'à la mort. De plus, ces créatures ne peuvent être exorcisées que par un autre fléau.\n\nLycéen ordinaire, Yuji Itadori est toutefois doté d'une force physique hors du commun. Un jour, pour sauver un ami attaqué par un fléau, il mange un des doigts du démon à deux visages, devenant à son tour un fléau. Dès lors, il partage son corps avec le démon...",
+          "genres": [
+            "Animation",
+            "Science-Fiction & Fantastique",
+            "Action & Adventure"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/fHpKWq9ayzSk8nSwqRuaAUemRKh.jpg",
+      "trailer_key": "VpO6APNqY1c",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/tv/95479-zhou-shu-hui-zhan/watch?locale=US",
+        "flatrate": [
+          {
+            "provider_id": 8,
+            "provider_name": "Netflix",
+            "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+            "display_priority": 2,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 9,
+            "provider_name": "Amazon Prime Video",
+            "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+            "display_priority": 8,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 15,
+            "provider_name": "Hulu",
+            "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+            "display_priority": 11,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 283,
+            "provider_name": "Crunchyroll",
+            "logo_path": "/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png",
+            "display_priority": 19,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 1968,
+            "provider_name": "Crunchyroll Amazon Channel",
+            "logo_path": "/qHLLmKo7udRgiSnIASVTwP2IxfJ.png",
+            "display_priority": 29,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 1796,
+            "provider_name": "Netflix Standard with Ads",
+            "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+            "display_priority": 156,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2100,
+            "provider_name": "Amazon Prime Video with Ads",
+            "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+            "display_priority": 205,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [],
+        "buy": [
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+            "display_priority": 13,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+            "display_priority": 14,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 3,
+            "provider_name": "Google Play Movies",
+            "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+            "display_priority": 27,
+            "affiliate_url": null
+          }
+        ],
         "free": []
       }
     },
@@ -44063,7 +44649,7 @@
         "Sci-Fi & Fantasy",
         "Action & Adventure"
       ],
-      "rating": 8.677,
+      "rating": 8.678,
       "popularity": 91.5095,
       "overview": "Follows a sociopathic genius scientist who drags his inherently timid grandson on adventures across the universe.",
       "localized": {
@@ -45102,7 +45688,7 @@
             "provider_id": 623,
             "provider_name": "Tencent Video",
             "logo_path": "/oxcvMEkpFb1x4I2xQuRH1yxuJoA.png",
-            "display_priority": 383,
+            "display_priority": 382,
             "affiliate_url": null
           }
         ],
@@ -48299,7 +48885,7 @@
         "Fantasy",
         "Adventure"
       ],
-      "rating": 8.262,
+      "rating": 8.3,
       "popularity": 62.4138,
       "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
       "localized": {
@@ -49261,7 +49847,7 @@
         "Crime",
         "Thriller"
       ],
-      "rating": 7.91,
+      "rating": 7.907,
       "popularity": 17.5097,
       "overview": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
       "localized": {
@@ -50227,7 +50813,7 @@
         "Fantasy",
         "Comedy"
       ],
-      "rating": 7.513,
+      "rating": 7.497,
       "popularity": 60.6932,
       "overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
       "localized": {
@@ -51673,7 +52259,7 @@
         "Romance",
         "Comedy"
       ],
-      "rating": 6.093,
+      "rating": 6.1,
       "popularity": 16.6522,
       "overview": "Rival publishing editors Ryan Mitchell and Hannah Hendricks are stranded by a holiday snowstorm and forced to share a rental car to New York, where a career-saving deal awaits them both. As roadside mishaps and small-town detours pile up, the holiday spirit begins to melt their fierce rivalry into something unexpected.",
       "localized": {
@@ -53974,7 +54560,7 @@
       "genres": [
         "Comedy"
       ],
-      "rating": 6.194,
+      "rating": 6.189,
       "popularity": 63.1311,
       "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
       "localized": {
@@ -55279,7 +55865,7 @@
         "Fantasy",
         "Action"
       ],
-      "rating": 7.717,
+      "rating": 7.6,
       "popularity": 80.6963,
       "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
       "localized": {
@@ -58322,7 +58908,7 @@
         "Science Fiction",
         "Adventure"
       ],
-      "rating": 7.497,
+      "rating": 7.499,
       "popularity": 72.0106,
       "overview": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
       "localized": {
@@ -58817,7 +59403,7 @@
         "Mystery",
         "Crime"
       ],
-      "rating": 8.388,
+      "rating": 8.387,
       "popularity": 219.9899,
       "overview": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
       "localized": {
@@ -59570,7 +60156,7 @@
         "Drama",
         "Thriller"
       ],
-      "rating": 7.088,
+      "rating": 7.068,
       "popularity": 48.3011,
       "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
       "localized": {
@@ -60830,7 +61416,7 @@
       "genres": [
         "Drama"
       ],
-      "rating": 8.196,
+      "rating": 8.197,
       "popularity": 210.653,
       "overview": "Follows the personal and professional lives of a group of doctors at Seattle's Grey Sloan Memorial Hospital.",
       "localized": {
@@ -62703,6 +63289,72 @@
       },
       "poster": "https://image.tmdb.org/t/p/w342/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
       "trailer_key": "kHU6xA3l_Fw",
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 1496696,
+      "media_type": "movie",
+      "date": "2027-01-22",
+      "title": "Breeder",
+      "type": "VOD",
+      "platform": "Shudder",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "rating": 7.0,
+      "popularity": 14.0243,
+      "overview": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
+      "localized": {
+        "en": {
+          "title": "Breeder",
+          "overview": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
+          "genres": [
+            "Horror",
+            "Thriller"
+          ]
+        },
+        "nl": {
+          "title": "Breeder",
+          "overview": "Een excentrieke poedelfokker lokt een blutte student naar haar afgelegen ranch met de belofte van onderzoeksfinanciering. Maar, zo ontdekt hij al snel, er zit een addertje onder het gras.",
+          "genres": [
+            "Horror",
+            "Thriller"
+          ]
+        },
+        "de": {
+          "title": "Breeder",
+          "overview": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
+          "genres": [
+            "Horror",
+            "Thriller"
+          ]
+        },
+        "es": {
+          "title": "Breeder",
+          "overview": "Un excéntrica criadora de caniches atrae a un estudiante universitario en quiebra a su remoto rancho con la promesa de fondos para la investigación. Pero pronto se da cuenta de que hay una trampa.",
+          "genres": [
+            "Terror",
+            "Suspense"
+          ]
+        },
+        "fr": {
+          "title": "Breeder",
+          "overview": "Une éleveuse de caniches excentrique attire un étudiant fauché dans son ranch isolé en lui promettant de financer ses recherches. Mais, comme il s'en rend vite compte, il y a un hic.",
+          "genres": [
+            "Horreur",
+            "Thriller"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/32zZGBCz4p8gIqcP5yLQxKDQcpP.jpg",
+      "trailer_key": "9MeILB0M274",
       "watch_providers": {
         "watch_url": "",
         "flatrate": [],
@@ -64668,7 +65320,7 @@
         "Animation",
         "Comedy"
       ],
-      "rating": 7.418,
+      "rating": 7.4,
       "popularity": 210.5161,
       "overview": "Sick, twisted, politically incorrect and Freakin' Sweet animated series featuring the adventures of the dysfunctional Griffin family. Bumbling Peter and long-suffering Lois have three kids. Stewie (a brilliant but sadistic baby bent on killing his mother and taking over the world), Meg (the oldest, and is the most unpopular girl in town) and Chris (the middle kid, he's not very bright but has a passion for movies). The final member of the family is Brian - a talking dog and much more than a pet, he keeps Stewie in check whilst sipping Martinis and sorting through his own life issues.",
       "localized": {
@@ -66253,7 +66905,8 @@
       "platform": "Release date not announced",
       "genres": [
         "Horror",
-        "Comedy"
+        "Comedy",
+        "Fantasy"
       ],
       "rating": 0.0,
       "popularity": 14.9272,
@@ -66264,7 +66917,8 @@
           "overview": "When a group of fame-seeking wannabe \"ghosthunters\" find themselves in over their heads, things spiral wildly and terrifyingly out of control.",
           "genres": [
             "Horror",
-            "Comedy"
+            "Comedy",
+            "Fantasy"
           ]
         },
         "nl": {
@@ -66272,7 +66926,8 @@
           "overview": "When a group of fame-seeking wannabe \"ghosthunters\" find themselves in over their heads, things spiral wildly and terrifyingly out of control.",
           "genres": [
             "Horror",
-            "Komedie"
+            "Komedie",
+            "Fantasie"
           ]
         },
         "de": {
@@ -66280,7 +66935,8 @@
           "overview": "When a group of fame-seeking wannabe \"ghosthunters\" find themselves in over their heads, things spiral wildly and terrifyingly out of control.",
           "genres": [
             "Horror",
-            "Komödie"
+            "Komödie",
+            "Fantasy"
           ]
         },
         "es": {
@@ -66288,7 +66944,8 @@
           "overview": "Cuando un grupo de aspirantes a «cazafantasmas» que buscan fama se ve superado por la situación, las cosas se descontrolan de manera salvaje y aterradora.",
           "genres": [
             "Terror",
-            "Comedia"
+            "Comedia",
+            "Fantasía"
           ]
         },
         "fr": {
@@ -66296,7 +66953,8 @@
           "overview": "Lorsqu’un groupe de chasseurs de fantômes amateurs, prêts à tout pour devenir célèbres, se retrouve dépassé par les événements, la situation prend une tournure aussi terrifiante qu’incontrôlable.",
           "genres": [
             "Horreur",
-            "Comédie"
+            "Comédie",
+            "Fantastique"
           ]
         }
       },
@@ -67077,6 +67735,144 @@
         ],
         "rent": [],
         "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 95479,
+      "media_type": "tv",
+      "date": "",
+      "title": "JUJUTSU KAISEN",
+      "type": "TBA",
+      "tba_category": "TV Series",
+      "platform": "Release date not announced",
+      "genres": [
+        "Animation",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
+      ],
+      "rating": 8.573,
+      "popularity": 89.9447,
+      "overview": "Yuji Itadori is a boy with tremendous physical strength, though he lives a completely ordinary high school life. One day, to save a classmate who has been attacked by curses, he eats the finger of Ryomen Sukuna, taking the curse into his own soul. From then on, he shares one body with Ryomen Sukuna. Guided by the most powerful of sorcerers, Satoru Gojo, Itadori is admitted to Tokyo Jujutsu High School, an organization that fights the curses... and thus begins the heroic tale of a boy who became a curse to exorcise a curse, a life from which he could never turn back.",
+      "localized": {
+        "en": {
+          "title": "JUJUTSU KAISEN",
+          "overview": "Yuji Itadori is a boy with tremendous physical strength, though he lives a completely ordinary high school life. One day, to save a classmate who has been attacked by curses, he eats the finger of Ryomen Sukuna, taking the curse into his own soul. From then on, he shares one body with Ryomen Sukuna. Guided by the most powerful of sorcerers, Satoru Gojo, Itadori is admitted to Tokyo Jujutsu High School, an organization that fights the curses... and thus begins the heroic tale of a boy who became a curse to exorcise a curse, a life from which he could never turn back.",
+          "genres": [
+            "Animation",
+            "Sci-Fi & Fantasy",
+            "Action & Adventure"
+          ]
+        },
+        "nl": {
+          "title": "Jujutsu Kaisen",
+          "overview": "Nu zijn dagen geteld zijn, besluit middelbare scholier Yuji op jacht te gaan en de resterende 19 vingers van een dodelijke vloek te consumeren, zodat deze met hem kan sterven.",
+          "genres": [
+            "Animatie",
+            "Sci-Fi & Fantasy",
+            "Action & Adventure"
+          ]
+        },
+        "de": {
+          "title": "JUJUTSU KAISEN",
+          "overview": "Mühsal, Reue, Schmach: Die negativen Gefühle, die den Herzen der Menschen entspringen, werden zu Flüchen, die sich in unser aller Leben einnisten. Und das Einzige, was einen Fluch austreiben kann, ist ein anderer Fluch. Yūji verbringt seine Tage wie jeder andere Schüler. Doch eines Tages wird sein Freund von Flüchen angegriffen und um ihn zu retten, isst er den Finger des Zwiegesichts Sukuna. Fortan teilt er sich seinen Körper mit ihm und tritt der Jujutsu-Akademie bei, um gegen Flüche zu kämpfen. So beginnt die Geschichte des Jungen, der zum Fluch wurde, um einen Fluch auszutreiben.",
+          "genres": [
+            "Animation",
+            "Sci-Fi & Fantasy",
+            "Action & Adventure"
+          ]
+        },
+        "es": {
+          "title": "Jujutsu Kaisen",
+          "overview": "La vida de Itadori cambia para siempre cuando, para salvar a un compañero de clase, se come el dedo de Ryomen Sukuna y absorbe una poderosa maldición.",
+          "genres": [
+            "Animación",
+            "Sci-Fi & Fantasy",
+            "Action & Adventure"
+          ]
+        },
+        "fr": {
+          "title": "Jujutsu Kaisen",
+          "overview": "Souffrance, regrets, humiliations... les sentiments négatifs que ressentent les humains se transforment peu à peu en fléaux se cachant dans notre existence. Sévissant dans le monde entier, ils sont capables d'entraîner les gens dans de terribles malheurs et, parfois même, jusqu'à la mort. De plus, ces créatures ne peuvent être exorcisées que par un autre fléau.\n\nLycéen ordinaire, Yuji Itadori est toutefois doté d'une force physique hors du commun. Un jour, pour sauver un ami attaqué par un fléau, il mange un des doigts du démon à deux visages, devenant à son tour un fléau. Dès lors, il partage son corps avec le démon...",
+          "genres": [
+            "Animation",
+            "Science-Fiction & Fantastique",
+            "Action & Adventure"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/fHpKWq9ayzSk8nSwqRuaAUemRKh.jpg",
+      "trailer_key": "VpO6APNqY1c",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/tv/95479-zhou-shu-hui-zhan/watch?locale=GB",
+        "flatrate": [
+          {
+            "provider_id": 8,
+            "provider_name": "Netflix",
+            "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+            "display_priority": 1,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 9,
+            "provider_name": "Amazon Prime Video",
+            "logo_path": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+            "display_priority": 4,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 337,
+            "provider_name": "Disney Plus",
+            "logo_path": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+            "display_priority": 6,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 283,
+            "provider_name": "Crunchyroll",
+            "logo_path": "/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png",
+            "display_priority": 10,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 1968,
+            "provider_name": "Crunchyroll Amazon Channel",
+            "logo_path": "/qHLLmKo7udRgiSnIASVTwP2IxfJ.png",
+            "display_priority": 19,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 1796,
+            "provider_name": "Netflix Standard with Ads",
+            "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+            "display_priority": 87,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2100,
+            "provider_name": "Amazon Prime Video with Ads",
+            "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
+            "display_priority": 99,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [],
+        "buy": [
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+            "display_priority": 8,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 130,
+            "provider_name": "Sky Store",
+            "logo_path": "/nNkZ1JKe6vNhzti14KiKEUWHE6H.png",
+            "display_priority": 22,
+            "affiliate_url": null
+          }
+        ],
         "free": []
       }
     },
@@ -68347,7 +69143,7 @@
         "Sci-Fi & Fantasy",
         "Action & Adventure"
       ],
-      "rating": 8.677,
+      "rating": 8.678,
       "popularity": 91.5095,
       "overview": "Follows a sociopathic genius scientist who drags his inherently timid grandson on adventures across the universe.",
       "localized": {
