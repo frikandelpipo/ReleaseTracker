@@ -452,11 +452,40 @@
     </p>
   </footer>
 
-  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script>
     const SUPABASE_URL = "https://xjixxnjndqrgvvieunlv.supabase.co";
     const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_Ngp50C3_8hW7OmD6W5f3vg_PuRONudH";
-    const supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY);
+    const SUPABASE_AUTH_STORAGE_KEY = "sb-xjixxnjndqrgvvieunlv-auth-token";
+    let supabaseClient = null;
+    let supabaseLoadPromise = null;
+    let supabaseAuthInitPromise = null;
+
+    async function loadSupabaseClient() {
+      if (supabaseClient) return supabaseClient;
+      if (!supabaseLoadPromise) {
+        supabaseLoadPromise = new Promise((resolve, reject) => {
+          const script = document.createElement("script");
+          script.src = "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2";
+          script.async = true;
+          script.onload = () => {
+            try {
+              if (!window.supabase?.createClient) throw new Error("Account service could not be initialized.");
+              supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY);
+              resolve(supabaseClient);
+            } catch (error) {
+              supabaseLoadPromise = null;
+              reject(error);
+            }
+          };
+          script.onerror = () => {
+            supabaseLoadPromise = null;
+            reject(new Error("Account service could not be loaded. Please try again."));
+          };
+          document.head.appendChild(script);
+        });
+      }
+      return supabaseLoadPromise;
+    }
 
     const FAV_STORAGE_KEY = "releasestrackers_favorites_v1";
     const REGION_STORAGE_KEY = "releasestrackers_region_v1";
@@ -1044,7 +1073,7 @@
     }
 
     async function persistFavoriteToSupabase(item, isFavorite) {
-      if (!currentAuthUser?.id) return;
+      if (!supabaseClient || !currentAuthUser?.id) return;
       const userId = currentAuthUser.id;
       let result;
       if (isFavorite) {
@@ -2555,6 +2584,7 @@
       const modal = document.getElementById("accountModal");
       modal.classList.remove("hidden");
       modal.classList.add("flex");
+      ensureSupabaseReady();
     });
 
     const CONSENT_STORAGE_KEY = "releasestrackers_cookie_consent_v1";
@@ -2603,37 +2633,57 @@
       render();
     }
 
-    async function initializeSupabaseAuth() {
-      const { data, error } = await supabaseClient.auth.getSession();
-      if (error) console.error("Could not restore Supabase session:", error.message);
-      currentAuthUser = data?.session?.user || null;
-      currentUserEmail = currentAuthUser?.email || "";
+    async function initializeSupabaseAuth(force = false) {
+      if (!force && !safeGetItem(SUPABASE_AUTH_STORAGE_KEY)) return;
+      if (supabaseAuthInitPromise) return supabaseAuthInitPromise;
 
-      if (currentAuthUser) {
-        try {
-          await syncFavoritesWithSupabase();
-        } catch (syncError) {
-          console.error("Could not sync account favorites:", syncError.message);
-        }
-      }
-      renderAccountModal();
-
-      supabaseClient.auth.onAuthStateChange((_event, session) => {
-        currentAuthUser = session?.user || null;
+      supabaseAuthInitPromise = (async () => {
+        const client = await loadSupabaseClient();
+        const { data, error } = await client.auth.getSession();
+        if (error) console.error("Could not restore Supabase session:", error.message);
+        currentAuthUser = data?.session?.user || null;
         currentUserEmail = currentAuthUser?.email || "";
-        renderAccountModal();
+
         if (currentAuthUser) {
-          window.setTimeout(async () => {
-            try {
-              await syncFavoritesWithSupabase();
-            } catch (syncError) {
-              console.error("Could not sync account favorites:", syncError.message);
-              setAuthMessage("Your account is signed in, but some saved data could not be synced. Please refresh and try again.", true);
-            }
-          }, 0);
-        } else {
+          try {
+            await syncFavoritesWithSupabase();
+          } catch (syncError) {
+            console.error("Could not sync account favorites:", syncError.message);
+          }
         }
+        renderAccountModal();
+
+        client.auth.onAuthStateChange((_event, session) => {
+          currentAuthUser = session?.user || null;
+          currentUserEmail = currentAuthUser?.email || "";
+          renderAccountModal();
+          if (currentAuthUser) {
+            window.setTimeout(async () => {
+              try {
+                await syncFavoritesWithSupabase();
+              } catch (syncError) {
+                console.error("Could not sync account favorites:", syncError.message);
+                setAuthMessage("Your account is signed in, but some saved data could not be synced. Please refresh and try again.", true);
+              }
+            }, 0);
+          }
+        });
+      })().catch(error => {
+        supabaseAuthInitPromise = null;
+        throw error;
       });
+
+      return supabaseAuthInitPromise;
+    }
+
+    async function ensureSupabaseReady() {
+      try {
+        await initializeSupabaseAuth(true);
+        return !!supabaseClient;
+      } catch (error) {
+        setAuthMessage(error?.message || "Account service is temporarily unavailable. Please try again.", true);
+        return false;
+      }
     }
 
     const GA_MEASUREMENT_ID = "G-734ZXP14W0";
@@ -2739,6 +2789,10 @@
       const password = document.getElementById("signInPasswordInput").value;
       const button = e.submitter;
       if (button) button.disabled = true;
+      if (!(await ensureSupabaseReady())) {
+        if (button) button.disabled = false;
+        return;
+      }
       const { error } = await supabaseClient.auth.signInWithPassword({ email, password });
       if (button) button.disabled = false;
       if (error) {
@@ -2758,6 +2812,10 @@
       }
       const button = document.getElementById("signUpBtn");
       button.disabled = true;
+      if (!(await ensureSupabaseReady())) {
+        button.disabled = false;
+        return;
+      }
       const { data, error } = await supabaseClient.auth.signUp({
         email,
         password,
@@ -2776,6 +2834,7 @@
     });
 
     document.getElementById("signOutBtn").addEventListener("click", async () => {
+      if (!(await ensureSupabaseReady())) return;
       const { error } = await supabaseClient.auth.signOut();
       if (error) setAuthMessage(error.message, true);
     });
@@ -2798,10 +2857,12 @@
       syncMobileFilterVisibility();
       startUiTranslation();
 
-      // Start loading the release feed before waiting for account/session sync.
-      // Supabase will update the favorites view once the account data is ready.
+      // Load release data first. Anonymous visitors do not need the account SDK.
+      // Existing signed-in visitors restore their cloud favorites in the background.
       init();
-      await initializeSupabaseAuth();
+      if (safeGetItem(SUPABASE_AUTH_STORAGE_KEY)) {
+        window.setTimeout(() => ensureSupabaseReady(), 1200);
+      }
     })();
   </script>
 </body>
