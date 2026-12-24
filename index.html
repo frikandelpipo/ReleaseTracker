@@ -1657,10 +1657,10 @@
       const synopsis = getDisplayOverview(item).trim();
 
       const row = document.createElement("article");
-      row.className = "group flex min-w-0 items-stretch gap-2 sm:gap-3.5 rounded-xl border border-white/10 bg-[#121724]/90 p-1.5 sm:p-2.5 transition hover:border-sky-400/50 hover:bg-[#171d2e] cursor-pointer overflow-hidden";
+      row.className = "group flex min-w-0 items-stretch self-start gap-2 sm:gap-3.5 rounded-xl border border-white/10 bg-[#121724]/90 p-1.5 sm:p-2.5 transition hover:border-sky-400/50 hover:bg-[#171d2e] cursor-pointer overflow-hidden";
 
       row.innerHTML = `
-        <div class="relative w-16 sm:w-24 xl:w-28 shrink-0 self-stretch min-h-[104px] sm:min-h-[118px] overflow-hidden rounded-lg bg-zinc-800">
+        <div class="relative w-16 sm:w-24 xl:w-28 shrink-0 self-start aspect-[2/3] min-h-0 overflow-hidden rounded-lg bg-zinc-800">
           <img src="${item.poster}" alt="${getDisplayTitle(item)}" width="500" height="750" loading="lazy" decoding="async" class="h-full w-full object-cover transition duration-300 group-hover:scale-105" />
           ${likes > 0 ? `<span title="${likes} ${translateUiText("community favorites")}" class="absolute right-1.5 top-1.5 inline-flex items-center gap-1 rounded-full border border-rose-400/25 bg-black/85 px-1.5 py-1 text-[10px] font-bold text-rose-200 shadow-lg backdrop-blur-md"><svg class="h-3 w-3 shrink-0 fill-current text-rose-400" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>${likes}</span>` : ""}
           ${item.rating && item.rating > 0 ? `<span class="absolute bottom-1.5 left-1.5 rounded bg-black/85 px-1.5 py-0.5 text-[10px] font-bold text-amber-300">★ ${item.rating.toFixed(1)}</span>` : ""}
@@ -1894,7 +1894,7 @@
         `;
 
         const layoutGrid = document.createElement("div");
-        layoutGrid.className = "grid grid-cols-12 gap-2 sm:gap-4 items-stretch";
+        layoutGrid.className = "grid grid-cols-12 gap-2 sm:gap-4 items-start";
 
         const leadCol = document.createElement("div");
         leadCol.className = "col-span-5 xl:col-span-6 flex min-w-0";
@@ -1904,7 +1904,7 @@
         layoutGrid.appendChild(leadCol);
 
         const sideCol = document.createElement("div");
-        sideCol.className = "col-span-7 xl:col-span-6 grid grid-cols-1 xl:grid-cols-2 gap-2 sm:gap-3 auto-rows-fr min-w-0";
+        sideCol.className = "col-span-7 xl:col-span-6 grid grid-cols-1 xl:grid-cols-2 content-start auto-rows-min self-start gap-2 sm:gap-3 min-w-0";
         rest.forEach(item => sideCol.appendChild(createCompactRowCard(item)));
         layoutGrid.appendChild(sideCol);
 
