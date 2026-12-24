@@ -1703,7 +1703,7 @@
       row.className = "group flex min-w-0 flex-col items-center self-start gap-2 rounded-xl border border-white/10 bg-[#121724]/90 p-1.5 sm:p-2.5 transition hover:border-sky-400/50 hover:bg-[#171d2e] cursor-pointer overflow-hidden";
 
       row.innerHTML = `
-        <div class="relative w-full max-w-[112px] shrink-0 aspect-[2/3] overflow-hidden rounded-lg bg-zinc-800">
+        <div class="relative w-full max-w-[150px] shrink-0 aspect-[2/3] overflow-hidden rounded-lg bg-zinc-800">
           <img src="${escapeHtml(item.poster || "")}" alt="${escapeHtml(getDisplayTitle(item))}" width="500" height="750" loading="lazy" decoding="async" class="h-full w-full object-cover transition duration-300 group-hover:scale-105" />
           ${likes > 0 ? `<span title="${likes} ${translateUiText("community favorites")}" class="absolute right-1.5 top-1.5 inline-flex items-center gap-1 rounded-full border border-rose-400/25 bg-black/85 px-1.5 py-1 text-[10px] font-bold text-rose-200 shadow-lg backdrop-blur-md"><svg class="h-3 w-3 shrink-0 fill-current text-rose-400" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>${likes}</span>` : ""}
           ${item.rating && item.rating > 0 ? `<span class="absolute bottom-1.5 left-1.5 rounded bg-black/85 px-1.5 py-0.5 text-[10px] font-bold text-amber-300">★ ${item.rating.toFixed(1)}</span>` : ""}
