@@ -1574,7 +1574,7 @@
 
       body.innerHTML = `
         <div class="flex flex-col sm:flex-row gap-4">
-          <img src="${item.poster}" alt="${getDisplayTitle(item)}" width="500" height="750" decoding="async" class="h-44 w-32 shrink-0 rounded-xl object-cover bg-zinc-800 border border-zinc-800" />
+          <img src="${item.poster}" alt="${getDisplayTitle(item)}" width="500" height="750" loading="lazy" decoding="async" class="h-44 w-32 shrink-0 rounded-xl object-cover bg-zinc-800 border border-zinc-800" />
           <div class="space-y-2.5 flex-1">
             <div class="flex flex-wrap items-center justify-between gap-2">
               <div class="flex items-center gap-2">
