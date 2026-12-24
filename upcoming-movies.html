@@ -77,6 +77,17 @@
 @media(max-width:980px){.nav{gap:14px;flex-wrap:wrap;padding:12px 0}.brand{width:240px}.navlinks{order:3;flex-basis:100%;justify-content:flex-start;flex-wrap:wrap;gap:10px 18px}.lang-select{margin-left:auto}}
 @media(max-width:620px){.top .wrap{padding-left:18px;padding-right:18px}.nav{align-items:center;flex-direction:row}.brand{width:min(72vw,270px)}.navlinks{gap:9px 15px;font-size:12px}.hero{padding:48px 0 28px}.hero h1{font-size:clamp(36px,10vw,48px);letter-spacing:-1.6px}.hero p{font-size:16px}.home-portal-cta{max-width:100%;min-height:68px;padding:13px 15px;font-size:16px;gap:10px}.home-portal-cta .home-portal-logo{width:126px;max-height:32px}}
 
+
+/* Final CTA sizing matched to the lower reference in "knop oplossing.png" */
+.home-portal-cta{box-sizing:border-box;width:min(590px,100%);max-width:590px;min-height:90px;padding:14px 22px;gap:18px}
+.home-portal-cta .home-portal-logo{flex:0 1 400px;width:400px;max-width:calc(100% - 130px);height:auto;max-height:62px;object-fit:contain;object-position:left center}
+.hero h1{font-size:clamp(46px,6vw,72px);letter-spacing:-2.7px;line-height:1.02}
+@media(max-width:620px){
+ .home-portal-cta{width:100%;max-width:100%;min-height:78px;padding:12px 15px;gap:12px}
+ .home-portal-cta .home-portal-logo{flex:0 1 240px;width:240px;max-width:calc(100% - 105px);max-height:46px}
+ .hero h1{font-size:clamp(38px,10vw,50px);letter-spacing:-1.6px}
+}
+
 </style></head>
 <body><header class="top"><div class="wrap nav"><a class="brand" href="/" aria-label="ReleasesTracker home"><img src="/ReleasesTracker.com-Glossy-Media-Logo.png" alt="ReleasesTracker — Film, Series, Show & VOD Releases" fetchpriority="high"></a><nav class="navlinks"><a href="/">Home</a><a href="/movie-release-calendar">Release Calendar</a><a href="/?view=favorites">Favorites</a><a href="/upcoming-movies">Upcoming Movies</a><a href="/movies-coming-out-this-month">Movies This Month</a><a href="/movies-in-theaters-this-week">In Theaters</a><a href="/where-to-watch">Where to Watch</a><a href="/upcoming-tv-series">TV Series</a></nav><span id="siteLanguageFlag" aria-hidden="true" style="display:inline-flex;align-items:center;margin-right:-30px;margin-left:12px;z-index:1;pointer-events:none"></span><select id="siteLanguage" class="lang-select" style="padding-left:36px" aria-label="Choose language"><option value="en">English</option><option value="nl">Nederlands</option><option value="de">Deutsch</option><option value="es">Español</option><option value="fr">Français</option></select></div></header>
 <main class="wrap"><section class="hero"><div class="eyebrow">Regional release guide · ReleasesTracker</div><h1>Upcoming Movies 2027 &amp; Movie Release Dates</h1><p>Looking for upcoming movies and their release dates? Explore films coming soon to cinemas and video on demand in the United States and United Kingdom. Browse release dates, view posters and check what is arriving next in your region.</p><a class="home-portal-cta" href="/" aria-label="Explore the ReleasesTracker homepage"><span>Explore</span><img class="home-portal-logo" src="/ReleasesTracker.com-Glossy-Media-Logo.png" alt="ReleasesTracker logo"><span class="home-portal-arrow" aria-hidden="true">→</span></a></section>
