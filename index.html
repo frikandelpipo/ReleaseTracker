@@ -122,6 +122,45 @@
 
     /* Reserve the first viewport while the release feed loads. */
     #timeline { min-height: 100vh; min-height: 100svh; }
+    /* Accessible release-card sizing: typography and spacing, never page scaling. */
+    :root { --rt-card-copy: 15px; --rt-card-meta: 13px; --rt-card-control: 44px; }
+    .rt-release-featured { gap: 12px; }
+    .rt-release-featured > div:first-child { width: 42%; max-width: 220px; min-width: 116px; }
+    .rt-release-featured > div:nth-child(2) { padding: 14px !important; gap: 12px !important; }
+    .rt-release-featured h3 { font-size: 20px !important; line-height: 1.3 !important; }
+    .rt-release-featured p { font-size: var(--rt-card-copy) !important; line-height: 1.5 !important; }
+    .rt-release-featured .fav-btn { width: 40px !important; height: 40px !important; }
+    .rt-release-featured a, .rt-release-featured button:not(.fav-btn) { min-height: var(--rt-card-control); padding: 9px 13px !important; font-size: 14px !important; }
+    .rt-release-grid-card { gap: 10px !important; padding: 10px !important; }
+    .rt-release-grid-card > div:first-child { width: 34%; max-width: 104px; min-width: 68px; }
+    .rt-release-grid-card > div:nth-child(2) { gap: 7px !important; }
+    .rt-release-grid-card h4, .rt-release-grid-card h3 { font-size: 16px !important; line-height: 1.35 !important; }
+    .rt-release-grid-card p { font-size: var(--rt-card-copy) !important; line-height: 1.45 !important; }
+    .rt-release-grid-card .fav-btn { min-width: 40px; min-height: 40px; }
+    .rt-release-grid-card a, .rt-release-grid-card button { min-height: var(--rt-card-control); }
+    .rt-release-card:not(.rt-release-featured) > div:last-child { padding: 14px !important; }
+    .rt-release-card h3 { font-size: 17px !important; line-height: 1.35 !important; }
+    .rt-release-card p { font-size: var(--rt-card-copy) !important; line-height: 1.5 !important; }
+    .rt-release-card .fav-btn { min-width: 40px; min-height: 40px; }
+    #filterSidebar button, #filterSidebar summary, #filterSidebar label { min-height: var(--rt-card-control); font-size: 14px; }
+    #filterSidebar input[type="checkbox"], #filterSidebar input[type="radio"] { width: 20px; height: 20px; }
+    #filterSidebar :focus-visible, .rt-release-featured :focus-visible, .rt-release-grid-card :focus-visible, .rt-release-card :focus-visible { outline: 3px solid #38bdf8; outline-offset: 3px; }
+    @media (min-width: 1024px) { .rt-release-featured > div:first-child { max-width: 232px; } }
+    @media (min-width: 1024px) and (max-width: 1279px) {
+      .rt-release-featured h3 { font-size: 18px !important; }
+      .rt-release-grid-card > div:first-child { max-width: 88px; min-width: 64px; }
+    }
+    @media (max-width: 767px) {
+      .rt-release-featured > div:nth-child(2) { padding: 11px !important; }
+      .rt-release-featured h3 { font-size: 18px !important; }
+      .rt-release-grid-card { padding: 9px !important; }
+      .rt-release-grid-card > div:first-child { max-width: 96px; min-width: 64px; }
+      .rt-release-grid-card h4, .rt-release-grid-card h3 { font-size: 16px !important; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .rt-release-featured *, .rt-release-grid-card *, .rt-release-card * { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+    }
+
   </style>
 </head>
 <body class="min-h-screen antialiased flex flex-col">
@@ -174,7 +213,7 @@
   <div class="mx-auto flex w-full max-w-[1720px] flex-1 flex-col lg:flex-row lg:items-start gap-4 lg:gap-5 px-4 sm:px-6 py-6">
 
     <!-- Compact release-guide navigation on the left -->
-    <aside class="hidden w-full shrink-0 space-y-3 lg:sticky lg:top-28 lg:block lg:w-52 lg:self-start">
+    <aside class="hidden w-full shrink-0 space-y-3 lg:sticky lg:top-28 lg:block lg:w-48 lg:self-start">
       <section aria-labelledby="release-guides-title" class="rounded-xl border border-white/10 bg-[#111520]/90 p-3">
         <h2 id="release-guides-title" class="text-sm font-extrabold leading-snug tracking-tight text-white">Movie &amp; TV Release Calendar</h2>
         <p class="mt-1.5 mb-3 text-[11px] leading-relaxed text-zinc-400">Browse release dates, cinema premieres, digital releases and TV schedules.</p>
@@ -229,7 +268,7 @@
     <div id="mobileMenuBackdrop" class="fixed inset-0 z-30 hidden bg-black/70 backdrop-blur-sm lg:hidden"></div>
 
     <!-- Right Sidebar Filter Panel -->
-    <aside id="filterSidebar" class="hidden w-full lg:sticky lg:top-28 lg:block lg:max-h-[calc(100vh-8rem)] lg:self-start lg:overflow-y-auto custom-scroll lg:w-64 xl:w-72 shrink-0 space-y-3">
+    <aside id="filterSidebar" class="hidden w-full lg:sticky lg:top-28 lg:block lg:max-h-[calc(100vh-8rem)] lg:self-start lg:overflow-y-auto custom-scroll lg:w-60 xl:w-64 shrink-0 space-y-3">
       <!-- Moved Navigation Tabs: Home / Calendar / Hot / Favorites + Format Pills -->
       <div class="rounded-2xl border border-white/10 bg-[#111520]/95 backdrop-blur-xl p-3 shadow-2xl space-y-2.5">
         <div class="grid grid-cols-1 gap-1.5 rounded-xl border border-zinc-800 bg-zinc-900/90 p-1.5 text-sm font-semibold" id="viewModeSwitch">
@@ -1459,6 +1498,8 @@
       card.className = isSpotlight
         ? "group md:col-span-2 flex flex-col sm:flex-row overflow-hidden rounded-xl border border-amber-500/35 bg-gradient-to-br from-zinc-900 via-zinc-900/90 to-zinc-950 transition hover:border-purple-500/70 cursor-pointer shadow-lg"
         : "group flex flex-col overflow-hidden rounded-xl border border-zinc-800/80 bg-zinc-900/50 transition hover:border-purple-500/50 hover:bg-zinc-900 cursor-pointer";
+      card.classList.add("rt-release-card");
+      if (isSpotlight) card.classList.add("rt-release-spotlight");
 
       const posterWrapperClass = isSpotlight
         ? "relative aspect-[2/3] w-full sm:aspect-auto sm:w-[70%] md:w-[72%] shrink-0 overflow-hidden bg-zinc-800"
@@ -1662,6 +1703,7 @@
 
       const card = document.createElement("article");
       card.className = "group relative flex h-full min-h-0 flex-row overflow-hidden rounded-xl sm:rounded-2xl border border-amber-300/70 bg-gradient-to-br from-[#292313] via-[#171a27] to-[#0d1018] shadow-[0_0_0_1px_rgba(251,191,36,0.18),0_0_28px_rgba(245,158,11,0.16)] transition hover:border-amber-200 hover:shadow-[0_0_0_1px_rgba(251,191,36,0.28),0_0_36px_rgba(245,158,11,0.24)] cursor-pointer";
+      card.classList.add("rt-release-featured");
       card.innerHTML = `
         <div class="relative w-[38%] max-w-[190px] min-w-[104px] shrink-0 aspect-[2/3] p-1.5 sm:p-2">
           <div class="absolute inset-1.5 overflow-hidden rounded-lg bg-zinc-900 ring-1 ring-amber-300/40 sm:inset-2">
@@ -1716,6 +1758,7 @@
 
       const row = document.createElement("article");
       row.className = "group flex h-full min-w-0 flex-row items-stretch gap-2 overflow-hidden rounded-xl border border-white/10 bg-[#121724]/90 p-1.5 sm:p-2 transition hover:border-sky-400/50 hover:bg-[#171d2e] cursor-pointer";
+      row.classList.add("rt-release-grid-card");
 
       row.innerHTML = `
         <div class="relative w-[30%] max-w-[82px] min-w-[56px] shrink-0 self-start aspect-[2/3] overflow-hidden rounded-lg bg-zinc-800">
