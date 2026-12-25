@@ -28,8 +28,8 @@ jobs:
             local expected="$2"
             local response code location attempt
             echo "Checking: $source"
-            for attempt in $(seq 1 24); do
-              response="$(curl -sS -o /dev/null -w '%{http_code}|%{redirect_url}' --max-time 15 "$source" || true)"
+            for attempt in $(seq 1 5); do
+              response="$(curl -sS -o /dev/null -w '%{http_code}|%{redirect_url}' --max-time 10 "$source" || true)"
               code="${response%%|*}"
               location="${response#*|}"
               if [[ "$code" == "301" && "$location" == "$expected" ]]; then
@@ -37,7 +37,7 @@ jobs:
                 return 0
               fi
               echo "Attempt $attempt: HTTP $code -> $location (waiting for production deployment)"
-              sleep 10
+              sleep 5
             done
             echo "FAIL: expected HTTP 301 -> $expected; last response was HTTP $code -> $location"
             return 1
