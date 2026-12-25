@@ -175,6 +175,23 @@ def page_for(key, items, all_titles):
             for _, _, name, route in related[:6]
         ) + '</ul></section>'
 
+    # Give every generated detail page clear crawl paths to the main release guides.
+    guide_links = [
+        ("Upcoming movies", "/upcoming-movies"),
+        ("Movies this month", "/movies-coming-out-this-month"),
+        ("New movies this week", "/new-movies-this-week"),
+        ("Movies in theaters this week", "/movies-in-theaters-this-week"),
+        ("Movie release calendar", "/movie-release-calendar"),
+        ("Where to watch", "/where-to-watch"),
+    ] if media_type == "movie" else [
+        ("Upcoming TV series", "/upcoming-tv-series"),
+        ("Movie and TV release calendar", "/movie-release-calendar"),
+        ("Where to watch", "/where-to-watch"),
+    ]
+    guides_html = '<section class="related"><h2>Explore release guides</h2><ul>' + "".join(
+        f'<li><a href="{esc(route)}">{esc(name)}</a></li>' for name, route in guide_links
+    ) + '</ul></section>'
+
     rows = []
     for region in ("US", "UK"):
         regional = [x for x in unique if x.get("_region") == region]
@@ -252,6 +269,7 @@ def page_for(key, items, all_titles):
 {trailer_html}</div></div>
 <h2>{("Movie" if media_type == "movie" else "TV series")} release dates in the US and UK</h2>
 {rows_html}
+{guides_html}
 {related_html}
 <p class="note">Release dates and availability can change. ReleasesTracker combines currently listed release information for the US and UK. Streaming and store availability may vary by location. Data powered by <a href="https://www.themoviedb.org/" rel="nofollow">TMDB</a>; this product is not endorsed or certified by TMDB.</p>
 <a class="back" href="{guide_route}">← Back to {esc(guide_name)}</a>
