@@ -5,3 +5,5 @@
 /movies-coming-out-this-month.html /movies-coming-out-this-month 301
 /movies-in-theaters-this-week.html /movies-in-theaters-this-week 301
 /where-to-watch.html /where-to-watch 301
+/movie/*.html /movie/:splat 301
+/tv/*.html /tv/:splat 301
