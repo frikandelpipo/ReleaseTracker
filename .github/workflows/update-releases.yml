@@ -8,6 +8,18 @@ on:
     paths:
       - '.github/workflows/update-releases.yml'
       - 'scripts/generate_title_pages.py'
+      - 'index.html'
+      - 'upcoming-movies.html'
+      - 'movie-release-calendar.html'
+      - 'new-movies-this-week.html'
+      - 'upcoming-tv-series.html'
+      - 'movies-coming-out-this-month.html'
+      - 'movies-in-theaters-this-week.html'
+      - 'where-to-watch.html'
+      - 'worker.js'
+      - '_redirects'
+      - 'sitemap.xml'
+      - 'robots.txt'
 
 permissions:
   contents: write
@@ -650,10 +662,10 @@ jobs:
               description = re.search(r'<meta\s+name=["\']description["\']\s+content=["\'](.*?)["\']', content, re.IGNORECASE)
               assert title and description, f'Missing title or meta description: {filename}'
               h1_count = len(re.findall(r'<h1\b', content, re.IGNORECASE))
-              h1_count = len(re.findall(r'<h1\b', content, re.IGNORECASE))
+              assert h1_count == 1, f'Expected exactly one H1: {filename}'
               title_text = html.unescape(title.group(1))
               description_text = html.unescape(description.group(1))
-              assert len(title_text) <= 65, f'Title too long: {filename}'
+              assert len(title_text) <= 60, f'Title too long: {filename}'
               assert 120 <= len(description_text) <= 160, f'Meta description length out of range: {filename}'
               if filename == 'upcoming-movies.html':
                   assert '2027' not in title_text and '2027' not in description_text, 'Upcoming Movies metadata must stay evergreen'
