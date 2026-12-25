@@ -263,15 +263,14 @@
         padding: 10px !important;
         overflow: hidden !important;
       }
-      /* Compact-card favorite: one 28px control, with its count inside. */
+      /* Match the compact-card heart to the featured #1 heart control. */
       .rt-release-grid-card .fav-btn-poster-mobile {
         display: inline-flex !important;
-        width: 28px !important;
-        height: 28px !important;
-        min-width: 28px !important;
-        min-height: 28px !important;
+        width: 36px !important;
+        height: 36px !important;
+        min-width: 36px !important;
+        min-height: 36px !important;
         padding: 0 !important;
-        gap: 2px !important;
       }
       .rt-release-featured .rt-hero-synopsis {
         display: -webkit-box !important;
@@ -1935,7 +1934,7 @@
       row.innerHTML = `
         <div class="relative w-[30%] max-w-[82px] min-w-[56px] shrink-0 self-start aspect-[2/3] overflow-hidden rounded-lg bg-zinc-800">
           <img src="${escapeHtml(item.poster || "")}" alt="${escapeHtml(getDisplayTitle(item))}" width="500" height="750" loading="lazy" decoding="async" class="absolute inset-0 h-full w-full object-cover transition duration-300 group-hover:scale-105" />
-          <button type="button" title="${isFav ? "Remove from Favorites" : "Add to Favorites"}" aria-label="${isFav ? "Remove from Favorites" : "Add to Favorites"}" class="fav-btn fav-btn-poster-mobile absolute right-1.5 top-1.5 z-10 hidden h-8 w-8 items-center justify-center rounded-full border border-rose-400/40 bg-black/85 text-rose-200 shadow-lg">${isFav ? `<svg class="h-4 w-4 fill-current" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>` : `<svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>`}${likes > 0 ? `<span class="ml-0.5 text-[9px] font-bold">${likes}</span>` : ""}</button>
+          <button type="button" title="${isFav ? "Remove from Favorites" : "Add to Favorites"}" aria-label="${isFav ? "Remove from Favorites" : "Add to Favorites"}" class="fav-btn fav-btn-poster-mobile absolute right-1.5 top-1.5 z-10 hidden h-9 w-9 items-center justify-center rounded-full border border-rose-500/30 bg-rose-500/10 text-rose-300">${isFav ? `<svg class="h-4 w-4 fill-current" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>` : `<svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>`}</button>
           ${item.rating && item.rating > 0 ? `<span class="absolute bottom-1 left-1 rounded bg-black/85 px-1 py-0.5 text-[9px] font-bold text-amber-300">★ ${item.rating.toFixed(1)}</span>` : ""}
         </div>
         <div class="flex min-w-0 flex-1 flex-col gap-1">
