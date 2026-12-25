@@ -328,8 +328,8 @@ def main():
         if path.exists():
             previous_content = path.read_text(encoding="utf-8")
             normalize_modified = lambda value: re.sub(
-                r'("dateModified"\\s*:\\s*")[^"]+(")',
-                r'\\1__DATE_MODIFIED__\\2',
+                r'("dateModified"\s*:\s*")[^"]+(")',
+                r'\1__DATE_MODIFIED__\2',
                 value,
             )
             content_changed = normalize_modified(previous_content) != normalize_modified(content)
