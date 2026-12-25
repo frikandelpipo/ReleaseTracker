@@ -48,7 +48,7 @@ def metadata_for(title, overview):
     else:
         seo_title = trim_words(title_candidate, 60)
 
-    description = f"{title} release dates in the US and UK."
+    description = f"Find {title} release dates in the US and UK."
     if overview:
         description += f" {overview}"
     else:
@@ -114,6 +114,11 @@ def page_for(key, items, all_titles):
 
     meta_date = earliest or "upcoming"
     seo_title, description = metadata_for(title, overview)
+    media_label = "movie" if media_type == "movie" else "TV series"
+    release_intro = (
+        f"Browse announced and confirmed {media_label} release dates for {title} in the US and UK. "
+        "Dates are grouped by region and release type when available."
+    )
 
     schema_type = "Movie" if media_type == "movie" else "TVSeries"
     schema = {
@@ -122,6 +127,9 @@ def page_for(key, items, all_titles):
         "name": title,
         "description": overview,
         "url": canonical,
+        "mainEntityOfPage": {"@type": "WebPage", "@id": canonical},
+        "dateModified": TODAY.isoformat(),
+        "inLanguage": "en",
     }
     if poster:
         schema["image"] = poster
@@ -258,15 +266,16 @@ def page_for(key, items, all_titles):
 <script type="application/ld+json">{schema_json}</script>
 <script type="application/ld+json">{breadcrumb_json}</script>
 <style>
-*{{box-sizing:border-box}}body{{margin:0;background:#09090b;color:#e4e4e7;font:16px/1.65 system-ui,-apple-system,Segoe UI,sans-serif}}main{{max-width:980px;margin:0 auto;padding:28px 20px 60px}}a{{color:#7dd3fc}}.crumb{{font-size:14px;color:#a1a1aa;margin-bottom:24px}}.crumb a{{color:#a1a1aa}}h1{{font-size:clamp(28px,5vw,44px);line-height:1.12;margin:0 0 12px}}h2{{font-size:22px;margin:28px 0 12px}}.intro{{color:#d4d4d8;max-width:760px}}.hero{{display:flex;gap:24px;align-items:flex-start;margin:22px 0 30px}}.poster{{width:190px;max-width:36%;height:auto;border-radius:12px;background:#27272a}}.details{{flex:1;min-width:0}}.genres{{color:#a1a1aa;font-size:14px}}.region{{border:1px solid #27272a;border-radius:12px;padding:4px 18px 14px;margin:16px 0;background:#18181b}}ul{{list-style:none;padding:0;margin:0}}li{{padding:14px 0;border-bottom:1px solid #27272a}}li:last-child{{border:0}}time{{font-weight:750;margin-right:10px}}.kind{{display:inline-block;background:#27272a;border-radius:5px;padding:2px 8px;font-size:12px;margin-right:8px}}.platform{{color:#a1a1aa;font-size:14px}}.providers{{font-size:13px;color:#a1a1aa;margin-top:5px}}.trailer{{display:inline-block;padding:8px 13px;border-radius:8px;background:#27272a;text-decoration:none}}.note{{color:#a1a1aa;font-size:13px;margin-top:26px}}.related{{border:1px solid #27272a;border-radius:12px;padding:4px 18px 14px;margin:20px 0;background:#18181b}}.related li{{padding:8px 0}}.back{{display:inline-block;margin-top:24px;text-decoration:none}}@media(max-width:600px){{.hero{{gap:14px}}.poster{{width:118px}}}}
+*{{box-sizing:border-box}}body{{margin:0;background:#09090b;color:#e4e4e7;font:16px/1.65 system-ui,-apple-system,Segoe UI,sans-serif}}main{{max-width:980px;margin:0 auto;padding:28px 20px 60px}}a{{color:#7dd3fc}}.crumb{{font-size:14px;color:#a1a1aa;margin-bottom:24px}}.crumb a{{color:#a1a1aa}}h1{{font-size:clamp(28px,5vw,44px);line-height:1.12;margin:0 0 12px}}h2{{font-size:22px;margin:28px 0 12px}}.intro{{color:#d4d4d8;max-width:760px}}.release-intro{{color:#d4d4d8;max-width:760px;margin:0 0 18px}}.hero{{display:flex;gap:24px;align-items:flex-start;margin:22px 0 30px}}.poster{{width:190px;max-width:36%;height:auto;border-radius:12px;background:#27272a}}.details{{flex:1;min-width:0}}.genres{{color:#a1a1aa;font-size:14px}}.region{{border:1px solid #27272a;border-radius:12px;padding:4px 18px 14px;margin:16px 0;background:#18181b}}ul{{list-style:none;padding:0;margin:0}}li{{padding:14px 0;border-bottom:1px solid #27272a}}li:last-child{{border:0}}time{{font-weight:750;margin-right:10px}}.kind{{display:inline-block;background:#27272a;border-radius:5px;padding:2px 8px;font-size:12px;margin-right:8px}}.platform{{color:#a1a1aa;font-size:14px}}.providers{{font-size:13px;color:#a1a1aa;margin-top:5px}}.trailer{{display:inline-block;padding:8px 13px;border-radius:8px;background:#27272a;text-decoration:none}}.note{{color:#a1a1aa;font-size:13px;margin-top:26px}}.related{{border:1px solid #27272a;border-radius:12px;padding:4px 18px 14px;margin:20px 0;background:#18181b}}.related li{{padding:8px 0}}.back{{display:inline-block;margin-top:24px;text-decoration:none}}@media(max-width:600px){{.hero{{gap:14px}}.poster{{width:118px}}}}
 </style>
 </head>
 <body><main>
-<nav class="crumb"><a href="/">Home</a> / <a href="{guide_route}">{esc(guide_name)}</a> / {esc(title)}</nav>
+<nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="{guide_route}">{esc(guide_name)}</a> / {esc(title)}</nav>
 <h1>{esc(title)} release dates</h1>
 <div class="hero">{poster_html}<div class="details"><p class="intro">{esc(overview)}</p>
 {genres_html}
 {trailer_html}</div></div>
+<p class="release-intro">{esc(release_intro)}</p>
 <h2>{("Movie" if media_type == "movie" else "TV series")} release dates in the US and UK</h2>
 {rows_html}
 {guides_html}

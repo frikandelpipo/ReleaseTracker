@@ -690,6 +690,10 @@ jobs:
               entity_schema = next((item for item in schemas if item.get('@type') == expected_type), None)
               breadcrumb_schema = next((item for item in schemas if item.get('@type') == 'BreadcrumbList'), None)
               assert entity_schema and entity_schema.get('url') == canonical_match.group(1), f'Missing or incorrect {expected_type} schema: {page}'
+              assert entity_schema.get('mainEntityOfPage', {}).get('@id') == canonical_match.group(1), f'Missing mainEntityOfPage: {page}'
+              assert entity_schema.get('dateModified'), f'Missing dateModified: {page}'
+              assert 'aria-label="Breadcrumb"' in content, f'Missing accessible breadcrumb label: {page}'
+              assert 'class="release-intro"' in content, f'Missing unique release intro: {page}'
               assert breadcrumb_schema, f'Missing BreadcrumbList schema: {page}'
               breadcrumb_items = breadcrumb_schema.get('itemListElement', [])
               assert len(breadcrumb_items) == 3, f'Incorrect breadcrumb depth: {page}'
