@@ -225,7 +225,7 @@ def page_for(key, items, all_titles):
             )
         rows.append("</ul></section>")
 
-    poster_html = f'<img class="poster" src="{esc(poster)}" alt="Poster for {esc(title)}" width="342" height="513">' if poster else ""
+    poster_html = f'<img class="poster" src="{esc(poster)}" alt="Poster for {esc(title)}" width="342" height="513" fetchpriority="high" decoding="async">' if poster else ""
     trailer_html = f'<p><a class="trailer" href="https://www.youtube.com/watch?v={quote(trailer_key)}" rel="nofollow">Watch the trailer</a></p>' if re.fullmatch(r"[A-Za-z0-9_-]{6,20}", trailer_key) else ""
     guide_route = "/upcoming-movies" if media_type == "movie" else "/upcoming-tv-series"
     guide_name = "Upcoming movies" if media_type == "movie" else "Upcoming TV series"
@@ -263,6 +263,7 @@ def page_for(key, items, all_titles):
 {og_image_html}
 {twitter_image_html}
 <link rel="icon" href="/favicon.png">
+<link rel="preconnect" href="https://image.tmdb.org" crossorigin>
 <script type="application/ld+json">{schema_json}</script>
 <script type="application/ld+json">{breadcrumb_json}</script>
 <style>
