@@ -6,6 +6,7 @@ on:
       - main
     paths:
       - "worker.js"
+      - "wrangler.jsonc"
       - "_redirects"
       - ".github/workflows/seo-live-redirect-check.yml"
   workflow_dispatch:
