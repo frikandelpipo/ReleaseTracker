@@ -153,8 +153,12 @@
     @media (max-width: 767px) {
       .rt-release-featured > div:nth-child(2) { padding: 11px !important; }
       .rt-release-featured h3 { font-size: 18px !important; }
+      /* Keep mobile Hot section headings clean; category chips are desktop-only. */
+      #hot-movies-week > div:first-child > div:first-child > div:first-child > span,
+      #hot-shows-week > div:first-child > div:first-child > div:first-child > span,
+      #hot-vod-week > div:first-child > div:first-child > div:first-child > span { display: none !important; }
       .rt-release-grid-card { padding: 9px !important; }
-      .rt-release-grid-card > div:first-child { max-width: 96px; min-width: 64px; }
+      .rt-release-grid-card > div:first-child { width: 42% !important; max-width: 120px !important; min-width: 78px !important; }
       .rt-release-grid-card h4, .rt-release-grid-card h3 { font-size: 16px !important; }
     }
     @media (prefers-reduced-motion: reduce) {
