@@ -629,6 +629,21 @@ jobs:
           root = ET.parse('sitemap.xml').getroot()
           urls = [node.text for node in root.findall('s:url/s:loc', ns)]
           assert len(urls) == len(set(urls)), 'Duplicate sitemap URLs found'
+          landing_pages = {
+              'index.html': 'https://releasestracker.com/',
+              'upcoming-movies.html': 'https://releasestracker.com/upcoming-movies',
+              'movie-release-calendar.html': 'https://releasestracker.com/movie-release-calendar',
+              'new-movies-this-week.html': 'https://releasestracker.com/new-movies-this-week',
+              'upcoming-tv-series.html': 'https://releasestracker.com/upcoming-tv-series',
+              'movies-coming-out-this-month.html': 'https://releasestracker.com/movies-coming-out-this-month',
+              'movies-in-theaters-this-week.html': 'https://releasestracker.com/movies-in-theaters-this-week',
+              'where-to-watch.html': 'https://releasestracker.com/where-to-watch',
+          }
+          for filename, canonical in landing_pages.items():
+              content = Path(filename).read_text(encoding='utf-8')
+              assert f'<link rel="canonical" href="{canonical}">' in content, f'Incorrect canonical: {filename}'
+              assert '<title>' in content and '<meta name="description"' in content, f'Missing metadata: {filename}'
+              assert canonical in urls, f'Landing page missing from sitemap: {canonical}'
           for url in urls:
               path = urlparse(url).path
               file_path = Path('index.html') if path in ('', '/') else Path(path.lstrip('/') + '.html')
