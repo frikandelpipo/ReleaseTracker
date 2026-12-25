@@ -188,6 +188,16 @@
       .rt-release-grid-card h4, .rt-release-grid-card h3 { font-size: 16px !important; }
       .rt-release-grid-card .rt-release-synopsis { display: -webkit-box; min-width: 0; width: 100%; line-height: 1.4 !important; overflow-wrap: anywhere; }
       .rt-release-grid-card .rt-release-type-badge { flex: 0 0 auto !important; white-space: nowrap !important; max-width: 52%; }
+      /* Mobile-only #1 hero refinement: restore synopsis and rebalance poster/text columns. */
+      .rt-release-featured > div:first-child { flex-basis: 42% !important; width: 42% !important; max-width: 164px !important; padding: 3px !important; }
+      .rt-release-featured > div:first-child > div { inset: 4px !important; }
+      .rt-release-featured .rt-hero-synopsis { display: -webkit-box !important; min-width: 0; max-width: 100%; margin-top: 2px; font-size: 12px !important; line-height: 1.4 !important; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; overflow-wrap: anywhere; }
+      .rt-release-featured > div:nth-child(2) { min-width: 0 !important; overflow-x: hidden !important; }
+      .rt-release-featured .rt-hero-title-row,
+      .rt-release-featured .rt-hero-meta,
+      .rt-release-featured .rt-hero-actions { min-width: 0; max-width: 100%; }
+      .rt-release-featured .rt-hero-meta > * { flex: 0 1 auto; min-width: 0; overflow-wrap: anywhere; }
+      .rt-release-featured .rt-hero-actions > * { max-width: 100%; }
       /* Mobile-only #1 hero sizing and favorite placement. Smaller cards remain untouched. */
       .rt-release-featured { min-height: 300px !important; align-items: center !important; }
       .rt-release-featured > div:first-child { flex: 0 0 42% !important; width: 42% !important; max-width: 156px !important; min-width: 112px !important; height: auto !important; aspect-ratio: 2 / 3 !important; align-self: center !important; }
@@ -1808,6 +1818,7 @@
       const isFav = favorites.has(getFavKey(item));
       const hot = getHotBadge(item);
       const likes = getLikeCount(item);
+      const heroSynopsis = String(getDisplayOverview(item) || "").trim();
 
       const card = document.createElement("article");
       card.className = "group relative flex h-full min-h-0 flex-row overflow-hidden rounded-xl sm:rounded-2xl border border-amber-300/70 bg-gradient-to-br from-[#292313] via-[#171a27] to-[#0d1018] shadow-[0_0_0_1px_rgba(251,191,36,0.18),0_0_28px_rgba(245,158,11,0.16)] transition hover:border-amber-200 hover:shadow-[0_0_0_1px_rgba(251,191,36,0.28),0_0_36px_rgba(245,158,11,0.24)] cursor-pointer";
@@ -1831,7 +1842,7 @@
             </div>
             ${item.episode_info ? `<p class="text-[10px] font-semibold text-purple-300 line-clamp-1">${escapeHtml(item.episode_info)}</p>` : ""}
             ${renderMultiReleaseBar(item)}
-            ${item.overview ? `<p class="hidden sm:block text-[11px] leading-snug text-zinc-400 line-clamp-2">${escapeHtml(getDisplayOverview(item))}</p>` : ""}
+            ${heroSynopsis ? `<p class="rt-hero-synopsis hidden sm:block text-[11px] leading-snug text-zinc-400 line-clamp-2">${escapeHtml(heroSynopsis)}</p>` : ""}
           </div>
           <div class="mt-auto min-w-0 space-y-2">
             <div class="rt-hero-meta flex flex-wrap items-center gap-1 text-[9px] leading-tight">
@@ -1849,10 +1860,10 @@
       </article>
       `;
 
-      card.querySelector(".fav-btn").addEventListener("click", (e) => {
+      card.querySelectorAll(".fav-btn").forEach(button => button.addEventListener("click", (e) => {
         e.stopPropagation();
         toggleFavorite(item);
-      });
+      }));
       card.querySelector(".amazon-affiliate-link")?.addEventListener("click", () => {
         trackAmazonClick(item, item.release_region || currentRegion, item.platform);
       });
