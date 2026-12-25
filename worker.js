@@ -3,8 +3,12 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
 
-    // Consolidate the www hostname onto the canonical non-www HTTPS host.
-    if (url.hostname.toLowerCase() === "www.releasestracker.com") {
+    // Consolidate www and plain HTTP requests onto the canonical HTTPS host.
+    const hostname = url.hostname.toLowerCase();
+    if (
+      hostname === "www.releasestracker.com" ||
+      (hostname === "releasestracker.com" && url.protocol === "http:")
+    ) {
       url.hostname = "releasestracker.com";
       url.protocol = "https:";
       return Response.redirect(url.toString(), 301);
