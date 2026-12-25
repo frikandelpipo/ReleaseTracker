@@ -621,6 +621,7 @@ jobs:
       - name: Validate generated SEO pages and sitemap
         run: |
           python - << 'PY'
+          import re
           import xml.etree.ElementTree as ET
           from pathlib import Path
           from urllib.parse import urlparse
@@ -641,7 +642,8 @@ jobs:
           }
           for filename, canonical in landing_pages.items():
               content = Path(filename).read_text(encoding='utf-8')
-              assert f'<link rel="canonical" href="{canonical}">' in content, f'Incorrect canonical: {filename}'
+              canonical_tag = re.search(r'<link\\b[^>]*rel=["\\']canonical["\\'][^>]*>', content, re.IGNORECASE)
+              assert canonical_tag and canonical in canonical_tag.group(0), f'Incorrect canonical: {filename}'
               assert '<title>' in content and '<meta name="description"' in content, f'Missing metadata: {filename}'
               assert canonical in urls, f'Landing page missing from sitemap: {canonical}'
           for url in urls:
