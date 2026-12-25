@@ -13,8 +13,8 @@
         "Family",
         "Animation"
       ],
-      "rating": 8.067,
-      "popularity": 36.0821,
+      "rating": 8.064,
+      "popularity": 36.371,
       "overview": "After Acme products fail him one too many times in his dogged pursuit of the Roadrunner, Wile E. Coyote decides to hire a billboard lawyer to sue the Acme Corporation.",
       "localized": {
         "en": {
@@ -474,7 +474,7 @@
         "Science Fiction"
       ],
       "rating": 7.462,
-      "popularity": 31.1961,
+      "popularity": 33.4174,
       "overview": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
       "localized": {
         "en": {
@@ -631,8 +631,8 @@
         "Mystery",
         "Thriller"
       ],
-      "rating": 6.946,
-      "popularity": 28.4792,
+      "rating": 6.937,
+      "popularity": 29.6947,
       "overview": "Lowen Ashleigh, hired to ghostwrite for best-selling author Verity Crawford, uncovers Verity's autobiographical notes, and becomes involved in what may prove to be a lethal conspiracy.",
       "localized": {
         "en": {
@@ -774,173 +774,6 @@
             "provider_name": "Apple TV Store",
             "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
             "display_priority": 14,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 7,
-            "provider_name": "Fandango At Home",
-            "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
-            "display_priority": 44,
-            "affiliate_url": null
-          }
-        ],
-        "free": []
-      }
-    },
-    {
-      "tmdb_id": 1291595,
-      "media_type": "movie",
-      "date": "2026-10-06",
-      "title": "Insidious: Out of the Further",
-      "type": "VOD",
-      "platform": "Netflix",
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "rating": 7.605,
-      "popularity": 28.247,
-      "overview": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
-      "localized": {
-        "en": {
-          "title": "Insidious: Out of the Further",
-          "overview": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
-          "genres": [
-            "Horror",
-            "Thriller"
-          ]
-        },
-        "nl": {
-          "title": "Insidious: Out of the Further",
-          "overview": "Gemma, een jonge moeder die haar dochter opvoedt in het huis waar ze zelf is opgegroeid, ontdekt dat ze naar De Verdere Wereld kan reizen, waar ze de gave bezit om de wezens die daar leven terug te brengen naar de echte wereld.",
-          "genres": [
-            "Horror",
-            "Thriller"
-          ]
-        },
-        "de": {
-          "title": "Insidious: Out of the Further",
-          "overview": "Eine junge Mutter zieht ihre Tochter in dem Haus groß, in dem sie selbst aufgewachsen ist. Dort entdeckt sie, dass sie das Ewigreich betreten kann – die geheimnisvolle Welt der verlorenen Seelen aus dem Insidious-Universum. Als eine böse Macht Jagd auf sie macht, entdeckt sie eine besondere Fähigkeit: Sie kann nicht nur ins Ewigreich reisen, sondern auch dessen Dämonen in die reale Welt zurückbringen. Schon bald erkennen die dunklen Wesen ihre Macht und machen die Welt der Lebenden zu ihrem Spielplatz.",
-          "genres": [
-            "Horror",
-            "Thriller"
-          ]
-        },
-        "es": {
-          "title": "Insidious: Fuera del más allá",
-          "overview": "La saga de terror vuelve a sus raíces sobrenaturales. Una nueva protagonista se enfrenta a misteriosas apariciones que van mucho más allá de los fenómenos de embrujamiento clásicos. El mal encuentra nuevos caminos en la realidad. Un trío de acechadores se infiltra en un tranquilo suburbio obligando a una nueva familia a entrar en el plano astral, donde descubren una aterradora verdad: el Más Allá está sangrando en el mundo real",
-          "genres": [
-            "Terror",
-            "Suspense"
-          ]
-        },
-        "fr": {
-          "title": "Insidious : L'Invasion du Lointain",
-          "overview": "Gemma, une jeune mère élève sa fille dans la maison de son enfance. Elle découvre qu'elle peut voyager dans le Lointain, ce royaume purgatoire des âmes perdues au cœur de l'univers d'Insidious. Lorsqu'une entité malveillante s'en prend à elle, Gemma révèle un pouvoir qui change tout : elle ne se contente pas d'entrer dans le Lointain, elle peut ramener dans le monde réel ce qui s'y trouve. Une fois que les démons prennent conscience de son pouvoir, notre monde devient alors leur terrain de jeu.",
-          "genres": [
-            "Horreur",
-            "Thriller"
-          ]
-        }
-      },
-      "poster": "https://image.tmdb.org/t/p/w342/8cT4UySP5VmojUyntoBhkQlfxVw.jpg",
-      "trailer_key": "gXjurDkYnEM",
-      "watch_providers": {
-        "watch_url": "https://www.themoviedb.org/movie/1291595-insidious-out-of-the-further/watch?locale=US",
-        "flatrate": [
-          {
-            "provider_id": 8,
-            "provider_name": "Netflix",
-            "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-            "display_priority": 2,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 1796,
-            "provider_name": "Netflix Standard with Ads",
-            "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
-            "display_priority": 156,
-            "affiliate_url": null
-          }
-        ],
-        "rent": [
-          {
-            "provider_id": 10,
-            "provider_name": "Amazon Video",
-            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
-            "display_priority": 13,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 2,
-            "provider_name": "Apple TV Store",
-            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
-            "display_priority": 14,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 3,
-            "provider_name": "Google Play Movies",
-            "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
-            "display_priority": 27,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 192,
-            "provider_name": "YouTube",
-            "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
-            "display_priority": 28,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 7,
-            "provider_name": "Fandango At Home",
-            "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
-            "display_priority": 44,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 331,
-            "provider_name": "FlixFling",
-            "logo_path": "/hkw2s2Su8EyifB9EbbQP64Fj1xA.png",
-            "display_priority": 101,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 538,
-            "provider_name": "Plex",
-            "logo_path": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
-            "display_priority": 131,
-            "affiliate_url": null
-          }
-        ],
-        "buy": [
-          {
-            "provider_id": 10,
-            "provider_name": "Amazon Video",
-            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
-            "display_priority": 13,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 2,
-            "provider_name": "Apple TV Store",
-            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
-            "display_priority": 14,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 3,
-            "provider_name": "Google Play Movies",
-            "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
-            "display_priority": 27,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 192,
-            "provider_name": "YouTube",
-            "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
-            "display_priority": 28,
             "affiliate_url": null
           },
           {
@@ -1382,8 +1215,8 @@
         "Science Fiction",
         "Thriller"
       ],
-      "rating": 7.368,
-      "popularity": 37.9988,
+      "rating": 7.367,
+      "popularity": 39.2749,
       "overview": "A cybersecurity expert becomes a whistleblower after uncovering secrets about aliens, putting him on the run from a corporation. Meanwhile, a meteorologist experiencing strange phenomena joins forces with him to prove there's life beyond our understanding.",
       "localized": {
         "en": {
@@ -1680,8 +1513,8 @@
       "genres": [
         "Horror"
       ],
-      "rating": 6.588,
-      "popularity": 29.5349,
+      "rating": 6.6,
+      "popularity": 29.2229,
       "overview": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
       "localized": {
         "en": {
@@ -2330,8 +2163,8 @@
         "Mystery",
         "Action"
       ],
-      "rating": 7.082,
-      "popularity": 47.9151,
+      "rating": 7.085,
+      "popularity": 49.074,
       "overview": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
       "localized": {
         "en": {
@@ -2446,8 +2279,8 @@
         "Comedy",
         "Thriller"
       ],
-      "rating": 8.047,
-      "popularity": 31.1153,
+      "rating": 8.039,
+      "popularity": 31.9973,
       "overview": "A former soldier is thrown into a brutal race against time when a critical medical delivery makes him and his unlikely partner the targets of a ruthless cartel. As the mission spirals into a deadly manhunt, every detour, delay, and bullet pushes them closer to failure. With betrayal closing in from every side, they must survive the chase and deliver their cargo to save the life of a little girl.",
       "localized": {
         "en": {
@@ -2802,7 +2635,7 @@
         "Thriller"
       ],
       "rating": 8.1,
-      "popularity": 63.5533,
+      "popularity": 63.4759,
       "overview": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
       "localized": {
         "en": {
@@ -3135,8 +2968,8 @@
         "Drama",
         "War"
       ],
-      "rating": 7.765,
-      "popularity": 39.8986,
+      "rating": 7.768,
+      "popularity": 41.9438,
       "overview": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
       "localized": {
         "en": {
@@ -3377,8 +3210,8 @@
         "Action",
         "Fantasy"
       ],
-      "rating": 6.542,
-      "popularity": 38.329,
+      "rating": 6.5,
+      "popularity": 36.754,
       "overview": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
       "localized": {
         "en": {
@@ -3653,8 +3486,8 @@
         "Thriller",
         "Crime"
       ],
-      "rating": 7.094,
-      "popularity": 40.7554,
+      "rating": 7.108,
+      "popularity": 35.6421,
       "overview": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
       "localized": {
         "en": {
@@ -3884,7 +3717,7 @@
         "Documentary"
       ],
       "rating": 8.3,
-      "popularity": 58.2723,
+      "popularity": 60.5925,
       "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
       "localized": {
         "en": {
@@ -3997,8 +3830,8 @@
         "Fantasy",
         "Adventure"
       ],
-      "rating": 8.536,
-      "popularity": 47.1551,
+      "rating": 8.537,
+      "popularity": 49.0486,
       "overview": "A young girl, Chihiro, becomes trapped in a strange new world of spirits. When her parents undergo a mysterious transformation, she must call upon the courage she never knew she had to free her family.",
       "localized": {
         "en": {
@@ -4907,8 +4740,8 @@
         "Thriller",
         "Crime"
       ],
-      "rating": 7.094,
-      "popularity": 40.7554,
+      "rating": 7.108,
+      "popularity": 35.6421,
       "overview": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
       "localized": {
         "en": {
@@ -5234,8 +5067,8 @@
         "Fantasy",
         "Adventure"
       ],
-      "rating": 8.264,
-      "popularity": 62.4138,
+      "rating": 8.265,
+      "popularity": 64.4341,
       "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
       "localized": {
         "en": {
@@ -5501,8 +5334,8 @@
         "Mystery",
         "Thriller"
       ],
-      "rating": 6.946,
-      "popularity": 28.4792,
+      "rating": 6.937,
+      "popularity": 29.6947,
       "overview": "Lowen Ashleigh, hired to ghostwrite for best-selling author Verity Crawford, uncovers Verity's autobiographical notes, and becomes involved in what may prove to be a lethal conspiracy.",
       "localized": {
         "en": {
@@ -6178,8 +6011,8 @@
         "Drama",
         "War"
       ],
-      "rating": 7.765,
-      "popularity": 39.8986,
+      "rating": 7.768,
+      "popularity": 41.9438,
       "overview": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
       "localized": {
         "en": {
@@ -6253,8 +6086,8 @@
         "Drama",
         "Thriller"
       ],
-      "rating": 7.418,
-      "popularity": 25.7906,
+      "rating": 7.419,
+      "popularity": 30.2451,
       "overview": "Los Angeles, 1969. TV star Rick Dalton, a struggling actor specializing in westerns, and stuntman Cliff Booth, his best friend, try to survive in a constantly changing movie industry. Dalton is the neighbor of the young and promising actress and model Sharon Tate, who has just married the prestigious Polish director Roman Polanski…",
       "localized": {
         "en": {
@@ -6680,8 +6513,8 @@
         "Thriller",
         "Crime"
       ],
-      "rating": 7.094,
-      "popularity": 40.7554,
+      "rating": 7.108,
+      "popularity": 35.6421,
       "overview": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
       "localized": {
         "en": {
@@ -6884,8 +6717,8 @@
         "Family",
         "Animation"
       ],
-      "rating": 8.067,
-      "popularity": 36.0821,
+      "rating": 8.064,
+      "popularity": 36.371,
       "overview": "After Acme products fail him one too many times in his dogged pursuit of the Roadrunner, Wile E. Coyote decides to hire a billboard lawyer to sue the Acme Corporation.",
       "localized": {
         "en": {
@@ -7036,7 +6869,7 @@
         "Action"
       ],
       "rating": 8.891,
-      "popularity": 33.9403,
+      "popularity": 34.4453,
       "overview": "Avatar Aang, the world's last Airbender, learns of an ancient power that could save his culture from extinction. With the help of his friends, he embarks on a global quest to find it before it falls into the wrong hands and threatens to upend the peace they sacrificed everything to achieve.",
       "localized": {
         "en": {
@@ -7321,7 +7154,7 @@
         "Thriller"
       ],
       "rating": 7.518,
-      "popularity": 34.5331,
+      "popularity": 34.3806,
       "overview": "After witnessing his billionaire boss' murder and being framed for the crime, Cole Reed boards a cargo ship on a one-man crusade to avenge his boss' death only to discover an international conspiracy.",
       "localized": {
         "en": {
@@ -7483,7 +7316,7 @@
         "War"
       ],
       "rating": 6.7,
-      "popularity": 35.928,
+      "popularity": 34.5168,
       "overview": "A Hungarian doctor's story intertwines with soldiers' sacrificial fight and desperate refugees' escape from a war-torn city.",
       "localized": {
         "en": {
@@ -7712,8 +7545,8 @@
         "Science Fiction",
         "Adventure"
       ],
-      "rating": 7.498,
-      "popularity": 72.0106,
+      "rating": 7.5,
+      "popularity": 73.2377,
       "overview": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
       "localized": {
         "en": {
@@ -7870,8 +7703,8 @@
         "Mystery",
         "Thriller"
       ],
-      "rating": 6.919,
-      "popularity": 33.0031,
+      "rating": 6.917,
+      "popularity": 34.9371,
       "overview": "After a mysterious cosmic event rips Oak Street from suburbia and transports their neighborhood to someplace unknown, the Platt family soon discovers that their very survival depends on them sticking together as they navigate their now unrecognizable surroundings.",
       "localized": {
         "en": {
@@ -8498,8 +8331,8 @@
         "Comedy",
         "Thriller"
       ],
-      "rating": 7.784,
-      "popularity": 28.7723,
+      "rating": 7.827,
+      "popularity": 29.1954,
       "overview": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
       "localized": {
         "en": {
@@ -8579,8 +8412,8 @@
         "Drama",
         "Comedy"
       ],
-      "rating": 7.9,
-      "popularity": 54.7718,
+      "rating": 7.896,
+      "popularity": 54.637,
       "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
       "localized": {
         "en": {
@@ -8915,8 +8748,8 @@
         "Horror",
         "Action"
       ],
-      "rating": 7.654,
-      "popularity": 34.3314,
+      "rating": 7.7,
+      "popularity": 36.8476,
       "overview": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
       "localized": {
         "en": {
@@ -8986,8 +8819,8 @@
         "Drama",
         "History"
       ],
-      "rating": 8.06,
-      "popularity": 77.4236,
+      "rating": 8.078,
+      "popularity": 72.7904,
       "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
       "localized": {
         "en": {
@@ -9227,8 +9060,8 @@
         "Drama",
         "War"
       ],
-      "rating": 7.765,
-      "popularity": 39.8986,
+      "rating": 7.768,
+      "popularity": 41.9438,
       "overview": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
       "localized": {
         "en": {
@@ -9915,7 +9748,7 @@
         "Thriller"
       ],
       "rating": 7.901,
-      "popularity": 48.8105,
+      "popularity": 50.8642,
       "overview": "After a harrowing plane crash, Special Forces officer James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements.",
       "localized": {
         "en": {
@@ -10072,8 +9905,8 @@
       "genres": [
         "Horror"
       ],
-      "rating": 6.588,
-      "popularity": 29.5349,
+      "rating": 6.6,
+      "popularity": 29.2229,
       "overview": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
       "localized": {
         "en": {
@@ -10178,7 +10011,7 @@
         "Thriller"
       ],
       "rating": 8.319,
-      "popularity": 49.7959,
+      "popularity": 49.3087,
       "overview": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
       "localized": {
         "en": {
@@ -10581,7 +10414,7 @@
         "Action"
       ],
       "rating": 8.245,
-      "popularity": 65.5817,
+      "popularity": 63.4255,
       "overview": "After the devastating events of Avengers: Infinity War, the universe is in ruins due to the efforts of the Mad Titan, Thanos. With the help of remaining allies, the Avengers must assemble once more in order to undo Thanos' actions and restore order to the universe once and for all, no matter what consequences may be in store.",
       "localized": {
         "en": {
@@ -10819,8 +10652,8 @@
         "Drama",
         "Comedy"
       ],
-      "rating": 7.9,
-      "popularity": 54.7718,
+      "rating": 7.896,
+      "popularity": 54.637,
       "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
       "localized": {
         "en": {
@@ -11347,8 +11180,8 @@
         "Fantasy",
         "Comedy"
       ],
-      "rating": 7.509,
-      "popularity": 60.6932,
+      "rating": 7.523,
+      "popularity": 65.327,
       "overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
       "localized": {
         "en": {
@@ -11496,7 +11329,7 @@
         "Thriller"
       ],
       "rating": 6.7,
-      "popularity": 31.2312,
+      "popularity": 28.5152,
       "overview": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
       "localized": {
         "en": {
@@ -11645,8 +11478,8 @@
         "Drama",
         "History"
       ],
-      "rating": 8.06,
-      "popularity": 77.4236,
+      "rating": 8.078,
+      "popularity": 72.7904,
       "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
       "localized": {
         "en": {
@@ -11908,8 +11741,8 @@
         "Drama",
         "Thriller"
       ],
-      "rating": 7.067,
-      "popularity": 48.3011,
+      "rating": 7.077,
+      "popularity": 44.3391,
       "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
       "localized": {
         "en": {
@@ -12031,8 +11864,8 @@
         "Mystery",
         "Thriller"
       ],
-      "rating": 6.919,
-      "popularity": 33.0031,
+      "rating": 6.917,
+      "popularity": 34.9371,
       "overview": "After a mysterious cosmic event rips Oak Street from suburbia and transports their neighborhood to someplace unknown, the Platt family soon discovers that their very survival depends on them sticking together as they navigate their now unrecognizable surroundings.",
       "localized": {
         "en": {
@@ -12458,7 +12291,7 @@
         "Thriller"
       ],
       "rating": 8.1,
-      "popularity": 63.5533,
+      "popularity": 63.4759,
       "overview": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
       "localized": {
         "en": {
@@ -12618,8 +12451,8 @@
         "Comedy",
         "Thriller"
       ],
-      "rating": 8.047,
-      "popularity": 31.1153,
+      "rating": 8.039,
+      "popularity": 31.9973,
       "overview": "A former soldier is thrown into a brutal race against time when a critical medical delivery makes him and his unlikely partner the targets of a ruthless cartel. As the mission spirals into a deadly manhunt, every detour, delay, and bullet pushes them closer to failure. With betrayal closing in from every side, they must survive the chase and deliver their cargo to save the life of a little girl.",
       "localized": {
         "en": {
@@ -13241,8 +13074,8 @@
         "Romance",
         "Comedy"
       ],
-      "rating": 6.6,
-      "popularity": 28.6015,
+      "rating": 6.607,
+      "popularity": 28.2995,
       "overview": "When a no-nonsense bodyguard is assigned to protect a charming action star over the holidays, sparks fly, secrets unravel, and Christmas gets a whole lot more complicated.",
       "localized": {
         "en": {
@@ -13485,8 +13318,8 @@
         "Action",
         "Thriller"
       ],
-      "rating": 7.639,
-      "popularity": 31.3718,
+      "rating": 7.6,
+      "popularity": 30.3061,
       "overview": "Set across the temple corridors of Tirupati and Tiruvannamalai, an elite undercover operative infiltrates a sprawling transnational red sanders syndicate. As criminal politics escalate, a covert task force launches Operation Mole to dismantle the cartel from within.",
       "localized": {
         "en": {
@@ -13631,8 +13464,8 @@
         "Drama",
         "History"
       ],
-      "rating": 8.06,
-      "popularity": 77.4236,
+      "rating": 8.078,
+      "popularity": 72.7904,
       "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
       "localized": {
         "en": {
@@ -13889,8 +13722,8 @@
         "Adventure",
         "Fantasy"
       ],
-      "rating": 7.454,
-      "popularity": 28.3642,
+      "rating": 7.5,
+      "popularity": 29.2446,
       "overview": "After being blamed for disrupting the Royal Ball with a stolen magic wand, a misunderstood stepsister accidentally turns her sister into a frog and must team up with Cinderella and an unlikely ally to save the kingdom and rewrite their fairytale ending.",
       "localized": {
         "en": {
@@ -13995,8 +13828,8 @@
         "Adventure",
         "Fantasy"
       ],
-      "rating": 7.454,
-      "popularity": 28.3642,
+      "rating": 7.5,
+      "popularity": 29.2446,
       "overview": "After being blamed for disrupting the Royal Ball with a stolen magic wand, a misunderstood stepsister accidentally turns her sister into a frog and must team up with Cinderella and an unlikely ally to save the kingdom and rewrite their fairytale ending.",
       "localized": {
         "en": {
@@ -14156,173 +13989,6 @@
         "flatrate": [],
         "rent": [],
         "buy": [],
-        "free": []
-      }
-    },
-    {
-      "tmdb_id": 1291595,
-      "media_type": "movie",
-      "date": "2026-11-21",
-      "title": "Insidious: Out of the Further",
-      "type": "VOD",
-      "platform": "Netflix",
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "rating": 7.605,
-      "popularity": 28.247,
-      "overview": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
-      "localized": {
-        "en": {
-          "title": "Insidious: Out of the Further",
-          "overview": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
-          "genres": [
-            "Horror",
-            "Thriller"
-          ]
-        },
-        "nl": {
-          "title": "Insidious: Out of the Further",
-          "overview": "Gemma, een jonge moeder die haar dochter opvoedt in het huis waar ze zelf is opgegroeid, ontdekt dat ze naar De Verdere Wereld kan reizen, waar ze de gave bezit om de wezens die daar leven terug te brengen naar de echte wereld.",
-          "genres": [
-            "Horror",
-            "Thriller"
-          ]
-        },
-        "de": {
-          "title": "Insidious: Out of the Further",
-          "overview": "Eine junge Mutter zieht ihre Tochter in dem Haus groß, in dem sie selbst aufgewachsen ist. Dort entdeckt sie, dass sie das Ewigreich betreten kann – die geheimnisvolle Welt der verlorenen Seelen aus dem Insidious-Universum. Als eine böse Macht Jagd auf sie macht, entdeckt sie eine besondere Fähigkeit: Sie kann nicht nur ins Ewigreich reisen, sondern auch dessen Dämonen in die reale Welt zurückbringen. Schon bald erkennen die dunklen Wesen ihre Macht und machen die Welt der Lebenden zu ihrem Spielplatz.",
-          "genres": [
-            "Horror",
-            "Thriller"
-          ]
-        },
-        "es": {
-          "title": "Insidious: Fuera del más allá",
-          "overview": "La saga de terror vuelve a sus raíces sobrenaturales. Una nueva protagonista se enfrenta a misteriosas apariciones que van mucho más allá de los fenómenos de embrujamiento clásicos. El mal encuentra nuevos caminos en la realidad. Un trío de acechadores se infiltra en un tranquilo suburbio obligando a una nueva familia a entrar en el plano astral, donde descubren una aterradora verdad: el Más Allá está sangrando en el mundo real",
-          "genres": [
-            "Terror",
-            "Suspense"
-          ]
-        },
-        "fr": {
-          "title": "Insidious : L'Invasion du Lointain",
-          "overview": "Gemma, une jeune mère élève sa fille dans la maison de son enfance. Elle découvre qu'elle peut voyager dans le Lointain, ce royaume purgatoire des âmes perdues au cœur de l'univers d'Insidious. Lorsqu'une entité malveillante s'en prend à elle, Gemma révèle un pouvoir qui change tout : elle ne se contente pas d'entrer dans le Lointain, elle peut ramener dans le monde réel ce qui s'y trouve. Une fois que les démons prennent conscience de son pouvoir, notre monde devient alors leur terrain de jeu.",
-          "genres": [
-            "Horreur",
-            "Thriller"
-          ]
-        }
-      },
-      "poster": "https://image.tmdb.org/t/p/w342/8cT4UySP5VmojUyntoBhkQlfxVw.jpg",
-      "trailer_key": "gXjurDkYnEM",
-      "watch_providers": {
-        "watch_url": "https://www.themoviedb.org/movie/1291595-insidious-out-of-the-further/watch?locale=US",
-        "flatrate": [
-          {
-            "provider_id": 8,
-            "provider_name": "Netflix",
-            "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-            "display_priority": 2,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 1796,
-            "provider_name": "Netflix Standard with Ads",
-            "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
-            "display_priority": 156,
-            "affiliate_url": null
-          }
-        ],
-        "rent": [
-          {
-            "provider_id": 10,
-            "provider_name": "Amazon Video",
-            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
-            "display_priority": 13,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 2,
-            "provider_name": "Apple TV Store",
-            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
-            "display_priority": 14,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 3,
-            "provider_name": "Google Play Movies",
-            "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
-            "display_priority": 27,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 192,
-            "provider_name": "YouTube",
-            "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
-            "display_priority": 28,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 7,
-            "provider_name": "Fandango At Home",
-            "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
-            "display_priority": 44,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 331,
-            "provider_name": "FlixFling",
-            "logo_path": "/hkw2s2Su8EyifB9EbbQP64Fj1xA.png",
-            "display_priority": 101,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 538,
-            "provider_name": "Plex",
-            "logo_path": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
-            "display_priority": 131,
-            "affiliate_url": null
-          }
-        ],
-        "buy": [
-          {
-            "provider_id": 10,
-            "provider_name": "Amazon Video",
-            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
-            "display_priority": 13,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 2,
-            "provider_name": "Apple TV Store",
-            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
-            "display_priority": 14,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 3,
-            "provider_name": "Google Play Movies",
-            "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
-            "display_priority": 27,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 192,
-            "provider_name": "YouTube",
-            "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
-            "display_priority": 28,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 7,
-            "provider_name": "Fandango At Home",
-            "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
-            "display_priority": 44,
-            "affiliate_url": null
-          }
-        ],
         "free": []
       }
     },
@@ -15045,7 +14711,7 @@
         "Documentary"
       ],
       "rating": 8.3,
-      "popularity": 58.2723,
+      "popularity": 60.5925,
       "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
       "localized": {
         "en": {
@@ -15157,7 +14823,7 @@
         "Romance"
       ],
       "rating": 7.0,
-      "popularity": 30.421,
+      "popularity": 31.665,
       "overview": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
       "localized": {
         "en": {
@@ -15350,7 +15016,7 @@
         "Comedy"
       ],
       "rating": 6.5,
-      "popularity": 36.9796,
+      "popularity": 38.7877,
       "overview": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
       "localized": {
         "en": {
@@ -15431,8 +15097,8 @@
         "Drama",
         "Thriller"
       ],
-      "rating": 7.067,
-      "popularity": 48.3011,
+      "rating": 7.077,
+      "popularity": 44.3391,
       "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
       "localized": {
         "en": {
@@ -15875,8 +15541,8 @@
         "Comedy",
         "Thriller"
       ],
-      "rating": 8.047,
-      "popularity": 31.1153,
+      "rating": 8.039,
+      "popularity": 31.9973,
       "overview": "A former soldier is thrown into a brutal race against time when a critical medical delivery makes him and his unlikely partner the targets of a ruthless cartel. As the mission spirals into a deadly manhunt, every detour, delay, and bullet pushes them closer to failure. With betrayal closing in from every side, they must survive the chase and deliver their cargo to save the life of a little girl.",
       "localized": {
         "en": {
@@ -16242,8 +15908,8 @@
         "Fantasy",
         "Animation"
       ],
-      "rating": 8.137,
-      "popularity": 25.5307,
+      "rating": 8.1,
+      "popularity": 25.7538,
       "overview": "Having thwarted Bowser's previous plot to marry Princess Peach, Mario and Luigi now face a fresh threat in Bowser Jr., who is determined to liberate his father from captivity and restore the family legacy. Alongside companions new and old, the brothers travel across the stars to stop the young heir's crusade.",
       "localized": {
         "en": {
@@ -16419,8 +16085,8 @@
         "Family",
         "Animation"
       ],
-      "rating": 8.067,
-      "popularity": 36.0821,
+      "rating": 8.064,
+      "popularity": 36.371,
       "overview": "After Acme products fail him one too many times in his dogged pursuit of the Roadrunner, Wile E. Coyote decides to hire a billboard lawyer to sue the Acme Corporation.",
       "localized": {
         "en": {
@@ -16558,173 +16224,6 @@
       }
     },
     {
-      "tmdb_id": 1291595,
-      "media_type": "movie",
-      "date": "2026-12-01",
-      "title": "Insidious: Out of the Further",
-      "type": "BLURAY",
-      "platform": "Blu-ray / DVD",
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "rating": 7.605,
-      "popularity": 28.247,
-      "overview": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
-      "localized": {
-        "en": {
-          "title": "Insidious: Out of the Further",
-          "overview": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
-          "genres": [
-            "Horror",
-            "Thriller"
-          ]
-        },
-        "nl": {
-          "title": "Insidious: Out of the Further",
-          "overview": "Gemma, een jonge moeder die haar dochter opvoedt in het huis waar ze zelf is opgegroeid, ontdekt dat ze naar De Verdere Wereld kan reizen, waar ze de gave bezit om de wezens die daar leven terug te brengen naar de echte wereld.",
-          "genres": [
-            "Horror",
-            "Thriller"
-          ]
-        },
-        "de": {
-          "title": "Insidious: Out of the Further",
-          "overview": "Eine junge Mutter zieht ihre Tochter in dem Haus groß, in dem sie selbst aufgewachsen ist. Dort entdeckt sie, dass sie das Ewigreich betreten kann – die geheimnisvolle Welt der verlorenen Seelen aus dem Insidious-Universum. Als eine böse Macht Jagd auf sie macht, entdeckt sie eine besondere Fähigkeit: Sie kann nicht nur ins Ewigreich reisen, sondern auch dessen Dämonen in die reale Welt zurückbringen. Schon bald erkennen die dunklen Wesen ihre Macht und machen die Welt der Lebenden zu ihrem Spielplatz.",
-          "genres": [
-            "Horror",
-            "Thriller"
-          ]
-        },
-        "es": {
-          "title": "Insidious: Fuera del más allá",
-          "overview": "La saga de terror vuelve a sus raíces sobrenaturales. Una nueva protagonista se enfrenta a misteriosas apariciones que van mucho más allá de los fenómenos de embrujamiento clásicos. El mal encuentra nuevos caminos en la realidad. Un trío de acechadores se infiltra en un tranquilo suburbio obligando a una nueva familia a entrar en el plano astral, donde descubren una aterradora verdad: el Más Allá está sangrando en el mundo real",
-          "genres": [
-            "Terror",
-            "Suspense"
-          ]
-        },
-        "fr": {
-          "title": "Insidious : L'Invasion du Lointain",
-          "overview": "Gemma, une jeune mère élève sa fille dans la maison de son enfance. Elle découvre qu'elle peut voyager dans le Lointain, ce royaume purgatoire des âmes perdues au cœur de l'univers d'Insidious. Lorsqu'une entité malveillante s'en prend à elle, Gemma révèle un pouvoir qui change tout : elle ne se contente pas d'entrer dans le Lointain, elle peut ramener dans le monde réel ce qui s'y trouve. Une fois que les démons prennent conscience de son pouvoir, notre monde devient alors leur terrain de jeu.",
-          "genres": [
-            "Horreur",
-            "Thriller"
-          ]
-        }
-      },
-      "poster": "https://image.tmdb.org/t/p/w342/8cT4UySP5VmojUyntoBhkQlfxVw.jpg",
-      "trailer_key": "gXjurDkYnEM",
-      "watch_providers": {
-        "watch_url": "https://www.themoviedb.org/movie/1291595-insidious-out-of-the-further/watch?locale=US",
-        "flatrate": [
-          {
-            "provider_id": 8,
-            "provider_name": "Netflix",
-            "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-            "display_priority": 2,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 1796,
-            "provider_name": "Netflix Standard with Ads",
-            "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
-            "display_priority": 156,
-            "affiliate_url": null
-          }
-        ],
-        "rent": [
-          {
-            "provider_id": 10,
-            "provider_name": "Amazon Video",
-            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
-            "display_priority": 13,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 2,
-            "provider_name": "Apple TV Store",
-            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
-            "display_priority": 14,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 3,
-            "provider_name": "Google Play Movies",
-            "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
-            "display_priority": 27,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 192,
-            "provider_name": "YouTube",
-            "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
-            "display_priority": 28,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 7,
-            "provider_name": "Fandango At Home",
-            "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
-            "display_priority": 44,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 331,
-            "provider_name": "FlixFling",
-            "logo_path": "/hkw2s2Su8EyifB9EbbQP64Fj1xA.png",
-            "display_priority": 101,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 538,
-            "provider_name": "Plex",
-            "logo_path": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
-            "display_priority": 131,
-            "affiliate_url": null
-          }
-        ],
-        "buy": [
-          {
-            "provider_id": 10,
-            "provider_name": "Amazon Video",
-            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
-            "display_priority": 13,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 2,
-            "provider_name": "Apple TV Store",
-            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
-            "display_priority": 14,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 3,
-            "provider_name": "Google Play Movies",
-            "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
-            "display_priority": 27,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 192,
-            "provider_name": "YouTube",
-            "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
-            "display_priority": 28,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 7,
-            "provider_name": "Fandango At Home",
-            "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
-            "display_priority": 44,
-            "affiliate_url": null
-          }
-        ],
-        "free": []
-      }
-    },
-    {
       "tmdb_id": 1288445,
       "media_type": "movie",
       "date": "2026-12-01",
@@ -16736,7 +16235,7 @@
         "Thriller"
       ],
       "rating": 7.518,
-      "popularity": 34.5331,
+      "popularity": 34.3806,
       "overview": "After witnessing his billionaire boss' murder and being framed for the crime, Cole Reed boards a cargo ship on a one-man crusade to avenge his boss' death only to discover an international conspiracy.",
       "localized": {
         "en": {
@@ -16897,8 +16396,8 @@
         "Adventure",
         "Science Fiction"
       ],
-      "rating": 8.342,
-      "popularity": 38.9864,
+      "rating": 8.343,
+      "popularity": 40.5284,
       "overview": "After reuniting with Gwen Stacy, Brooklyn’s full-time, friendly neighborhood Spider-Man is catapulted across the Multiverse, where he encounters the Spider Society, a team of Spider-People charged with protecting the Multiverse's very existence. But when the heroes clash on how to handle a new threat, Miles finds himself pitted against the other Spiders and must set out on his own to save those he loves most.",
       "localized": {
         "en": {
@@ -17102,8 +16601,8 @@
         "Action",
         "Fantasy"
       ],
-      "rating": 6.542,
-      "popularity": 38.329,
+      "rating": 6.5,
+      "popularity": 36.754,
       "overview": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
       "localized": {
         "en": {
@@ -17378,8 +16877,8 @@
         "Mystery",
         "Thriller"
       ],
-      "rating": 6.946,
-      "popularity": 28.4792,
+      "rating": 6.937,
+      "popularity": 29.6947,
       "overview": "Lowen Ashleigh, hired to ghostwrite for best-selling author Verity Crawford, uncovers Verity's autobiographical notes, and becomes involved in what may prove to be a lethal conspiracy.",
       "localized": {
         "en": {
@@ -17748,8 +17247,8 @@
         "Drama",
         "War"
       ],
-      "rating": 7.765,
-      "popularity": 39.8986,
+      "rating": 7.768,
+      "popularity": 41.9438,
       "overview": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
       "localized": {
         "en": {
@@ -17824,8 +17323,8 @@
         "Action",
         "Fantasy"
       ],
-      "rating": 6.527,
-      "popularity": 47.0708,
+      "rating": 6.517,
+      "popularity": 51.8858,
       "overview": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
       "localized": {
         "en": {
@@ -17915,8 +17414,8 @@
         "Comedy",
         "Thriller"
       ],
-      "rating": 7.784,
-      "popularity": 28.7723,
+      "rating": 7.827,
+      "popularity": 29.1954,
       "overview": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
       "localized": {
         "en": {
@@ -18536,8 +18035,8 @@
         "Adventure",
         "Action"
       ],
-      "rating": 5.75,
-      "popularity": 30.9411,
+      "rating": 5.796,
+      "popularity": 28.6244,
       "overview": "After surviving a catastrophic tsunami, Raven is exiled to a remote prison island inhabited by colossal creatures known as Omegas. But when a new terror emerges, she must stop history from repeating itself - even if it costs her freedom.",
       "localized": {
         "en": {
@@ -19103,8 +18602,8 @@
         "Adventure",
         "Drama"
       ],
-      "rating": 9.0,
-      "popularity": 35.5628,
+      "rating": 8.9,
+      "popularity": 35.8061,
       "overview": "Arkham Asylum has been destroyed, and all its inmates have been unleashed upon Gotham City. As Batman races to round up some of his greatest enemies, he is pushed to his physical and mental limits and into a final confrontation with a new threat: the man called Bane!",
       "localized": {
         "en": {
@@ -19543,7 +19042,7 @@
         "Thriller"
       ],
       "rating": 6.7,
-      "popularity": 31.2312,
+      "popularity": 28.5152,
       "overview": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
       "localized": {
         "en": {
@@ -19803,8 +19302,8 @@
         "Fantasy",
         "Adventure"
       ],
-      "rating": 8.264,
-      "popularity": 62.4138,
+      "rating": 8.265,
+      "popularity": 64.4341,
       "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
       "localized": {
         "en": {
@@ -20201,8 +19700,8 @@
       "genres": [
         "Comedy"
       ],
-      "rating": 6.213,
-      "popularity": 63.1311,
+      "rating": 6.2,
+      "popularity": 58.6539,
       "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
       "localized": {
         "en": {
@@ -20278,8 +19777,8 @@
         "Horror",
         "Action"
       ],
-      "rating": 7.654,
-      "popularity": 34.3314,
+      "rating": 7.7,
+      "popularity": 36.8476,
       "overview": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
       "localized": {
         "en": {
@@ -20642,8 +20141,8 @@
         "Adventure",
         "Comedy"
       ],
-      "rating": 8.598,
-      "popularity": 76.7772,
+      "rating": 8.6,
+      "popularity": 81.9256,
       "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
       "localized": {
         "en": {
@@ -21224,7 +20723,7 @@
         "Romance"
       ],
       "rating": 7.099,
-      "popularity": 36.5504,
+      "popularity": 42.1192,
       "overview": "Two women, one American and one British, swap homes at Christmastime following bad breakups. Each woman finds romance with a local man but realizes that the imminent return home may end the relationship.",
       "localized": {
         "en": {
@@ -21391,7 +20890,7 @@
         "Thriller"
       ],
       "rating": 7.8,
-      "popularity": 28.9498,
+      "popularity": 27.437,
       "overview": "A star rises over Bethlehem as Christ is born. But when Herod orders the slaughter of the innocents, Mary and Joseph must protect the child promised to save the world.",
       "localized": {
         "en": {
@@ -21533,8 +21032,8 @@
         "Family",
         "Fantasy"
       ],
-      "rating": 6.731,
-      "popularity": 34.2878,
+      "rating": 6.73,
+      "popularity": 39.8531,
       "overview": "When a doubting young boy takes an extraordinary train ride to the North Pole, he embarks on a journey of self-discovery that shows him that the wonder of life never fades for those who believe.",
       "localized": {
         "en": {
@@ -21732,8 +21231,8 @@
         "Action",
         "Adventure"
       ],
-      "rating": 7.8,
-      "popularity": 51.8228,
+      "rating": 7.809,
+      "popularity": 48.1096,
       "overview": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
       "localized": {
         "en": {
@@ -21826,8 +21325,8 @@
         "Action",
         "Adventure"
       ],
-      "rating": 7.8,
-      "popularity": 51.8228,
+      "rating": 7.809,
+      "popularity": 48.1096,
       "overview": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
       "localized": {
         "en": {
@@ -22043,8 +21542,8 @@
         "Drama",
         "History"
       ],
-      "rating": 8.06,
-      "popularity": 77.4236,
+      "rating": 8.078,
+      "popularity": 72.7904,
       "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
       "localized": {
         "en": {
@@ -22306,8 +21805,8 @@
         "Drama",
         "Thriller"
       ],
-      "rating": 7.067,
-      "popularity": 48.3011,
+      "rating": 7.077,
+      "popularity": 44.3391,
       "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
       "localized": {
         "en": {
@@ -22722,8 +22221,8 @@
         "Thriller",
         "Crime"
       ],
-      "rating": 7.094,
-      "popularity": 40.7554,
+      "rating": 7.108,
+      "popularity": 35.6421,
       "overview": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
       "localized": {
         "en": {
@@ -22837,8 +22336,8 @@
         "Mystery",
         "Thriller"
       ],
-      "rating": 6.946,
-      "popularity": 28.4792,
+      "rating": 6.937,
+      "popularity": 29.6947,
       "overview": "Lowen Ashleigh, hired to ghostwrite for best-selling author Verity Crawford, uncovers Verity's autobiographical notes, and becomes involved in what may prove to be a lethal conspiracy.",
       "localized": {
         "en": {
@@ -23216,8 +22715,8 @@
       "genres": [
         "Drama"
       ],
-      "rating": 7.754,
-      "popularity": 40.6683,
+      "rating": 7.746,
+      "popularity": 36.7507,
       "overview": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpected.",
       "localized": {
         "en": {
@@ -23293,7 +22792,7 @@
         "Drama"
       ],
       "rating": 4.4,
-      "popularity": 46.5242,
+      "popularity": 40.052,
       "overview": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.",
       "localized": {
         "en": {
@@ -23592,8 +23091,8 @@
         "Family",
         "Animation"
       ],
-      "rating": 8.067,
-      "popularity": 36.0821,
+      "rating": 8.064,
+      "popularity": 36.371,
       "overview": "After Acme products fail him one too many times in his dogged pursuit of the Roadrunner, Wile E. Coyote decides to hire a billboard lawyer to sue the Acme Corporation.",
       "localized": {
         "en": {
@@ -23741,7 +23240,7 @@
         "Comedy"
       ],
       "rating": 5.375,
-      "popularity": 25.6462,
+      "popularity": 23.3367,
       "overview": "Amid marital turmoil and a canceled birthday celebration, a couple faces unexpected guests, including a medium, who force everyone's secrets out.",
       "localized": {
         "en": {
@@ -24578,8 +24077,8 @@
         "Drama",
         "Comedy"
       ],
-      "rating": 7.9,
-      "popularity": 54.7718,
+      "rating": 7.896,
+      "popularity": 54.637,
       "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
       "localized": {
         "en": {
@@ -24724,8 +24223,8 @@
         "Mystery",
         "Action"
       ],
-      "rating": 7.082,
-      "popularity": 47.9151,
+      "rating": 7.085,
+      "popularity": 49.074,
       "overview": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
       "localized": {
         "en": {
@@ -25180,7 +24679,7 @@
         "Crime"
       ],
       "rating": 4.0,
-      "popularity": 78.252,
+      "popularity": 139.3166,
       "overview": "When a wife joins forces with her husband's ex-lover, their revenge turns into a messy but moving journey toward friendship and self-acceptance.",
       "localized": {
         "en": {
@@ -25348,8 +24847,8 @@
         "Family",
         "Science Fiction"
       ],
-      "rating": 6.4,
-      "popularity": 42.8164,
+      "rating": 7.0,
+      "popularity": 47.36,
       "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
       "localized": {
         "en": {
@@ -25437,8 +24936,8 @@
         "Mystery",
         "Thriller"
       ],
-      "rating": 6.946,
-      "popularity": 28.4792,
+      "rating": 6.937,
+      "popularity": 29.6947,
       "overview": "Lowen Ashleigh, hired to ghostwrite for best-selling author Verity Crawford, uncovers Verity's autobiographical notes, and becomes involved in what may prove to be a lethal conspiracy.",
       "localized": {
         "en": {
@@ -25605,7 +25104,7 @@
         "Thriller"
       ],
       "rating": 7.901,
-      "popularity": 48.8105,
+      "popularity": 50.8642,
       "overview": "After a harrowing plane crash, Special Forces officer James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements.",
       "localized": {
         "en": {
@@ -25749,6 +25248,78 @@
             "affiliate_url": null
           }
         ],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 1395627,
+      "media_type": "movie",
+      "date": "2026-12-24",
+      "title": "Vrushakarma",
+      "type": "VOD",
+      "platform": "Digital / VOD",
+      "genres": [
+        "Mystery",
+        "Thriller",
+        "Adventure"
+      ],
+      "rating": 6.5,
+      "popularity": 11.9708,
+      "overview": "In a desperate quest to decode ancient cave carvings, a treasure hunter hungry for untold riches, an obsessed archaeologist, and a devoted history student race against time to unravel a prophecy tied to royal lineage and the impending apocalypse, confronting the forces of destiny and evil along the way.",
+      "localized": {
+        "en": {
+          "title": "Vrushakarma",
+          "overview": "In a desperate quest to decode ancient cave carvings, a treasure hunter hungry for untold riches, an obsessed archaeologist, and a devoted history student race against time to unravel a prophecy tied to royal lineage and the impending apocalypse, confronting the forces of destiny and evil along the way.",
+          "genres": [
+            "Mystery",
+            "Thriller",
+            "Adventure"
+          ]
+        },
+        "nl": {
+          "title": "Vrushakarma",
+          "overview": "In a desperate quest to decode ancient cave carvings, a treasure hunter hungry for untold riches, an obsessed archaeologist, and a devoted history student race against time to unravel a prophecy tied to royal lineage and the impending apocalypse, confronting the forces of destiny and evil along the way.",
+          "genres": [
+            "Mysterie",
+            "Thriller",
+            "Avontuur"
+          ]
+        },
+        "de": {
+          "title": "Vrushakarma",
+          "overview": "In a desperate quest to decode ancient cave carvings, a treasure hunter hungry for untold riches, an obsessed archaeologist, and a devoted history student race against time to unravel a prophecy tied to royal lineage and the impending apocalypse, confronting the forces of destiny and evil along the way.",
+          "genres": [
+            "Mystery",
+            "Thriller",
+            "Abenteuer"
+          ]
+        },
+        "es": {
+          "title": "Vrushakarma",
+          "overview": "In a desperate quest to decode ancient cave carvings, a treasure hunter hungry for untold riches, an obsessed archaeologist, and a devoted history student race against time to unravel a prophecy tied to royal lineage and the impending apocalypse, confronting the forces of destiny and evil along the way.",
+          "genres": [
+            "Misterio",
+            "Suspense",
+            "Aventura"
+          ]
+        },
+        "fr": {
+          "title": "Vrushakarma",
+          "overview": "In a desperate quest to decode ancient cave carvings, a treasure hunter hungry for untold riches, an obsessed archaeologist, and a devoted history student race against time to unravel a prophecy tied to royal lineage and the impending apocalypse, confronting the forces of destiny and evil along the way.",
+          "genres": [
+            "Mystère",
+            "Thriller",
+            "Aventure"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/amNYQ0qy5NNn29ZRXdy9RdwIp1G.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
         "free": []
       }
     },
@@ -26144,7 +25715,7 @@
         "Reality"
       ],
       "rating": 7.2,
-      "popularity": 114.1366,
+      "popularity": 106.6554,
       "overview": "It can be a badge of honor to be “single.” “I Live Alone” is a documentary-style South Korean reality series that follows the members of a self-formed club called Rainbow, which is comprised of  celebrities who are single and live alone.",
       "localized": {
         "en": {
@@ -26334,6 +25905,95 @@
       }
     },
     {
+      "tmdb_id": 2912,
+      "media_type": "tv",
+      "date": "2026-12-25",
+      "title": "Jeopardy!",
+      "type": "TV",
+      "platform": "Hulu",
+      "episode_info": "S43E75 — Show #9690",
+      "genres": [
+        "Reality",
+        "Family"
+      ],
+      "rating": 6.9,
+      "popularity": 131.3935,
+      "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
+      "localized": {
+        "en": {
+          "title": "Jeopardy!",
+          "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
+          "genres": [
+            "Reality",
+            "Family"
+          ]
+        },
+        "nl": {
+          "title": "Jeopardy!",
+          "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
+          "genres": [
+            "Reality",
+            "Familie"
+          ]
+        },
+        "de": {
+          "title": "Jeopardy!",
+          "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
+          "genres": [
+            "Reality",
+            "Familie"
+          ]
+        },
+        "es": {
+          "title": "Jeopardy!",
+          "overview": "Jeopardy! es un concurso de televisión estadounidense creado por Merv Griffin. Es un concurso de conocimientos con preguntas sobre numerosos temas como historia, idiomas, literatura, cultura popular, bellas artes, ciencia, geografía, y deportes. Consiste en que uno de los tres concursantes elige uno de los paneles del tablero de juego, el cual, al ser descubierto, revela una pista en forma de respuesta; los concursantes entonces tienen que dar sus respuestas en forma de una pregunta.",
+          "genres": [
+            "Reality",
+            "Familia"
+          ]
+        },
+        "fr": {
+          "title": "Jeopardy!",
+          "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
+          "genres": [
+            "Reality",
+            "Familial"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/11rWvQOEZBouD7wet0sWHwu7NDs.jpg",
+      "trailer_key": "UNiCrolP7hA",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/tv/2912-jeopardy/watch?locale=US",
+        "flatrate": [
+          {
+            "provider_id": 15,
+            "provider_name": "Hulu",
+            "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
+            "display_priority": 11,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2383,
+            "provider_name": "Philo",
+            "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
+            "display_priority": 24,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 387,
+            "provider_name": "Peacock Premium Plus",
+            "logo_path": "/yrEwyMzEKdqAoGhaWUARtIxByol.png",
+            "display_priority": 217,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
       "tmdb_id": 1260649,
       "media_type": "movie",
       "date": "2026-12-25",
@@ -26346,7 +26006,7 @@
         "Fantasy",
         "Action"
       ],
-      "rating": 7.685,
+      "rating": 7.768,
       "popularity": 92.6767,
       "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
       "localized": {
@@ -26605,6 +26265,67 @@
       },
       "poster": "https://image.tmdb.org/t/p/w342/v9xESDLVKXw9CqzbzA7MNWs1ROT.jpg",
       "trailer_key": "JekP9UleNaQ",
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 8892,
+      "media_type": "tv",
+      "date": "2026-12-25",
+      "title": "Pinoy Big Brother",
+      "type": "TV",
+      "platform": "ABS-CBN",
+      "episode_info": "S20E63 — Episode 63",
+      "genres": [
+        "Reality"
+      ],
+      "rating": 5.7,
+      "popularity": 61.2184,
+      "overview": "The Philippine adaptation of the reality game show \"Big Brother\" features Filipino housemates live together, share their stories and build meaningful relationships as they do tasks and challenges supervised by Big Brother. Every week a nomination is done, and the public decides who gets evicted and eventually become the Big Winner of the program.",
+      "localized": {
+        "en": {
+          "title": "Pinoy Big Brother",
+          "overview": "The Philippine adaptation of the reality game show \"Big Brother\" features Filipino housemates live together, share their stories and build meaningful relationships as they do tasks and challenges supervised by Big Brother. Every week a nomination is done, and the public decides who gets evicted and eventually become the Big Winner of the program.",
+          "genres": [
+            "Reality"
+          ]
+        },
+        "nl": {
+          "title": "Pinoy Big Brother",
+          "overview": "The Philippine adaptation of the reality game show \"Big Brother\" features Filipino housemates live together, share their stories and build meaningful relationships as they do tasks and challenges supervised by Big Brother. Every week a nomination is done, and the public decides who gets evicted and eventually become the Big Winner of the program.",
+          "genres": [
+            "Reality"
+          ]
+        },
+        "de": {
+          "title": "Pinoy Big Brother",
+          "overview": "The Philippine adaptation of the reality game show \"Big Brother\" features Filipino housemates live together, share their stories and build meaningful relationships as they do tasks and challenges supervised by Big Brother. Every week a nomination is done, and the public decides who gets evicted and eventually become the Big Winner of the program.",
+          "genres": [
+            "Reality"
+          ]
+        },
+        "es": {
+          "title": "Pinoy Big Brother",
+          "overview": "The Philippine adaptation of the reality game show \"Big Brother\" features Filipino housemates live together, share their stories and build meaningful relationships as they do tasks and challenges supervised by Big Brother. Every week a nomination is done, and the public decides who gets evicted and eventually become the Big Winner of the program.",
+          "genres": [
+            "Reality"
+          ]
+        },
+        "fr": {
+          "title": "Pinoy Big Brother",
+          "overview": "The Philippine adaptation of the reality game show \"Big Brother\" features Filipino housemates live together, share their stories and build meaningful relationships as they do tasks and challenges supervised by Big Brother. Every week a nomination is done, and the public decides who gets evicted and eventually become the Big Winner of the program.",
+          "genres": [
+            "Reality"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/raFp538E0wmbibtb5tXIyB4H6Sz.jpg",
+      "trailer_key": null,
       "watch_providers": {
         "watch_url": "",
         "flatrate": [],
@@ -26875,8 +26596,8 @@
       "genres": [
         "Horror"
       ],
-      "rating": 7.556,
-      "popularity": 37.659,
+      "rating": 7.6,
+      "popularity": 45.519,
       "overview": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
       "localized": {
         "en": {
@@ -26938,7 +26659,7 @@
         "Reality"
       ],
       "rating": 7.6,
-      "popularity": 85.414,
+      "popularity": 82.6652,
       "overview": "A group of hungry celebrities listen to poppin’ tunes, from recent hits to all-time-favorites, to correctly dictate a part of the lyrics.\n\nThe songs may sound familiar, but the part they must dictate are unclear to the naked ear, as the lyrics are slurred, muffled by strong beats, etc.\n\nIf they get the lyrics right, they get to share exquisite regional dishes. But if they get them wrong, a professional eater gobbles it up instead.",
       "localized": {
         "en": {
@@ -27203,7 +26924,7 @@
         "Reality"
       ],
       "rating": 6.2,
-      "popularity": 96.638,
+      "popularity": 86.1477,
       "overview": "\"Hello, Saturday\" is the rebranding of the popular Chinese show \"Happy Camp\", hosted by He Jiong and with a fixed group of regular celebrity members.\n\nThe program showcases the talent of various stars as well as social topics through creative and diverse content and games. It aims to spread positive energy while keeping up with the current trends and leading youth culture.",
       "localized": {
         "en": {
@@ -27414,7 +27135,7 @@
         "Crime"
       ],
       "rating": 6.2,
-      "popularity": 106.846,
+      "popularity": 103.9481,
       "overview": "Tatort is a long-running German/Austrian/Swiss crime television series set in various parts of these countries. The show is broadcast on the channels of ARD in Germany, ORF in Austria and SF1 in Switzerland.",
       "localized": {
         "en": {
@@ -27579,8 +27300,8 @@
         "Drama",
         "Mystery"
       ],
-      "rating": 8.6,
-      "popularity": 144.7857,
+      "rating": 8.56,
+      "popularity": 130.4399,
       "overview": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
       "localized": {
         "en": {
@@ -28411,7 +28132,7 @@
         "Reality"
       ],
       "rating": 6.7,
-      "popularity": 193.2263,
+      "popularity": 168.9438,
       "overview": "A regularly scheduled, live, year-round program featuring some of the biggest WWE Superstars.",
       "localized": {
         "en": {
@@ -28627,7 +28348,7 @@
         "Crime"
       ],
       "rating": 7.185,
-      "popularity": 108.1096,
+      "popularity": 112.6575,
       "overview": "A detective turned restaurant inspector in Southern Florida is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
       "localized": {
         "en": {
@@ -28776,7 +28497,7 @@
         "Science Fiction"
       ],
       "rating": 7.462,
-      "popularity": 31.1961,
+      "popularity": 33.4174,
       "overview": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
       "localized": {
         "en": {
@@ -28846,8 +28567,8 @@
         "Fantasy",
         "Comedy"
       ],
-      "rating": 7.509,
-      "popularity": 60.6932,
+      "rating": 7.523,
+      "popularity": 65.327,
       "overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
       "localized": {
         "en": {
@@ -28974,7 +28695,7 @@
         "Romance"
       ],
       "rating": 7.0,
-      "popularity": 30.421,
+      "popularity": 31.665,
       "overview": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
       "localized": {
         "en": {
@@ -29119,8 +28840,8 @@
       "genres": [
         "Horror"
       ],
-      "rating": 6.588,
-      "popularity": 29.5349,
+      "rating": 6.6,
+      "popularity": 29.2229,
       "overview": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
       "localized": {
         "en": {
@@ -29225,8 +28946,8 @@
         "Science Fiction",
         "Adventure"
       ],
-      "rating": 7.498,
-      "popularity": 72.0106,
+      "rating": 7.5,
+      "popularity": 73.2377,
       "overview": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
       "localized": {
         "en": {
@@ -29819,6 +29540,79 @@
             "affiliate_url": null
           }
         ]
+      }
+    },
+    {
+      "tmdb_id": 121651,
+      "media_type": "tv",
+      "date": "2026-12-29",
+      "title": "World Wonder Ring Stardom",
+      "type": "TV",
+      "platform": "Nippon TV",
+      "episode_info": "S16E118 — Stardom Dream Queendom 2026",
+      "genres": [
+        "Action & Adventure",
+        "Drama",
+        "Comedy"
+      ],
+      "rating": 8.8,
+      "popularity": 63.228,
+      "overview": "Stardom World is the VOD network for World Wonder Ring Stardom. WWR Stardom is a Japanese women's promotion started in 2011 featuring matches of many varieties including high speed octane action, long brutal brawls, and even costume battle royals. In 2019, the promotion was acquired by Bushiroad and has since become one of the top wrestling promotions in Japan.",
+      "localized": {
+        "en": {
+          "title": "World Wonder Ring Stardom",
+          "overview": "Stardom World is the VOD network for World Wonder Ring Stardom. WWR Stardom is a Japanese women's promotion started in 2011 featuring matches of many varieties including high speed octane action, long brutal brawls, and even costume battle royals. In 2019, the promotion was acquired by Bushiroad and has since become one of the top wrestling promotions in Japan.",
+          "genres": [
+            "Action & Adventure",
+            "Drama",
+            "Comedy"
+          ]
+        },
+        "nl": {
+          "title": "World Wonder Ring Stardom",
+          "overview": "Stardom World is the VOD network for World Wonder Ring Stardom. WWR Stardom is a Japanese women's promotion started in 2011 featuring matches of many varieties including high speed octane action, long brutal brawls, and even costume battle royals. In 2019, the promotion was acquired by Bushiroad and has since become one of the top wrestling promotions in Japan.",
+          "genres": [
+            "Action & Adventure",
+            "Drama",
+            "Komedie"
+          ]
+        },
+        "de": {
+          "title": "World Wonder Ring Stardom",
+          "overview": "Stardom World is the VOD network for World Wonder Ring Stardom. WWR Stardom is a Japanese women's promotion started in 2011 featuring matches of many varieties including high speed octane action, long brutal brawls, and even costume battle royals. In 2019, the promotion was acquired by Bushiroad and has since become one of the top wrestling promotions in Japan.",
+          "genres": [
+            "Action & Adventure",
+            "Drama",
+            "Komödie"
+          ]
+        },
+        "es": {
+          "title": "World Wonder Ring Stardom",
+          "overview": "Stardom World is the VOD network for World Wonder Ring Stardom. WWR Stardom is a Japanese women's promotion started in 2011 featuring matches of many varieties including high speed octane action, long brutal brawls, and even costume battle royals. In 2019, the promotion was acquired by Bushiroad and has since become one of the top wrestling promotions in Japan.",
+          "genres": [
+            "Action & Adventure",
+            "Drama",
+            "Comedia"
+          ]
+        },
+        "fr": {
+          "title": "World Wonder Ring Stardom",
+          "overview": "Stardom World is the VOD network for World Wonder Ring Stardom. WWR Stardom is a Japanese women's promotion started in 2011 featuring matches of many varieties including high speed octane action, long brutal brawls, and even costume battle royals. In 2019, the promotion was acquired by Bushiroad and has since become one of the top wrestling promotions in Japan.",
+          "genres": [
+            "Action & Adventure",
+            "Drame",
+            "Comédie"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/liGgY9uimx9jmv89x49jHtb8Ndl.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
       }
     },
     {
@@ -31056,7 +30850,7 @@
         "Drama"
       ],
       "rating": 8.4,
-      "popularity": 87.4898,
+      "popularity": 81.6603,
       "overview": "A riveting police drama about the men and women of the Chicago Police Department's District 21 who put it all on the line to serve and protect their community. District 21 is made up of two distinctly different groups: the uniformed cops who patrol the beat and go head-to-head with the city's street crimes and the Intelligence Unit that combats the city's major offenses - organized crime, drug trafficking, high profile murders and beyond.",
       "localized": {
         "en": {
@@ -31210,8 +31004,8 @@
         "Drama",
         "Comedy"
       ],
-      "rating": 8.5,
-      "popularity": 172.191,
+      "rating": 8.528,
+      "popularity": 176.3663,
       "overview": "Starting over isn't easy, especially for small-town guy John Nolan who, after a life-altering incident, is pursuing his dream of being an LAPD officer. As the force's oldest rookie, he's met with skepticism from some higher-ups who see him as just a walking midlife crisis.",
       "localized": {
         "en": {
@@ -31328,7 +31122,7 @@
         "Action & Adventure"
       ],
       "rating": 8.2,
-      "popularity": 87.9012,
+      "popularity": 91.0288,
       "overview": "Explore the high-pressure experiences of police officers, paramedics and firefighters who are thrust into the most frightening, shocking and heart-stopping situations. These emergency responders must try to balance saving those who are at their most vulnerable with solving the problems in their own lives.",
       "localized": {
         "en": {
@@ -32979,8 +32773,8 @@
         "Fantasy",
         "Adventure"
       ],
-      "rating": 8.264,
-      "popularity": 62.4138,
+      "rating": 8.265,
+      "popularity": 64.4341,
       "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
       "localized": {
         "en": {
@@ -33941,7 +33735,7 @@
         "Thriller"
       ],
       "rating": 6.7,
-      "popularity": 31.2312,
+      "popularity": 28.5152,
       "overview": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
       "localized": {
         "en": {
@@ -34939,8 +34733,8 @@
         "Mystery",
         "Action"
       ],
-      "rating": 7.082,
-      "popularity": 47.9151,
+      "rating": 7.085,
+      "popularity": 49.074,
       "overview": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
       "localized": {
         "en": {
@@ -35359,7 +35153,7 @@
         "Thriller"
       ],
       "rating": 6.7,
-      "popularity": 31.2312,
+      "popularity": 28.5152,
       "overview": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
       "localized": {
         "en": {
@@ -35855,7 +35649,7 @@
         "Thriller"
       ],
       "rating": 7.901,
-      "popularity": 48.8105,
+      "popularity": 50.8642,
       "overview": "After a harrowing plane crash, Special Forces officer James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements.",
       "localized": {
         "en": {
@@ -36210,7 +36004,7 @@
         "Science Fiction"
       ],
       "rating": 8.2,
-      "popularity": 26.3547,
+      "popularity": 24.7609,
       "overview": "A mysterious story of two magicians whose intense rivalry leads them on a life-long battle for supremacy -- full of obsession, deceit and jealousy with dangerous and deadly consequences.",
       "localized": {
         "en": {
@@ -36922,7 +36716,7 @@
         "Action"
       ],
       "rating": 8.891,
-      "popularity": 33.9403,
+      "popularity": 34.4453,
       "overview": "Avatar Aang, the world's last Airbender, learns of an ancient power that could save his culture from extinction. With the help of his friends, he embarks on a global quest to find it before it falls into the wrong hands and threatens to upend the peace they sacrificed everything to achieve.",
       "localized": {
         "en": {
@@ -37134,8 +36928,8 @@
         "Action",
         "Fantasy"
       ],
-      "rating": 6.542,
-      "popularity": 38.329,
+      "rating": 6.5,
+      "popularity": 36.754,
       "overview": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
       "localized": {
         "en": {
@@ -37985,7 +37779,7 @@
         "Science Fiction"
       ],
       "rating": 8.206,
-      "popularity": 34.1832,
+      "popularity": 34.2185,
       "overview": "Princess Leia is captured and held hostage by the evil Imperial forces in their effort to take over the galactic Empire. Venturesome Luke Skywalker and dashing captain Han Solo team together with the loveable robot duo R2-D2 and C-3PO to rescue the beautiful princess and restore peace and justice in the Empire.",
       "localized": {
         "en": {
@@ -38247,7 +38041,7 @@
         "Comedy"
       ],
       "rating": 7.027,
-      "popularity": 152.3213,
+      "popularity": 144.4485,
       "overview": "The series focuses on an eccentric motley crew that is the Smith family and their three housemates: Father, husband, and breadwinner Stan Smith; his better half housewife, Francine Smith; their college-aged daughter, Hayley Smith; and their high-school-aged son, Steve Smith. Outside of the Smith family, there are three additional main characters, including Hayley's boyfriend turned husband, Jeff Fischer; the family's man-in-a-goldfish-body pet, Klaus; and most notably the family's zany alien, Roger, who is \"full of masquerades, brazenness, and shocking antics.\"",
       "localized": {
         "en": {
@@ -39504,7 +39298,7 @@
         "Science Fiction"
       ],
       "rating": 7.462,
-      "popularity": 31.1961,
+      "popularity": 33.4174,
       "overview": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
       "localized": {
         "en": {
@@ -39938,7 +39732,7 @@
         "Fantasy"
       ],
       "rating": 0.0,
-      "popularity": 44.1227,
+      "popularity": 33.8107,
       "overview": "A live-action adaptation of Nintendo's Legend of Zelda video game series.",
       "localized": {
         "en": {
@@ -40421,7 +40215,7 @@
         "Mystery"
       ],
       "rating": 7.5,
-      "popularity": 112.6915,
+      "popularity": 110.647,
       "overview": "Detective Ukyo Sugishita confronts crime on the basis of his own convictions. He has a partner that works for him in the Special Task Unit. For the first 7 seasons, Ukyo’s first partner is Kaoru Kameyama. He is a good-natured, hot-tempered, straightforward and somewhat scattered detective. Beginning in Season 8, Takeru Kanbe replaces Kameyama. Contrary to his predecessor, Takeru is a lanky, cool, conceited and confident detective. From Season 11 to Season 13, Ukyo’s partner is a young detective Toru Kai. Toru is a son of Deputy Director-General of The National Police Agency. But he became a detective by his own effort. And starting with Season 14, Ukyo’s current partner is Wataru Kaburagi, an elite bureaucrat who came to the Metropolitan Police Department on temporary assignment. As the first partner without any career of a police officer, he will face challenging cases together with Ukyo.",
       "localized": {
         "en": {
@@ -40492,7 +40286,7 @@
         "Documentary"
       ],
       "rating": 0.0,
-      "popularity": 88.3658,
+      "popularity": 87.3901,
       "overview": "",
       "localized": {
         "en": {
@@ -40641,8 +40435,8 @@
         "Drama",
         "Mystery"
       ],
-      "rating": 8.296,
-      "popularity": 171.9746,
+      "rating": 8.295,
+      "popularity": 166.4072,
       "overview": "An elite team of FBI profilers analyze the country's most twisted criminal minds, anticipating their next moves before they strike again. The Behavioral Analysis Unit's most experienced agent is David Rossi, a founding member of the BAU who returns to help the team solve new cases.",
       "localized": {
         "en": {
@@ -40815,7 +40609,7 @@
         "Sci-Fi & Fantasy"
       ],
       "rating": 8.5,
-      "popularity": 152.3719,
+      "popularity": 149.8936,
       "overview": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
       "localized": {
         "en": {
@@ -41055,7 +40849,7 @@
         "Comedy"
       ],
       "rating": 7.9,
-      "popularity": 119.2616,
+      "popularity": 109.4356,
       "overview": "The backbone of the \"Državni Posao (Government Job)\" are satirical talks between the three actors, the comments are reminiscent of the \"stand-up\" form. These are short, witty comments and observations on daily life, circumstances, sociopolitical situation, sports, entertainment world, their personal opinions on various topics. The main idea is to present day in a non-existent government company and three employees of thinking about daily events in it, but also about life and society in general. Topics drawn from the daily and weekly press, for various blogs, websites, talk about movies, series, shows - radio and television. The idea is that actors humorously comment on current events, to laugh viewers and encourage them to think about them.",
       "localized": {
         "en": {
@@ -41114,7 +40908,7 @@
       "platform": "Release date not announced",
       "genres": [],
       "rating": 0.0,
-      "popularity": 90.8396,
+      "popularity": 79.5405,
       "overview": "A South Korean radio show created by MBC Radio specially for idols.",
       "localized": {
         "en": {
@@ -41166,7 +40960,7 @@
         "Family"
       ],
       "rating": 7.5,
-      "popularity": 119.4908,
+      "popularity": 94.999,
       "overview": "The program is a weekly music show that features and introduces viewers to the most popular artists in Korea. Every week, they ask viewers to vote and select the most popular song of the week.",
       "localized": {
         "en": {
@@ -41256,7 +41050,7 @@
         "Action & Adventure"
       ],
       "rating": 8.573,
-      "popularity": 89.9447,
+      "popularity": 92.6015,
       "overview": "Yuji Itadori is a boy with tremendous physical strength, though he lives a completely ordinary high school life. One day, to save a classmate who has been attacked by curses, he eats the finger of Ryomen Sukuna, taking the curse into his own soul. From then on, he shares one body with Ryomen Sukuna. Guided by the most powerful of sorcerers, Satoru Gojo, Itadori is admitted to Tokyo Jujutsu High School, an organization that fights the curses... and thus begins the heroic tale of a boy who became a curse to exorcise a curse, a life from which he could never turn back.",
       "localized": {
         "en": {
@@ -41388,95 +41182,6 @@
       }
     },
     {
-      "tmdb_id": 2912,
-      "media_type": "tv",
-      "date": "",
-      "title": "Jeopardy!",
-      "type": "TBA",
-      "tba_category": "TV Series",
-      "platform": "Release date not announced",
-      "genres": [
-        "Reality",
-        "Family"
-      ],
-      "rating": 6.9,
-      "popularity": 151.6661,
-      "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
-      "localized": {
-        "en": {
-          "title": "Jeopardy!",
-          "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
-          "genres": [
-            "Reality",
-            "Family"
-          ]
-        },
-        "nl": {
-          "title": "Jeopardy!",
-          "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
-          "genres": [
-            "Reality",
-            "Familie"
-          ]
-        },
-        "de": {
-          "title": "Jeopardy!",
-          "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
-          "genres": [
-            "Reality",
-            "Familie"
-          ]
-        },
-        "es": {
-          "title": "Jeopardy!",
-          "overview": "Jeopardy! es un concurso de televisión estadounidense creado por Merv Griffin. Es un concurso de conocimientos con preguntas sobre numerosos temas como historia, idiomas, literatura, cultura popular, bellas artes, ciencia, geografía, y deportes. Consiste en que uno de los tres concursantes elige uno de los paneles del tablero de juego, el cual, al ser descubierto, revela una pista en forma de respuesta; los concursantes entonces tienen que dar sus respuestas en forma de una pregunta.",
-          "genres": [
-            "Reality",
-            "Familia"
-          ]
-        },
-        "fr": {
-          "title": "Jeopardy!",
-          "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
-          "genres": [
-            "Reality",
-            "Familial"
-          ]
-        }
-      },
-      "poster": "https://image.tmdb.org/t/p/w342/11rWvQOEZBouD7wet0sWHwu7NDs.jpg",
-      "trailer_key": "UNiCrolP7hA",
-      "watch_providers": {
-        "watch_url": "https://www.themoviedb.org/tv/2912-jeopardy/watch?locale=US",
-        "flatrate": [
-          {
-            "provider_id": 15,
-            "provider_name": "Hulu",
-            "logo_path": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png",
-            "display_priority": 11,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 2383,
-            "provider_name": "Philo",
-            "logo_path": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png",
-            "display_priority": 24,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 387,
-            "provider_name": "Peacock Premium Plus",
-            "logo_path": "/yrEwyMzEKdqAoGhaWUARtIxByol.png",
-            "display_priority": 217,
-            "affiliate_url": null
-          }
-        ],
-        "rent": [],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
       "tmdb_id": 121513,
       "media_type": "tv",
       "date": "",
@@ -41563,7 +41268,7 @@
         "Mystery"
       ],
       "rating": 7.421,
-      "popularity": 162.4212,
+      "popularity": 147.0064,
       "overview": "The peacefulness of the Midsomer community is shattered by violent crimes, suspects are placed under suspicion, and it is up to a veteran DCI and his young sergeant to calmly and diligently eliminate the innocent and ruthlessly pursue the guilty. ",
       "localized": {
         "en": {
@@ -41722,8 +41427,8 @@
         "Animation",
         "Kids"
       ],
-      "rating": 8.069,
-      "popularity": 106.9366,
+      "rating": 8.1,
+      "popularity": 102.6539,
       "overview": "Marinette and Adrien, two Parisian teenagers, are entrusted with powerful jewels in order to transform into superheroes Ladybug and Cat Noir. But neither hero knows the other's true identity — or that they're classmates!",
       "localized": {
         "en": {
@@ -41983,7 +41688,7 @@
         "Reality"
       ],
       "rating": 5.6,
-      "popularity": 113.1559,
+      "popularity": 105.3119,
       "overview": "Competitors are given elaborate masks to wear in order to conceal their identity, thus removing factors such as popularity, career and age that could lead to prejudiced voting. In the first round, a pair of competitors sing the same song, while in the second and third rounds they each sing a solo song. After the First Generation, the winner of the Third Round goes on to challenge the Mask King, and is either eliminated or replaces the previous Mask King through live voting. The identities of the singers are not revealed unless they have been eliminated.",
       "localized": {
         "en": {
@@ -42064,7 +41769,7 @@
       "platform": "Release date not announced",
       "genres": [],
       "rating": 7.538,
-      "popularity": 89.685,
+      "popularity": 78.3276,
       "overview": "Intimate musical performances, recorded live at the desk of All Songs Considered host Bob Boilen.",
       "localized": {
         "en": {
@@ -42115,7 +41820,7 @@
         "Drama"
       ],
       "rating": 8.0,
-      "popularity": 94.8795,
+      "popularity": 78.9224,
       "overview": "New Japan Pro-Wrestling is a Japanese promotion founded by Antonio Inoki in 1972. Owing to its TV program aired on TV Asahi, it is the largest wrestling promotion in Japan and one of the largest in the world.",
       "localized": {
         "en": {
@@ -42262,7 +41967,7 @@
         "Drama"
       ],
       "rating": 4.2,
-      "popularity": 109.2752,
+      "popularity": 102.7075,
       "overview": "Ordinace v růžové zahradě je původní český televizní seriál z lékařského prostředí, který vysílá televize Nova. Seriál se začal vysílat 6. září 2005. Nejprve vyprávěl životní osudy lékařů soukromé gynekologické kliniky, jejich příbuzných a přátel, od 15. ledna 2008 se seriál pod názvem Ordinace v růžové zahradě 2 zaměřuje na prostředí chirurgie, plastické chirurgie a pediatrie. Děj se odehrává ve fiktivní obci Kamenice.",
       "localized": {
         "en": {
@@ -42329,7 +42034,7 @@
         "Kids"
       ],
       "rating": 7.0,
-      "popularity": 109.6447,
+      "popularity": 102.2172,
       "overview": "Marshall, Rocky, Rubble, Zuma and Skye are doing their best to protect the people of their town. Led by Ryder, a tech-savvy 10-year-old boy, each of them is equipped with special equipment and together they help anyone who finds themselves in trouble. No task is too big for them and no puppy is too small.",
       "localized": {
         "en": {
@@ -42541,7 +42246,7 @@
         "Sci-Fi & Fantasy"
       ],
       "rating": 7.887,
-      "popularity": 94.5881,
+      "popularity": 81.3087,
       "overview": "Each day, two kindhearted suburban stepbrothers on summer vacation embark on some grand new project, which annoys their controlling sister, Candace, who tries to bust them. Meanwhile, their pet platypus plots against evil Dr. Doofenshmirtz.",
       "localized": {
         "en": {
@@ -42731,140 +42436,6 @@
       }
     },
     {
-      "tmdb_id": 8892,
-      "media_type": "tv",
-      "date": "",
-      "title": "Pinoy Big Brother",
-      "type": "TBA",
-      "tba_category": "TV Series",
-      "platform": "Release date not announced",
-      "genres": [
-        "Reality"
-      ],
-      "rating": 5.7,
-      "popularity": 61.2184,
-      "overview": "The Philippine adaptation of the reality game show \"Big Brother\" features Filipino housemates live together, share their stories and build meaningful relationships as they do tasks and challenges supervised by Big Brother. Every week a nomination is done, and the public decides who gets evicted and eventually become the Big Winner of the program.",
-      "localized": {
-        "en": {
-          "title": "Pinoy Big Brother",
-          "overview": "The Philippine adaptation of the reality game show \"Big Brother\" features Filipino housemates live together, share their stories and build meaningful relationships as they do tasks and challenges supervised by Big Brother. Every week a nomination is done, and the public decides who gets evicted and eventually become the Big Winner of the program.",
-          "genres": [
-            "Reality"
-          ]
-        },
-        "nl": {
-          "title": "Pinoy Big Brother",
-          "overview": "The Philippine adaptation of the reality game show \"Big Brother\" features Filipino housemates live together, share their stories and build meaningful relationships as they do tasks and challenges supervised by Big Brother. Every week a nomination is done, and the public decides who gets evicted and eventually become the Big Winner of the program.",
-          "genres": [
-            "Reality"
-          ]
-        },
-        "de": {
-          "title": "Pinoy Big Brother",
-          "overview": "The Philippine adaptation of the reality game show \"Big Brother\" features Filipino housemates live together, share their stories and build meaningful relationships as they do tasks and challenges supervised by Big Brother. Every week a nomination is done, and the public decides who gets evicted and eventually become the Big Winner of the program.",
-          "genres": [
-            "Reality"
-          ]
-        },
-        "es": {
-          "title": "Pinoy Big Brother",
-          "overview": "The Philippine adaptation of the reality game show \"Big Brother\" features Filipino housemates live together, share their stories and build meaningful relationships as they do tasks and challenges supervised by Big Brother. Every week a nomination is done, and the public decides who gets evicted and eventually become the Big Winner of the program.",
-          "genres": [
-            "Reality"
-          ]
-        },
-        "fr": {
-          "title": "Pinoy Big Brother",
-          "overview": "The Philippine adaptation of the reality game show \"Big Brother\" features Filipino housemates live together, share their stories and build meaningful relationships as they do tasks and challenges supervised by Big Brother. Every week a nomination is done, and the public decides who gets evicted and eventually become the Big Winner of the program.",
-          "genres": [
-            "Reality"
-          ]
-        }
-      },
-      "poster": "https://image.tmdb.org/t/p/w342/raFp538E0wmbibtb5tXIyB4H6Sz.jpg",
-      "trailer_key": null,
-      "watch_providers": {
-        "watch_url": "",
-        "flatrate": [],
-        "rent": [],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
-      "tmdb_id": 203769,
-      "media_type": "tv",
-      "date": "",
-      "title": "Pushpa Impossible",
-      "type": "TBA",
-      "tba_category": "TV Series",
-      "platform": "Release date not announced",
-      "genres": [
-        "Family",
-        "Drama",
-        "Comedy"
-      ],
-      "rating": 7.0,
-      "popularity": 54.2346,
-      "overview": "Pushpa Impossible is the story about a feisty middle-aged woman having studied until grade 9 in a Gujarati medium school and going back to school at the age of 44! She is boisterous, uncouth, impulsive, hardworking and an endearingly loveable mother of three children. She is Pushpa Patel hailing from a small town Patan in Gujarat and now residing at Bapodra Chawl in Mumbai. The show is a peek into her day-to-day struggles, her small victories, her Juggad, her shortcomings, and her constant pursuit of living a good life while struggling as a full-time mother and part-time businesswoman. The show is an autobiography of a mother, who decides to go back to school and change her life by impacting many lives!",
-      "localized": {
-        "en": {
-          "title": "Pushpa Impossible",
-          "overview": "Pushpa Impossible is the story about a feisty middle-aged woman having studied until grade 9 in a Gujarati medium school and going back to school at the age of 44! She is boisterous, uncouth, impulsive, hardworking and an endearingly loveable mother of three children. She is Pushpa Patel hailing from a small town Patan in Gujarat and now residing at Bapodra Chawl in Mumbai. The show is a peek into her day-to-day struggles, her small victories, her Juggad, her shortcomings, and her constant pursuit of living a good life while struggling as a full-time mother and part-time businesswoman. The show is an autobiography of a mother, who decides to go back to school and change her life by impacting many lives!",
-          "genres": [
-            "Family",
-            "Drama",
-            "Comedy"
-          ]
-        },
-        "nl": {
-          "title": "Pushpa Impossible",
-          "overview": "Pushpa Impossible is the story about a feisty middle-aged woman having studied until grade 9 in a Gujarati medium school and going back to school at the age of 44! She is boisterous, uncouth, impulsive, hardworking and an endearingly loveable mother of three children. She is Pushpa Patel hailing from a small town Patan in Gujarat and now residing at Bapodra Chawl in Mumbai. The show is a peek into her day-to-day struggles, her small victories, her Juggad, her shortcomings, and her constant pursuit of living a good life while struggling as a full-time mother and part-time businesswoman. The show is an autobiography of a mother, who decides to go back to school and change her life by impacting many lives!",
-          "genres": [
-            "Familie",
-            "Drama",
-            "Komedie"
-          ]
-        },
-        "de": {
-          "title": "Pushpa Impossible",
-          "overview": "Pushpa Impossible is the story about a feisty middle-aged woman having studied until grade 9 in a Gujarati medium school and going back to school at the age of 44! She is boisterous, uncouth, impulsive, hardworking and an endearingly loveable mother of three children. She is Pushpa Patel hailing from a small town Patan in Gujarat and now residing at Bapodra Chawl in Mumbai. The show is a peek into her day-to-day struggles, her small victories, her Juggad, her shortcomings, and her constant pursuit of living a good life while struggling as a full-time mother and part-time businesswoman. The show is an autobiography of a mother, who decides to go back to school and change her life by impacting many lives!",
-          "genres": [
-            "Familie",
-            "Drama",
-            "Komödie"
-          ]
-        },
-        "es": {
-          "title": "Pushpa Impossible",
-          "overview": "Pushpa Impossible is the story about a feisty middle-aged woman having studied until grade 9 in a Gujarati medium school and going back to school at the age of 44! She is boisterous, uncouth, impulsive, hardworking and an endearingly loveable mother of three children. She is Pushpa Patel hailing from a small town Patan in Gujarat and now residing at Bapodra Chawl in Mumbai. The show is a peek into her day-to-day struggles, her small victories, her Juggad, her shortcomings, and her constant pursuit of living a good life while struggling as a full-time mother and part-time businesswoman. The show is an autobiography of a mother, who decides to go back to school and change her life by impacting many lives!",
-          "genres": [
-            "Familia",
-            "Drama",
-            "Comedia"
-          ]
-        },
-        "fr": {
-          "title": "Pushpa Impossible",
-          "overview": "Pushpa Impossible is the story about a feisty middle-aged woman having studied until grade 9 in a Gujarati medium school and going back to school at the age of 44! She is boisterous, uncouth, impulsive, hardworking and an endearingly loveable mother of three children. She is Pushpa Patel hailing from a small town Patan in Gujarat and now residing at Bapodra Chawl in Mumbai. The show is a peek into her day-to-day struggles, her small victories, her Juggad, her shortcomings, and her constant pursuit of living a good life while struggling as a full-time mother and part-time businesswoman. The show is an autobiography of a mother, who decides to go back to school and change her life by impacting many lives!",
-          "genres": [
-            "Familial",
-            "Drame",
-            "Comédie"
-          ]
-        }
-      },
-      "poster": "https://image.tmdb.org/t/p/w342/jInpgPiN2KnTFAu2mtIbFJtFp7A.jpg",
-      "trailer_key": null,
-      "watch_providers": {
-        "watch_url": "",
-        "flatrate": [],
-        "rent": [],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
       "tmdb_id": 108978,
       "media_type": "tv",
       "date": "",
@@ -42877,7 +42448,7 @@
         "Crime"
       ],
       "rating": 8.124,
-      "popularity": 116.765,
+      "popularity": 113.3028,
       "overview": "Jack Reacher, a veteran military police investigator, has just recently entered civilian life. Reacher is a drifter, carrying no phone and the barest of essentials as he travels the country and explores the nation he once served.",
       "localized": {
         "en": {
@@ -42985,7 +42556,7 @@
       "platform": "Release date not announced",
       "genres": [],
       "rating": 0.0,
-      "popularity": 52.1296,
+      "popularity": 54.7294,
       "overview": "",
       "localized": {
         "en": {
@@ -43039,7 +42610,7 @@
         "Action & Adventure"
       ],
       "rating": 8.677,
-      "popularity": 91.5095,
+      "popularity": 87.2108,
       "overview": "Follows a sociopathic genius scientist who drags his inherently timid grandson on adventures across the universe.",
       "localized": {
         "en": {
@@ -43181,7 +42752,7 @@
         "Comedy"
       ],
       "rating": 7.1,
-      "popularity": 113.3841,
+      "popularity": 98.6294,
       "overview": "On a special inner city street, the inhabitants—human and muppet—teach preschoolers basic educational and social concepts using comedy, cartoons, games, and songs.",
       "localized": {
         "en": {
@@ -43395,8 +42966,8 @@
         "Comedy",
         "Animation"
       ],
-      "rating": 8.3,
-      "popularity": 113.172,
+      "rating": 8.333,
+      "popularity": 119.3787,
       "overview": "Follow the misadventures of four irreverent grade-schoolers in the quiet, dysfunctional town of South Park, Colorado.",
       "localized": {
         "en": {
@@ -43548,7 +43119,7 @@
         "Reality"
       ],
       "rating": 7.2,
-      "popularity": 93.7007,
+      "popularity": 87.2811,
       "overview": "A reality show contest where sixteen or more castaways split between two or more “Tribes” are taken to a remote isolated location and are forced to live off the land with meager supplies for roughly 39 days. Frequent physical challenges are used to pit the tribes against each other for rewards, such as food or luxuries, or for “Immunity”, forcing the other tribe to attend “Tribal Council”, where they must vote off one of their players.",
       "localized": {
         "en": {
@@ -43696,7 +43267,7 @@
         "Reality"
       ],
       "rating": 7.6,
-      "popularity": 109.8519,
+      "popularity": 107.0694,
       "overview": "A variety show where touching true stories of human-animal relationship are introduced.",
       "localized": {
         "en": {
@@ -43905,7 +43476,7 @@
         "Drama"
       ],
       "rating": 7.7,
-      "popularity": 105.8768,
+      "popularity": 101.5526,
       "overview": "It's 1882 and the Gilded Age is in full swing when Marian Brook moves in with her rigidly conventional aunts in New York City. With the help of Peggy Scott, an African-American woman masquerading as her maid, Marian gets caught up in the dazzling lives of her rich neighbors as she struggles to decide between adhering to the rules or forging her own path.",
       "localized": {
         "en": {
@@ -44019,7 +43590,7 @@
         "Animation"
       ],
       "rating": 7.4,
-      "popularity": 86.4287,
+      "popularity": 77.5843,
       "overview": "The protagonist Qin Chen, who was originally the top genius in the military domain, was conspired by the people to fall into the death canyon in the forbidden land of the mainland. Qin Chen, who was inevitably dead, unexpectedly triggered the power of the mysterious ancient sword.\n\nThree hundred years later, in a remote part of the Tianwu mainland, a boy of the same name accidentally inherited Qin Chen’s will. As the beloved grandson of King Dingwu of the Daqi National Army, due to the birth father’s birth, the mother and son were treated coldly in Dingwu’s palace and lived together. In order to rewrite the myth of the strong man in hope of the sun, and to protect everything he loves, Qin Chen resolutely took up the responsibility of maintaining the five kingdoms of the world and set foot on the road of martial arts again.",
       "localized": {
         "en": {
@@ -44307,79 +43878,6 @@
       }
     },
     {
-      "tmdb_id": 121651,
-      "media_type": "tv",
-      "date": "",
-      "title": "World Wonder Ring Stardom",
-      "type": "TBA",
-      "tba_category": "TV Series",
-      "platform": "Release date not announced",
-      "genres": [
-        "Action & Adventure",
-        "Drama",
-        "Comedy"
-      ],
-      "rating": 8.8,
-      "popularity": 63.228,
-      "overview": "Stardom World is the VOD network for World Wonder Ring Stardom. WWR Stardom is a Japanese women's promotion started in 2011 featuring matches of many varieties including high speed octane action, long brutal brawls, and even costume battle royals. In 2019, the promotion was acquired by Bushiroad and has since become one of the top wrestling promotions in Japan.",
-      "localized": {
-        "en": {
-          "title": "World Wonder Ring Stardom",
-          "overview": "Stardom World is the VOD network for World Wonder Ring Stardom. WWR Stardom is a Japanese women's promotion started in 2011 featuring matches of many varieties including high speed octane action, long brutal brawls, and even costume battle royals. In 2019, the promotion was acquired by Bushiroad and has since become one of the top wrestling promotions in Japan.",
-          "genres": [
-            "Action & Adventure",
-            "Drama",
-            "Comedy"
-          ]
-        },
-        "nl": {
-          "title": "World Wonder Ring Stardom",
-          "overview": "Stardom World is the VOD network for World Wonder Ring Stardom. WWR Stardom is a Japanese women's promotion started in 2011 featuring matches of many varieties including high speed octane action, long brutal brawls, and even costume battle royals. In 2019, the promotion was acquired by Bushiroad and has since become one of the top wrestling promotions in Japan.",
-          "genres": [
-            "Action & Adventure",
-            "Drama",
-            "Komedie"
-          ]
-        },
-        "de": {
-          "title": "World Wonder Ring Stardom",
-          "overview": "Stardom World is the VOD network for World Wonder Ring Stardom. WWR Stardom is a Japanese women's promotion started in 2011 featuring matches of many varieties including high speed octane action, long brutal brawls, and even costume battle royals. In 2019, the promotion was acquired by Bushiroad and has since become one of the top wrestling promotions in Japan.",
-          "genres": [
-            "Action & Adventure",
-            "Drama",
-            "Komödie"
-          ]
-        },
-        "es": {
-          "title": "World Wonder Ring Stardom",
-          "overview": "Stardom World is the VOD network for World Wonder Ring Stardom. WWR Stardom is a Japanese women's promotion started in 2011 featuring matches of many varieties including high speed octane action, long brutal brawls, and even costume battle royals. In 2019, the promotion was acquired by Bushiroad and has since become one of the top wrestling promotions in Japan.",
-          "genres": [
-            "Action & Adventure",
-            "Drama",
-            "Comedia"
-          ]
-        },
-        "fr": {
-          "title": "World Wonder Ring Stardom",
-          "overview": "Stardom World is the VOD network for World Wonder Ring Stardom. WWR Stardom is a Japanese women's promotion started in 2011 featuring matches of many varieties including high speed octane action, long brutal brawls, and even costume battle royals. In 2019, the promotion was acquired by Bushiroad and has since become one of the top wrestling promotions in Japan.",
-          "genres": [
-            "Action & Adventure",
-            "Drame",
-            "Comédie"
-          ]
-        }
-      },
-      "poster": "https://image.tmdb.org/t/p/w342/liGgY9uimx9jmv89x49jHtb8Ndl.jpg",
-      "trailer_key": null,
-      "watch_providers": {
-        "watch_url": "",
-        "flatrate": [],
-        "rent": [],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
       "tmdb_id": 324301,
       "media_type": "tv",
       "date": "",
@@ -44391,7 +43889,7 @@
         "Animation"
       ],
       "rating": 9.0,
-      "popularity": 93.2809,
+      "popularity": 90.6408,
       "overview": "",
       "localized": {
         "en": {
@@ -44454,7 +43952,7 @@
         "Fantasy"
       ],
       "rating": 7.802,
-      "popularity": 26.1804,
+      "popularity": 27.2096,
       "overview": "After his name emerges from the Goblet of Fire, Harry Potter becomes a competitor in a grueling battle for glory among three wizarding schools in the Triwizard Tournament. But if Harry never submitted his name for the Tournament, then who did? Nevertheless, Harry must confront a deadly dragon, fierce water monsters, and an enchanted maze—only to find himself in the cruel grasp of He Who Must Not Be Named.",
       "localized": {
         "en": {
@@ -44615,7 +44113,7 @@
         "Science Fiction"
       ],
       "rating": 7.462,
-      "popularity": 31.1961,
+      "popularity": 33.4174,
       "overview": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
       "localized": {
         "en": {
@@ -44772,8 +44270,8 @@
         "Mystery",
         "Thriller"
       ],
-      "rating": 6.946,
-      "popularity": 28.4792,
+      "rating": 6.937,
+      "popularity": 29.6947,
       "overview": "Lowen Ashleigh, hired to ghostwrite for best-selling author Verity Crawford, uncovers Verity's autobiographical notes, and becomes involved in what may prove to be a lethal conspiracy.",
       "localized": {
         "en": {
@@ -44920,8 +44418,8 @@
         "Family",
         "Animation"
       ],
-      "rating": 8.067,
-      "popularity": 36.0821,
+      "rating": 8.064,
+      "popularity": 36.371,
       "overview": "After Acme products fail him one too many times in his dogged pursuit of the Roadrunner, Wile E. Coyote decides to hire a billboard lawyer to sue the Acme Corporation.",
       "localized": {
         "en": {
@@ -45378,8 +44876,8 @@
       "genres": [
         "Horror"
       ],
-      "rating": 6.588,
-      "popularity": 29.5349,
+      "rating": 6.6,
+      "popularity": 29.2229,
       "overview": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
       "localized": {
         "en": {
@@ -45999,8 +45497,8 @@
         "Action",
         "Fantasy"
       ],
-      "rating": 6.542,
-      "popularity": 38.329,
+      "rating": 6.5,
+      "popularity": 36.754,
       "overview": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
       "localized": {
         "en": {
@@ -46989,8 +46487,8 @@
         "Fantasy",
         "Adventure"
       ],
-      "rating": 8.264,
-      "popularity": 62.4138,
+      "rating": 8.265,
+      "popularity": 64.4341,
       "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
       "localized": {
         "en": {
@@ -47737,7 +47235,7 @@
         "Action"
       ],
       "rating": 8.891,
-      "popularity": 33.9403,
+      "popularity": 34.4453,
       "overview": "Avatar Aang, the world's last Airbender, learns of an ancient power that could save his culture from extinction. With the help of his friends, he embarks on a global quest to find it before it falls into the wrong hands and threatens to upend the peace they sacrificed everything to achieve.",
       "localized": {
         "en": {
@@ -47936,8 +47434,8 @@
         "Horror",
         "Action"
       ],
-      "rating": 7.654,
-      "popularity": 34.3314,
+      "rating": 7.7,
+      "popularity": 36.8476,
       "overview": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
       "localized": {
         "en": {
@@ -48008,8 +47506,8 @@
         "Horror",
         "Action"
       ],
-      "rating": 7.654,
-      "popularity": 34.3314,
+      "rating": 7.7,
+      "popularity": 36.8476,
       "overview": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
       "localized": {
         "en": {
@@ -48079,8 +47577,8 @@
         "Drama",
         "History"
       ],
-      "rating": 8.06,
-      "popularity": 77.4236,
+      "rating": 8.078,
+      "popularity": 72.7904,
       "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
       "localized": {
         "en": {
@@ -48196,8 +47694,8 @@
         "Drama",
         "War"
       ],
-      "rating": 7.765,
-      "popularity": 39.8986,
+      "rating": 7.768,
+      "popularity": 41.9438,
       "overview": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
       "localized": {
         "en": {
@@ -48262,8 +47760,8 @@
         "Comedy",
         "Thriller"
       ],
-      "rating": 7.784,
-      "popularity": 28.7723,
+      "rating": 7.827,
+      "popularity": 29.1954,
       "overview": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
       "localized": {
         "en": {
@@ -48345,8 +47843,8 @@
         "Family",
         "Animation"
       ],
-      "rating": 8.067,
-      "popularity": 36.0821,
+      "rating": 8.064,
+      "popularity": 36.371,
       "overview": "After Acme products fail him one too many times in his dogged pursuit of the Roadrunner, Wile E. Coyote decides to hire a billboard lawyer to sue the Acme Corporation.",
       "localized": {
         "en": {
@@ -48911,8 +48409,8 @@
         "Fantasy",
         "Comedy"
       ],
-      "rating": 7.509,
-      "popularity": 60.6932,
+      "rating": 7.523,
+      "popularity": 65.327,
       "overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
       "localized": {
         "en": {
@@ -49120,7 +48618,7 @@
         "Thriller"
       ],
       "rating": 6.7,
-      "popularity": 31.2312,
+      "popularity": 28.5152,
       "overview": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
       "localized": {
         "en": {
@@ -49505,8 +49003,8 @@
         "Romance",
         "Comedy"
       ],
-      "rating": 6.6,
-      "popularity": 28.6015,
+      "rating": 6.607,
+      "popularity": 28.2995,
       "overview": "When a no-nonsense bodyguard is assigned to protect a charming action star over the holidays, sparks fly, secrets unravel, and Christmas gets a whole lot more complicated.",
       "localized": {
         "en": {
@@ -49855,8 +49353,8 @@
         "Action",
         "Thriller"
       ],
-      "rating": 7.639,
-      "popularity": 31.3718,
+      "rating": 7.6,
+      "popularity": 30.3061,
       "overview": "Set across the temple corridors of Tirupati and Tiruvannamalai, an elite undercover operative infiltrates a sprawling transnational red sanders syndicate. As criminal politics escalate, a covert task force launches Operation Mole to dismantle the cartel from within.",
       "localized": {
         "en": {
@@ -49944,8 +49442,8 @@
         "Adventure",
         "Fantasy"
       ],
-      "rating": 7.454,
-      "popularity": 28.3642,
+      "rating": 7.5,
+      "popularity": 29.2446,
       "overview": "After being blamed for disrupting the Royal Ball with a stolen magic wand, a misunderstood stepsister accidentally turns her sister into a frog and must team up with Cinderella and an unlikely ally to save the kingdom and rewrite their fairytale ending.",
       "localized": {
         "en": {
@@ -50050,8 +49548,8 @@
         "Adventure",
         "Fantasy"
       ],
-      "rating": 7.454,
-      "popularity": 28.3642,
+      "rating": 7.5,
+      "popularity": 29.2446,
       "overview": "After being blamed for disrupting the Royal Ball with a stolen magic wand, a misunderstood stepsister accidentally turns her sister into a frog and must team up with Cinderella and an unlikely ally to save the kingdom and rewrite their fairytale ending.",
       "localized": {
         "en": {
@@ -50153,7 +49651,7 @@
         "Documentary"
       ],
       "rating": 8.3,
-      "popularity": 58.2723,
+      "popularity": 60.5925,
       "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
       "localized": {
         "en": {
@@ -50353,7 +49851,7 @@
         "Romance"
       ],
       "rating": 7.0,
-      "popularity": 30.421,
+      "popularity": 31.665,
       "overview": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
       "localized": {
         "en": {
@@ -50749,7 +50247,7 @@
         "Thriller"
       ],
       "rating": 8.319,
-      "popularity": 49.7959,
+      "popularity": 49.3087,
       "overview": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
       "localized": {
         "en": {
@@ -50818,7 +50316,7 @@
         "Comedy"
       ],
       "rating": 6.5,
-      "popularity": 36.9796,
+      "popularity": 38.7877,
       "overview": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
       "localized": {
         "en": {
@@ -51045,8 +50543,8 @@
         "Action",
         "Fantasy"
       ],
-      "rating": 6.542,
-      "popularity": 38.329,
+      "rating": 6.5,
+      "popularity": 36.754,
       "overview": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
       "localized": {
         "en": {
@@ -51237,8 +50735,8 @@
         "Action",
         "Fantasy"
       ],
-      "rating": 6.527,
-      "popularity": 47.0708,
+      "rating": 6.517,
+      "popularity": 51.8858,
       "overview": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
       "localized": {
         "en": {
@@ -51328,7 +50826,7 @@
         "Comedy"
       ],
       "rating": 6.8,
-      "popularity": 57.2527,
+      "popularity": 52.7934,
       "overview": "Two families who first crossed paths amid the chaos of a wedding years ago find themselves caught up in chaos once again.",
       "localized": {
         "en": {
@@ -52440,8 +51938,8 @@
       "genres": [
         "Comedy"
       ],
-      "rating": 6.213,
-      "popularity": 63.1311,
+      "rating": 6.2,
+      "popularity": 58.6539,
       "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
       "localized": {
         "en": {
@@ -52517,8 +52015,8 @@
         "Family",
         "Fantasy"
       ],
-      "rating": 8.279,
-      "popularity": 35.4386,
+      "rating": 8.3,
+      "popularity": 38.5296,
       "overview": "George Bailey has spent his entire life giving to the people of Bedford Falls.  All that prevents rich skinflint Mr. Potter from taking over the entire town is George's modest building and loan company.  But on Christmas Eve the business's $8,000 is lost and George's troubles begin.",
       "localized": {
         "en": {
@@ -52750,8 +52248,8 @@
         "Action",
         "Adventure"
       ],
-      "rating": 7.8,
-      "popularity": 51.8228,
+      "rating": 7.809,
+      "popularity": 48.1096,
       "overview": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
       "localized": {
         "en": {
@@ -52859,8 +52357,8 @@
         "Action",
         "Adventure"
       ],
-      "rating": 7.8,
-      "popularity": 51.8228,
+      "rating": 7.809,
+      "popularity": 48.1096,
       "overview": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
       "localized": {
         "en": {
@@ -53383,8 +52881,8 @@
         "Action",
         "Thriller"
       ],
-      "rating": 7.639,
-      "popularity": 31.3718,
+      "rating": 7.6,
+      "popularity": 30.3061,
       "overview": "Set across the temple corridors of Tirupati and Tiruvannamalai, an elite undercover operative infiltrates a sprawling transnational red sanders syndicate. As criminal politics escalate, a covert task force launches Operation Mole to dismantle the cartel from within.",
       "localized": {
         "en": {
@@ -53745,7 +53243,7 @@
         "Fantasy",
         "Action"
       ],
-      "rating": 7.685,
+      "rating": 7.768,
       "popularity": 92.6767,
       "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
       "localized": {
@@ -53911,8 +53409,8 @@
         "Family",
         "Science Fiction"
       ],
-      "rating": 6.4,
-      "popularity": 42.8164,
+      "rating": 7.0,
+      "popularity": 47.36,
       "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
       "localized": {
         "en": {
@@ -54319,7 +53817,7 @@
         "Reality"
       ],
       "rating": 7.2,
-      "popularity": 114.1366,
+      "popularity": 106.6554,
       "overview": "It can be a badge of honor to be “single.” “I Live Alone” is a documentary-style South Korean reality series that follows the members of a self-formed club called Rainbow, which is comprised of  celebrities who are single and live alone.",
       "localized": {
         "en": {
@@ -54466,6 +53964,73 @@
       }
     },
     {
+      "tmdb_id": 2912,
+      "media_type": "tv",
+      "date": "2026-12-25",
+      "title": "Jeopardy!",
+      "type": "TV",
+      "platform": "Syndication",
+      "episode_info": "S43E75 — Show #9690",
+      "genres": [
+        "Reality",
+        "Family"
+      ],
+      "rating": 6.9,
+      "popularity": 131.3935,
+      "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
+      "localized": {
+        "en": {
+          "title": "Jeopardy!",
+          "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
+          "genres": [
+            "Reality",
+            "Family"
+          ]
+        },
+        "nl": {
+          "title": "Jeopardy!",
+          "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
+          "genres": [
+            "Reality",
+            "Familie"
+          ]
+        },
+        "de": {
+          "title": "Jeopardy!",
+          "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
+          "genres": [
+            "Reality",
+            "Familie"
+          ]
+        },
+        "es": {
+          "title": "Jeopardy!",
+          "overview": "Jeopardy! es un concurso de televisión estadounidense creado por Merv Griffin. Es un concurso de conocimientos con preguntas sobre numerosos temas como historia, idiomas, literatura, cultura popular, bellas artes, ciencia, geografía, y deportes. Consiste en que uno de los tres concursantes elige uno de los paneles del tablero de juego, el cual, al ser descubierto, revela una pista en forma de respuesta; los concursantes entonces tienen que dar sus respuestas en forma de una pregunta.",
+          "genres": [
+            "Reality",
+            "Familia"
+          ]
+        },
+        "fr": {
+          "title": "Jeopardy!",
+          "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
+          "genres": [
+            "Reality",
+            "Familial"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/11rWvQOEZBouD7wet0sWHwu7NDs.jpg",
+      "trailer_key": "UNiCrolP7hA",
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
       "tmdb_id": 1154730,
       "media_type": "movie",
       "date": "2026-12-25",
@@ -54583,6 +54148,67 @@
         }
       },
       "poster": "https://image.tmdb.org/t/p/w342/fhkhgqyRL5qSsOrjxk0xzGCUNwL.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 8892,
+      "media_type": "tv",
+      "date": "2026-12-25",
+      "title": "Pinoy Big Brother",
+      "type": "TV",
+      "platform": "ABS-CBN",
+      "episode_info": "S20E63 — Episode 63",
+      "genres": [
+        "Reality"
+      ],
+      "rating": 5.7,
+      "popularity": 61.2184,
+      "overview": "The Philippine adaptation of the reality game show \"Big Brother\" features Filipino housemates live together, share their stories and build meaningful relationships as they do tasks and challenges supervised by Big Brother. Every week a nomination is done, and the public decides who gets evicted and eventually become the Big Winner of the program.",
+      "localized": {
+        "en": {
+          "title": "Pinoy Big Brother",
+          "overview": "The Philippine adaptation of the reality game show \"Big Brother\" features Filipino housemates live together, share their stories and build meaningful relationships as they do tasks and challenges supervised by Big Brother. Every week a nomination is done, and the public decides who gets evicted and eventually become the Big Winner of the program.",
+          "genres": [
+            "Reality"
+          ]
+        },
+        "nl": {
+          "title": "Pinoy Big Brother",
+          "overview": "The Philippine adaptation of the reality game show \"Big Brother\" features Filipino housemates live together, share their stories and build meaningful relationships as they do tasks and challenges supervised by Big Brother. Every week a nomination is done, and the public decides who gets evicted and eventually become the Big Winner of the program.",
+          "genres": [
+            "Reality"
+          ]
+        },
+        "de": {
+          "title": "Pinoy Big Brother",
+          "overview": "The Philippine adaptation of the reality game show \"Big Brother\" features Filipino housemates live together, share their stories and build meaningful relationships as they do tasks and challenges supervised by Big Brother. Every week a nomination is done, and the public decides who gets evicted and eventually become the Big Winner of the program.",
+          "genres": [
+            "Reality"
+          ]
+        },
+        "es": {
+          "title": "Pinoy Big Brother",
+          "overview": "The Philippine adaptation of the reality game show \"Big Brother\" features Filipino housemates live together, share their stories and build meaningful relationships as they do tasks and challenges supervised by Big Brother. Every week a nomination is done, and the public decides who gets evicted and eventually become the Big Winner of the program.",
+          "genres": [
+            "Reality"
+          ]
+        },
+        "fr": {
+          "title": "Pinoy Big Brother",
+          "overview": "The Philippine adaptation of the reality game show \"Big Brother\" features Filipino housemates live together, share their stories and build meaningful relationships as they do tasks and challenges supervised by Big Brother. Every week a nomination is done, and the public decides who gets evicted and eventually become the Big Winner of the program.",
+          "genres": [
+            "Reality"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/raFp538E0wmbibtb5tXIyB4H6Sz.jpg",
       "trailer_key": null,
       "watch_providers": {
         "watch_url": "",
@@ -54778,7 +54404,7 @@
         "Reality"
       ],
       "rating": 7.6,
-      "popularity": 85.414,
+      "popularity": 82.6652,
       "overview": "A group of hungry celebrities listen to poppin’ tunes, from recent hits to all-time-favorites, to correctly dictate a part of the lyrics.\n\nThe songs may sound familiar, but the part they must dictate are unclear to the naked ear, as the lyrics are slurred, muffled by strong beats, etc.\n\nIf they get the lyrics right, they get to share exquisite regional dishes. But if they get them wrong, a professional eater gobbles it up instead.",
       "localized": {
         "en": {
@@ -55051,7 +54677,7 @@
         "Reality"
       ],
       "rating": 6.2,
-      "popularity": 96.638,
+      "popularity": 86.1477,
       "overview": "\"Hello, Saturday\" is the rebranding of the popular Chinese show \"Happy Camp\", hosted by He Jiong and with a fixed group of regular celebrity members.\n\nThe program showcases the talent of various stars as well as social topics through creative and diverse content and games. It aims to spread positive energy while keeping up with the current trends and leading youth culture.",
       "localized": {
         "en": {
@@ -55255,7 +54881,7 @@
         "Crime"
       ],
       "rating": 6.2,
-      "popularity": 106.846,
+      "popularity": 103.9481,
       "overview": "Tatort is a long-running German/Austrian/Swiss crime television series set in various parts of these countries. The show is broadcast on the channels of ARD in Germany, ORF in Austria and SF1 in Switzerland.",
       "localized": {
         "en": {
@@ -55389,8 +55015,8 @@
         "Drama",
         "Mystery"
       ],
-      "rating": 8.6,
-      "popularity": 144.7857,
+      "rating": 8.56,
+      "popularity": 130.4399,
       "overview": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
       "localized": {
         "en": {
@@ -56093,8 +55719,8 @@
         "Mystery",
         "Action"
       ],
-      "rating": 7.082,
-      "popularity": 47.9151,
+      "rating": 7.085,
+      "popularity": 49.074,
       "overview": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
       "localized": {
         "en": {
@@ -56216,7 +55842,7 @@
         "Reality"
       ],
       "rating": 6.7,
-      "popularity": 193.2263,
+      "popularity": 168.9438,
       "overview": "A regularly scheduled, live, year-round program featuring some of the biggest WWE Superstars.",
       "localized": {
         "en": {
@@ -56292,8 +55918,8 @@
         "Science Fiction",
         "Adventure"
       ],
-      "rating": 7.498,
-      "popularity": 72.0106,
+      "rating": 7.5,
+      "popularity": 73.2377,
       "overview": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
       "localized": {
         "en": {
@@ -56490,7 +56116,7 @@
         "Crime"
       ],
       "rating": 7.185,
-      "popularity": 108.1096,
+      "popularity": 112.6575,
       "overview": "A detective turned restaurant inspector in Southern Florida is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
       "localized": {
         "en": {
@@ -56639,7 +56265,7 @@
         "Science Fiction"
       ],
       "rating": 7.462,
-      "popularity": 31.1961,
+      "popularity": 33.4174,
       "overview": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
       "localized": {
         "en": {
@@ -57042,6 +56668,79 @@
             "affiliate_url": null
           }
         ],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 121651,
+      "media_type": "tv",
+      "date": "2026-12-29",
+      "title": "World Wonder Ring Stardom",
+      "type": "TV",
+      "platform": "Nippon TV",
+      "episode_info": "S16E118 — Stardom Dream Queendom 2026",
+      "genres": [
+        "Action & Adventure",
+        "Drama",
+        "Comedy"
+      ],
+      "rating": 8.8,
+      "popularity": 63.228,
+      "overview": "Stardom World is the VOD network for World Wonder Ring Stardom. WWR Stardom is a Japanese women's promotion started in 2011 featuring matches of many varieties including high speed octane action, long brutal brawls, and even costume battle royals. In 2019, the promotion was acquired by Bushiroad and has since become one of the top wrestling promotions in Japan.",
+      "localized": {
+        "en": {
+          "title": "World Wonder Ring Stardom",
+          "overview": "Stardom World is the VOD network for World Wonder Ring Stardom. WWR Stardom is a Japanese women's promotion started in 2011 featuring matches of many varieties including high speed octane action, long brutal brawls, and even costume battle royals. In 2019, the promotion was acquired by Bushiroad and has since become one of the top wrestling promotions in Japan.",
+          "genres": [
+            "Action & Adventure",
+            "Drama",
+            "Comedy"
+          ]
+        },
+        "nl": {
+          "title": "World Wonder Ring Stardom",
+          "overview": "Stardom World is the VOD network for World Wonder Ring Stardom. WWR Stardom is a Japanese women's promotion started in 2011 featuring matches of many varieties including high speed octane action, long brutal brawls, and even costume battle royals. In 2019, the promotion was acquired by Bushiroad and has since become one of the top wrestling promotions in Japan.",
+          "genres": [
+            "Action & Adventure",
+            "Drama",
+            "Komedie"
+          ]
+        },
+        "de": {
+          "title": "World Wonder Ring Stardom",
+          "overview": "Stardom World is the VOD network for World Wonder Ring Stardom. WWR Stardom is a Japanese women's promotion started in 2011 featuring matches of many varieties including high speed octane action, long brutal brawls, and even costume battle royals. In 2019, the promotion was acquired by Bushiroad and has since become one of the top wrestling promotions in Japan.",
+          "genres": [
+            "Action & Adventure",
+            "Drama",
+            "Komödie"
+          ]
+        },
+        "es": {
+          "title": "World Wonder Ring Stardom",
+          "overview": "Stardom World is the VOD network for World Wonder Ring Stardom. WWR Stardom is a Japanese women's promotion started in 2011 featuring matches of many varieties including high speed octane action, long brutal brawls, and even costume battle royals. In 2019, the promotion was acquired by Bushiroad and has since become one of the top wrestling promotions in Japan.",
+          "genres": [
+            "Action & Adventure",
+            "Drama",
+            "Comedia"
+          ]
+        },
+        "fr": {
+          "title": "World Wonder Ring Stardom",
+          "overview": "Stardom World is the VOD network for World Wonder Ring Stardom. WWR Stardom is a Japanese women's promotion started in 2011 featuring matches of many varieties including high speed octane action, long brutal brawls, and even costume battle royals. In 2019, the promotion was acquired by Bushiroad and has since become one of the top wrestling promotions in Japan.",
+          "genres": [
+            "Action & Adventure",
+            "Drame",
+            "Comédie"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/liGgY9uimx9jmv89x49jHtb8Ndl.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
         "rent": [],
         "buy": [],
         "free": []
@@ -57540,8 +57239,8 @@
         "Drama",
         "Thriller"
       ],
-      "rating": 7.067,
-      "popularity": 48.3011,
+      "rating": 7.077,
+      "popularity": 44.3391,
       "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
       "localized": {
         "en": {
@@ -57610,8 +57309,8 @@
       "genres": [
         "Horror"
       ],
-      "rating": 7.556,
-      "popularity": 37.659,
+      "rating": 7.6,
+      "popularity": 45.519,
       "overview": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
       "localized": {
         "en": {
@@ -57672,7 +57371,7 @@
         "Thriller"
       ],
       "rating": 7.8,
-      "popularity": 28.9498,
+      "popularity": 27.437,
       "overview": "A star rises over Bethlehem as Christ is born. But when Herod orders the slaughter of the innocents, Mary and Joseph must protect the child promised to save the world.",
       "localized": {
         "en": {
@@ -58339,7 +58038,7 @@
         "Drama"
       ],
       "rating": 8.4,
-      "popularity": 87.4898,
+      "popularity": 81.6603,
       "overview": "A riveting police drama about the men and women of the Chicago Police Department's District 21 who put it all on the line to serve and protect their community. District 21 is made up of two distinctly different groups: the uniformed cops who patrol the beat and go head-to-head with the city's street crimes and the Intelligence Unit that combats the city's major offenses - organized crime, drug trafficking, high profile murders and beyond.",
       "localized": {
         "en": {
@@ -58471,8 +58170,8 @@
         "Drama",
         "Comedy"
       ],
-      "rating": 8.5,
-      "popularity": 172.191,
+      "rating": 8.528,
+      "popularity": 176.3663,
       "overview": "Starting over isn't easy, especially for small-town guy John Nolan who, after a life-altering incident, is pursuing his dream of being an LAPD officer. As the force's oldest rookie, he's met with skepticism from some higher-ups who see him as just a walking midlife crisis.",
       "localized": {
         "en": {
@@ -58617,7 +58316,7 @@
         "Action & Adventure"
       ],
       "rating": 8.2,
-      "popularity": 87.9012,
+      "popularity": 91.0288,
       "overview": "Explore the high-pressure experiences of police officers, paramedics and firefighters who are thrust into the most frightening, shocking and heart-stopping situations. These emergency responders must try to balance saving those who are at their most vulnerable with solving the problems in their own lives.",
       "localized": {
         "en": {
@@ -59183,8 +58882,8 @@
         "Drama",
         "Comedy"
       ],
-      "rating": 7.9,
-      "popularity": 54.7718,
+      "rating": 7.896,
+      "popularity": 54.637,
       "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
       "localized": {
         "en": {
@@ -61712,8 +61411,8 @@
         "Thriller",
         "Crime"
       ],
-      "rating": 7.094,
-      "popularity": 40.7554,
+      "rating": 7.108,
+      "popularity": 35.6421,
       "overview": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
       "localized": {
         "en": {
@@ -62460,7 +62159,7 @@
         "Comedy"
       ],
       "rating": 7.027,
-      "popularity": 152.3213,
+      "popularity": 144.4485,
       "overview": "The series focuses on an eccentric motley crew that is the Smith family and their three housemates: Father, husband, and breadwinner Stan Smith; his better half housewife, Francine Smith; their college-aged daughter, Hayley Smith; and their high-school-aged son, Steve Smith. Outside of the Smith family, there are three additional main characters, including Hayley's boyfriend turned husband, Jeff Fischer; the family's man-in-a-goldfish-body pet, Klaus; and most notably the family's zany alien, Roger, who is \"full of masquerades, brazenness, and shocking antics.\"",
       "localized": {
         "en": {
@@ -63111,8 +62810,8 @@
         "Drama",
         "War"
       ],
-      "rating": 7.765,
-      "popularity": 39.8986,
+      "rating": 7.768,
+      "popularity": 41.9438,
       "overview": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
       "localized": {
         "en": {
@@ -64259,7 +63958,7 @@
         "Mystery"
       ],
       "rating": 7.5,
-      "popularity": 112.6915,
+      "popularity": 110.647,
       "overview": "Detective Ukyo Sugishita confronts crime on the basis of his own convictions. He has a partner that works for him in the Special Task Unit. For the first 7 seasons, Ukyo’s first partner is Kaoru Kameyama. He is a good-natured, hot-tempered, straightforward and somewhat scattered detective. Beginning in Season 8, Takeru Kanbe replaces Kameyama. Contrary to his predecessor, Takeru is a lanky, cool, conceited and confident detective. From Season 11 to Season 13, Ukyo’s partner is a young detective Toru Kai. Toru is a son of Deputy Director-General of The National Police Agency. But he became a detective by his own effort. And starting with Season 14, Ukyo’s current partner is Wataru Kaburagi, an elite bureaucrat who came to the Metropolitan Police Department on temporary assignment. As the first partner without any career of a police officer, he will face challenging cases together with Ukyo.",
       "localized": {
         "en": {
@@ -64330,7 +64029,7 @@
         "Documentary"
       ],
       "rating": 0.0,
-      "popularity": 88.3658,
+      "popularity": 87.3901,
       "overview": "",
       "localized": {
         "en": {
@@ -64619,8 +64318,8 @@
         "Drama",
         "Mystery"
       ],
-      "rating": 8.296,
-      "popularity": 171.9746,
+      "rating": 8.295,
+      "popularity": 166.4072,
       "overview": "An elite team of FBI profilers analyze the country's most twisted criminal minds, anticipating their next moves before they strike again. The Behavioral Analysis Unit's most experienced agent is David Rossi, a founding member of the BAU who returns to help the team solve new cases.",
       "localized": {
         "en": {
@@ -64758,7 +64457,7 @@
         "Sci-Fi & Fantasy"
       ],
       "rating": 8.5,
-      "popularity": 152.3719,
+      "popularity": 149.8936,
       "overview": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
       "localized": {
         "en": {
@@ -65036,7 +64735,7 @@
         "Comedy"
       ],
       "rating": 7.9,
-      "popularity": 119.2616,
+      "popularity": 109.4356,
       "overview": "The backbone of the \"Državni Posao (Government Job)\" are satirical talks between the three actors, the comments are reminiscent of the \"stand-up\" form. These are short, witty comments and observations on daily life, circumstances, sociopolitical situation, sports, entertainment world, their personal opinions on various topics. The main idea is to present day in a non-existent government company and three employees of thinking about daily events in it, but also about life and society in general. Topics drawn from the daily and weekly press, for various blogs, websites, talk about movies, series, shows - radio and television. The idea is that actors humorously comment on current events, to laugh viewers and encourage them to think about them.",
       "localized": {
         "en": {
@@ -65095,7 +64794,7 @@
       "platform": "Release date not announced",
       "genres": [],
       "rating": 0.0,
-      "popularity": 90.8396,
+      "popularity": 79.5405,
       "overview": "A South Korean radio show created by MBC Radio specially for idols.",
       "localized": {
         "en": {
@@ -65147,7 +64846,7 @@
         "Family"
       ],
       "rating": 7.5,
-      "popularity": 119.4908,
+      "popularity": 94.999,
       "overview": "The program is a weekly music show that features and introduces viewers to the most popular artists in Korea. Every week, they ask viewers to vote and select the most popular song of the week.",
       "localized": {
         "en": {
@@ -65230,7 +64929,7 @@
         "Action & Adventure"
       ],
       "rating": 8.573,
-      "popularity": 89.9447,
+      "popularity": 92.6015,
       "overview": "Yuji Itadori is a boy with tremendous physical strength, though he lives a completely ordinary high school life. One day, to save a classmate who has been attacked by curses, he eats the finger of Ryomen Sukuna, taking the curse into his own soul. From then on, he shares one body with Ryomen Sukuna. Guided by the most powerful of sorcerers, Satoru Gojo, Itadori is admitted to Tokyo Jujutsu High School, an organization that fights the curses... and thus begins the heroic tale of a boy who became a curse to exorcise a curse, a life from which he could never turn back.",
       "localized": {
         "en": {
@@ -65355,73 +65054,6 @@
       }
     },
     {
-      "tmdb_id": 2912,
-      "media_type": "tv",
-      "date": "",
-      "title": "Jeopardy!",
-      "type": "TBA",
-      "tba_category": "TV Series",
-      "platform": "Release date not announced",
-      "genres": [
-        "Reality",
-        "Family"
-      ],
-      "rating": 6.9,
-      "popularity": 151.6661,
-      "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
-      "localized": {
-        "en": {
-          "title": "Jeopardy!",
-          "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
-          "genres": [
-            "Reality",
-            "Family"
-          ]
-        },
-        "nl": {
-          "title": "Jeopardy!",
-          "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
-          "genres": [
-            "Reality",
-            "Familie"
-          ]
-        },
-        "de": {
-          "title": "Jeopardy!",
-          "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
-          "genres": [
-            "Reality",
-            "Familie"
-          ]
-        },
-        "es": {
-          "title": "Jeopardy!",
-          "overview": "Jeopardy! es un concurso de televisión estadounidense creado por Merv Griffin. Es un concurso de conocimientos con preguntas sobre numerosos temas como historia, idiomas, literatura, cultura popular, bellas artes, ciencia, geografía, y deportes. Consiste en que uno de los tres concursantes elige uno de los paneles del tablero de juego, el cual, al ser descubierto, revela una pista en forma de respuesta; los concursantes entonces tienen que dar sus respuestas en forma de una pregunta.",
-          "genres": [
-            "Reality",
-            "Familia"
-          ]
-        },
-        "fr": {
-          "title": "Jeopardy!",
-          "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
-          "genres": [
-            "Reality",
-            "Familial"
-          ]
-        }
-      },
-      "poster": "https://image.tmdb.org/t/p/w342/11rWvQOEZBouD7wet0sWHwu7NDs.jpg",
-      "trailer_key": "UNiCrolP7hA",
-      "watch_providers": {
-        "watch_url": "",
-        "flatrate": [],
-        "rent": [],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
       "tmdb_id": 121513,
       "media_type": "tv",
       "date": "",
@@ -65508,7 +65140,7 @@
         "Mystery"
       ],
       "rating": 7.421,
-      "popularity": 162.4212,
+      "popularity": 147.0064,
       "overview": "The peacefulness of the Midsomer community is shattered by violent crimes, suspects are placed under suspicion, and it is up to a veteran DCI and his young sergeant to calmly and diligently eliminate the innocent and ruthlessly pursue the guilty. ",
       "localized": {
         "en": {
@@ -65610,8 +65242,8 @@
         "Animation",
         "Kids"
       ],
-      "rating": 8.069,
-      "popularity": 106.9366,
+      "rating": 8.1,
+      "popularity": 102.6539,
       "overview": "Marinette and Adrien, two Parisian teenagers, are entrusted with powerful jewels in order to transform into superheroes Ladybug and Cat Noir. But neither hero knows the other's true identity — or that they're classmates!",
       "localized": {
         "en": {
@@ -65859,7 +65491,7 @@
         "Reality"
       ],
       "rating": 5.6,
-      "popularity": 113.1559,
+      "popularity": 105.3119,
       "overview": "Competitors are given elaborate masks to wear in order to conceal their identity, thus removing factors such as popularity, career and age that could lead to prejudiced voting. In the first round, a pair of competitors sing the same song, while in the second and third rounds they each sing a solo song. After the First Generation, the winner of the Third Round goes on to challenge the Mask King, and is either eliminated or replaces the previous Mask King through live voting. The identities of the singers are not revealed unless they have been eliminated.",
       "localized": {
         "en": {
@@ -65933,7 +65565,7 @@
       "platform": "Release date not announced",
       "genres": [],
       "rating": 7.538,
-      "popularity": 89.685,
+      "popularity": 78.3276,
       "overview": "Intimate musical performances, recorded live at the desk of All Songs Considered host Bob Boilen.",
       "localized": {
         "en": {
@@ -65984,7 +65616,7 @@
         "Drama"
       ],
       "rating": 8.0,
-      "popularity": 94.8795,
+      "popularity": 78.9224,
       "overview": "New Japan Pro-Wrestling is a Japanese promotion founded by Antonio Inoki in 1972. Owing to its TV program aired on TV Asahi, it is the largest wrestling promotion in Japan and one of the largest in the world.",
       "localized": {
         "en": {
@@ -66131,7 +65763,7 @@
         "Drama"
       ],
       "rating": 4.2,
-      "popularity": 109.2752,
+      "popularity": 102.7075,
       "overview": "Ordinace v růžové zahradě je původní český televizní seriál z lékařského prostředí, který vysílá televize Nova. Seriál se začal vysílat 6. září 2005. Nejprve vyprávěl životní osudy lékařů soukromé gynekologické kliniky, jejich příbuzných a přátel, od 15. ledna 2008 se seriál pod názvem Ordinace v růžové zahradě 2 zaměřuje na prostředí chirurgie, plastické chirurgie a pediatrie. Děj se odehrává ve fiktivní obci Kamenice.",
       "localized": {
         "en": {
@@ -66198,7 +65830,7 @@
         "Kids"
       ],
       "rating": 7.0,
-      "popularity": 109.6447,
+      "popularity": 102.2172,
       "overview": "Marshall, Rocky, Rubble, Zuma and Skye are doing their best to protect the people of their town. Led by Ryder, a tech-savvy 10-year-old boy, each of them is equipped with special equipment and together they help anyone who finds themselves in trouble. No task is too big for them and no puppy is too small.",
       "localized": {
         "en": {
@@ -66367,7 +65999,7 @@
         "Sci-Fi & Fantasy"
       ],
       "rating": 7.887,
-      "popularity": 94.5881,
+      "popularity": 81.3087,
       "overview": "Each day, two kindhearted suburban stepbrothers on summer vacation embark on some grand new project, which annoys their controlling sister, Candace, who tries to bust them. Meanwhile, their pet platypus plots against evil Dr. Doofenshmirtz.",
       "localized": {
         "en": {
@@ -66522,148 +66154,6 @@
       }
     },
     {
-      "tmdb_id": 8892,
-      "media_type": "tv",
-      "date": "",
-      "title": "Pinoy Big Brother",
-      "type": "TBA",
-      "tba_category": "TV Series",
-      "platform": "Release date not announced",
-      "genres": [
-        "Reality"
-      ],
-      "rating": 5.7,
-      "popularity": 61.2184,
-      "overview": "The Philippine adaptation of the reality game show \"Big Brother\" features Filipino housemates live together, share their stories and build meaningful relationships as they do tasks and challenges supervised by Big Brother. Every week a nomination is done, and the public decides who gets evicted and eventually become the Big Winner of the program.",
-      "localized": {
-        "en": {
-          "title": "Pinoy Big Brother",
-          "overview": "The Philippine adaptation of the reality game show \"Big Brother\" features Filipino housemates live together, share their stories and build meaningful relationships as they do tasks and challenges supervised by Big Brother. Every week a nomination is done, and the public decides who gets evicted and eventually become the Big Winner of the program.",
-          "genres": [
-            "Reality"
-          ]
-        },
-        "nl": {
-          "title": "Pinoy Big Brother",
-          "overview": "The Philippine adaptation of the reality game show \"Big Brother\" features Filipino housemates live together, share their stories and build meaningful relationships as they do tasks and challenges supervised by Big Brother. Every week a nomination is done, and the public decides who gets evicted and eventually become the Big Winner of the program.",
-          "genres": [
-            "Reality"
-          ]
-        },
-        "de": {
-          "title": "Pinoy Big Brother",
-          "overview": "The Philippine adaptation of the reality game show \"Big Brother\" features Filipino housemates live together, share their stories and build meaningful relationships as they do tasks and challenges supervised by Big Brother. Every week a nomination is done, and the public decides who gets evicted and eventually become the Big Winner of the program.",
-          "genres": [
-            "Reality"
-          ]
-        },
-        "es": {
-          "title": "Pinoy Big Brother",
-          "overview": "The Philippine adaptation of the reality game show \"Big Brother\" features Filipino housemates live together, share their stories and build meaningful relationships as they do tasks and challenges supervised by Big Brother. Every week a nomination is done, and the public decides who gets evicted and eventually become the Big Winner of the program.",
-          "genres": [
-            "Reality"
-          ]
-        },
-        "fr": {
-          "title": "Pinoy Big Brother",
-          "overview": "The Philippine adaptation of the reality game show \"Big Brother\" features Filipino housemates live together, share their stories and build meaningful relationships as they do tasks and challenges supervised by Big Brother. Every week a nomination is done, and the public decides who gets evicted and eventually become the Big Winner of the program.",
-          "genres": [
-            "Reality"
-          ]
-        }
-      },
-      "poster": "https://image.tmdb.org/t/p/w342/raFp538E0wmbibtb5tXIyB4H6Sz.jpg",
-      "trailer_key": null,
-      "watch_providers": {
-        "watch_url": "",
-        "flatrate": [],
-        "rent": [],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
-      "tmdb_id": 203769,
-      "media_type": "tv",
-      "date": "",
-      "title": "Pushpa Impossible",
-      "type": "TBA",
-      "tba_category": "TV Series",
-      "platform": "Release date not announced",
-      "genres": [
-        "Family",
-        "Drama",
-        "Comedy"
-      ],
-      "rating": 7.0,
-      "popularity": 54.2346,
-      "overview": "Pushpa Impossible is the story about a feisty middle-aged woman having studied until grade 9 in a Gujarati medium school and going back to school at the age of 44! She is boisterous, uncouth, impulsive, hardworking and an endearingly loveable mother of three children. She is Pushpa Patel hailing from a small town Patan in Gujarat and now residing at Bapodra Chawl in Mumbai. The show is a peek into her day-to-day struggles, her small victories, her Juggad, her shortcomings, and her constant pursuit of living a good life while struggling as a full-time mother and part-time businesswoman. The show is an autobiography of a mother, who decides to go back to school and change her life by impacting many lives!",
-      "localized": {
-        "en": {
-          "title": "Pushpa Impossible",
-          "overview": "Pushpa Impossible is the story about a feisty middle-aged woman having studied until grade 9 in a Gujarati medium school and going back to school at the age of 44! She is boisterous, uncouth, impulsive, hardworking and an endearingly loveable mother of three children. She is Pushpa Patel hailing from a small town Patan in Gujarat and now residing at Bapodra Chawl in Mumbai. The show is a peek into her day-to-day struggles, her small victories, her Juggad, her shortcomings, and her constant pursuit of living a good life while struggling as a full-time mother and part-time businesswoman. The show is an autobiography of a mother, who decides to go back to school and change her life by impacting many lives!",
-          "genres": [
-            "Family",
-            "Drama",
-            "Comedy"
-          ]
-        },
-        "nl": {
-          "title": "Pushpa Impossible",
-          "overview": "Pushpa Impossible is the story about a feisty middle-aged woman having studied until grade 9 in a Gujarati medium school and going back to school at the age of 44! She is boisterous, uncouth, impulsive, hardworking and an endearingly loveable mother of three children. She is Pushpa Patel hailing from a small town Patan in Gujarat and now residing at Bapodra Chawl in Mumbai. The show is a peek into her day-to-day struggles, her small victories, her Juggad, her shortcomings, and her constant pursuit of living a good life while struggling as a full-time mother and part-time businesswoman. The show is an autobiography of a mother, who decides to go back to school and change her life by impacting many lives!",
-          "genres": [
-            "Familie",
-            "Drama",
-            "Komedie"
-          ]
-        },
-        "de": {
-          "title": "Pushpa Impossible",
-          "overview": "Pushpa Impossible is the story about a feisty middle-aged woman having studied until grade 9 in a Gujarati medium school and going back to school at the age of 44! She is boisterous, uncouth, impulsive, hardworking and an endearingly loveable mother of three children. She is Pushpa Patel hailing from a small town Patan in Gujarat and now residing at Bapodra Chawl in Mumbai. The show is a peek into her day-to-day struggles, her small victories, her Juggad, her shortcomings, and her constant pursuit of living a good life while struggling as a full-time mother and part-time businesswoman. The show is an autobiography of a mother, who decides to go back to school and change her life by impacting many lives!",
-          "genres": [
-            "Familie",
-            "Drama",
-            "Komödie"
-          ]
-        },
-        "es": {
-          "title": "Pushpa Impossible",
-          "overview": "Pushpa Impossible is the story about a feisty middle-aged woman having studied until grade 9 in a Gujarati medium school and going back to school at the age of 44! She is boisterous, uncouth, impulsive, hardworking and an endearingly loveable mother of three children. She is Pushpa Patel hailing from a small town Patan in Gujarat and now residing at Bapodra Chawl in Mumbai. The show is a peek into her day-to-day struggles, her small victories, her Juggad, her shortcomings, and her constant pursuit of living a good life while struggling as a full-time mother and part-time businesswoman. The show is an autobiography of a mother, who decides to go back to school and change her life by impacting many lives!",
-          "genres": [
-            "Familia",
-            "Drama",
-            "Comedia"
-          ]
-        },
-        "fr": {
-          "title": "Pushpa Impossible",
-          "overview": "Pushpa Impossible is the story about a feisty middle-aged woman having studied until grade 9 in a Gujarati medium school and going back to school at the age of 44! She is boisterous, uncouth, impulsive, hardworking and an endearingly loveable mother of three children. She is Pushpa Patel hailing from a small town Patan in Gujarat and now residing at Bapodra Chawl in Mumbai. The show is a peek into her day-to-day struggles, her small victories, her Juggad, her shortcomings, and her constant pursuit of living a good life while struggling as a full-time mother and part-time businesswoman. The show is an autobiography of a mother, who decides to go back to school and change her life by impacting many lives!",
-          "genres": [
-            "Familial",
-            "Drame",
-            "Comédie"
-          ]
-        }
-      },
-      "poster": "https://image.tmdb.org/t/p/w342/jInpgPiN2KnTFAu2mtIbFJtFp7A.jpg",
-      "trailer_key": null,
-      "watch_providers": {
-        "watch_url": "https://www.themoviedb.org/tv/203769-pushpa-impossible/watch?locale=GB",
-        "flatrate": [
-          {
-            "provider_id": 29,
-            "provider_name": "Sky Go",
-            "logo_path": "/1Yvl9eP3pmktqChitnFhHJHcBtX.png",
-            "display_priority": 18,
-            "affiliate_url": null
-          }
-        ],
-        "rent": [],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
       "tmdb_id": 108978,
       "media_type": "tv",
       "date": "",
@@ -66676,7 +66166,7 @@
         "Crime"
       ],
       "rating": 8.124,
-      "popularity": 116.765,
+      "popularity": 113.3028,
       "overview": "Jack Reacher, a veteran military police investigator, has just recently entered civilian life. Reacher is a drifter, carrying no phone and the barest of essentials as he travels the country and explores the nation he once served.",
       "localized": {
         "en": {
@@ -66777,7 +66267,7 @@
       "platform": "Release date not announced",
       "genres": [],
       "rating": 0.0,
-      "popularity": 52.1296,
+      "popularity": 54.7294,
       "overview": "",
       "localized": {
         "en": {
@@ -66831,7 +66321,7 @@
         "Action & Adventure"
       ],
       "rating": 8.677,
-      "popularity": 91.5095,
+      "popularity": 87.2108,
       "overview": "Follows a sociopathic genius scientist who drags his inherently timid grandson on adventures across the universe.",
       "localized": {
         "en": {
@@ -66966,7 +66456,7 @@
         "Comedy"
       ],
       "rating": 7.1,
-      "popularity": 113.3841,
+      "popularity": 98.6294,
       "overview": "On a special inner city street, the inhabitants—human and muppet—teach preschoolers basic educational and social concepts using comedy, cartoons, games, and songs.",
       "localized": {
         "en": {
@@ -67130,8 +66620,8 @@
         "Comedy",
         "Animation"
       ],
-      "rating": 8.3,
-      "popularity": 113.172,
+      "rating": 8.333,
+      "popularity": 119.3787,
       "overview": "Follow the misadventures of four irreverent grade-schoolers in the quiet, dysfunctional town of South Park, Colorado.",
       "localized": {
         "en": {
@@ -67283,7 +66773,7 @@
         "Reality"
       ],
       "rating": 7.2,
-      "popularity": 93.7007,
+      "popularity": 87.2811,
       "overview": "A reality show contest where sixteen or more castaways split between two or more “Tribes” are taken to a remote isolated location and are forced to live off the land with meager supplies for roughly 39 days. Frequent physical challenges are used to pit the tribes against each other for rewards, such as food or luxuries, or for “Immunity”, forcing the other tribe to attend “Tribal Council”, where they must vote off one of their players.",
       "localized": {
         "en": {
@@ -67345,7 +66835,7 @@
         "Reality"
       ],
       "rating": 7.6,
-      "popularity": 109.8519,
+      "popularity": 107.0694,
       "overview": "A variety show where touching true stories of human-animal relationship are introduced.",
       "localized": {
         "en": {
@@ -67561,7 +67051,7 @@
         "Drama"
       ],
       "rating": 7.7,
-      "popularity": 105.8768,
+      "popularity": 101.5526,
       "overview": "It's 1882 and the Gilded Age is in full swing when Marian Brook moves in with her rigidly conventional aunts in New York City. With the help of Peggy Scott, an African-American woman masquerading as her maid, Marian gets caught up in the dazzling lives of her rich neighbors as she struggles to decide between adhering to the rules or forging her own path.",
       "localized": {
         "en": {
@@ -67661,7 +67151,7 @@
         "Animation"
       ],
       "rating": 7.4,
-      "popularity": 86.4287,
+      "popularity": 77.5843,
       "overview": "The protagonist Qin Chen, who was originally the top genius in the military domain, was conspired by the people to fall into the death canyon in the forbidden land of the mainland. Qin Chen, who was inevitably dead, unexpectedly triggered the power of the mysterious ancient sword.\n\nThree hundred years later, in a remote part of the Tianwu mainland, a boy of the same name accidentally inherited Qin Chen’s will. As the beloved grandson of King Dingwu of the Daqi National Army, due to the birth father’s birth, the mother and son were treated coldly in Dingwu’s palace and lived together. In order to rewrite the myth of the strong man in hope of the sun, and to protect everything he loves, Qin Chen resolutely took up the responsibility of maintaining the five kingdoms of the world and set foot on the road of martial arts again.",
       "localized": {
         "en": {
@@ -67734,7 +67224,7 @@
         "Fantasy"
       ],
       "rating": 0.0,
-      "popularity": 44.1227,
+      "popularity": 33.8107,
       "overview": "A live-action adaptation of Nintendo's Legend of Zelda video game series.",
       "localized": {
         "en": {
@@ -68007,79 +67497,6 @@
       }
     },
     {
-      "tmdb_id": 121651,
-      "media_type": "tv",
-      "date": "",
-      "title": "World Wonder Ring Stardom",
-      "type": "TBA",
-      "tba_category": "TV Series",
-      "platform": "Release date not announced",
-      "genres": [
-        "Action & Adventure",
-        "Drama",
-        "Comedy"
-      ],
-      "rating": 8.8,
-      "popularity": 63.228,
-      "overview": "Stardom World is the VOD network for World Wonder Ring Stardom. WWR Stardom is a Japanese women's promotion started in 2011 featuring matches of many varieties including high speed octane action, long brutal brawls, and even costume battle royals. In 2019, the promotion was acquired by Bushiroad and has since become one of the top wrestling promotions in Japan.",
-      "localized": {
-        "en": {
-          "title": "World Wonder Ring Stardom",
-          "overview": "Stardom World is the VOD network for World Wonder Ring Stardom. WWR Stardom is a Japanese women's promotion started in 2011 featuring matches of many varieties including high speed octane action, long brutal brawls, and even costume battle royals. In 2019, the promotion was acquired by Bushiroad and has since become one of the top wrestling promotions in Japan.",
-          "genres": [
-            "Action & Adventure",
-            "Drama",
-            "Comedy"
-          ]
-        },
-        "nl": {
-          "title": "World Wonder Ring Stardom",
-          "overview": "Stardom World is the VOD network for World Wonder Ring Stardom. WWR Stardom is a Japanese women's promotion started in 2011 featuring matches of many varieties including high speed octane action, long brutal brawls, and even costume battle royals. In 2019, the promotion was acquired by Bushiroad and has since become one of the top wrestling promotions in Japan.",
-          "genres": [
-            "Action & Adventure",
-            "Drama",
-            "Komedie"
-          ]
-        },
-        "de": {
-          "title": "World Wonder Ring Stardom",
-          "overview": "Stardom World is the VOD network for World Wonder Ring Stardom. WWR Stardom is a Japanese women's promotion started in 2011 featuring matches of many varieties including high speed octane action, long brutal brawls, and even costume battle royals. In 2019, the promotion was acquired by Bushiroad and has since become one of the top wrestling promotions in Japan.",
-          "genres": [
-            "Action & Adventure",
-            "Drama",
-            "Komödie"
-          ]
-        },
-        "es": {
-          "title": "World Wonder Ring Stardom",
-          "overview": "Stardom World is the VOD network for World Wonder Ring Stardom. WWR Stardom is a Japanese women's promotion started in 2011 featuring matches of many varieties including high speed octane action, long brutal brawls, and even costume battle royals. In 2019, the promotion was acquired by Bushiroad and has since become one of the top wrestling promotions in Japan.",
-          "genres": [
-            "Action & Adventure",
-            "Drama",
-            "Comedia"
-          ]
-        },
-        "fr": {
-          "title": "World Wonder Ring Stardom",
-          "overview": "Stardom World is the VOD network for World Wonder Ring Stardom. WWR Stardom is a Japanese women's promotion started in 2011 featuring matches of many varieties including high speed octane action, long brutal brawls, and even costume battle royals. In 2019, the promotion was acquired by Bushiroad and has since become one of the top wrestling promotions in Japan.",
-          "genres": [
-            "Action & Adventure",
-            "Drame",
-            "Comédie"
-          ]
-        }
-      },
-      "poster": "https://image.tmdb.org/t/p/w342/liGgY9uimx9jmv89x49jHtb8Ndl.jpg",
-      "trailer_key": null,
-      "watch_providers": {
-        "watch_url": "",
-        "flatrate": [],
-        "rent": [],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
       "tmdb_id": 324301,
       "media_type": "tv",
       "date": "",
@@ -68091,7 +67508,7 @@
         "Animation"
       ],
       "rating": 9.0,
-      "popularity": 93.2809,
+      "popularity": 90.6408,
       "overview": "",
       "localized": {
         "en": {
