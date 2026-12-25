@@ -633,11 +633,9 @@ jobs:
               path = urlparse(url).path
               file_path = Path('index.html') if path in ('', '/') else Path(path.lstrip('/') + '.html')
               assert file_path.is_file(), f'Sitemap URL has no matching HTML file: {url}'
-          title_pages = [
-              Path(urlparse(url).path.lstrip('/') + '.html')
-              for url in urls
-              if urlparse(url).path.startswith(('/movie/', '/tv/'))
-          ]
+          manifest = Path('.generated-title-pages.txt')
+          assert manifest.is_file(), 'Generated title page manifest is missing'
+          title_pages = [Path(line) for line in manifest.read_text(encoding='utf-8').splitlines() if line.strip()]
           assert title_pages, 'No movie or TV title pages were generated'
           for page in title_pages:
               content = page.read_text(encoding='utf-8')
