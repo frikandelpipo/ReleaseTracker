@@ -150,6 +150,12 @@
       .rt-release-featured h3 { font-size: 18px !important; }
       .rt-release-grid-card > div:first-child { max-width: 88px; min-width: 64px; }
     }
+    @media (min-width: 768px) {
+      /* Hide category chips on desktop too, without changing headings or layout. */
+      #hot-movies-week > div:first-child > div:first-child > div:first-child > span,
+      #hot-shows-week > div:first-child > div:first-child > div:first-child > span,
+      #hot-vod-week > div:first-child > div:first-child > div:first-child > span { display: none !important; }
+    }
     @media (max-width: 767px) {
       .rt-release-featured > div:nth-child(2) { padding: 11px !important; }
       .rt-release-featured h3 { font-size: 18px !important; }
