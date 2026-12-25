@@ -669,6 +669,13 @@ jobs:
               assert schema.get('@type') == expected_type, f'Incorrect schema type: {filename}'
               assert schema.get('url') == canonical, f'Schema URL does not match canonical: {filename}'
               assert schema.get('description') == html.unescape(description.group(1)), f'Schema description does not match meta description: {filename}'
+              if filename != 'index.html':
+                  breadcrumb = schema.get('breadcrumb', {})
+                  assert breadcrumb.get('@type') == 'BreadcrumbList', f'Missing BreadcrumbList in CollectionPage schema: {filename}'
+                  items = breadcrumb.get('itemListElement', [])
+                  assert len(items) == 2, f'Incorrect landing-page breadcrumb depth: {filename}'
+                  assert items[0].get('item') == base + '/', f'Breadcrumb missing homepage: {filename}'
+                  assert items[-1].get('item') == canonical, f'Breadcrumb URL mismatch: {filename}'
           for url in urls:
               path = urlparse(url).path
               file_path = Path('index.html') if path in ('', '/') else Path(path.lstrip('/') + '.html')
