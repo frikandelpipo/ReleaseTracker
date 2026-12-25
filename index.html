@@ -166,6 +166,8 @@
       .rt-release-grid-card { padding: 9px !important; }
       .rt-release-grid-card > div:first-child { width: 42% !important; max-width: 120px !important; min-width: 78px !important; }
       .rt-release-grid-card h4, .rt-release-grid-card h3 { font-size: 16px !important; }
+      .rt-release-grid-card .rt-release-synopsis { display: -webkit-box; min-width: 0; width: 100%; line-height: 1.4 !important; overflow-wrap: anywhere; }
+      .rt-release-grid-card .rt-release-type-badge { flex: 0 0 auto !important; white-space: nowrap !important; max-width: 52%; }
     }
     @media (prefers-reduced-motion: reduce) {
       .rt-release-featured *, .rt-release-grid-card *, .rt-release-card * { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
@@ -1261,7 +1263,10 @@
     }
     function getDisplayOverview(item) {
       const localized = getLocalizedItem(item);
-      return localized && localized.overview ? localized.overview : (item.overview || "");
+      if (localized && typeof localized.overview === "string" && localized.overview.trim()) return localized.overview;
+      if (typeof item.overview === "string" && item.overview.trim()) return item.overview;
+      const fallback = Object.values(item.localized || {}).find(entry => typeof entry?.overview === "string" && entry.overview.trim());
+      return fallback?.overview || "";
     }
     function getDisplayGenres(item) {
       const localized = getLocalizedItem(item);
@@ -1802,7 +1807,7 @@
       const where = getWhereBadge(item);
       const isFav = favorites.has(getFavKey(item));
       const likes = getLikeCount(item);
-      const synopsis = getDisplayOverview(item).trim();
+      const synopsis = String(getDisplayOverview(item) || "").trim();
 
       const row = document.createElement("article");
       row.className = "group flex h-full min-w-0 flex-row items-stretch gap-2 overflow-hidden rounded-xl border border-white/10 bg-[#121724]/90 p-1.5 sm:p-2 transition hover:border-sky-400/50 hover:bg-[#171d2e] cursor-pointer";
@@ -1821,11 +1826,11 @@
             <button type="button" title="${isFav ? "Remove from Favorites" : "Add to Favorites"}" aria-label="${isFav ? "Remove from Favorites" : "Add to Favorites"}" class="fav-btn shrink-0 rounded-full bg-black/50 px-1.5 py-0.5 text-xs leading-none transition hover:scale-110 ${isFav ? "text-rose-500" : "text-zinc-400 hover:text-white"}">${isFav ? "♥" : "♡"}</button>
           </div>
           <h4 class="text-xs sm:text-[13px] font-bold leading-tight text-white line-clamp-2 group-hover:text-sky-300 notranslate" title="${escapeHtml(getDisplayTitle(item))}">${escapeHtml(getDisplayTitle(item))}</h4>
-          ${synopsis ? `<p class="text-[10px] leading-snug text-zinc-400 line-clamp-2">${escapeHtml(synopsis)}</p>` : ""}
+          ${synopsis ? `<p class="rt-release-synopsis min-w-0 w-full text-[10px] leading-snug text-zinc-400 line-clamp-2 break-words" style="overflow-wrap:anywhere">${escapeHtml(synopsis)}</p>` : ""}
           ${renderMultiReleaseBar(item)}
           <div class="mt-auto flex min-w-0 items-center justify-between gap-1 border-t border-white/[0.06] pt-1">
-            <span class="truncate rounded border px-1 py-0.5 text-[9px] font-extrabold ${b.cls}">${escapeHtml(b.label.replace(/^[^ ]+ /, ""))}</span>
-            <span class="shrink-0 text-[9px] font-semibold text-sky-300/90">${translateUiText("Discover more")} →</span>
+            <span class="rt-release-type-badge inline-flex shrink-0 max-w-[52%] items-center justify-center whitespace-nowrap overflow-hidden text-ellipsis rounded border px-1 py-0.5 text-[9px] font-extrabold ${b.cls}">${escapeHtml(b.label.replace(/^[^ ]+ /, ""))}</span>
+            <span class="min-w-0 truncate text-right text-[9px] font-semibold text-sky-300/90">${translateUiText("Discover more")} →</span>
           </div>
         </div>
       `;
