@@ -188,6 +188,19 @@
       .rt-release-grid-card h4, .rt-release-grid-card h3 { font-size: 16px !important; }
       .rt-release-grid-card .rt-release-synopsis { display: -webkit-box; min-width: 0; width: 100%; line-height: 1.4 !important; overflow-wrap: anywhere; }
       .rt-release-grid-card .rt-release-type-badge { flex: 0 0 auto !important; white-space: nowrap !important; max-width: 52%; }
+      /* Mobile-only #1 hero sizing and favorite placement. Smaller cards remain untouched. */
+      .rt-release-featured { min-height: 300px !important; align-items: center !important; }
+      .rt-release-featured > div:first-child { flex: 0 0 42% !important; width: 42% !important; max-width: 156px !important; min-width: 112px !important; height: auto !important; aspect-ratio: 2 / 3 !important; align-self: center !important; }
+      .rt-release-featured > div:first-child > div { inset: 6px !important; }
+      .rt-release-featured .fav-btn-poster { display: none !important; }
+      .rt-release-featured .fav-btn-mobile { display: inline-flex !important; width: 36px !important; height: 36px !important; min-height: 36px !important; padding: 0 !important; }
+      .rt-release-featured > div:nth-child(2) { flex: 1 1 0% !important; width: 0; min-width: 0 !important; padding: 12px 10px !important; gap: 10px !important; overflow: visible !important; }
+      .rt-release-featured .rt-hero-title-row { align-items: flex-start; gap: 7px; }
+      .rt-release-featured .rt-hero-title-row h3 { font-size: 19px !important; line-height: 1.22 !important; overflow-wrap: anywhere; }
+      .rt-release-featured .rt-hero-meta { gap: 6px !important; }
+      .rt-release-featured .rt-hero-meta > * { max-width: 100%; }
+      .rt-release-featured .rt-hero-actions { gap: 8px !important; padding-top: 8px !important; }
+      .rt-release-featured .rt-hero-actions button { min-height: 40px !important; padding: 8px 12px !important; }
       /* Mobile-only refinement: horizontal hero, full-width posters in the 2-col cards. */
       .rt-weekly-layout,
       .rt-weekly-layout > .rt-weekly-lead,
@@ -1640,10 +1653,10 @@
         </div>
       `;
 
-      card.querySelector(".fav-btn").addEventListener("click", (e) => {
+      card.querySelectorAll(".fav-btn").forEach(button => button.addEventListener("click", (e) => {
         e.stopPropagation();
         toggleFavorite(item);
-      });
+      }));
       card.querySelector(".amazon-affiliate-link")?.addEventListener("click", () => {
         trackAmazonClick(item, item.release_region || currentRegion, item.platform);
       });
@@ -1804,7 +1817,7 @@
           <div class="absolute inset-1.5 overflow-hidden rounded-lg bg-zinc-900 ring-1 ring-amber-300/40 sm:inset-2">
             <div class="absolute left-1.5 top-1.5 z-10 inline-flex items-center gap-1 rounded-md border border-amber-200/80 bg-gradient-to-r from-amber-300 via-yellow-400 to-amber-500 px-2 py-1 text-[9px] font-black uppercase tracking-wider text-zinc-950 shadow-lg">#1 THIS WEEK</div>
             <img src="${escapeHtml(item.poster || "")}" alt="${escapeHtml(getDisplayTitle(item))}" width="500" height="750" loading="eager" fetchpriority="high" decoding="async" class="absolute inset-0 h-full w-full object-cover transition duration-300 group-hover:scale-105" />
-            <button type="button" title="${isFav ? "Remove from Favorites" : "Add to Favorites"}" class="fav-btn absolute right-1.5 top-1.5 z-10 flex h-7 w-7 items-center justify-center rounded-full bg-black/80 text-xs backdrop-blur-md transition hover:scale-110 ${isFav ? "text-rose-500" : "text-zinc-300 hover:text-white"}">
+            <button type="button" title="${isFav ? "Remove from Favorites" : "Add to Favorites"}" class="fav-btn fav-btn-poster absolute right-1.5 top-1.5 z-10 flex h-7 w-7 items-center justify-center rounded-full bg-black/80 text-xs backdrop-blur-md transition hover:scale-110 ${isFav ? "text-rose-500" : "text-zinc-300 hover:text-white"}">
               ${isFav ? `<svg class="h-3.5 w-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>` : `<svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>`}
             </button>
             ${item.rating && item.rating > 0 ? `<span class="absolute bottom-1.5 left-1.5 rounded bg-black/85 px-1.5 py-0.5 text-[10px] font-bold text-amber-300 backdrop-blur-md">★ ${item.rating.toFixed(1)}</span>` : ""}
@@ -1812,7 +1825,10 @@
         </div>
         <div class="flex min-w-0 flex-1 flex-col justify-between gap-2 p-2 sm:p-3">
           <div class="min-w-0 space-y-1.5">
-            <h3 class="text-sm sm:text-base font-extrabold leading-tight text-white line-clamp-2 group-hover:text-sky-300" title="${escapeHtml(getDisplayTitle(item))}">${escapeHtml(getDisplayTitle(item))}</h3>
+            <div class="rt-hero-title-row flex min-w-0 items-start gap-2">
+              <h3 class="min-w-0 flex-1 text-sm sm:text-base font-extrabold leading-tight text-white line-clamp-2 group-hover:text-sky-300" title="${escapeHtml(getDisplayTitle(item))}">${escapeHtml(getDisplayTitle(item))}</h3>
+              <button type="button" title="${isFav ? "Remove from Favorites" : "Add to Favorites"}" aria-label="${isFav ? "Remove from Favorites" : "Add to Favorites"}" class="fav-btn fav-btn-mobile hidden h-9 w-9 shrink-0 items-center justify-center rounded-full border border-rose-500/30 bg-rose-500/10 text-rose-300">${isFav ? `<svg class="h-4 w-4 fill-current" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>` : `<svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>`}</button>
+            </div>
             ${item.episode_info ? `<p class="text-[10px] font-semibold text-purple-300 line-clamp-1">${escapeHtml(item.episode_info)}</p>` : ""}
             ${renderMultiReleaseBar(item)}
             ${item.overview ? `<p class="hidden sm:block text-[11px] leading-snug text-zinc-400 line-clamp-2">${escapeHtml(getDisplayOverview(item))}</p>` : ""}
