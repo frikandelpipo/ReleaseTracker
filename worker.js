@@ -3,6 +3,13 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
 
+    // Consolidate the www hostname onto the canonical non-www HTTPS host.
+    if (url.hostname.toLowerCase() === "www.releasestracker.com") {
+      url.hostname = "releasestracker.com";
+      url.protocol = "https:";
+      return Response.redirect(url.toString(), 301);
+    }
+
     if (url.pathname === "/api/location") {
       return new Response(
         JSON.stringify({ country: request.cf?.country || null }),
