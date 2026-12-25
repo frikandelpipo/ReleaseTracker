@@ -316,7 +316,7 @@ def main():
 
     manifest_path = ROOT / ".generated-title-pages.txt"
     manifest_path.write_text(
-        "\n".join(sorted(str(path.relative_to(ROOT)) for path in generated)) + "\n",
+        "\n".join(sorted(str(path.relative_to(Path.cwd())) for path in generated)) + "\n",
         encoding="utf-8",
     )
 
