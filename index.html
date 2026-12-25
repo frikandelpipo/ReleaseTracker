@@ -161,6 +161,44 @@
       .rt-release-featured *, .rt-release-grid-card *, .rt-release-card * { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
     }
 
+    /* Larger, clearer homepage Hot section headings */
+    #hot-movies-week > div:first-child h2,
+    #hot-shows-week > div:first-child h2,
+    #hot-vod-week > div:first-child h2 {
+      font-size: clamp(24px, 1.8vw, 29px) !important;
+      line-height: 1.2 !important;
+      font-weight: 750 !important;
+      letter-spacing: -0.02em;
+    }
+    #hot-movies-week > div:first-child p,
+    #hot-shows-week > div:first-child p,
+    #hot-vod-week > div:first-child p {
+      font-size: 16px !important;
+      line-height: 1.5 !important;
+    }
+    #hot-movies-week > div:first-child span,
+    #hot-shows-week > div:first-child span,
+    #hot-vod-week > div:first-child span {
+      font-size: 13px !important;
+      padding: 4px 9px !important;
+      line-height: 1.35 !important;
+    }
+    #hot-movies-week > div:first-child .jump-cal-btn,
+    #hot-shows-week > div:first-child .jump-cal-btn,
+    #hot-vod-week > div:first-child .jump-cal-btn {
+      min-height: 42px;
+      padding: 9px 13px !important;
+      font-size: 14px !important;
+    }
+    @media (max-width: 767px) {
+      #hot-movies-week > div:first-child h2,
+      #hot-shows-week > div:first-child h2,
+      #hot-vod-week > div:first-child h2 { font-size: 23px !important; }
+      #hot-movies-week > div:first-child p,
+      #hot-shows-week > div:first-child p,
+      #hot-vod-week > div:first-child p { font-size: 15px !important; }
+    }
+
   </style>
 </head>
 <body class="min-h-screen antialiased flex flex-col">
