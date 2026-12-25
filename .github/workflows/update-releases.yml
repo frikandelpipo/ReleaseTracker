@@ -640,6 +640,15 @@ jobs:
               assert 'RELEASESTRACKER_GENERATED_TITLE_PAGE' in content, f'Missing generator marker: {page}'
               assert '<title>' in content and 'rel="canonical"' in content, f'Missing SEO metadata: {page}'
               assert 'application/ld+json' in content, f'Missing structured data: {page}'
+              required_guides = (
+                  ['/upcoming-movies', '/movies-coming-out-this-month', '/new-movies-this-week',
+                   '/movies-in-theaters-this-week', '/movie-release-calendar', '/where-to-watch']
+                  if page.parent.name == 'movie'
+                  else ['/upcoming-tv-series', '/movie-release-calendar', '/where-to-watch']
+              )
+              assert '<h2>Explore release guides</h2>' in content, f'Missing release guide links: {page}'
+              for guide in required_guides:
+                  assert f'href="{guide}"' in content, f'Missing {guide} link: {page}'
           print(f'Validated {len(urls)} sitemap URLs and {len(title_pages)} movie/TV title pages.')
           PY
 
