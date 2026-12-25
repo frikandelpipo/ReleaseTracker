@@ -188,6 +188,28 @@
       .rt-release-grid-card h4, .rt-release-grid-card h3 { font-size: 16px !important; }
       .rt-release-grid-card .rt-release-synopsis { display: -webkit-box; min-width: 0; width: 100%; line-height: 1.4 !important; overflow-wrap: anywhere; }
       .rt-release-grid-card .rt-release-type-badge { flex: 0 0 auto !important; white-space: nowrap !important; max-width: 52%; }
+      /* Mobile-only refinement: horizontal hero, full-width posters in the 2-col cards. */
+      .rt-weekly-layout,
+      .rt-weekly-layout > .rt-weekly-lead,
+      .rt-weekly-layout > .rt-weekly-support-grid { min-width: 0; max-width: 100%; overflow-x: hidden; }
+      .rt-weekly-layout > .rt-weekly-support-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; grid-auto-rows: 1fr; align-items: stretch; }
+      .rt-release-featured { flex-direction: row !important; align-items: stretch !important; gap: 0 !important; overflow: hidden; }
+      .rt-release-featured > div:first-child { flex: 0 0 36% !important; width: 36% !important; max-width: 120px !important; min-width: 78px !important; aspect-ratio: 2 / 3 !important; align-self: stretch !important; }
+      .rt-release-featured > div:first-child > div { inset: 6px !important; }
+      .rt-release-featured > div:nth-child(2) { flex: 1 1 0% !important; width: 0; min-width: 0 !important; padding: 10px !important; gap: 8px !important; overflow: hidden; }
+      .rt-release-featured .rt-hero-meta,
+      .rt-release-featured .rt-hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 6px !important; min-width: 0; max-width: 100%; }
+      .rt-release-featured .rt-hero-meta > *,
+      .rt-release-featured .rt-hero-actions > * { min-width: 0; max-width: 100%; flex: 0 1 auto; white-space: normal; }
+      .rt-release-featured h3 { min-width: 0; overflow-wrap: break-word; }
+      .rt-release-grid-card { display: flex !important; flex-direction: column !important; align-items: stretch !important; justify-content: flex-start !important; min-width: 0; height: 100%; overflow: hidden; gap: 8px !important; }
+      .rt-release-grid-card > div:first-child { flex: 0 0 auto !important; width: 100% !important; max-width: none !important; min-width: 0 !important; min-height: 0; align-self: stretch !important; aspect-ratio: 2 / 3 !important; overflow: hidden; }
+      .rt-release-grid-card > div:nth-child(2) { display: flex; flex: 1 1 auto; flex-direction: column; width: 100%; min-width: 0; min-height: 0; gap: 7px !important; overflow: hidden; }
+      .rt-release-grid-card h4,
+      .rt-release-grid-card h3 { min-width: 0; max-width: 100%; overflow: hidden; text-overflow: ellipsis; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow-wrap: break-word; }
+      .rt-release-grid-card .rt-release-synopsis { min-width: 0; max-width: 100%; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; text-overflow: ellipsis; overflow-wrap: break-word; word-break: normal; }
+      .rt-release-grid-card .rt-release-type-badge { flex: 0 1 auto !important; min-width: 0; max-width: 100% !important; white-space: normal !important; overflow-wrap: break-word; }
+      .rt-release-grid-card .rt-card-footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-start; gap: 6px; min-width: 0; max-width: 100%; }
     }
     @media (prefers-reduced-motion: reduce) {
       .rt-release-featured *, .rt-release-grid-card *, .rt-release-card * { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
