@@ -1,0 +1,62 @@
+name: SEO live redirect smoke test
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "worker.js"
+      - "_redirects"
+      - ".github/workflows/seo-live-redirect-check.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify-production-redirects:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Check production redirects and canonical destinations
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          check_redirect() {
+            local source="$1"
+            local expected="$2"
+            local response code location attempt
+            echo "Checking: $source"
+            for attempt in $(seq 1 24); do
+              response="$(curl -sS -o /dev/null -w '%{http_code}|%{redirect_url}' --max-time 15 "$source" || true)"
+              code="${response%%|*}"
+              location="${response#*|}"
+              if [[ "$code" == "301" && "$location" == "$expected" ]]; then
+                echo "PASS: HTTP 301 -> $location"
+                return 0
+              fi
+              echo "Attempt $attempt: HTTP $code -> $location (waiting for production deployment)"
+              sleep 10
+            done
+            echo "FAIL: expected HTTP 301 -> $expected; last response was HTTP $code -> $location"
+            return 1
+          }
+
+          check_status_200() {
+            local url="$1"
+            local code
+            code="$(curl -sS -o /dev/null -w '%{http_code}' --max-time 20 "$url")"
+            if [[ "$code" != "200" ]]; then
+              echo "FAIL: expected HTTP 200 for $url; got $code"
+              return 1
+            fi
+            echo "PASS: HTTP 200 $url"
+          }
+
+          check_redirect "https://www.releasestracker.com/upcoming-movies?seo-smoke=1" "https://releasestracker.com/upcoming-movies?seo-smoke=1"
+          check_redirect "http://releasestracker.com/upcoming-movies?seo-smoke=1" "https://releasestracker.com/upcoming-movies?seo-smoke=1"
+          check_redirect "http://www.releasestracker.com/upcoming-movies?seo-smoke=1" "https://releasestracker.com/upcoming-movies?seo-smoke=1"
+          check_redirect "https://releasestracker.com/upcoming-movies.html?seo-smoke=1" "https://releasestracker.com/upcoming-movies?seo-smoke=1"
+          check_redirect "https://releasestracker.com/tv/emily-in-paris-82596.html?seo-smoke=1" "https://releasestracker.com/tv/emily-in-paris-82596?seo-smoke=1"
+          check_status_200 "https://releasestracker.com/upcoming-movies"
