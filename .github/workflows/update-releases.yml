@@ -577,7 +577,7 @@ jobs:
               page_html, replacements = re.subn(re.escape(marker_start) + r".*?" + re.escape(marker_end), lambda match: static_html, page_html, count=1, flags=re.S)
               if replacements != 1:
                   raise RuntimeError(f"Could not update static release preview in {filename}")
-              page_html, date_replacements = re.subn(r"Updated \\d{4}-\\d{2}-\\d{2}", f"Updated {today_str}", page_html)
+              page_html, date_replacements = re.subn(r"Updated \d{4}-\d{2}-\d{2}", f"Updated {today_str}", page_html)
               if date_replacements != 1:
                   raise RuntimeError(f"Could not refresh the visible update date in {filename}")
               with open(page_path, "w", encoding="utf-8") as page_file:
