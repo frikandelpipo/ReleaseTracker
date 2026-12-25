@@ -534,6 +534,93 @@
       }
     },
     {
+      "tmdb_id": 1269325,
+      "media_type": "movie",
+      "date": "2026-10-02",
+      "title": "Drishyam: The Conclusion",
+      "type": "CINEMA",
+      "platform": "In Theaters",
+      "genres": [
+        "Crime",
+        "Thriller",
+        "Mystery"
+      ],
+      "rating": 7.838,
+      "popularity": 14.8951,
+      "overview": "Years after outsmarting the police, Vijay Salgaonkar's past resurfaces when a new evidence threatens to expose his secret. As the investigation reopens, he must outwit the system once again to save his family.",
+      "localized": {
+        "en": {
+          "title": "Drishyam: The Conclusion",
+          "overview": "Years after outsmarting the police, Vijay Salgaonkar's past resurfaces when a new evidence threatens to expose his secret. As the investigation reopens, he must outwit the system once again to save his family.",
+          "genres": [
+            "Crime",
+            "Thriller",
+            "Mystery"
+          ]
+        },
+        "nl": {
+          "title": "Drishyam: The Conclusion",
+          "overview": "Jaren nadat hij de politie te slim af was, haalt het verleden Vijay Salgaonkar in wanneer nieuw bewijsmateriaal zijn geheim dreigt te onthullen. Nu het onderzoek wordt heropend, moet hij het systeem opnieuw zien te misleiden om zijn gezin te redden.",
+          "genres": [
+            "Misdaad",
+            "Thriller",
+            "Mysterie"
+          ]
+        },
+        "de": {
+          "title": "Drishyam: The Conclusion",
+          "overview": "Jahre, nachdem er die Polizei überlistet hat, taucht Vijay Salgaonkars Vergangenheit wieder auf, als ein neues Indiz sein Geheimnis zu enthüllen droht. Als die Ermittlungen wieder aufgenommen werden, muss er das System erneut überlisten, um seine Familie zu retten.",
+          "genres": [
+            "Krimi",
+            "Thriller",
+            "Mystery"
+          ]
+        },
+        "es": {
+          "title": "Drishyam: The Conclusion",
+          "overview": "Years after outsmarting the police, Vijay Salgaonkar's past resurfaces when a new evidence threatens to expose his secret. As the investigation reopens, he must outwit the system once again to save his family.",
+          "genres": [
+            "Crimen",
+            "Suspense",
+            "Misterio"
+          ]
+        },
+        "fr": {
+          "title": "Drishyam: The Conclusion",
+          "overview": "Years after outsmarting the police, Vijay Salgaonkar's past resurfaces when a new evidence threatens to expose his secret. As the investigation reopens, he must outwit the system once again to save his family.",
+          "genres": [
+            "Crime",
+            "Thriller",
+            "Mystère"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg",
+      "trailer_key": "MFQFxsDWbA8",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/movie/1269325-drsym-akhiri-hissa/watch?locale=US",
+        "flatrate": [
+          {
+            "provider_id": 8,
+            "provider_name": "Netflix",
+            "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+            "display_priority": 2,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 1796,
+            "provider_name": "Netflix Standard with Ads",
+            "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+            "display_priority": 156,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
       "tmdb_id": 1283515,
       "media_type": "movie",
       "date": "2026-10-02",
@@ -1513,7 +1600,7 @@
         "History",
         "Adventure"
       ],
-      "rating": 8.066,
+      "rating": 8.068,
       "popularity": 13.1209,
       "overview": "A determined man embarks on a high-stakes quest—and defies seemingly impossible odds—to fulfill his dream of being the first to reach the summit of Mount Everest.",
       "localized": {
@@ -2689,7 +2776,7 @@
         "History",
         "Adventure"
       ],
-      "rating": 8.066,
+      "rating": 8.068,
       "popularity": 13.1209,
       "overview": "A determined man embarks on a high-stakes quest—and defies seemingly impossible odds—to fulfill his dream of being the first to reach the summit of Mount Everest.",
       "localized": {
@@ -2998,6 +3085,93 @@
             "provider_name": "Amazon Prime Video with Ads",
             "logo_path": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png",
             "display_priority": 205,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 1389379,
+      "media_type": "movie",
+      "date": "2026-10-16",
+      "title": "Ranabaali",
+      "type": "CINEMA",
+      "platform": "In Theaters",
+      "genres": [
+        "History",
+        "Action",
+        "Drama"
+      ],
+      "rating": 5.5,
+      "popularity": 10.4557,
+      "overview": "Set in 19th-century British India, a fierce leader rises from a drought-stricken land to fight colonial oppression and atrocities.",
+      "localized": {
+        "en": {
+          "title": "Ranabaali",
+          "overview": "Set in 19th-century British India, a fierce leader rises from a drought-stricken land to fight colonial oppression and atrocities.",
+          "genres": [
+            "History",
+            "Action",
+            "Drama"
+          ]
+        },
+        "nl": {
+          "title": "Ranabaali",
+          "overview": "Set in 19th-century British India, a fierce leader rises from a drought-stricken land to fight colonial oppression and atrocities.",
+          "genres": [
+            "Historisch",
+            "Actie",
+            "Drama"
+          ]
+        },
+        "de": {
+          "title": "Ranabaali",
+          "overview": "Vor dem Hintergrund des britischen Indiens des 19. Jahrhunderts erhebt sich aus einem von Dürre heimgesuchten Land ein unerschrockener Anführer, um gegen koloniale Unterdrückung und Gräueltaten zu kämpfen.",
+          "genres": [
+            "Historie",
+            "Action",
+            "Drama"
+          ]
+        },
+        "es": {
+          "title": "Ranabaali",
+          "overview": "Set in 19th-century British India, a fierce leader rises from a drought-stricken land to fight colonial oppression and atrocities.",
+          "genres": [
+            "Historia",
+            "Acción",
+            "Drama"
+          ]
+        },
+        "fr": {
+          "title": "Ranabaali",
+          "overview": "Set in 19th-century British India, a fierce leader rises from a drought-stricken land to fight colonial oppression and atrocities.",
+          "genres": [
+            "Histoire",
+            "Action",
+            "Drame"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/cXaCyYYbafVyMrs8rwKmxezBYPJ.jpg",
+      "trailer_key": "4AejYUbJiDs",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/movie/1389379-rnbali/watch?locale=US",
+        "flatrate": [
+          {
+            "provider_id": 8,
+            "provider_name": "Netflix",
+            "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+            "display_priority": 2,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 1796,
+            "provider_name": "Netflix Standard with Ads",
+            "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+            "display_priority": 156,
             "affiliate_url": null
           }
         ],
@@ -3808,7 +3982,7 @@
         "Drama",
         "Crime"
       ],
-      "rating": 7.054,
+      "rating": 7.08,
       "popularity": 9.3821,
       "overview": "A young man travels from New York to Switzerland to try to persuade acclaimed thriller writer Patricia Highsmith to write one final installment of her Tom Ripley series, with his efforts gradually turning more sinister.",
       "localized": {
@@ -12047,7 +12221,7 @@
         "Drama",
         "Crime"
       ],
-      "rating": 7.054,
+      "rating": 7.08,
       "popularity": 9.3821,
       "overview": "A young man travels from New York to Switzerland to try to persuade acclaimed thriller writer Patricia Highsmith to write one final installment of her Tom Ripley series, with his efforts gradually turning more sinister.",
       "localized": {
@@ -14551,7 +14725,7 @@
       "genres": [
         "Drama"
       ],
-      "rating": 7.814,
+      "rating": 7.824,
       "popularity": 12.2346,
       "overview": "Jake is an injured Navy SEAL who becomes a mentor for his shy, struggling nephew Marc. Using the principles of his military training, Jake teaches Marc how to be a Warrior Kid as he enters high school.",
       "localized": {
@@ -15483,6 +15657,93 @@
       "watch_providers": {
         "watch_url": "https://www.themoviedb.org/movie/1690098-sidelined-3-end-game/watch?locale=US",
         "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 1269325,
+      "media_type": "movie",
+      "date": "2026-11-27",
+      "title": "Drishyam: The Conclusion",
+      "type": "VOD",
+      "platform": "Netflix",
+      "genres": [
+        "Crime",
+        "Thriller",
+        "Mystery"
+      ],
+      "rating": 7.838,
+      "popularity": 14.8951,
+      "overview": "Years after outsmarting the police, Vijay Salgaonkar's past resurfaces when a new evidence threatens to expose his secret. As the investigation reopens, he must outwit the system once again to save his family.",
+      "localized": {
+        "en": {
+          "title": "Drishyam: The Conclusion",
+          "overview": "Years after outsmarting the police, Vijay Salgaonkar's past resurfaces when a new evidence threatens to expose his secret. As the investigation reopens, he must outwit the system once again to save his family.",
+          "genres": [
+            "Crime",
+            "Thriller",
+            "Mystery"
+          ]
+        },
+        "nl": {
+          "title": "Drishyam: The Conclusion",
+          "overview": "Jaren nadat hij de politie te slim af was, haalt het verleden Vijay Salgaonkar in wanneer nieuw bewijsmateriaal zijn geheim dreigt te onthullen. Nu het onderzoek wordt heropend, moet hij het systeem opnieuw zien te misleiden om zijn gezin te redden.",
+          "genres": [
+            "Misdaad",
+            "Thriller",
+            "Mysterie"
+          ]
+        },
+        "de": {
+          "title": "Drishyam: The Conclusion",
+          "overview": "Jahre, nachdem er die Polizei überlistet hat, taucht Vijay Salgaonkars Vergangenheit wieder auf, als ein neues Indiz sein Geheimnis zu enthüllen droht. Als die Ermittlungen wieder aufgenommen werden, muss er das System erneut überlisten, um seine Familie zu retten.",
+          "genres": [
+            "Krimi",
+            "Thriller",
+            "Mystery"
+          ]
+        },
+        "es": {
+          "title": "Drishyam: The Conclusion",
+          "overview": "Years after outsmarting the police, Vijay Salgaonkar's past resurfaces when a new evidence threatens to expose his secret. As the investigation reopens, he must outwit the system once again to save his family.",
+          "genres": [
+            "Crimen",
+            "Suspense",
+            "Misterio"
+          ]
+        },
+        "fr": {
+          "title": "Drishyam: The Conclusion",
+          "overview": "Years after outsmarting the police, Vijay Salgaonkar's past resurfaces when a new evidence threatens to expose his secret. As the investigation reopens, he must outwit the system once again to save his family.",
+          "genres": [
+            "Crime",
+            "Thriller",
+            "Mystère"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg",
+      "trailer_key": "MFQFxsDWbA8",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/movie/1269325-drsym-akhiri-hissa/watch?locale=US",
+        "flatrate": [
+          {
+            "provider_id": 8,
+            "provider_name": "Netflix",
+            "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+            "display_priority": 2,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 1796,
+            "provider_name": "Netflix Standard with Ads",
+            "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+            "display_priority": 156,
+            "affiliate_url": null
+          }
+        ],
         "rent": [],
         "buy": [],
         "free": []
@@ -17287,7 +17548,7 @@
         "Comedy",
         "Fantasy"
       ],
-      "rating": 6.08,
+      "rating": 6.079,
       "popularity": 15.7257,
       "overview": "Caught in a Christmas time loop, Mae must keep reliving her family vacation and confess to her lifelong crush to find the future she truly wants.",
       "localized": {
@@ -17892,7 +18153,7 @@
         "Fantasy",
         "Science Fiction"
       ],
-      "rating": 0.8,
+      "rating": 3.833,
       "popularity": 15.5241,
       "overview": "As an angry and vengeful Zeus threatens to destroy Earth, gods and goddesses from different pantheons are forced to put their differences aside, banning together to save the one place they all call home from the mightiest god in history.",
       "localized": {
@@ -18522,7 +18783,7 @@
         "Comedy",
         "Drama"
       ],
-      "rating": 6.071,
+      "rating": 6.07,
       "popularity": 14.0985,
       "overview": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
       "localized": {
@@ -18705,7 +18966,7 @@
           ]
         }
       },
-      "poster": "https://image.tmdb.org/t/p/w342/amNYQ0qy5NNn29ZRXdy9RdwIp1G.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/oANPotXFuL0S6hxoRTssrpYUoBE.jpg",
       "trailer_key": null,
       "watch_providers": {
         "watch_url": "",
@@ -25496,7 +25757,7 @@
           ]
         }
       },
-      "poster": "https://image.tmdb.org/t/p/w342/amNYQ0qy5NNn29ZRXdy9RdwIp1G.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/oANPotXFuL0S6hxoRTssrpYUoBE.jpg",
       "trailer_key": null,
       "watch_providers": {
         "watch_url": "",
@@ -25831,7 +26092,7 @@
         "Sci-Fi & Fantasy",
         "Action & Adventure"
       ],
-      "rating": 7.0,
+      "rating": 6.2,
       "popularity": 71.9242,
       "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
       "localized": {
@@ -38969,6 +39230,72 @@
       }
     },
     {
+      "tmdb_id": 1297467,
+      "media_type": "movie",
+      "date": "2027-03-12",
+      "title": "The Exorcist: Martyrs",
+      "type": "CINEMA",
+      "platform": "In Theaters",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "rating": 0.0,
+      "popularity": 11.8153,
+      "overview": "Thirteen years ago, New York City detective Julie Miller ended the terror reign of satanic serial killer Father Sunday. The case made her a hero, and she has thrown herself into her work ever since. Now a new killer scrawls her name in an altar boy's blood on the walls of a church crypt, dragging her back into the darkness she believed she had buried with him.",
+      "localized": {
+        "en": {
+          "title": "The Exorcist: Martyrs",
+          "overview": "Thirteen years ago, New York City detective Julie Miller ended the terror reign of satanic serial killer Father Sunday. The case made her a hero, and she has thrown herself into her work ever since. Now a new killer scrawls her name in an altar boy's blood on the walls of a church crypt, dragging her back into the darkness she believed she had buried with him.",
+          "genres": [
+            "Horror",
+            "Thriller"
+          ]
+        },
+        "nl": {
+          "title": "The Exorcist: Martyrs",
+          "overview": "Thirteen years ago, New York City detective Julie Miller ended the terror reign of satanic serial killer Father Sunday. The case made her a hero, and she has thrown herself into her work ever since. Now a new killer scrawls her name in an altar boy's blood on the walls of a church crypt, dragging her back into the darkness she believed she had buried with him.",
+          "genres": [
+            "Horror",
+            "Thriller"
+          ]
+        },
+        "de": {
+          "title": "Der Exorzist: Märtyrer",
+          "overview": "Vor dreizehn Jahren beendete die New Yorker Kriminalbeamtin Julie Miller die Schreckensherrschaft des satanistischen Serienmörders Father Sunday. Der Fall machte sie zur Heldin, und seitdem hat sie sich voll und ganz ihrer Arbeit verschrieben. Nun schreibt ein neuer Mörder ihren Namen mit dem Blut eines Messdieners an die Wände einer Kirchenkrypta und zieht sie zurück in die Dunkelheit, die sie gemeinsam mit ihm begraben geglaubt hatte.",
+          "genres": [
+            "Horror",
+            "Thriller"
+          ]
+        },
+        "es": {
+          "title": "El Exorcista: Mártires",
+          "overview": "Hace trece años, la detective de la ciudad de Nueva York Julie Miller puso fin al reinado de terror del asesino en serie satánico conocido como «Padre Sunday». El caso la convirtió en una heroína y, desde entonces, ella se ha volcado por completo en su trabajo. Ahora, un nuevo asesino escribe su nombre con la sangre de un monaguillo en las paredes de la cripta de una iglesia, arrastrándola de vuelta a la oscuridad que ella creía haber enterrado junto a él.",
+          "genres": [
+            "Terror",
+            "Suspense"
+          ]
+        },
+        "fr": {
+          "title": "L'Exorciste Martyrs",
+          "overview": "Il y a treize ans, Julie Miller, détective de la police de New York, a mis fin au règne de terreur du tueur en série sataniste surnommé « Father Sunday ». Cette affaire a fait d'elle une héroïne, et elle s'est depuis lors entièrement consacrée à son travail. Aujourd'hui, un nouveau tueur inscrit son nom dans le sang d'un enfant de chœur sur les murs de la crypte d'une église, la replongeant dans les ténèbres qu'elle croyait avoir enterrées avec lui.",
+          "genres": [
+            "Horreur",
+            "Thriller"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/po4sBLwLy5gFmJaVWumsOf3KU5a.jpg",
+      "trailer_key": "G13U9iQGa0g",
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
       "tmdb_id": 1401586,
       "media_type": "movie",
       "date": "2027-03-19",
@@ -44290,6 +44617,93 @@
       }
     },
     {
+      "tmdb_id": 1269325,
+      "media_type": "movie",
+      "date": "2026-10-02",
+      "title": "Drishyam: The Conclusion",
+      "type": "CINEMA",
+      "platform": "In Theaters",
+      "genres": [
+        "Crime",
+        "Thriller",
+        "Mystery"
+      ],
+      "rating": 7.838,
+      "popularity": 14.8951,
+      "overview": "Years after outsmarting the police, Vijay Salgaonkar's past resurfaces when a new evidence threatens to expose his secret. As the investigation reopens, he must outwit the system once again to save his family.",
+      "localized": {
+        "en": {
+          "title": "Drishyam: The Conclusion",
+          "overview": "Years after outsmarting the police, Vijay Salgaonkar's past resurfaces when a new evidence threatens to expose his secret. As the investigation reopens, he must outwit the system once again to save his family.",
+          "genres": [
+            "Crime",
+            "Thriller",
+            "Mystery"
+          ]
+        },
+        "nl": {
+          "title": "Drishyam: The Conclusion",
+          "overview": "Jaren nadat hij de politie te slim af was, haalt het verleden Vijay Salgaonkar in wanneer nieuw bewijsmateriaal zijn geheim dreigt te onthullen. Nu het onderzoek wordt heropend, moet hij het systeem opnieuw zien te misleiden om zijn gezin te redden.",
+          "genres": [
+            "Misdaad",
+            "Thriller",
+            "Mysterie"
+          ]
+        },
+        "de": {
+          "title": "Drishyam: The Conclusion",
+          "overview": "Jahre, nachdem er die Polizei überlistet hat, taucht Vijay Salgaonkars Vergangenheit wieder auf, als ein neues Indiz sein Geheimnis zu enthüllen droht. Als die Ermittlungen wieder aufgenommen werden, muss er das System erneut überlisten, um seine Familie zu retten.",
+          "genres": [
+            "Krimi",
+            "Thriller",
+            "Mystery"
+          ]
+        },
+        "es": {
+          "title": "Drishyam: The Conclusion",
+          "overview": "Years after outsmarting the police, Vijay Salgaonkar's past resurfaces when a new evidence threatens to expose his secret. As the investigation reopens, he must outwit the system once again to save his family.",
+          "genres": [
+            "Crimen",
+            "Suspense",
+            "Misterio"
+          ]
+        },
+        "fr": {
+          "title": "Drishyam: The Conclusion",
+          "overview": "Years after outsmarting the police, Vijay Salgaonkar's past resurfaces when a new evidence threatens to expose his secret. As the investigation reopens, he must outwit the system once again to save his family.",
+          "genres": [
+            "Crime",
+            "Thriller",
+            "Mystère"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg",
+      "trailer_key": "MFQFxsDWbA8",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/movie/1269325-drsym-akhiri-hissa/watch?locale=GB",
+        "flatrate": [
+          {
+            "provider_id": 8,
+            "provider_name": "Netflix",
+            "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+            "display_priority": 1,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 1796,
+            "provider_name": "Netflix Standard with Ads",
+            "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+            "display_priority": 87,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
       "tmdb_id": 1283515,
       "media_type": "movie",
       "date": "2026-10-02",
@@ -45256,6 +45670,93 @@
       }
     },
     {
+      "tmdb_id": 1389379,
+      "media_type": "movie",
+      "date": "2026-10-15",
+      "title": "Ranabaali",
+      "type": "CINEMA",
+      "platform": "In Theaters",
+      "genres": [
+        "History",
+        "Action",
+        "Drama"
+      ],
+      "rating": 5.5,
+      "popularity": 10.4557,
+      "overview": "Set in 19th-century British India, a fierce leader rises from a drought-stricken land to fight colonial oppression and atrocities.",
+      "localized": {
+        "en": {
+          "title": "Ranabaali",
+          "overview": "Set in 19th-century British India, a fierce leader rises from a drought-stricken land to fight colonial oppression and atrocities.",
+          "genres": [
+            "History",
+            "Action",
+            "Drama"
+          ]
+        },
+        "nl": {
+          "title": "Ranabaali",
+          "overview": "Set in 19th-century British India, a fierce leader rises from a drought-stricken land to fight colonial oppression and atrocities.",
+          "genres": [
+            "Historisch",
+            "Actie",
+            "Drama"
+          ]
+        },
+        "de": {
+          "title": "Ranabaali",
+          "overview": "Vor dem Hintergrund des britischen Indiens des 19. Jahrhunderts erhebt sich aus einem von Dürre heimgesuchten Land ein unerschrockener Anführer, um gegen koloniale Unterdrückung und Gräueltaten zu kämpfen.",
+          "genres": [
+            "Historie",
+            "Action",
+            "Drama"
+          ]
+        },
+        "es": {
+          "title": "Ranabaali",
+          "overview": "Set in 19th-century British India, a fierce leader rises from a drought-stricken land to fight colonial oppression and atrocities.",
+          "genres": [
+            "Historia",
+            "Acción",
+            "Drama"
+          ]
+        },
+        "fr": {
+          "title": "Ranabaali",
+          "overview": "Set in 19th-century British India, a fierce leader rises from a drought-stricken land to fight colonial oppression and atrocities.",
+          "genres": [
+            "Histoire",
+            "Action",
+            "Drame"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/cXaCyYYbafVyMrs8rwKmxezBYPJ.jpg",
+      "trailer_key": "4AejYUbJiDs",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/movie/1389379-rnbali/watch?locale=GB",
+        "flatrate": [
+          {
+            "provider_id": 8,
+            "provider_name": "Netflix",
+            "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+            "display_priority": 1,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 1796,
+            "provider_name": "Netflix Standard with Ads",
+            "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+            "display_priority": 87,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
       "tmdb_id": 1654581,
       "media_type": "movie",
       "date": "2026-10-16",
@@ -45451,7 +45952,7 @@
         "History",
         "Adventure"
       ],
-      "rating": 8.066,
+      "rating": 8.068,
       "popularity": 13.1209,
       "overview": "A determined man embarks on a high-stakes quest—and defies seemingly impossible odds—to fulfill his dream of being the first to reach the summit of Mount Everest.",
       "localized": {
@@ -49079,7 +49580,7 @@
         "Drama",
         "Crime"
       ],
-      "rating": 7.054,
+      "rating": 7.08,
       "popularity": 9.3821,
       "overview": "A young man travels from New York to Switzerland to try to persuade acclaimed thriller writer Patricia Highsmith to write one final installment of her Tom Ripley series, with his efforts gradually turning more sinister.",
       "localized": {
@@ -50005,7 +50506,7 @@
       "genres": [
         "Drama"
       ],
-      "rating": 7.814,
+      "rating": 7.824,
       "popularity": 12.2346,
       "overview": "Jake is an injured Navy SEAL who becomes a mentor for his shy, struggling nephew Marc. Using the principles of his military training, Jake teaches Marc how to be a Warrior Kid as he enters high school.",
       "localized": {
@@ -50062,6 +50563,93 @@
             "provider_name": "Apple TV Amazon Channel",
             "logo_path": "/giKLP7saeUA0WykEPRyZUcOVv92.png",
             "display_priority": 119,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 1269325,
+      "media_type": "movie",
+      "date": "2026-11-27",
+      "title": "Drishyam: The Conclusion",
+      "type": "VOD",
+      "platform": "Netflix",
+      "genres": [
+        "Crime",
+        "Thriller",
+        "Mystery"
+      ],
+      "rating": 7.838,
+      "popularity": 14.8951,
+      "overview": "Years after outsmarting the police, Vijay Salgaonkar's past resurfaces when a new evidence threatens to expose his secret. As the investigation reopens, he must outwit the system once again to save his family.",
+      "localized": {
+        "en": {
+          "title": "Drishyam: The Conclusion",
+          "overview": "Years after outsmarting the police, Vijay Salgaonkar's past resurfaces when a new evidence threatens to expose his secret. As the investigation reopens, he must outwit the system once again to save his family.",
+          "genres": [
+            "Crime",
+            "Thriller",
+            "Mystery"
+          ]
+        },
+        "nl": {
+          "title": "Drishyam: The Conclusion",
+          "overview": "Jaren nadat hij de politie te slim af was, haalt het verleden Vijay Salgaonkar in wanneer nieuw bewijsmateriaal zijn geheim dreigt te onthullen. Nu het onderzoek wordt heropend, moet hij het systeem opnieuw zien te misleiden om zijn gezin te redden.",
+          "genres": [
+            "Misdaad",
+            "Thriller",
+            "Mysterie"
+          ]
+        },
+        "de": {
+          "title": "Drishyam: The Conclusion",
+          "overview": "Jahre, nachdem er die Polizei überlistet hat, taucht Vijay Salgaonkars Vergangenheit wieder auf, als ein neues Indiz sein Geheimnis zu enthüllen droht. Als die Ermittlungen wieder aufgenommen werden, muss er das System erneut überlisten, um seine Familie zu retten.",
+          "genres": [
+            "Krimi",
+            "Thriller",
+            "Mystery"
+          ]
+        },
+        "es": {
+          "title": "Drishyam: The Conclusion",
+          "overview": "Years after outsmarting the police, Vijay Salgaonkar's past resurfaces when a new evidence threatens to expose his secret. As the investigation reopens, he must outwit the system once again to save his family.",
+          "genres": [
+            "Crimen",
+            "Suspense",
+            "Misterio"
+          ]
+        },
+        "fr": {
+          "title": "Drishyam: The Conclusion",
+          "overview": "Years after outsmarting the police, Vijay Salgaonkar's past resurfaces when a new evidence threatens to expose his secret. As the investigation reopens, he must outwit the system once again to save his family.",
+          "genres": [
+            "Crime",
+            "Thriller",
+            "Mystère"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg",
+      "trailer_key": "MFQFxsDWbA8",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/movie/1269325-drsym-akhiri-hissa/watch?locale=GB",
+        "flatrate": [
+          {
+            "provider_id": 8,
+            "provider_name": "Netflix",
+            "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+            "display_priority": 1,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 1796,
+            "provider_name": "Netflix Standard with Ads",
+            "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+            "display_priority": 87,
             "affiliate_url": null
           }
         ],
@@ -50482,7 +51070,7 @@
         "Comedy",
         "Fantasy"
       ],
-      "rating": 6.08,
+      "rating": 6.079,
       "popularity": 15.7257,
       "overview": "Caught in a Christmas time loop, Mae must keep reliving her family vacation and confess to her lifelong crush to find the future she truly wants.",
       "localized": {
@@ -50772,7 +51360,7 @@
           ]
         }
       },
-      "poster": "https://image.tmdb.org/t/p/w342/amNYQ0qy5NNn29ZRXdy9RdwIp1G.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/oANPotXFuL0S6hxoRTssrpYUoBE.jpg",
       "trailer_key": null,
       "watch_providers": {
         "watch_url": "",
@@ -51096,7 +51684,7 @@
         "Comedy",
         "Drama"
       ],
-      "rating": 6.071,
+      "rating": 6.07,
       "popularity": 14.0985,
       "overview": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
       "localized": {
@@ -53525,7 +54113,7 @@
         "Sci-Fi & Fantasy",
         "Action & Adventure"
       ],
-      "rating": 7.0,
+      "rating": 6.2,
       "popularity": 71.9242,
       "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
       "localized": {
@@ -62357,6 +62945,72 @@
       },
       "poster": "https://image.tmdb.org/t/p/w342/6pUSCeInGp4Ut3rqgPNWUrmKBUi.jpg",
       "trailer_key": "d7NLG3IfowQ",
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 1297467,
+      "media_type": "movie",
+      "date": "2027-03-12",
+      "title": "The Exorcist: Martyrs",
+      "type": "CINEMA",
+      "platform": "In Theaters",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "rating": 0.0,
+      "popularity": 11.8153,
+      "overview": "Thirteen years ago, New York City detective Julie Miller ended the terror reign of satanic serial killer Father Sunday. The case made her a hero, and she has thrown herself into her work ever since. Now a new killer scrawls her name in an altar boy's blood on the walls of a church crypt, dragging her back into the darkness she believed she had buried with him.",
+      "localized": {
+        "en": {
+          "title": "The Exorcist: Martyrs",
+          "overview": "Thirteen years ago, New York City detective Julie Miller ended the terror reign of satanic serial killer Father Sunday. The case made her a hero, and she has thrown herself into her work ever since. Now a new killer scrawls her name in an altar boy's blood on the walls of a church crypt, dragging her back into the darkness she believed she had buried with him.",
+          "genres": [
+            "Horror",
+            "Thriller"
+          ]
+        },
+        "nl": {
+          "title": "The Exorcist: Martyrs",
+          "overview": "Thirteen years ago, New York City detective Julie Miller ended the terror reign of satanic serial killer Father Sunday. The case made her a hero, and she has thrown herself into her work ever since. Now a new killer scrawls her name in an altar boy's blood on the walls of a church crypt, dragging her back into the darkness she believed she had buried with him.",
+          "genres": [
+            "Horror",
+            "Thriller"
+          ]
+        },
+        "de": {
+          "title": "Der Exorzist: Märtyrer",
+          "overview": "Vor dreizehn Jahren beendete die New Yorker Kriminalbeamtin Julie Miller die Schreckensherrschaft des satanistischen Serienmörders Father Sunday. Der Fall machte sie zur Heldin, und seitdem hat sie sich voll und ganz ihrer Arbeit verschrieben. Nun schreibt ein neuer Mörder ihren Namen mit dem Blut eines Messdieners an die Wände einer Kirchenkrypta und zieht sie zurück in die Dunkelheit, die sie gemeinsam mit ihm begraben geglaubt hatte.",
+          "genres": [
+            "Horror",
+            "Thriller"
+          ]
+        },
+        "es": {
+          "title": "El Exorcista: Mártires",
+          "overview": "Hace trece años, la detective de la ciudad de Nueva York Julie Miller puso fin al reinado de terror del asesino en serie satánico conocido como «Padre Sunday». El caso la convirtió en una heroína y, desde entonces, ella se ha volcado por completo en su trabajo. Ahora, un nuevo asesino escribe su nombre con la sangre de un monaguillo en las paredes de la cripta de una iglesia, arrastrándola de vuelta a la oscuridad que ella creía haber enterrado junto a él.",
+          "genres": [
+            "Terror",
+            "Suspense"
+          ]
+        },
+        "fr": {
+          "title": "L'Exorciste Martyrs",
+          "overview": "Il y a treize ans, Julie Miller, détective de la police de New York, a mis fin au règne de terreur du tueur en série sataniste surnommé « Father Sunday ». Cette affaire a fait d'elle une héroïne, et elle s'est depuis lors entièrement consacrée à son travail. Aujourd'hui, un nouveau tueur inscrit son nom dans le sang d'un enfant de chœur sur les murs de la crypte d'une église, la replongeant dans les ténèbres qu'elle croyait avoir enterrées avec lui.",
+          "genres": [
+            "Horreur",
+            "Thriller"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/po4sBLwLy5gFmJaVWumsOf3KU5a.jpg",
+      "trailer_key": "G13U9iQGa0g",
       "watch_providers": {
         "watch_url": "",
         "flatrate": [],
