@@ -647,15 +647,15 @@ jobs:
               canonical_tag = re.search(r"<link\b[^>]*rel=['\"]canonical['\"][^>]*>", content, re.IGNORECASE)
               assert canonical_tag and canonical in canonical_tag.group(0), f'Incorrect canonical: {filename}'
               title = re.search(r'<title>(.*?)</title>', content, re.IGNORECASE | re.DOTALL)
-              description = re.search(r'<meta\\s+name=["\\']description["\\']\\s+content=["\\'](.*?)["\\']', content, re.IGNORECASE)
+              description = re.search(r'<meta\s+name=["\']description["\']\s+content=["\'](.*?)["\']', content, re.IGNORECASE)
               assert title and description, f'Missing title or meta description: {filename}'
               assert canonical in urls, f'Landing page missing from sitemap: {canonical}'
               if filename != 'index.html':
                   for attr, value in [('property="og:title"', title.group(1)), ('name="twitter:title"', title.group(1)),
                                       ('property="og:description"', description.group(1)), ('name="twitter:description"', description.group(1))]:
-                      match = re.search(r'<meta\\s+' + re.escape(attr) + r'\\s+content=["\\'](.*?)["\\']', content, re.IGNORECASE)
+                      match = re.search(r'<meta\s+' + re.escape(attr) + r'\s+content=["\'](.*?)["\']', content, re.IGNORECASE)
                       assert match and html.unescape(match.group(1)) == html.unescape(value), f'Mismatched {attr}: {filename}'
-                  schema_match = re.search(r'<script[^>]*type=["\\']application/ld\\+json["\\'][^>]*>(.*?)</script>', content, re.IGNORECASE | re.DOTALL)
+                  schema_match = re.search(r'<script[^>]*type=["\']application/ld\+json["\'][^>]*>(.*?)</script>', content, re.IGNORECASE | re.DOTALL)
                   assert schema_match, f'Missing CollectionPage schema: {filename}'
                   schema = json.loads(schema_match.group(1))
                   assert schema.get('@type') == 'CollectionPage', f'Incorrect schema type: {filename}'
