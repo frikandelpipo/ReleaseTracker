@@ -200,7 +200,7 @@
       .rt-release-featured .rt-hero-actions > * { max-width: 100%; }
       /* Mobile-only #1 hero sizing and favorite placement. Smaller cards remain untouched. */
       .rt-release-featured { min-height: 300px !important; align-items: center !important; }
-      .rt-release-featured > div:first-child { flex: 0 0 42% !important; width: 42% !important; max-width: 156px !important; min-width: 112px !important; height: auto !important; aspect-ratio: 2 / 3 !important; align-self: center !important; }
+      .rt-release-featured > div:first-child { flex: 0 0 44% !important; width: 44% !important; max-width: 170px !important; min-width: 112px !important; height: auto !important; aspect-ratio: 2 / 3 !important; align-self: center !important; }
       .rt-release-featured > div:first-child > div { inset: 6px !important; }
       .rt-release-featured .fav-btn-poster { display: none !important; }
       .rt-release-featured .fav-btn-mobile { display: inline-flex !important; width: 36px !important; height: 36px !important; min-height: 36px !important; padding: 0 !important; }
@@ -1892,7 +1892,7 @@
           <div class="flex min-w-0 items-center gap-1">
             <span class="min-w-0 flex-1 truncate text-[9px] font-semibold text-sky-300">${where.icon} ${escapeHtml(where.text)}</span>
             <span class="shrink-0 rounded bg-purple-600/80 px-1.5 py-0.5 text-[9px] font-bold text-white">${formatShortDate(item.date)}</span>
-            <button type="button" title="${isFav ? "Remove from Favorites" : "Add to Favorites"}" aria-label="${isFav ? "Remove from Favorites" : "Add to Favorites"}" class="fav-btn shrink-0 rounded-full bg-black/50 px-1.5 py-0.5 text-xs leading-none transition hover:scale-110 ${isFav ? "text-rose-500" : "text-zinc-400 hover:text-white"}">${isFav ? "♥" : "♡"}</button>
+            <button type="button" title="${isFav ? "Remove from Favorites" : "Add to Favorites"}" aria-label="${isFav ? "Remove from Favorites" : "Add to Favorites"}" class="fav-btn flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-rose-500/30 bg-rose-500/10 text-rose-300 transition hover:scale-110">${isFav ? `<svg class="h-4 w-4 fill-current" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>` : `<svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>`}</button>
           </div>
           <h4 class="text-xs sm:text-[13px] font-bold leading-tight text-white line-clamp-2 group-hover:text-sky-300 notranslate" title="${escapeHtml(getDisplayTitle(item))}">${escapeHtml(getDisplayTitle(item))}</h4>
           ${synopsis ? `<p class="rt-release-synopsis min-w-0 w-full text-[10px] leading-snug text-zinc-400 line-clamp-2 break-words" style="overflow-wrap:anywhere">${escapeHtml(synopsis)}</p>` : ""}
