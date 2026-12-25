@@ -1662,8 +1662,8 @@
 
       const card = document.createElement("article");
       card.className = "group relative flex h-full min-h-0 flex-row overflow-hidden rounded-xl sm:rounded-2xl border border-amber-300/70 bg-gradient-to-br from-[#292313] via-[#171a27] to-[#0d1018] shadow-[0_0_0_1px_rgba(251,191,36,0.18),0_0_28px_rgba(245,158,11,0.16)] transition hover:border-amber-200 hover:shadow-[0_0_0_1px_rgba(251,191,36,0.28),0_0_36px_rgba(245,158,11,0.24)] cursor-pointer">
-        <div class="relative w-[38%] max-w-[190px] min-w-[104px] shrink-0 p-1.5 sm:p-2">
-          <div class="relative h-full w-full aspect-[2/3] overflow-hidden rounded-lg bg-zinc-900 ring-1 ring-amber-300/40">
+        <div class="relative w-[38%] max-w-[190px] min-w-[104px] shrink-0 aspect-[2/3] p-1.5 sm:p-2">
+          <div class="absolute inset-1.5 overflow-hidden rounded-lg bg-zinc-900 ring-1 ring-amber-300/40 sm:inset-2">
             <div class="absolute left-1.5 top-1.5 z-10 inline-flex items-center gap-1 rounded-md border border-amber-200/80 bg-gradient-to-r from-amber-300 via-yellow-400 to-amber-500 px-2 py-1 text-[9px] font-black uppercase tracking-wider text-zinc-950 shadow-lg">#1 THIS WEEK</div>
             <img src="${escapeHtml(item.poster || "")}" alt="${escapeHtml(getDisplayTitle(item))}" width="500" height="750" loading="eager" fetchpriority="high" decoding="async" class="absolute inset-0 h-full w-full object-cover transition duration-300 group-hover:scale-105" />
             <button type="button" title="${isFav ? "Remove from Favorites" : "Add to Favorites"}" class="fav-btn absolute right-1.5 top-1.5 z-10 flex h-7 w-7 items-center justify-center rounded-full bg-black/80 text-xs backdrop-blur-md transition hover:scale-110 ${isFav ? "text-rose-500" : "text-zinc-300 hover:text-white"}">
@@ -1723,9 +1723,10 @@
           ${item.rating && item.rating > 0 ? `<span class="absolute bottom-1 left-1 rounded bg-black/85 px-1 py-0.5 text-[9px] font-bold text-amber-300">★ ${item.rating.toFixed(1)}</span>` : ""}
         </div>
         <div class="flex min-w-0 flex-1 flex-col gap-1">
-          <div class="flex min-w-0 flex-wrap items-center gap-1">
-            <span class="min-w-0 truncate text-[9px] font-semibold text-sky-300">${where.icon} ${escapeHtml(where.text)}</span>
+          <div class="flex min-w-0 items-center gap-1">
+            <span class="min-w-0 flex-1 truncate text-[9px] font-semibold text-sky-300">${where.icon} ${escapeHtml(where.text)}</span>
             <span class="shrink-0 rounded bg-purple-600/80 px-1.5 py-0.5 text-[9px] font-bold text-white">${formatShortDate(item.date)}</span>
+            <button type="button" title="${isFav ? "Remove from Favorites" : "Add to Favorites"}" aria-label="${isFav ? "Remove from Favorites" : "Add to Favorites"}" class="fav-btn shrink-0 rounded-full bg-black/50 px-1.5 py-0.5 text-xs leading-none transition hover:scale-110 ${isFav ? "text-rose-500" : "text-zinc-400 hover:text-white"}">${isFav ? "♥" : "♡"}</button>
           </div>
           <h4 class="text-xs sm:text-[13px] font-bold leading-tight text-white line-clamp-2 group-hover:text-sky-300 notranslate" title="${escapeHtml(getDisplayTitle(item))}">${escapeHtml(getDisplayTitle(item))}</h4>
           ${synopsis ? `<p class="text-[10px] leading-snug text-zinc-400 line-clamp-2">${escapeHtml(synopsis)}</p>` : ""}
@@ -1734,9 +1735,6 @@
             <span class="truncate rounded border px-1 py-0.5 text-[9px] font-extrabold ${b.cls}">${escapeHtml(b.label.replace(/^[^ ]+ /, ""))}</span>
             <span class="shrink-0 text-[9px] font-semibold text-sky-300/90">${translateUiText("Discover more")} →</span>
           </div>
-          <button type="button" title="${isFav ? "Remove from Favorites" : "Add to Favorites"}" aria-label="${isFav ? "Remove from Favorites" : "Add to Favorites"}" class="fav-btn absolute right-2 top-2 hidden rounded-full bg-black/75 p-1 text-xs transition hover:scale-110 ${isFav ? "text-rose-500" : "text-zinc-400 hover:text-white"}">
-            ${isFav ? "♥" : "♡"}
-          </button>
         </div>
       `;
 
