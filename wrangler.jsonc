@@ -2,6 +2,10 @@
   "name": "releasestracker",
   "main": "worker.js",
   "compatibility_date": "2026-12-01",
+  "routes": [
+    { "pattern": "releasestracker.com/*", "zone_name": "releasestracker.com" },
+    { "pattern": "www.releasestracker.com/*", "zone_name": "releasestracker.com" }
+  ],
   "assets": {
     "directory": ".",
     "binding": "ASSETS",
