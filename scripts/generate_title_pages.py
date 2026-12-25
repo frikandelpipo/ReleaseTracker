@@ -316,11 +316,28 @@ def main():
 
     generated = set()
     urls = []
+    changed_urls = set()
     for key, items in grouped.items():
         route, content = page_for(key, items, grouped)
         path = ROOT / (route.lstrip("/") + ".html")
         path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(content, encoding="utf-8")
+        # Avoid rewriting identical pages every day just because dateModified is
+        # generated from TODAY. Preserve the existing dateModified when the actual
+        # page content has not changed; this also keeps sitemap lastmod truthful.
+        content_changed = True
+        if path.exists():
+            previous_content = path.read_text(encoding="utf-8")
+            normalize_modified = lambda value: re.sub(
+                r'("dateModified"\\s*:\\s*")[^"]+(")',
+                r'\\1__DATE_MODIFIED__\\2',
+                value,
+            )
+            content_changed = normalize_modified(previous_content) != normalize_modified(content)
+            if not content_changed:
+                content = previous_content
+        if content_changed:
+            path.write_text(content, encoding="utf-8")
+            changed_urls.add(BASE + route)
         generated.add(path.resolve())
         urls.append(BASE + route)
 
@@ -340,10 +357,11 @@ def main():
             existing_nodes[loc_node.text] = node
     for url in sorted(urls):
         if url in existing_nodes:
-            lastmod = existing_nodes[url].find(f"{{{SITEMAP_NS}}}lastmod")
-            if lastmod is None:
-                lastmod = ET.SubElement(existing_nodes[url], f"{{{SITEMAP_NS}}}lastmod")
-            lastmod.text = TODAY.isoformat()
+            if url in changed_urls:
+                lastmod = existing_nodes[url].find(f"{{{SITEMAP_NS}}}lastmod")
+                if lastmod is None:
+                    lastmod = ET.SubElement(existing_nodes[url], f"{{{SITEMAP_NS}}}lastmod")
+                lastmod.text = TODAY.isoformat()
             continue
         node = ET.SubElement(root, f"{{{SITEMAP_NS}}}url")
         ET.SubElement(node, f"{{{SITEMAP_NS}}}loc").text = url
