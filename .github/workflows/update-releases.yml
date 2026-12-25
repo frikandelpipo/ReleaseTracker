@@ -650,17 +650,17 @@ jobs:
               description = re.search(r'<meta\s+name=["\']description["\']\s+content=["\'](.*?)["\']', content, re.IGNORECASE)
               assert title and description, f'Missing title or meta description: {filename}'
               assert canonical in urls, f'Landing page missing from sitemap: {canonical}'
-              if filename != 'index.html':
-                  for attr, value in [('property="og:title"', title.group(1)), ('name="twitter:title"', title.group(1)),
-                                      ('property="og:description"', description.group(1)), ('name="twitter:description"', description.group(1))]:
-                      match = re.search(r'<meta\s+' + re.escape(attr) + r'\s+content=["\'](.*?)["\']', content, re.IGNORECASE)
-                      assert match and html.unescape(match.group(1)) == html.unescape(value), f'Mismatched {attr}: {filename}'
-                  schema_match = re.search(r'<script[^>]*type=["\']application/ld\+json["\'][^>]*>(.*?)</script>', content, re.IGNORECASE | re.DOTALL)
-                  assert schema_match, f'Missing CollectionPage schema: {filename}'
-                  schema = json.loads(schema_match.group(1))
-                  assert schema.get('@type') == 'CollectionPage', f'Incorrect schema type: {filename}'
-                  assert schema.get('url') == canonical, f'Schema URL does not match canonical: {filename}'
-                  assert schema.get('description') == html.unescape(description.group(1)), f'Schema description does not match meta description: {filename}'
+              for attr, value in [('property="og:title"', title.group(1)), ('name="twitter:title"', title.group(1)),
+                                  ('property="og:description"', description.group(1)), ('name="twitter:description"', description.group(1))]:
+                  match = re.search(r'<meta\s+' + re.escape(attr) + r'\s+content=["\'](.*?)["\']', content, re.IGNORECASE)
+                  assert match and html.unescape(match.group(1)) == html.unescape(value), f'Mismatched {attr}: {filename}'
+              schema_match = re.search(r'<script[^>]*type=["\']application/ld\+json["\'][^>]*>(.*?)</script>', content, re.IGNORECASE | re.DOTALL)
+              assert schema_match, f'Missing structured data: {filename}'
+              schema = json.loads(schema_match.group(1))
+              expected_type = 'WebSite' if filename == 'index.html' else 'CollectionPage'
+              assert schema.get('@type') == expected_type, f'Incorrect schema type: {filename}'
+              assert schema.get('url') == canonical, f'Schema URL does not match canonical: {filename}'
+              assert schema.get('description') == html.unescape(description.group(1)), f'Schema description does not match meta description: {filename}'
           for url in urls:
               path = urlparse(url).path
               file_path = Path('index.html') if path in ('', '/') else Path(path.lstrip('/') + '.html')
