@@ -314,6 +314,12 @@ def main():
         generated.add(path.resolve())
         urls.append(BASE + route)
 
+    manifest_path = ROOT / ".generated-title-pages.txt"
+    manifest_path.write_text(
+        "\n".join(sorted(str(path.relative_to(ROOT)) for path in generated)) + "\n",
+        encoding="utf-8",
+    )
+
     sitemap_path = ROOT / "sitemap.xml"
     tree = ET.parse(sitemap_path)
     root = tree.getroot()
