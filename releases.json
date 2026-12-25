@@ -545,7 +545,7 @@
         "Thriller",
         "Mystery"
       ],
-      "rating": 7.778,
+      "rating": 7.838,
       "popularity": 14.8951,
       "overview": "Years after outsmarting the police, Vijay Salgaonkar's past resurfaces when a new evidence threatens to expose his secret. As the investigation reopens, he must outwit the system once again to save his family.",
       "localized": {
@@ -788,6 +788,173 @@
       }
     },
     {
+      "tmdb_id": 1291595,
+      "media_type": "movie",
+      "date": "2026-10-06",
+      "title": "Insidious: Out of the Further",
+      "type": "VOD",
+      "platform": "Netflix",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "rating": 7.605,
+      "popularity": 28.4537,
+      "overview": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
+      "localized": {
+        "en": {
+          "title": "Insidious: Out of the Further",
+          "overview": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
+          "genres": [
+            "Horror",
+            "Thriller"
+          ]
+        },
+        "nl": {
+          "title": "Insidious: Out of the Further",
+          "overview": "Gemma, een jonge moeder die haar dochter opvoedt in het huis waar ze zelf is opgegroeid, ontdekt dat ze naar De Verdere Wereld kan reizen, waar ze de gave bezit om de wezens die daar leven terug te brengen naar de echte wereld.",
+          "genres": [
+            "Horror",
+            "Thriller"
+          ]
+        },
+        "de": {
+          "title": "Insidious: Out of the Further",
+          "overview": "Eine junge Mutter zieht ihre Tochter in dem Haus groß, in dem sie selbst aufgewachsen ist. Dort entdeckt sie, dass sie das Ewigreich betreten kann – die geheimnisvolle Welt der verlorenen Seelen aus dem Insidious-Universum. Als eine böse Macht Jagd auf sie macht, entdeckt sie eine besondere Fähigkeit: Sie kann nicht nur ins Ewigreich reisen, sondern auch dessen Dämonen in die reale Welt zurückbringen. Schon bald erkennen die dunklen Wesen ihre Macht und machen die Welt der Lebenden zu ihrem Spielplatz.",
+          "genres": [
+            "Horror",
+            "Thriller"
+          ]
+        },
+        "es": {
+          "title": "Insidious: Fuera del más allá",
+          "overview": "La saga de terror vuelve a sus raíces sobrenaturales. Una nueva protagonista se enfrenta a misteriosas apariciones que van mucho más allá de los fenómenos de embrujamiento clásicos. El mal encuentra nuevos caminos en la realidad. Un trío de acechadores se infiltra en un tranquilo suburbio obligando a una nueva familia a entrar en el plano astral, donde descubren una aterradora verdad: el Más Allá está sangrando en el mundo real",
+          "genres": [
+            "Terror",
+            "Suspense"
+          ]
+        },
+        "fr": {
+          "title": "Insidious : L'Invasion du Lointain",
+          "overview": "Gemma, une jeune mère élève sa fille dans la maison de son enfance. Elle découvre qu'elle peut voyager dans le Lointain, ce royaume purgatoire des âmes perdues au cœur de l'univers d'Insidious. Lorsqu'une entité malveillante s'en prend à elle, Gemma révèle un pouvoir qui change tout : elle ne se contente pas d'entrer dans le Lointain, elle peut ramener dans le monde réel ce qui s'y trouve. Une fois que les démons prennent conscience de son pouvoir, notre monde devient alors leur terrain de jeu.",
+          "genres": [
+            "Horreur",
+            "Thriller"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/8cT4UySP5VmojUyntoBhkQlfxVw.jpg",
+      "trailer_key": "gXjurDkYnEM",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/movie/1291595-insidious-out-of-the-further/watch?locale=US",
+        "flatrate": [
+          {
+            "provider_id": 8,
+            "provider_name": "Netflix",
+            "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+            "display_priority": 2,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 1796,
+            "provider_name": "Netflix Standard with Ads",
+            "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+            "display_priority": 156,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+            "display_priority": 13,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+            "display_priority": 14,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 3,
+            "provider_name": "Google Play Movies",
+            "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+            "display_priority": 27,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 192,
+            "provider_name": "YouTube",
+            "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+            "display_priority": 28,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 7,
+            "provider_name": "Fandango At Home",
+            "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+            "display_priority": 44,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 331,
+            "provider_name": "FlixFling",
+            "logo_path": "/hkw2s2Su8EyifB9EbbQP64Fj1xA.png",
+            "display_priority": 101,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 538,
+            "provider_name": "Plex",
+            "logo_path": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+            "display_priority": 131,
+            "affiliate_url": null
+          }
+        ],
+        "buy": [
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+            "display_priority": 13,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+            "display_priority": 14,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 3,
+            "provider_name": "Google Play Movies",
+            "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+            "display_priority": 27,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 192,
+            "provider_name": "YouTube",
+            "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+            "display_priority": 28,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 7,
+            "provider_name": "Fandango At Home",
+            "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+            "display_priority": 44,
+            "affiliate_url": null
+          }
+        ],
+        "free": []
+      }
+    },
+    {
       "tmdb_id": 969681,
       "media_type": "movie",
       "date": "2026-10-06",
@@ -799,7 +966,7 @@
         "Action",
         "Adventure"
       ],
-      "rating": 8.403,
+      "rating": 8.402,
       "popularity": 245.5129,
       "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
       "localized": {
@@ -1010,192 +1177,6 @@
             "provider_name": "Apple TV Amazon Channel",
             "logo_path": "/giKLP7saeUA0WykEPRyZUcOVv92.png",
             "display_priority": 219,
-            "affiliate_url": null
-          }
-        ],
-        "rent": [],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
-      "tmdb_id": 1236045,
-      "media_type": "movie",
-      "date": "2026-10-09",
-      "title": "Animals",
-      "type": "CINEMA",
-      "platform": "In Theaters",
-      "genres": [
-        "Thriller",
-        "Drama",
-        "Action",
-        "Crime"
-      ],
-      "rating": 6.755,
-      "popularity": 9.3333,
-      "overview": "When the son of an L.A. mayoral candidate is kidnapped, he and his wife have a few hours to come up with the ransom payment. With most of their money spent on his political campaign, they have to get their hands dirty and expose a side of their lives they never intended to see the light of day.",
-      "localized": {
-        "en": {
-          "title": "Animals",
-          "overview": "When the son of an L.A. mayoral candidate is kidnapped, he and his wife have a few hours to come up with the ransom payment. With most of their money spent on his political campaign, they have to get their hands dirty and expose a side of their lives they never intended to see the light of day.",
-          "genres": [
-            "Thriller",
-            "Drama",
-            "Action",
-            "Crime"
-          ]
-        },
-        "nl": {
-          "title": "Animals",
-          "overview": "Als hun zoon wordt ontvoerd, moeten een burgemeesterskandidaat van LA en zijn vrouw snel losgeld bijeen zien te krijgen en keuzes maken die hun wereld op losse schroeven zetten.",
-          "genres": [
-            "Thriller",
-            "Drama",
-            "Actie",
-            "Misdaad"
-          ]
-        },
-        "de": {
-          "title": "Animals",
-          "overview": "Als ihr Sohn entführt wird, bemühen sich ein Bürgermeisterkandidat aus L. A. und seine Frau, das Lösegeld aufzutreiben, was sie zu schwierigen Entscheidungen zwingt.",
-          "genres": [
-            "Thriller",
-            "Drama",
-            "Action",
-            "Krimi"
-          ]
-        },
-        "es": {
-          "title": "Animales",
-          "overview": "El secuestro de su hijo obliga a un candidato a la alcaldía de Los Ángeles y a su mujer a reunir el dinero del rescate y a tomar decisiones que podrían destruir sus vidas.",
-          "genres": [
-            "Suspense",
-            "Drama",
-            "Acción",
-            "Crimen"
-          ]
-        },
-        "fr": {
-          "title": "Animals",
-          "overview": "Quand leur fils est enlevé, un candidat à la mairie de Los Angeles et sa femme s'efforcent de réunir l'argent de la rançon et font des choix qui pourraient bouleverser leur vie.",
-          "genres": [
-            "Thriller",
-            "Drame",
-            "Action",
-            "Crime"
-          ]
-        }
-      },
-      "poster": "https://image.tmdb.org/t/p/w342/iISM36voS1E8gX9BM0DVK0kgi3E.jpg",
-      "trailer_key": "ZkN2M4ODdys",
-      "watch_providers": {
-        "watch_url": "https://www.themoviedb.org/movie/1236045-animals/watch?locale=US",
-        "flatrate": [
-          {
-            "provider_id": 8,
-            "provider_name": "Netflix",
-            "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-            "display_priority": 2,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 1796,
-            "provider_name": "Netflix Standard with Ads",
-            "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
-            "display_priority": 156,
-            "affiliate_url": null
-          }
-        ],
-        "rent": [],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
-      "tmdb_id": 1236045,
-      "media_type": "movie",
-      "date": "2026-10-09",
-      "title": "Animals",
-      "type": "VOD",
-      "platform": "Netflix",
-      "genres": [
-        "Thriller",
-        "Drama",
-        "Action",
-        "Crime"
-      ],
-      "rating": 6.755,
-      "popularity": 9.3333,
-      "overview": "When the son of an L.A. mayoral candidate is kidnapped, he and his wife have a few hours to come up with the ransom payment. With most of their money spent on his political campaign, they have to get their hands dirty and expose a side of their lives they never intended to see the light of day.",
-      "localized": {
-        "en": {
-          "title": "Animals",
-          "overview": "When the son of an L.A. mayoral candidate is kidnapped, he and his wife have a few hours to come up with the ransom payment. With most of their money spent on his political campaign, they have to get their hands dirty and expose a side of their lives they never intended to see the light of day.",
-          "genres": [
-            "Thriller",
-            "Drama",
-            "Action",
-            "Crime"
-          ]
-        },
-        "nl": {
-          "title": "Animals",
-          "overview": "Als hun zoon wordt ontvoerd, moeten een burgemeesterskandidaat van LA en zijn vrouw snel losgeld bijeen zien te krijgen en keuzes maken die hun wereld op losse schroeven zetten.",
-          "genres": [
-            "Thriller",
-            "Drama",
-            "Actie",
-            "Misdaad"
-          ]
-        },
-        "de": {
-          "title": "Animals",
-          "overview": "Als ihr Sohn entführt wird, bemühen sich ein Bürgermeisterkandidat aus L. A. und seine Frau, das Lösegeld aufzutreiben, was sie zu schwierigen Entscheidungen zwingt.",
-          "genres": [
-            "Thriller",
-            "Drama",
-            "Action",
-            "Krimi"
-          ]
-        },
-        "es": {
-          "title": "Animales",
-          "overview": "El secuestro de su hijo obliga a un candidato a la alcaldía de Los Ángeles y a su mujer a reunir el dinero del rescate y a tomar decisiones que podrían destruir sus vidas.",
-          "genres": [
-            "Suspense",
-            "Drama",
-            "Acción",
-            "Crimen"
-          ]
-        },
-        "fr": {
-          "title": "Animals",
-          "overview": "Quand leur fils est enlevé, un candidat à la mairie de Los Angeles et sa femme s'efforcent de réunir l'argent de la rançon et font des choix qui pourraient bouleverser leur vie.",
-          "genres": [
-            "Thriller",
-            "Drame",
-            "Action",
-            "Crime"
-          ]
-        }
-      },
-      "poster": "https://image.tmdb.org/t/p/w342/iISM36voS1E8gX9BM0DVK0kgi3E.jpg",
-      "trailer_key": "ZkN2M4ODdys",
-      "watch_providers": {
-        "watch_url": "https://www.themoviedb.org/movie/1236045-animals/watch?locale=US",
-        "flatrate": [
-          {
-            "provider_id": 8,
-            "provider_name": "Netflix",
-            "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-            "display_priority": 2,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 1796,
-            "provider_name": "Netflix Standard with Ads",
-            "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
-            "display_priority": 156,
             "affiliate_url": null
           }
         ],
@@ -1619,7 +1600,7 @@
         "History",
         "Adventure"
       ],
-      "rating": 8.066,
+      "rating": 8.068,
       "popularity": 13.1209,
       "overview": "A determined man embarks on a high-stakes quest—and defies seemingly impossible odds—to fulfill his dream of being the first to reach the summit of Mount Everest.",
       "localized": {
@@ -1705,7 +1686,7 @@
         "Action",
         "Thriller"
       ],
-      "rating": 5.0,
+      "rating": 5.019,
       "popularity": 7.9671,
       "overview": "When a militia of unidentified hostiles coordinates a coup against the United States, the president must fight back by utilizing the highly classified offensive capabilities of his armored limousine, nicknamed The Beast.",
       "localized": {
@@ -1851,7 +1832,7 @@
         "Thriller"
       ],
       "rating": 7.219,
-      "popularity": 25.1396,
+      "popularity": 24.7897,
       "overview": "Trying to escape her past, Millie Calloway accepts a job as a live-in housemaid for the wealthy Nina and Andrew Winchester. But what begins as a dream job quickly unravels into something far more dangerous—a sexy, seductive game of secrets, scandal, and power.",
       "localized": {
         "en": {
@@ -2402,8 +2383,8 @@
         "Action",
         "Thriller"
       ],
-      "rating": 5.704,
-      "popularity": 24.7176,
+      "rating": 5.74,
+      "popularity": 24.0925,
       "overview": "Disillusioned by the end of the war in Afghanistan, a group of disgraced, war-torn ex-CIA operatives set out to Tehran to take down a life-changing score.",
       "localized": {
         "en": {
@@ -2795,7 +2776,7 @@
         "History",
         "Adventure"
       ],
-      "rating": 8.066,
+      "rating": 8.068,
       "popularity": 13.1209,
       "overview": "A determined man embarks on a high-stakes quest—and defies seemingly impossible odds—to fulfill his dream of being the first to reach the summit of Mount Everest.",
       "localized": {
@@ -4001,7 +3982,7 @@
         "Drama",
         "Crime"
       ],
-      "rating": 7.054,
+      "rating": 7.08,
       "popularity": 9.3821,
       "overview": "A young man travels from New York to Switzerland to try to persuade acclaimed thriller writer Patricia Highsmith to write one final installment of her Tom Ripley series, with his efforts gradually turning more sinister.",
       "localized": {
@@ -4267,7 +4248,7 @@
         "Drama",
         "History"
       ],
-      "rating": 7.034,
+      "rating": 7.042,
       "popularity": 15.512,
       "overview": "In 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar.",
       "localized": {
@@ -4472,7 +4453,7 @@
         "Science Fiction",
         "Drama"
       ],
-      "rating": 6.349,
+      "rating": 6.366,
       "popularity": 13.8464,
       "overview": "When Klara, an Artificial Friend who wants nothing more than to find the perfect home, meets Josie, each immediately senses a kindred spirit in the other. Josie has a fraught relationship with her mother and they've suffered great loss, but Klara's innocent wonder and unwavering loyalty begin to heal the family and bring light to Josie's complicated world.",
       "localized": {
@@ -5211,7 +5192,7 @@
         "Thriller",
         "Science Fiction"
       ],
-      "rating": 7.099,
+      "rating": 7.101,
       "popularity": 22.7575,
       "overview": "After the world's population has been ravaged by a pandemic, a man lives a lonesome existence in a Colorado airplane hangar with his dog and a dour gunman he has befriended. When a mysterious transmission comes through on the radio while he’s flying his old Cessna, it sparks a hunt for the provenance of the sound.",
       "localized": {
@@ -7422,7 +7403,7 @@
         "Drama",
         "Crime"
       ],
-      "rating": 6.7,
+      "rating": 6.656,
       "popularity": 24.3102,
       "overview": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice.",
       "localized": {
@@ -8034,7 +8015,7 @@
         "Comedy",
         "Drama"
       ],
-      "rating": 6.9,
+      "rating": 6.877,
       "popularity": 25.5776,
       "overview": "When a medical emergency pulls the Goss family apart, determined dog Winstead will do all he can to bring his humans back together before Christmas Eve.",
       "localized": {
@@ -8260,7 +8241,7 @@
         "Adventure",
         "Fantasy"
       ],
-      "rating": 7.396,
+      "rating": 7.406,
       "popularity": 91.1886,
       "overview": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
       "localized": {
@@ -8681,7 +8662,7 @@
         "Drama",
         "History"
       ],
-      "rating": 7.034,
+      "rating": 7.042,
       "popularity": 15.512,
       "overview": "In 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar.",
       "localized": {
@@ -9363,7 +9344,7 @@
         "Family",
         "Comedy"
       ],
-      "rating": 7.05,
+      "rating": 7.062,
       "popularity": 82.912,
       "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
       "localized": {
@@ -10245,7 +10226,7 @@
         "Crime",
         "Thriller"
       ],
-      "rating": 6.8,
+      "rating": 6.814,
       "popularity": 19.467,
       "overview": "When a deadly gang descends on his remote home, a guilt-ridden veteran and the estranged grandchildren he barely knows must unite to survive.",
       "localized": {
@@ -11246,7 +11227,7 @@
         "Thriller",
         "Mystery"
       ],
-      "rating": 6.187,
+      "rating": 6.186,
       "popularity": 8.6248,
       "overview": "Former country music legend Misty Jones returns to Nashville to unravel the truth behind her rising-star niece's disappearance.",
       "localized": {
@@ -12019,6 +12000,78 @@
       }
     },
     {
+      "tmdb_id": 1439171,
+      "media_type": "movie",
+      "date": "2026-11-13",
+      "title": "Traces of Justice",
+      "type": "CINEMA",
+      "platform": "In Theaters",
+      "genres": [
+        "Crime",
+        "Drama",
+        "History"
+      ],
+      "rating": 6.8,
+      "popularity": 1.3043,
+      "overview": "The film follows criminal police officer Cui Xun over half a century of investigative work. Alongside his colleagues, he solved numerous major cases while staying true to his original aspiration of 'serving the people.' This legendary detective not only witnessed the evolution of China's public security system but also stood as a living testament to the rise of New China.",
+      "localized": {
+        "en": {
+          "title": "Traces of Justice",
+          "overview": "The film follows criminal police officer Cui Xun over half a century of investigative work. Alongside his colleagues, he solved numerous major cases while staying true to his original aspiration of 'serving the people.' This legendary detective not only witnessed the evolution of China's public security system but also stood as a living testament to the rise of New China.",
+          "genres": [
+            "Crime",
+            "Drama",
+            "History"
+          ]
+        },
+        "nl": {
+          "title": "Traces of Justice",
+          "overview": "The film follows criminal police officer Cui Xun over half a century of investigative work. Alongside his colleagues, he solved numerous major cases while staying true to his original aspiration of 'serving the people.' This legendary detective not only witnessed the evolution of China's public security system but also stood as a living testament to the rise of New China.",
+          "genres": [
+            "Misdaad",
+            "Drama",
+            "Historisch"
+          ]
+        },
+        "de": {
+          "title": "Traces of Justice",
+          "overview": "Der Film begleitet den Kriminalpolizisten Cui Xun über ein halbes Jahrhundert seiner Ermittlungsarbeit. Gemeinsam mit seinen Kollegen löste er zahlreiche bedeutende Fälle und blieb dabei stets seinem ursprünglichen Leitgedanken treu, „dem Volk zu dienen“. Dieser legendäre Kriminalbeamte war nicht nur Zeuge der Entwicklung des chinesischen Systems der öffentlichen Sicherheit, sondern auch ein lebendiges Zeugnis für den Aufstieg des Neuen China.",
+          "genres": [
+            "Krimi",
+            "Drama",
+            "Historie"
+          ]
+        },
+        "es": {
+          "title": "Traces of Justice",
+          "overview": "The film follows criminal police officer Cui Xun over half a century of investigative work. Alongside his colleagues, he solved numerous major cases while staying true to his original aspiration of 'serving the people.' This legendary detective not only witnessed the evolution of China's public security system but also stood as a living testament to the rise of New China.",
+          "genres": [
+            "Crimen",
+            "Drama",
+            "Historia"
+          ]
+        },
+        "fr": {
+          "title": "Traces of Justice",
+          "overview": "The film follows criminal police officer Cui Xun over half a century of investigative work. Alongside his colleagues, he solved numerous major cases while staying true to his original aspiration of 'serving the people.' This legendary detective not only witnessed the evolution of China's public security system but also stood as a living testament to the rise of New China.",
+          "genres": [
+            "Crime",
+            "Drame",
+            "Histoire"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/u0uZxCR0hs7PFVFuvRmOjpxEK0S.jpg",
+      "trailer_key": "5YBe-Fju2To",
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
       "tmdb_id": 1379486,
       "media_type": "movie",
       "date": "2026-11-13",
@@ -12029,7 +12082,7 @@
         "Horror",
         "Thriller"
       ],
-      "rating": 6.3,
+      "rating": 6.378,
       "popularity": 21.037,
       "overview": "When eccentric young governess Winifred Notty arrives at a remote Gothic manor, a string of unsettling events leads the household to suspect she isn't who she claims to be—but the truth may be far more dangerous than they imagine.",
       "localized": {
@@ -12168,7 +12221,7 @@
         "Drama",
         "Crime"
       ],
-      "rating": 7.054,
+      "rating": 7.08,
       "popularity": 9.3821,
       "overview": "A young man travels from New York to Switzerland to try to persuade acclaimed thriller writer Patricia Highsmith to write one final installment of her Tom Ripley series, with his efforts gradually turning more sinister.",
       "localized": {
@@ -12574,7 +12627,7 @@
         "Action",
         "Thriller"
       ],
-      "rating": 5.0,
+      "rating": 5.019,
       "popularity": 7.9671,
       "overview": "When a militia of unidentified hostiles coordinates a coup against the United States, the president must fight back by utilizing the highly classified offensive capabilities of his armored limousine, nicknamed The Beast.",
       "localized": {
@@ -13403,7 +13456,7 @@
       "genres": [
         "Drama"
       ],
-      "rating": 8.091,
+      "rating": 8.1,
       "popularity": 9.2876,
       "overview": "The true story of a gifted actor who faces his own mortality with courage, wit and grace, turning his greatest personal challenge into a source of strength and inspiration for those around him.",
       "localized": {
@@ -13993,6 +14046,173 @@
       }
     },
     {
+      "tmdb_id": 1291595,
+      "media_type": "movie",
+      "date": "2026-11-21",
+      "title": "Insidious: Out of the Further",
+      "type": "VOD",
+      "platform": "Netflix",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "rating": 7.605,
+      "popularity": 28.4537,
+      "overview": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
+      "localized": {
+        "en": {
+          "title": "Insidious: Out of the Further",
+          "overview": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
+          "genres": [
+            "Horror",
+            "Thriller"
+          ]
+        },
+        "nl": {
+          "title": "Insidious: Out of the Further",
+          "overview": "Gemma, een jonge moeder die haar dochter opvoedt in het huis waar ze zelf is opgegroeid, ontdekt dat ze naar De Verdere Wereld kan reizen, waar ze de gave bezit om de wezens die daar leven terug te brengen naar de echte wereld.",
+          "genres": [
+            "Horror",
+            "Thriller"
+          ]
+        },
+        "de": {
+          "title": "Insidious: Out of the Further",
+          "overview": "Eine junge Mutter zieht ihre Tochter in dem Haus groß, in dem sie selbst aufgewachsen ist. Dort entdeckt sie, dass sie das Ewigreich betreten kann – die geheimnisvolle Welt der verlorenen Seelen aus dem Insidious-Universum. Als eine böse Macht Jagd auf sie macht, entdeckt sie eine besondere Fähigkeit: Sie kann nicht nur ins Ewigreich reisen, sondern auch dessen Dämonen in die reale Welt zurückbringen. Schon bald erkennen die dunklen Wesen ihre Macht und machen die Welt der Lebenden zu ihrem Spielplatz.",
+          "genres": [
+            "Horror",
+            "Thriller"
+          ]
+        },
+        "es": {
+          "title": "Insidious: Fuera del más allá",
+          "overview": "La saga de terror vuelve a sus raíces sobrenaturales. Una nueva protagonista se enfrenta a misteriosas apariciones que van mucho más allá de los fenómenos de embrujamiento clásicos. El mal encuentra nuevos caminos en la realidad. Un trío de acechadores se infiltra en un tranquilo suburbio obligando a una nueva familia a entrar en el plano astral, donde descubren una aterradora verdad: el Más Allá está sangrando en el mundo real",
+          "genres": [
+            "Terror",
+            "Suspense"
+          ]
+        },
+        "fr": {
+          "title": "Insidious : L'Invasion du Lointain",
+          "overview": "Gemma, une jeune mère élève sa fille dans la maison de son enfance. Elle découvre qu'elle peut voyager dans le Lointain, ce royaume purgatoire des âmes perdues au cœur de l'univers d'Insidious. Lorsqu'une entité malveillante s'en prend à elle, Gemma révèle un pouvoir qui change tout : elle ne se contente pas d'entrer dans le Lointain, elle peut ramener dans le monde réel ce qui s'y trouve. Une fois que les démons prennent conscience de son pouvoir, notre monde devient alors leur terrain de jeu.",
+          "genres": [
+            "Horreur",
+            "Thriller"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/8cT4UySP5VmojUyntoBhkQlfxVw.jpg",
+      "trailer_key": "gXjurDkYnEM",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/movie/1291595-insidious-out-of-the-further/watch?locale=US",
+        "flatrate": [
+          {
+            "provider_id": 8,
+            "provider_name": "Netflix",
+            "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+            "display_priority": 2,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 1796,
+            "provider_name": "Netflix Standard with Ads",
+            "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+            "display_priority": 156,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+            "display_priority": 13,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+            "display_priority": 14,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 3,
+            "provider_name": "Google Play Movies",
+            "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+            "display_priority": 27,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 192,
+            "provider_name": "YouTube",
+            "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+            "display_priority": 28,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 7,
+            "provider_name": "Fandango At Home",
+            "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+            "display_priority": 44,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 331,
+            "provider_name": "FlixFling",
+            "logo_path": "/hkw2s2Su8EyifB9EbbQP64Fj1xA.png",
+            "display_priority": 101,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 538,
+            "provider_name": "Plex",
+            "logo_path": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+            "display_priority": 131,
+            "affiliate_url": null
+          }
+        ],
+        "buy": [
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+            "display_priority": 13,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+            "display_priority": 14,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 3,
+            "provider_name": "Google Play Movies",
+            "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+            "display_priority": 27,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 192,
+            "provider_name": "YouTube",
+            "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+            "display_priority": 28,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 7,
+            "provider_name": "Fandango At Home",
+            "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+            "display_priority": 44,
+            "affiliate_url": null
+          }
+        ],
+        "free": []
+      }
+    },
+    {
       "tmdb_id": 1611767,
       "media_type": "movie",
       "date": "2026-11-23",
@@ -14505,7 +14725,7 @@
       "genres": [
         "Drama"
       ],
-      "rating": 7.814,
+      "rating": 7.824,
       "popularity": 12.2346,
       "overview": "Jake is an injured Navy SEAL who becomes a mentor for his shy, struggling nephew Marc. Using the principles of his military training, Jake teaches Marc how to be a Warrior Kid as he enters high school.",
       "localized": {
@@ -15454,7 +15674,7 @@
         "Thriller",
         "Mystery"
       ],
-      "rating": 7.778,
+      "rating": 7.838,
       "popularity": 14.8951,
       "overview": "Years after outsmarting the police, Vijay Salgaonkar's past resurfaces when a new evidence threatens to expose his secret. As the investigation reopens, he must outwit the system once again to save his family.",
       "localized": {
@@ -15740,7 +15960,7 @@
         "History",
         "War"
       ],
-      "rating": 7.6,
+      "rating": 7.613,
       "popularity": 11.8041,
       "overview": "In the tense 72 hours before D-Day, and the fate of the free world hanging in the balance, General Dwight D. Eisenhower and Captain James Stagg face an impossible choice—launch the largest and most dangerous seaborne invasion in history or risk losing the war altogether.",
       "localized": {
@@ -16210,6 +16430,173 @@
             "provider_name": "Apple TV Store",
             "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
             "display_priority": 14,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 7,
+            "provider_name": "Fandango At Home",
+            "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+            "display_priority": 44,
+            "affiliate_url": null
+          }
+        ],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 1291595,
+      "media_type": "movie",
+      "date": "2026-12-01",
+      "title": "Insidious: Out of the Further",
+      "type": "BLURAY",
+      "platform": "Blu-ray / DVD",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "rating": 7.605,
+      "popularity": 28.4537,
+      "overview": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
+      "localized": {
+        "en": {
+          "title": "Insidious: Out of the Further",
+          "overview": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
+          "genres": [
+            "Horror",
+            "Thriller"
+          ]
+        },
+        "nl": {
+          "title": "Insidious: Out of the Further",
+          "overview": "Gemma, een jonge moeder die haar dochter opvoedt in het huis waar ze zelf is opgegroeid, ontdekt dat ze naar De Verdere Wereld kan reizen, waar ze de gave bezit om de wezens die daar leven terug te brengen naar de echte wereld.",
+          "genres": [
+            "Horror",
+            "Thriller"
+          ]
+        },
+        "de": {
+          "title": "Insidious: Out of the Further",
+          "overview": "Eine junge Mutter zieht ihre Tochter in dem Haus groß, in dem sie selbst aufgewachsen ist. Dort entdeckt sie, dass sie das Ewigreich betreten kann – die geheimnisvolle Welt der verlorenen Seelen aus dem Insidious-Universum. Als eine böse Macht Jagd auf sie macht, entdeckt sie eine besondere Fähigkeit: Sie kann nicht nur ins Ewigreich reisen, sondern auch dessen Dämonen in die reale Welt zurückbringen. Schon bald erkennen die dunklen Wesen ihre Macht und machen die Welt der Lebenden zu ihrem Spielplatz.",
+          "genres": [
+            "Horror",
+            "Thriller"
+          ]
+        },
+        "es": {
+          "title": "Insidious: Fuera del más allá",
+          "overview": "La saga de terror vuelve a sus raíces sobrenaturales. Una nueva protagonista se enfrenta a misteriosas apariciones que van mucho más allá de los fenómenos de embrujamiento clásicos. El mal encuentra nuevos caminos en la realidad. Un trío de acechadores se infiltra en un tranquilo suburbio obligando a una nueva familia a entrar en el plano astral, donde descubren una aterradora verdad: el Más Allá está sangrando en el mundo real",
+          "genres": [
+            "Terror",
+            "Suspense"
+          ]
+        },
+        "fr": {
+          "title": "Insidious : L'Invasion du Lointain",
+          "overview": "Gemma, une jeune mère élève sa fille dans la maison de son enfance. Elle découvre qu'elle peut voyager dans le Lointain, ce royaume purgatoire des âmes perdues au cœur de l'univers d'Insidious. Lorsqu'une entité malveillante s'en prend à elle, Gemma révèle un pouvoir qui change tout : elle ne se contente pas d'entrer dans le Lointain, elle peut ramener dans le monde réel ce qui s'y trouve. Une fois que les démons prennent conscience de son pouvoir, notre monde devient alors leur terrain de jeu.",
+          "genres": [
+            "Horreur",
+            "Thriller"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/8cT4UySP5VmojUyntoBhkQlfxVw.jpg",
+      "trailer_key": "gXjurDkYnEM",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/movie/1291595-insidious-out-of-the-further/watch?locale=US",
+        "flatrate": [
+          {
+            "provider_id": 8,
+            "provider_name": "Netflix",
+            "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+            "display_priority": 2,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 1796,
+            "provider_name": "Netflix Standard with Ads",
+            "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+            "display_priority": 156,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+            "display_priority": 13,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+            "display_priority": 14,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 3,
+            "provider_name": "Google Play Movies",
+            "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+            "display_priority": 27,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 192,
+            "provider_name": "YouTube",
+            "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+            "display_priority": 28,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 7,
+            "provider_name": "Fandango At Home",
+            "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
+            "display_priority": 44,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 331,
+            "provider_name": "FlixFling",
+            "logo_path": "/hkw2s2Su8EyifB9EbbQP64Fj1xA.png",
+            "display_priority": 101,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 538,
+            "provider_name": "Plex",
+            "logo_path": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+            "display_priority": 131,
+            "affiliate_url": null
+          }
+        ],
+        "buy": [
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+            "display_priority": 13,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+            "display_priority": 14,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 3,
+            "provider_name": "Google Play Movies",
+            "logo_path": "/aZRENwYILujqs0RVOZutTh0BVGV.png",
+            "display_priority": 27,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 192,
+            "provider_name": "YouTube",
+            "logo_path": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png",
+            "display_priority": 28,
             "affiliate_url": null
           },
           {
@@ -16754,7 +17141,7 @@
         "Thriller",
         "Science Fiction"
       ],
-      "rating": 7.099,
+      "rating": 7.101,
       "popularity": 22.7575,
       "overview": "After the world's population has been ravaged by a pandemic, a man lives a lonesome existence in a Colorado airplane hangar with his dog and a dour gunman he has befriended. When a mysterious transmission comes through on the radio while he’s flying his old Cessna, it sparks a hunt for the provenance of the sound.",
       "localized": {
@@ -17161,7 +17548,7 @@
         "Comedy",
         "Fantasy"
       ],
-      "rating": 6.08,
+      "rating": 6.079,
       "popularity": 15.7257,
       "overview": "Caught in a Christmas time loop, Mae must keep reliving her family vacation and confess to her lifelong crush to find the future she truly wants.",
       "localized": {
@@ -17496,7 +17883,7 @@
         "Thriller",
         "Science Fiction"
       ],
-      "rating": 7.099,
+      "rating": 7.101,
       "popularity": 22.7575,
       "overview": "After the world's population has been ravaged by a pandemic, a man lives a lonesome existence in a Colorado airplane hangar with his dog and a dour gunman he has befriended. When a mysterious transmission comes through on the radio while he’s flying his old Cessna, it sparks a hunt for the provenance of the sound.",
       "localized": {
@@ -17619,7 +18006,7 @@
         "Music",
         "Drama"
       ],
-      "rating": 7.009,
+      "rating": 7.0,
       "popularity": 11.7125,
       "overview": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
       "localized": {
@@ -17766,7 +18153,7 @@
         "Fantasy",
         "Science Fiction"
       ],
-      "rating": 0.8,
+      "rating": 3.833,
       "popularity": 15.5241,
       "overview": "As an angry and vengeful Zeus threatens to destroy Earth, gods and goddesses from different pantheons are forced to put their differences aside, banning together to save the one place they all call home from the mightiest god in history.",
       "localized": {
@@ -18161,7 +18548,7 @@
         "Crime",
         "Mystery"
       ],
-      "rating": 7.849,
+      "rating": 7.867,
       "popularity": 192.263,
       "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
       "localized": {
@@ -18253,7 +18640,7 @@
         "Action",
         "Adventure"
       ],
-      "rating": 8.403,
+      "rating": 8.402,
       "popularity": 245.5129,
       "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
       "localized": {
@@ -18396,7 +18783,7 @@
         "Comedy",
         "Drama"
       ],
-      "rating": 6.071,
+      "rating": 6.07,
       "popularity": 14.0985,
       "overview": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
       "localized": {
@@ -18462,7 +18849,7 @@
         "Action",
         "Comedy"
       ],
-      "rating": 7.096,
+      "rating": 7.124,
       "popularity": 25.1181,
       "overview": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
       "localized": {
@@ -18579,7 +18966,7 @@
           ]
         }
       },
-      "poster": "https://image.tmdb.org/t/p/w342/amNYQ0qy5NNn29ZRXdy9RdwIp1G.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/oANPotXFuL0S6hxoRTssrpYUoBE.jpg",
       "trailer_key": null,
       "watch_providers": {
         "watch_url": "",
@@ -19191,7 +19578,7 @@
         "Science Fiction",
         "Drama"
       ],
-      "rating": 6.349,
+      "rating": 6.366,
       "popularity": 13.8464,
       "overview": "When Klara, an Artificial Friend who wants nothing more than to find the perfect home, meets Josie, each immediately senses a kindred spirit in the other. Josie has a fraught relationship with her mother and they've suffered great loss, but Klara's innocent wonder and unwavering loyalty begin to heal the family and bring light to Josie's complicated world.",
       "localized": {
@@ -19620,7 +20007,7 @@
         "Action",
         "Comedy"
       ],
-      "rating": 6.377,
+      "rating": 6.4,
       "popularity": 13.9078,
       "overview": "When a deadly virus falls into the wrong hands, two hopelessly mismatched cops must partner up to stop an attack during Stockholm's Nobel Prize ceremony.",
       "localized": {
@@ -19914,7 +20301,7 @@
         "Drama",
         "History"
       ],
-      "rating": 5.357,
+      "rating": 5.667,
       "popularity": 16.4169,
       "overview": "In 1960, Fidel Castro comes to America to speak at the UN. He is invited by Malcolm X to stay in Harlem at the famous Hotel Theresa. Unsure of his intentions, the FBI, CIA and the Mafia, all attempt to eliminate him by any means necessary.",
       "localized": {
@@ -20342,7 +20729,7 @@
         "Thriller",
         "Crime"
       ],
-      "rating": 7.821,
+      "rating": 7.811,
       "popularity": 161.9169,
       "overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
       "localized": {
@@ -20939,81 +21326,6 @@
       "watch_providers": {
         "watch_url": "",
         "flatrate": [],
-        "rent": [],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
-      "tmdb_id": 1841136,
-      "media_type": "movie",
-      "date": "2026-12-12",
-      "title": "the eternal sunshine tour",
-      "type": "VOD",
-      "platform": "Peacock",
-      "genres": [
-        "Music"
-      ],
-      "rating": 7.87,
-      "popularity": 8.4304,
-      "overview": "In Ariana Grande's long-awaited return to the stage, she journeys through the collapse of her reality, a cosmic rebirth, a reconnection with her inner child, and the memories that shaped her. She transforms the Eternal Sunshine Tour into a cinematic celebration of healing, connection, and the music that has defined her life.",
-      "localized": {
-        "en": {
-          "title": "the eternal sunshine tour",
-          "overview": "In Ariana Grande's long-awaited return to the stage, she journeys through the collapse of her reality, a cosmic rebirth, a reconnection with her inner child, and the memories that shaped her. She transforms the Eternal Sunshine Tour into a cinematic celebration of healing, connection, and the music that has defined her life.",
-          "genres": [
-            "Music"
-          ]
-        },
-        "nl": {
-          "title": "the eternal sunshine tour",
-          "overview": "In Ariana Grande's langverwachte terugkeer op het podium reist ze door de ineenstorting van haar realiteit, een kosmische wedergeboorte, een herverbinding met haar innerlijke kind en de herinneringen die haar hebben gevormd. Ze transformeert de Eternal Sunshine Tour in een filmische viering van genezing, verbinding en de muziek die haar leven heeft bepaald.",
-          "genres": [
-            "Muziek"
-          ]
-        },
-        "de": {
-          "title": "the eternal sunshine tour",
-          "overview": "In Ariana Grande's long-awaited return to the stage, she journeys through the collapse of her reality, a cosmic rebirth, a reconnection with her inner child, and the memories that shaped her. She transforms the Eternal Sunshine Tour into a cinematic celebration of healing, connection, and the music that has defined her life.",
-          "genres": [
-            "Musik"
-          ]
-        },
-        "es": {
-          "title": "the eternal sunshine tour",
-          "overview": "La gira Eternal Sunshine (2026) sigue una narrativa de cinco actos centrada en Peaches—el personaje que Ariana Grande interpreta en su era visual Brighter Days Ahead—quien intenta escapar de un pasado traumático mediante la eliminación de recuerdos, el renacimiento cósmico y la reconexión con su niño interior.",
-          "genres": [
-            "Música"
-          ]
-        },
-        "fr": {
-          "title": "the eternal sunshine tour",
-          "overview": "Pour son grand retour sur scène, tant attendu, Ariana Grande nous entraîne à travers l’effondrement de sa réalité, une renaissance cosmique, des retrouvailles avec son enfant intérieur et les souvenirs qui ont façonné son parcours. Elle transforme l’« Eternal Sunshine Tour » en une célébration cinématographique placée sous le signe de la guérison, du lien à autrui et de la musique qui a marqué sa vie.",
-          "genres": [
-            "Musique"
-          ]
-        }
-      },
-      "poster": "https://image.tmdb.org/t/p/w342/bAOTzlBHygp7pw2XyyT6rEtMe74.jpg",
-      "trailer_key": "IUJJ1FEQFE8",
-      "watch_providers": {
-        "watch_url": "https://www.themoviedb.org/movie/1841136-the-eternal-sunshine-tour/watch?locale=US",
-        "flatrate": [
-          {
-            "provider_id": 386,
-            "provider_name": "Peacock Premium",
-            "logo_path": "/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png",
-            "display_priority": 23,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 387,
-            "provider_name": "Peacock Premium Plus",
-            "logo_path": "/yrEwyMzEKdqAoGhaWUARtIxByol.png",
-            "display_priority": 217,
-            "affiliate_url": null
-          }
-        ],
         "rent": [],
         "buy": [],
         "free": []
@@ -21928,7 +22240,7 @@
         "Action",
         "Adventure"
       ],
-      "rating": 8.403,
+      "rating": 8.402,
       "popularity": 245.5129,
       "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
       "localized": {
@@ -22503,7 +22815,7 @@
         "Horror",
         "Thriller"
       ],
-      "rating": 6.3,
+      "rating": 6.378,
       "popularity": 21.037,
       "overview": "When eccentric young governess Winifred Notty arrives at a remote Gothic manor, a string of unsettling events leads the household to suspect she isn't who she claims to be—but the truth may be far more dangerous than they imagine.",
       "localized": {
@@ -23018,7 +23330,7 @@
         "Action",
         "Adventure"
       ],
-      "rating": 6.612,
+      "rating": 6.609,
       "popularity": 1204.1995,
       "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
       "localized": {
@@ -23068,7 +23380,7 @@
           ]
         }
       },
-      "poster": "https://image.tmdb.org/t/p/w342/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
       "trailer_key": "Wb8Tq_HD4E8",
       "watch_providers": {
         "watch_url": "",
@@ -23316,7 +23628,7 @@
         "Drama",
         "Action"
       ],
-      "rating": 7.432,
+      "rating": 7.4,
       "popularity": 344.6319,
       "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
       "localized": {
@@ -23452,6 +23764,72 @@
       }
     },
     {
+      "tmdb_id": 1885310,
+      "media_type": "movie",
+      "date": "2026-12-18",
+      "title": "Gremlins: The Rough Cut",
+      "type": "VOD",
+      "platform": "Date of Gremlins rough cut being released online via @rarefilmsguy on X/Twitter",
+      "genres": [
+        "Horror",
+        "Comedy"
+      ],
+      "rating": 9.5,
+      "popularity": 24.7433,
+      "overview": "A previously thought lost original version of Joe Dante's 1984 horror/comedy classic Gremlins, recently re-discovered through a handful of VHS tapes. This version features approximately 40 minutes of extra footage that has never seen the light of day until now.",
+      "localized": {
+        "en": {
+          "title": "Gremlins: The Rough Cut",
+          "overview": "A previously thought lost original version of Joe Dante's 1984 horror/comedy classic Gremlins, recently re-discovered through a handful of VHS tapes. This version features approximately 40 minutes of extra footage that has never seen the light of day until now.",
+          "genres": [
+            "Horror",
+            "Comedy"
+          ]
+        },
+        "nl": {
+          "title": "Gremlins: The Rough Cut",
+          "overview": "A previously thought lost original version of Joe Dante's 1984 horror/comedy classic Gremlins, recently re-discovered through a handful of VHS tapes. This version features approximately 40 minutes of extra footage that has never seen the light of day until now.",
+          "genres": [
+            "Horror",
+            "Komedie"
+          ]
+        },
+        "de": {
+          "title": "Gremlins: The Rough Cut",
+          "overview": "A previously thought lost original version of Joe Dante's 1984 horror/comedy classic Gremlins, recently re-discovered through a handful of VHS tapes. This version features approximately 40 minutes of extra footage that has never seen the light of day until now.",
+          "genres": [
+            "Horror",
+            "Komödie"
+          ]
+        },
+        "es": {
+          "title": "Gremlins: The Rough Cut",
+          "overview": "A previously thought lost original version of Joe Dante's 1984 horror/comedy classic Gremlins, recently re-discovered through a handful of VHS tapes. This version features approximately 40 minutes of extra footage that has never seen the light of day until now.",
+          "genres": [
+            "Terror",
+            "Comedia"
+          ]
+        },
+        "fr": {
+          "title": "Gremlins: The Rough Cut",
+          "overview": "A previously thought lost original version of Joe Dante's 1984 horror/comedy classic Gremlins, recently re-discovered through a handful of VHS tapes. This version features approximately 40 minutes of extra footage that has never seen the light of day until now.",
+          "genres": [
+            "Horreur",
+            "Comédie"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/x4dDScB2JSBMsK9BzSzknmiDwAV.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
       "tmdb_id": 1213643,
       "media_type": "movie",
       "date": "2026-12-18",
@@ -23462,7 +23840,7 @@
         "Drama",
         "History"
       ],
-      "rating": 5.357,
+      "rating": 5.667,
       "popularity": 16.4169,
       "overview": "In 1960, Fidel Castro comes to America to speak at the UN. He is invited by Malcolm X to stay in Harlem at the famous Hotel Theresa. Unsure of his intentions, the FBI, CIA and the Mafia, all attempt to eliminate him by any means necessary.",
       "localized": {
@@ -23986,7 +24364,7 @@
         "Crime",
         "Mystery"
       ],
-      "rating": 7.849,
+      "rating": 7.867,
       "popularity": 192.263,
       "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
       "localized": {
@@ -24465,7 +24843,7 @@
         "Family",
         "Comedy"
       ],
-      "rating": 7.05,
+      "rating": 7.062,
       "popularity": 82.912,
       "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
       "localized": {
@@ -24611,7 +24989,7 @@
         "Action",
         "Thriller"
       ],
-      "rating": 7.3,
+      "rating": 6.95,
       "popularity": 140.6903,
       "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
       "localized": {
@@ -25093,6 +25471,72 @@
       }
     },
     {
+      "tmdb_id": 1395907,
+      "media_type": "movie",
+      "date": "2026-12-24",
+      "title": "Adhure Hum Adhure Tum",
+      "type": "VOD",
+      "platform": "Netflix",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "rating": 10.0,
+      "popularity": 10.0328,
+      "overview": "Former cricket star Raghav Dhawan scrambles to reclaim his life and estranged wife, only to find her dating the captain of the team he coaches.",
+      "localized": {
+        "en": {
+          "title": "Adhure Hum Adhure Tum",
+          "overview": "Former cricket star Raghav Dhawan scrambles to reclaim his life and estranged wife, only to find her dating the captain of the team he coaches.",
+          "genres": [
+            "Comedy",
+            "Romance"
+          ]
+        },
+        "nl": {
+          "title": "Adhure Hum Adhure Tum",
+          "overview": "Former cricket star Raghav Dhawan scrambles to reclaim his life and estranged wife, only to find her dating the captain of the team he coaches.",
+          "genres": [
+            "Komedie",
+            "Romantiek"
+          ]
+        },
+        "de": {
+          "title": "Adhure Hum Adhure Tum",
+          "overview": "Former cricket star Raghav Dhawan scrambles to reclaim his life and estranged wife, only to find her dating the captain of the team he coaches.",
+          "genres": [
+            "Komödie",
+            "Liebesfilm"
+          ]
+        },
+        "es": {
+          "title": "Un partido aparte",
+          "overview": "Raghav, un antiguo jugador de críquet que se separa de su esposa Ria, se convierte en el entrenador de Armaan, una estrella del críquet en ascenso. Las complicaciones surgen cuando Ria siente algo por Armaan, creando un triángulo amoroso.",
+          "genres": [
+            "Comedia",
+            "Romance"
+          ]
+        },
+        "fr": {
+          "title": "Adhure Hum Adhure Tum",
+          "overview": "Former cricket star Raghav Dhawan scrambles to reclaim his life and estranged wife, only to find her dating the captain of the team he coaches.",
+          "genres": [
+            "Comédie",
+            "Romance"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/bskO1SdsjPQPc4tOaayb0Z3Gpf5.jpg",
+      "trailer_key": "M2wxzsMf7Fw",
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
       "tmdb_id": 1263337,
       "media_type": "movie",
       "date": "2026-12-24",
@@ -25313,7 +25757,7 @@
           ]
         }
       },
-      "poster": "https://image.tmdb.org/t/p/w342/amNYQ0qy5NNn29ZRXdy9RdwIp1G.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/oANPotXFuL0S6hxoRTssrpYUoBE.jpg",
       "trailer_key": null,
       "watch_providers": {
         "watch_url": "",
@@ -25472,7 +25916,7 @@
         "Drama",
         "History"
       ],
-      "rating": 7.034,
+      "rating": 7.042,
       "popularity": 15.512,
       "overview": "In 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar.",
       "localized": {
@@ -25648,7 +26092,7 @@
         "Sci-Fi & Fantasy",
         "Action & Adventure"
       ],
-      "rating": 7.0,
+      "rating": 6.2,
       "popularity": 71.9242,
       "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
       "localized": {
@@ -25670,7 +26114,7 @@
         },
         "de": {
           "title": "Harry Potter",
-          "overview": "Eine neue, treue Adaption der ikonischen und megaerfolgreichen Buchreihe von J.K. Rowling.",
+          "overview": "Für Harry Potter beginnt eine außergewöhnliche Reise voller Magie, Freundschaft und Abenteuer. Doch schon bald muss er sich dem gefährlichsten Zauberer aller Zeiten stellen.",
           "genres": [
             "Sci-Fi & Fantasy",
             "Action & Adventure"
@@ -26728,7 +27172,7 @@
         "Comedy"
       ],
       "rating": 8.017,
-      "popularity": 99.6087,
+      "popularity": 102.4824,
       "overview": "The son of a world famous mystery writer, Jimmy Kudo, has achieved his own notoriety by assisting the local police as a student detective. He has always been able to solve the most difficult of criminal cases using his wits and power of reason.",
       "localized": {
         "en": {
@@ -27233,7 +27677,7 @@
         "Comedy"
       ],
       "rating": 7.714,
-      "popularity": 210.1588,
+      "popularity": 216.3733,
       "overview": "Meet Maruko, a sweet schoolgirl with a hefty dose of curiosity (and occasional laziness!). She sails through life in a cozy town alongside her loving parents, grandparents, and sister. Maruko has a band of loyal friends, including her closest pal, Tama-chan, but her playful and doting grandpa is at the heart of it all. Life is never dull in this charming series.",
       "localized": {
         "en": {
@@ -27548,7 +27992,7 @@
         "Drama"
       ],
       "rating": 6.442,
-      "popularity": 234.2227,
+      "popularity": 217.9403,
       "overview": "Takeshi Hongo is a promising young man with a passion for motorcycle racing. However, his dreams are suddenly ruined when he gets kidnapped by Shocker, the evil secret organization planning to dominate the world. After being remodeled into a cyborg, Takeshi escapes and swears to protect the world from the inhuman monsters.",
       "localized": {
         "en": {
@@ -27713,6 +28157,73 @@
             "affiliate_url": null
           }
         ],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 64369,
+      "media_type": "tv",
+      "date": "2026-12-27",
+      "title": "TV Animal Farm",
+      "type": "TV",
+      "platform": "SBS",
+      "episode_info": "S01E1302 — Episode 1302",
+      "genres": [
+        "Family",
+        "Reality"
+      ],
+      "rating": 7.6,
+      "popularity": 107.0694,
+      "overview": "A variety show where touching true stories of human-animal relationship are introduced.",
+      "localized": {
+        "en": {
+          "title": "TV Animal Farm",
+          "overview": "A variety show where touching true stories of human-animal relationship are introduced.",
+          "genres": [
+            "Family",
+            "Reality"
+          ]
+        },
+        "nl": {
+          "title": "TV Animal Farm",
+          "overview": "Honderdduizenden diersoorten zwerven door de wilde natuur of leven naast ons! Hoe begrijpen we degenen met wie we een hecht leven delen werkelijk? Dit project is een speciaal dierenprogramma dat zich losmaakt van de mensgerichte samenleving en echte communicatie tussen mens en dier nastreeft.",
+          "genres": [
+            "Familie",
+            "Reality"
+          ]
+        },
+        "de": {
+          "title": "TV Animal Farm",
+          "overview": "A variety show where touching true stories of human-animal relationship are introduced.",
+          "genres": [
+            "Familie",
+            "Reality"
+          ]
+        },
+        "es": {
+          "title": "TV Animal Farm",
+          "overview": "A variety show where touching true stories of human-animal relationship are introduced.",
+          "genres": [
+            "Familia",
+            "Reality"
+          ]
+        },
+        "fr": {
+          "title": "TV Animal Farm",
+          "overview": "A variety show where touching true stories of human-animal relationship are introduced.",
+          "genres": [
+            "Familial",
+            "Reality"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/1KlFhfN7PEWXHo70w8XejLyNdam.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/tv/64369-tv/watch?locale=US",
+        "flatrate": [],
         "rent": [],
         "buy": [],
         "free": []
@@ -28762,8 +29273,8 @@
         "Mystery",
         "Crime"
       ],
-      "rating": 8.388,
-      "popularity": 219.9899,
+      "rating": 8.386,
+      "popularity": 197.9961,
       "overview": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
       "localized": {
         "en": {
@@ -29104,7 +29615,7 @@
         "Action",
         "Adventure"
       ],
-      "rating": 8.403,
+      "rating": 8.402,
       "popularity": 245.5129,
       "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
       "localized": {
@@ -29910,7 +30421,7 @@
         "Drama"
       ],
       "rating": 7.8,
-      "popularity": 96.216,
+      "popularity": 90.2713,
       "overview": "A world-class roster of diverse male and female wrestlers give fans a new wrestling experience for the first time in 20 years.",
       "localized": {
         "en": {
@@ -30446,7 +30957,7 @@
         "Drama",
         "Comedy"
       ],
-      "rating": 7.3,
+      "rating": 7.264,
       "popularity": 49.7132,
       "overview": "Special Agent Will Trent was abandoned at birth and endured a harsh coming-of-age in Atlanta's overwhelmed foster care system. Determined to make sure no one feels as he did, he now has the highest clearance rate.",
       "localized": {
@@ -31344,7 +31855,7 @@
         "Drama"
       ],
       "rating": 8.196,
-      "popularity": 210.653,
+      "popularity": 207.6085,
       "overview": "Follows the personal and professional lives of a group of doctors at Seattle's Grey Sloan Memorial Hospital.",
       "localized": {
         "en": {
@@ -32348,7 +32859,7 @@
         "Action & Adventure"
       ],
       "rating": 7.595,
-      "popularity": 226.0164,
+      "popularity": 200.6199,
       "overview": "From murder and espionage to terrorism and stolen submarines, a team of special agents investigates any crime that has any connection to Navy and Marine Corps personnel, regardless of rank or position.",
       "localized": {
         "en": {
@@ -33885,7 +34396,7 @@
         "Drama",
         "Crime"
       ],
-      "rating": 7.622,
+      "rating": 7.62,
       "popularity": 53.8679,
       "overview": "Lone-wolf survivalist Colter Shaw roams the country as a “reward seeker,” using his expert tracking skills to help private citizens and law enforcement solve all manner of mysteries while contending with his own fractured family.",
       "localized": {
@@ -34037,7 +34548,7 @@
         "Science Fiction",
         "Drama"
       ],
-      "rating": 6.349,
+      "rating": 6.366,
       "popularity": 13.8464,
       "overview": "When Klara, an Artificial Friend who wants nothing more than to find the perfect home, meets Josie, each immediately senses a kindred spirit in the other. Josie has a fraught relationship with her mother and they've suffered great loss, but Klara's innocent wonder and unwavering loyalty begin to heal the family and bring light to Josie's complicated world.",
       "localized": {
@@ -35303,7 +35814,7 @@
         "Drama",
         "Crime"
       ],
-      "rating": 6.7,
+      "rating": 6.656,
       "popularity": 24.3102,
       "overview": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice.",
       "localized": {
@@ -35880,7 +36391,7 @@
         "Drama",
         "Crime"
       ],
-      "rating": 6.7,
+      "rating": 6.656,
       "popularity": 24.3102,
       "overview": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice.",
       "localized": {
@@ -36430,7 +36941,7 @@
         "Reality"
       ],
       "rating": 5.855,
-      "popularity": 95.8867,
+      "popularity": 83.2337,
       "overview": "The strongest vocalists from across the United states compete in a blockbusters vocal competition, the winner becomes “The Voice.” The show's innovative format features four stages of competition: the blind auditions, the battle rounds, the knockouts and, finally, the live performance shows.",
       "localized": {
         "en": {
@@ -38319,7 +38830,7 @@
         "Comedy"
       ],
       "rating": 7.419,
-      "popularity": 210.5161,
+      "popularity": 198.8962,
       "overview": "Sick, twisted, politically incorrect and Freakin' Sweet animated series featuring the adventures of the dysfunctional Griffin family. Bumbling Peter and long-suffering Lois have three kids. Stewie (a brilliant but sadistic baby bent on killing his mother and taking over the world), Meg (the oldest, and is the most unpopular girl in town) and Chris (the middle kid, he's not very bright but has a passion for movies). The final member of the family is Brian - a talking dog and much more than a pet, he keeps Stewie in check whilst sipping Martinis and sorting through his own life issues.",
       "localized": {
         "en": {
@@ -39167,7 +39678,7 @@
         "Mystery",
         "Drama"
       ],
-      "rating": 8.677,
+      "rating": 8.7,
       "popularity": 95.8348,
       "overview": "Maomao lived a peaceful life with her apothecary father. Until one day, she's sold as a lowly servant to the emperor's palace. But she wasn't meant for a compliant life among royalty. So when imperial heirs fall ill, she decides to step in and find a cure! This catches the eye of Jinshi, a handsome palace official who promotes her. Now, she's making a name for herself solving medical mysteries!",
       "localized": {
@@ -40139,7 +40650,7 @@
         "Reality"
       ],
       "rating": 6.6,
-      "popularity": 99.8223,
+      "popularity": 88.3878,
       "overview": "2 Days & 1 Night is a South Korean reality-variety show with the motto \"real wild road variety.\" Its main concept is to recommend various places of interest that viewers can visit in South Korea.",
       "localized": {
         "en": {
@@ -40350,7 +40861,7 @@
         "Mystery"
       ],
       "rating": 5.4,
-      "popularity": 215.6579,
+      "popularity": 191.4964,
       "overview": "A team of dedicated men and women in the Crime Investigation Department will risk everything to solve Mumbai's toughest, most complicated crimes.",
       "localized": {
         "en": {
@@ -40766,7 +41277,7 @@
         "Comedy"
       ],
       "rating": 6.9,
-      "popularity": 180.8527,
+      "popularity": 160.706,
       "overview": "Two \"Internetainers\" (Rhett & Link) go far out and do the weirdest things, giving you a daily dose of casual comedy every Monday-Friday.",
       "localized": {
         "en": {
@@ -41195,7 +41706,7 @@
         "Family"
       ],
       "rating": 8.5,
-      "popularity": 100.8046,
+      "popularity": 97.0406,
       "overview": "Kang's Family; Migrant Wives, Local Husbands (Chinese: 外来媳妇本地郎 is a Cantonese sitcom produced by Guangdong Radio and Television. Filming began on April 18, 2000, and has been broadcast on GRT Pearl River Channel since November 4, 2000, with two episodes on Saturdays and Sundays at 19:00. It is the longest-running and most frequently aired sitcom in Chinese television history. As of May 15, 2021, the show has aired more than 4,000 episodes.",
       "localized": {
         "en": {
@@ -43255,73 +43766,6 @@
       }
     },
     {
-      "tmdb_id": 64369,
-      "media_type": "tv",
-      "date": "",
-      "title": "TV Animal Farm",
-      "type": "TBA",
-      "tba_category": "TV Series",
-      "platform": "Release date not announced",
-      "genres": [
-        "Family",
-        "Reality"
-      ],
-      "rating": 7.6,
-      "popularity": 107.0694,
-      "overview": "A variety show where touching true stories of human-animal relationship are introduced.",
-      "localized": {
-        "en": {
-          "title": "TV Animal Farm",
-          "overview": "A variety show where touching true stories of human-animal relationship are introduced.",
-          "genres": [
-            "Family",
-            "Reality"
-          ]
-        },
-        "nl": {
-          "title": "TV Animal Farm",
-          "overview": "Honderdduizenden diersoorten zwerven door de wilde natuur of leven naast ons! Hoe begrijpen we degenen met wie we een hecht leven delen werkelijk? Dit project is een speciaal dierenprogramma dat zich losmaakt van de mensgerichte samenleving en echte communicatie tussen mens en dier nastreeft.",
-          "genres": [
-            "Familie",
-            "Reality"
-          ]
-        },
-        "de": {
-          "title": "TV Animal Farm",
-          "overview": "A variety show where touching true stories of human-animal relationship are introduced.",
-          "genres": [
-            "Familie",
-            "Reality"
-          ]
-        },
-        "es": {
-          "title": "TV Animal Farm",
-          "overview": "A variety show where touching true stories of human-animal relationship are introduced.",
-          "genres": [
-            "Familia",
-            "Reality"
-          ]
-        },
-        "fr": {
-          "title": "TV Animal Farm",
-          "overview": "A variety show where touching true stories of human-animal relationship are introduced.",
-          "genres": [
-            "Familial",
-            "Reality"
-          ]
-        }
-      },
-      "poster": "https://image.tmdb.org/t/p/w342/1KlFhfN7PEWXHo70w8XejLyNdam.jpg",
-      "trailer_key": null,
-      "watch_providers": {
-        "watch_url": "https://www.themoviedb.org/tv/64369-tv/watch?locale=US",
-        "flatrate": [],
-        "rent": [],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
       "tmdb_id": 45140,
       "media_type": "tv",
       "date": "",
@@ -43337,7 +43781,7 @@
         "Sci-Fi & Fantasy"
       ],
       "rating": 6.4,
-      "popularity": 100.5435,
+      "popularity": 91.1242,
       "overview": "Robin, Starfire, Raven, Beast Boy and Cyborg return in all-new, comedic adventures. They may be super heroes who save the world every day ... but somebody still has to do the laundry!",
       "localized": {
         "en": {
@@ -43670,7 +44114,7 @@
         "Sci-Fi & Fantasy"
       ],
       "rating": 7.22,
-      "popularity": 96.1457,
+      "popularity": 92.4863,
       "overview": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
       "localized": {
         "en": {
@@ -43753,7 +44197,7 @@
         "Comedy"
       ],
       "rating": 8.316,
-      "popularity": 191.7413,
+      "popularity": 180.8015,
       "overview": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
       "localized": {
         "en": {
@@ -44184,7 +44628,7 @@
         "Thriller",
         "Mystery"
       ],
-      "rating": 7.778,
+      "rating": 7.838,
       "popularity": 14.8951,
       "overview": "Years after outsmarting the police, Vijay Salgaonkar's past resurfaces when a new evidence threatens to expose his secret. As the investigation reopens, he must outwit the system once again to save his family.",
       "localized": {
@@ -44568,7 +45012,7 @@
         "Action",
         "Adventure"
       ],
-      "rating": 8.403,
+      "rating": 8.402,
       "popularity": 245.5129,
       "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
       "localized": {
@@ -44683,99 +45127,6 @@
             "affiliate_url": null
           }
         ],
-        "free": []
-      }
-    },
-    {
-      "tmdb_id": 1236045,
-      "media_type": "movie",
-      "date": "2026-10-09",
-      "title": "Animals",
-      "type": "VOD",
-      "platform": "Netflix",
-      "genres": [
-        "Thriller",
-        "Drama",
-        "Action",
-        "Crime"
-      ],
-      "rating": 6.755,
-      "popularity": 9.3333,
-      "overview": "When the son of an L.A. mayoral candidate is kidnapped, he and his wife have a few hours to come up with the ransom payment. With most of their money spent on his political campaign, they have to get their hands dirty and expose a side of their lives they never intended to see the light of day.",
-      "localized": {
-        "en": {
-          "title": "Animals",
-          "overview": "When the son of an L.A. mayoral candidate is kidnapped, he and his wife have a few hours to come up with the ransom payment. With most of their money spent on his political campaign, they have to get their hands dirty and expose a side of their lives they never intended to see the light of day.",
-          "genres": [
-            "Thriller",
-            "Drama",
-            "Action",
-            "Crime"
-          ]
-        },
-        "nl": {
-          "title": "Animals",
-          "overview": "Als hun zoon wordt ontvoerd, moeten een burgemeesterskandidaat van LA en zijn vrouw snel losgeld bijeen zien te krijgen en keuzes maken die hun wereld op losse schroeven zetten.",
-          "genres": [
-            "Thriller",
-            "Drama",
-            "Actie",
-            "Misdaad"
-          ]
-        },
-        "de": {
-          "title": "Animals",
-          "overview": "Als ihr Sohn entführt wird, bemühen sich ein Bürgermeisterkandidat aus L. A. und seine Frau, das Lösegeld aufzutreiben, was sie zu schwierigen Entscheidungen zwingt.",
-          "genres": [
-            "Thriller",
-            "Drama",
-            "Action",
-            "Krimi"
-          ]
-        },
-        "es": {
-          "title": "Animales",
-          "overview": "El secuestro de su hijo obliga a un candidato a la alcaldía de Los Ángeles y a su mujer a reunir el dinero del rescate y a tomar decisiones que podrían destruir sus vidas.",
-          "genres": [
-            "Suspense",
-            "Drama",
-            "Acción",
-            "Crimen"
-          ]
-        },
-        "fr": {
-          "title": "Animals",
-          "overview": "Quand leur fils est enlevé, un candidat à la mairie de Los Angeles et sa femme s'efforcent de réunir l'argent de la rançon et font des choix qui pourraient bouleverser leur vie.",
-          "genres": [
-            "Thriller",
-            "Drame",
-            "Action",
-            "Crime"
-          ]
-        }
-      },
-      "poster": "https://image.tmdb.org/t/p/w342/iISM36voS1E8gX9BM0DVK0kgi3E.jpg",
-      "trailer_key": "ZkN2M4ODdys",
-      "watch_providers": {
-        "watch_url": "https://www.themoviedb.org/movie/1236045-animals/watch?locale=GB",
-        "flatrate": [
-          {
-            "provider_id": 8,
-            "provider_name": "Netflix",
-            "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-            "display_priority": 1,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 1796,
-            "provider_name": "Netflix Standard with Ads",
-            "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
-            "display_priority": 87,
-            "affiliate_url": null
-          }
-        ],
-        "rent": [],
-        "buy": [],
         "free": []
       }
     },
@@ -45601,7 +45952,7 @@
         "History",
         "Adventure"
       ],
-      "rating": 8.066,
+      "rating": 8.068,
       "popularity": 13.1209,
       "overview": "A determined man embarks on a high-stakes quest—and defies seemingly impossible odds—to fulfill his dream of being the first to reach the summit of Mount Everest.",
       "localized": {
@@ -46077,7 +46428,7 @@
         "Drama",
         "History"
       ],
-      "rating": 7.034,
+      "rating": 7.042,
       "popularity": 15.512,
       "overview": "In 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar.",
       "localized": {
@@ -46281,7 +46632,7 @@
         "Science Fiction",
         "Drama"
       ],
-      "rating": 6.349,
+      "rating": 6.366,
       "popularity": 13.8464,
       "overview": "When Klara, an Artificial Friend who wants nothing more than to find the perfect home, meets Josie, each immediately senses a kindred spirit in the other. Josie has a fraught relationship with her mother and they've suffered great loss, but Klara's innocent wonder and unwavering loyalty begin to heal the family and bring light to Josie's complicated world.",
       "localized": {
@@ -46617,7 +46968,7 @@
         "Drama",
         "Crime"
       ],
-      "rating": 6.7,
+      "rating": 6.656,
       "popularity": 24.3102,
       "overview": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice.",
       "localized": {
@@ -47831,6 +48182,78 @@
       }
     },
     {
+      "tmdb_id": 1439171,
+      "media_type": "movie",
+      "date": "2026-11-06",
+      "title": "Traces of Justice",
+      "type": "CINEMA",
+      "platform": "In Theaters",
+      "genres": [
+        "Crime",
+        "Drama",
+        "History"
+      ],
+      "rating": 6.8,
+      "popularity": 1.3043,
+      "overview": "The film follows criminal police officer Cui Xun over half a century of investigative work. Alongside his colleagues, he solved numerous major cases while staying true to his original aspiration of 'serving the people.' This legendary detective not only witnessed the evolution of China's public security system but also stood as a living testament to the rise of New China.",
+      "localized": {
+        "en": {
+          "title": "Traces of Justice",
+          "overview": "The film follows criminal police officer Cui Xun over half a century of investigative work. Alongside his colleagues, he solved numerous major cases while staying true to his original aspiration of 'serving the people.' This legendary detective not only witnessed the evolution of China's public security system but also stood as a living testament to the rise of New China.",
+          "genres": [
+            "Crime",
+            "Drama",
+            "History"
+          ]
+        },
+        "nl": {
+          "title": "Traces of Justice",
+          "overview": "The film follows criminal police officer Cui Xun over half a century of investigative work. Alongside his colleagues, he solved numerous major cases while staying true to his original aspiration of 'serving the people.' This legendary detective not only witnessed the evolution of China's public security system but also stood as a living testament to the rise of New China.",
+          "genres": [
+            "Misdaad",
+            "Drama",
+            "Historisch"
+          ]
+        },
+        "de": {
+          "title": "Traces of Justice",
+          "overview": "Der Film begleitet den Kriminalpolizisten Cui Xun über ein halbes Jahrhundert seiner Ermittlungsarbeit. Gemeinsam mit seinen Kollegen löste er zahlreiche bedeutende Fälle und blieb dabei stets seinem ursprünglichen Leitgedanken treu, „dem Volk zu dienen“. Dieser legendäre Kriminalbeamte war nicht nur Zeuge der Entwicklung des chinesischen Systems der öffentlichen Sicherheit, sondern auch ein lebendiges Zeugnis für den Aufstieg des Neuen China.",
+          "genres": [
+            "Krimi",
+            "Drama",
+            "Historie"
+          ]
+        },
+        "es": {
+          "title": "Traces of Justice",
+          "overview": "The film follows criminal police officer Cui Xun over half a century of investigative work. Alongside his colleagues, he solved numerous major cases while staying true to his original aspiration of 'serving the people.' This legendary detective not only witnessed the evolution of China's public security system but also stood as a living testament to the rise of New China.",
+          "genres": [
+            "Crimen",
+            "Drama",
+            "Historia"
+          ]
+        },
+        "fr": {
+          "title": "Traces of Justice",
+          "overview": "The film follows criminal police officer Cui Xun over half a century of investigative work. Alongside his colleagues, he solved numerous major cases while staying true to his original aspiration of 'serving the people.' This legendary detective not only witnessed the evolution of China's public security system but also stood as a living testament to the rise of New China.",
+          "genres": [
+            "Crime",
+            "Drame",
+            "Histoire"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/u0uZxCR0hs7PFVFuvRmOjpxEK0S.jpg",
+      "trailer_key": "5YBe-Fju2To",
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
       "tmdb_id": 1204680,
       "media_type": "movie",
       "date": "2026-11-09",
@@ -48161,7 +48584,7 @@
         "Crime",
         "Thriller"
       ],
-      "rating": 6.8,
+      "rating": 6.814,
       "popularity": 19.467,
       "overview": "When a deadly gang descends on his remote home, a guilt-ridden veteran and the estranged grandchildren he barely knows must unite to survive.",
       "localized": {
@@ -48535,7 +48958,7 @@
         "Thriller",
         "Mystery"
       ],
-      "rating": 6.187,
+      "rating": 6.186,
       "popularity": 8.6248,
       "overview": "Former country music legend Misty Jones returns to Nashville to unravel the truth behind her rising-star niece's disappearance.",
       "localized": {
@@ -48689,7 +49112,7 @@
         "Adventure",
         "Fantasy"
       ],
-      "rating": 7.396,
+      "rating": 7.406,
       "popularity": 91.1886,
       "overview": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
       "localized": {
@@ -49157,7 +49580,7 @@
         "Drama",
         "Crime"
       ],
-      "rating": 7.054,
+      "rating": 7.08,
       "popularity": 9.3821,
       "overview": "A young man travels from New York to Switzerland to try to persuade acclaimed thriller writer Patricia Highsmith to write one final installment of her Tom Ripley series, with his efforts gradually turning more sinister.",
       "localized": {
@@ -50083,7 +50506,7 @@
       "genres": [
         "Drama"
       ],
-      "rating": 7.814,
+      "rating": 7.824,
       "popularity": 12.2346,
       "overview": "Jake is an injured Navy SEAL who becomes a mentor for his shy, struggling nephew Marc. Using the principles of his military training, Jake teaches Marc how to be a Warrior Kid as he enters high school.",
       "localized": {
@@ -50160,7 +50583,7 @@
         "Thriller",
         "Mystery"
       ],
-      "rating": 7.778,
+      "rating": 7.838,
       "popularity": 14.8951,
       "overview": "Years after outsmarting the police, Vijay Salgaonkar's past resurfaces when a new evidence threatens to expose his secret. As the investigation reopens, he must outwit the system once again to save his family.",
       "localized": {
@@ -50647,7 +51070,7 @@
         "Comedy",
         "Fantasy"
       ],
-      "rating": 6.08,
+      "rating": 6.079,
       "popularity": 15.7257,
       "overview": "Caught in a Christmas time loop, Mae must keep reliving her family vacation and confess to her lifelong crush to find the future she truly wants.",
       "localized": {
@@ -50937,7 +51360,7 @@
           ]
         }
       },
-      "poster": "https://image.tmdb.org/t/p/w342/amNYQ0qy5NNn29ZRXdy9RdwIp1G.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/oANPotXFuL0S6hxoRTssrpYUoBE.jpg",
       "trailer_key": null,
       "watch_providers": {
         "watch_url": "",
@@ -50958,7 +51381,7 @@
         "Music",
         "Drama"
       ],
-      "rating": 7.009,
+      "rating": 7.0,
       "popularity": 11.7125,
       "overview": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
       "localized": {
@@ -51086,7 +51509,7 @@
         "Crime",
         "Mystery"
       ],
-      "rating": 7.849,
+      "rating": 7.867,
       "popularity": 192.263,
       "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
       "localized": {
@@ -51180,7 +51603,7 @@
         "Family",
         "Comedy"
       ],
-      "rating": 7.05,
+      "rating": 7.062,
       "popularity": 82.912,
       "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
       "localized": {
@@ -51261,7 +51684,7 @@
         "Comedy",
         "Drama"
       ],
-      "rating": 6.071,
+      "rating": 6.07,
       "popularity": 14.0985,
       "overview": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
       "localized": {
@@ -51342,7 +51765,7 @@
         "Action",
         "Comedy"
       ],
-      "rating": 7.096,
+      "rating": 7.124,
       "popularity": 25.1181,
       "overview": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
       "localized": {
@@ -51546,7 +51969,7 @@
         "Action",
         "Thriller"
       ],
-      "rating": 5.0,
+      "rating": 5.019,
       "popularity": 7.9671,
       "overview": "When a militia of unidentified hostiles coordinates a coup against the United States, the president must fight back by utilizing the highly classified offensive capabilities of his armored limousine, nicknamed The Beast.",
       "localized": {
@@ -52466,7 +52889,7 @@
         "Action",
         "Adventure"
       ],
-      "rating": 8.403,
+      "rating": 8.402,
       "popularity": 245.5129,
       "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
       "localized": {
@@ -52585,66 +53008,6 @@
       }
     },
     {
-      "tmdb_id": 1841136,
-      "media_type": "movie",
-      "date": "2026-12-14",
-      "title": "the eternal sunshine tour",
-      "type": "VOD",
-      "platform": "VEEPS",
-      "genres": [
-        "Music"
-      ],
-      "rating": 7.87,
-      "popularity": 8.4304,
-      "overview": "In Ariana Grande's long-awaited return to the stage, she journeys through the collapse of her reality, a cosmic rebirth, a reconnection with her inner child, and the memories that shaped her. She transforms the Eternal Sunshine Tour into a cinematic celebration of healing, connection, and the music that has defined her life.",
-      "localized": {
-        "en": {
-          "title": "the eternal sunshine tour",
-          "overview": "In Ariana Grande's long-awaited return to the stage, she journeys through the collapse of her reality, a cosmic rebirth, a reconnection with her inner child, and the memories that shaped her. She transforms the Eternal Sunshine Tour into a cinematic celebration of healing, connection, and the music that has defined her life.",
-          "genres": [
-            "Music"
-          ]
-        },
-        "nl": {
-          "title": "the eternal sunshine tour",
-          "overview": "In Ariana Grande's langverwachte terugkeer op het podium reist ze door de ineenstorting van haar realiteit, een kosmische wedergeboorte, een herverbinding met haar innerlijke kind en de herinneringen die haar hebben gevormd. Ze transformeert de Eternal Sunshine Tour in een filmische viering van genezing, verbinding en de muziek die haar leven heeft bepaald.",
-          "genres": [
-            "Muziek"
-          ]
-        },
-        "de": {
-          "title": "the eternal sunshine tour",
-          "overview": "In Ariana Grande's long-awaited return to the stage, she journeys through the collapse of her reality, a cosmic rebirth, a reconnection with her inner child, and the memories that shaped her. She transforms the Eternal Sunshine Tour into a cinematic celebration of healing, connection, and the music that has defined her life.",
-          "genres": [
-            "Musik"
-          ]
-        },
-        "es": {
-          "title": "the eternal sunshine tour",
-          "overview": "La gira Eternal Sunshine (2026) sigue una narrativa de cinco actos centrada en Peaches—el personaje que Ariana Grande interpreta en su era visual Brighter Days Ahead—quien intenta escapar de un pasado traumático mediante la eliminación de recuerdos, el renacimiento cósmico y la reconexión con su niño interior.",
-          "genres": [
-            "Música"
-          ]
-        },
-        "fr": {
-          "title": "the eternal sunshine tour",
-          "overview": "Pour son grand retour sur scène, tant attendu, Ariana Grande nous entraîne à travers l’effondrement de sa réalité, une renaissance cosmique, des retrouvailles avec son enfant intérieur et les souvenirs qui ont façonné son parcours. Elle transforme l’« Eternal Sunshine Tour » en une célébration cinématographique placée sous le signe de la guérison, du lien à autrui et de la musique qui a marqué sa vie.",
-          "genres": [
-            "Musique"
-          ]
-        }
-      },
-      "poster": "https://image.tmdb.org/t/p/w342/bAOTzlBHygp7pw2XyyT6rEtMe74.jpg",
-      "trailer_key": "IUJJ1FEQFE8",
-      "watch_providers": {
-        "watch_url": "",
-        "flatrate": [],
-        "rent": [],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
       "tmdb_id": 1003596,
       "media_type": "movie",
       "date": "2026-12-16",
@@ -52656,7 +53019,7 @@
         "Action",
         "Adventure"
       ],
-      "rating": 6.612,
+      "rating": 6.609,
       "popularity": 1204.1995,
       "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
       "localized": {
@@ -52706,7 +53069,7 @@
           ]
         }
       },
-      "poster": "https://image.tmdb.org/t/p/w342/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
       "trailer_key": "Wb8Tq_HD4E8",
       "watch_providers": {
         "watch_url": "",
@@ -52809,7 +53172,7 @@
         "Drama",
         "Action"
       ],
-      "rating": 7.432,
+      "rating": 7.4,
       "popularity": 344.6319,
       "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
       "localized": {
@@ -52969,7 +53332,7 @@
         "Crime",
         "Mystery"
       ],
-      "rating": 7.849,
+      "rating": 7.867,
       "popularity": 192.263,
       "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
       "localized": {
@@ -53060,7 +53423,7 @@
         "Drama",
         "History"
       ],
-      "rating": 5.357,
+      "rating": 5.667,
       "popularity": 16.4169,
       "overview": "In 1960, Fidel Castro comes to America to speak at the UN. He is invited by Malcolm X to stay in Harlem at the famous Hotel Theresa. Unsure of his intentions, the FBI, CIA and the Mafia, all attempt to eliminate him by any means necessary.",
       "localized": {
@@ -53574,7 +53937,7 @@
         "Drama",
         "History"
       ],
-      "rating": 7.034,
+      "rating": 7.042,
       "popularity": 15.512,
       "overview": "In 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar.",
       "localized": {
@@ -53750,7 +54113,7 @@
         "Sci-Fi & Fantasy",
         "Action & Adventure"
       ],
-      "rating": 7.0,
+      "rating": 6.2,
       "popularity": 71.9242,
       "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
       "localized": {
@@ -53772,7 +54135,7 @@
         },
         "de": {
           "title": "Harry Potter",
-          "overview": "Eine neue, treue Adaption der ikonischen und megaerfolgreichen Buchreihe von J.K. Rowling.",
+          "overview": "Für Harry Potter beginnt eine außergewöhnliche Reise voller Magie, Freundschaft und Abenteuer. Doch schon bald muss er sich dem gefährlichsten Zauberer aller Zeiten stellen.",
           "genres": [
             "Sci-Fi & Fantasy",
             "Action & Adventure"
@@ -54481,7 +54844,7 @@
         "Comedy"
       ],
       "rating": 8.017,
-      "popularity": 99.6087,
+      "popularity": 102.4824,
       "overview": "The son of a world famous mystery writer, Jimmy Kudo, has achieved his own notoriety by assisting the local police as a student detective. He has always been able to solve the most difficult of criminal cases using his wits and power of reason.",
       "localized": {
         "en": {
@@ -54948,7 +55311,7 @@
         "Comedy"
       ],
       "rating": 7.714,
-      "popularity": 210.1588,
+      "popularity": 216.3733,
       "overview": "Meet Maruko, a sweet schoolgirl with a hefty dose of curiosity (and occasional laziness!). She sails through life in a cozy town alongside her loving parents, grandparents, and sister. Maruko has a band of loyal friends, including her closest pal, Tama-chan, but her playful and doting grandpa is at the heart of it all. Life is never dull in this charming series.",
       "localized": {
         "en": {
@@ -55256,7 +55619,7 @@
         "Drama"
       ],
       "rating": 6.442,
-      "popularity": 234.2227,
+      "popularity": 217.9403,
       "overview": "Takeshi Hongo is a promising young man with a passion for motorcycle racing. However, his dreams are suddenly ruined when he gets kidnapped by Shocker, the evil secret organization planning to dominate the world. After being remodeled into a cyborg, Takeshi escapes and swears to protect the world from the inhuman monsters.",
       "localized": {
         "en": {
@@ -55400,6 +55763,73 @@
             "affiliate_url": null
           }
         ],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 64369,
+      "media_type": "tv",
+      "date": "2026-12-27",
+      "title": "TV Animal Farm",
+      "type": "TV",
+      "platform": "SBS",
+      "episode_info": "S01E1302 — Episode 1302",
+      "genres": [
+        "Family",
+        "Reality"
+      ],
+      "rating": 7.6,
+      "popularity": 107.0694,
+      "overview": "A variety show where touching true stories of human-animal relationship are introduced.",
+      "localized": {
+        "en": {
+          "title": "TV Animal Farm",
+          "overview": "A variety show where touching true stories of human-animal relationship are introduced.",
+          "genres": [
+            "Family",
+            "Reality"
+          ]
+        },
+        "nl": {
+          "title": "TV Animal Farm",
+          "overview": "Honderdduizenden diersoorten zwerven door de wilde natuur of leven naast ons! Hoe begrijpen we degenen met wie we een hecht leven delen werkelijk? Dit project is een speciaal dierenprogramma dat zich losmaakt van de mensgerichte samenleving en echte communicatie tussen mens en dier nastreeft.",
+          "genres": [
+            "Familie",
+            "Reality"
+          ]
+        },
+        "de": {
+          "title": "TV Animal Farm",
+          "overview": "A variety show where touching true stories of human-animal relationship are introduced.",
+          "genres": [
+            "Familie",
+            "Reality"
+          ]
+        },
+        "es": {
+          "title": "TV Animal Farm",
+          "overview": "A variety show where touching true stories of human-animal relationship are introduced.",
+          "genres": [
+            "Familia",
+            "Reality"
+          ]
+        },
+        "fr": {
+          "title": "TV Animal Farm",
+          "overview": "A variety show where touching true stories of human-animal relationship are introduced.",
+          "genres": [
+            "Familial",
+            "Reality"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/1KlFhfN7PEWXHo70w8XejLyNdam.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
         "rent": [],
         "buy": [],
         "free": []
@@ -56413,8 +56843,8 @@
         "Mystery",
         "Crime"
       ],
-      "rating": 8.388,
-      "popularity": 219.9899,
+      "rating": 8.386,
+      "popularity": 197.9961,
       "overview": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
       "localized": {
         "en": {
@@ -57034,7 +57464,7 @@
         "Drama"
       ],
       "rating": 7.8,
-      "popularity": 96.216,
+      "popularity": 90.2713,
       "overview": "A world-class roster of diverse male and female wrestlers give fans a new wrestling experience for the first time in 20 years.",
       "localized": {
         "en": {
@@ -57172,7 +57602,7 @@
         "Action",
         "Thriller"
       ],
-      "rating": 7.3,
+      "rating": 6.95,
       "popularity": 140.6903,
       "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
       "localized": {
@@ -57712,7 +58142,7 @@
         "Drama",
         "Comedy"
       ],
-      "rating": 7.3,
+      "rating": 7.264,
       "popularity": 49.7132,
       "overview": "Special Agent Will Trent was abandoned at birth and endured a harsh coming-of-age in Atlanta's overwhelmed foster care system. Determined to make sure no one feels as he did, he now has the highest clearance rate.",
       "localized": {
@@ -58503,7 +58933,7 @@
         "Drama"
       ],
       "rating": 8.196,
-      "popularity": 210.653,
+      "popularity": 207.6085,
       "overview": "Follows the personal and professional lives of a group of doctors at Seattle's Grey Sloan Memorial Hospital.",
       "localized": {
         "en": {
@@ -59158,7 +59588,7 @@
         "Action & Adventure"
       ],
       "rating": 7.595,
-      "popularity": 226.0164,
+      "popularity": 200.6199,
       "overview": "From murder and espionage to terrorism and stolen submarines, a team of special agents investigates any crime that has any connection to Navy and Marine Corps personnel, regardless of rank or position.",
       "localized": {
         "en": {
@@ -59969,7 +60399,7 @@
         "Drama",
         "Crime"
       ],
-      "rating": 7.622,
+      "rating": 7.62,
       "popularity": 53.8679,
       "overview": "Lone-wolf survivalist Colter Shaw roams the country as a “reward seeker,” using his expert tracking skills to help private citizens and law enforcement solve all manner of mysteries while contending with his own fractured family.",
       "localized": {
@@ -60933,7 +61363,7 @@
       "genres": [
         "Drama"
       ],
-      "rating": 8.091,
+      "rating": 8.1,
       "popularity": 9.2876,
       "overview": "The true story of a gifted actor who faces his own mortality with courage, wit and grace, turning his greatest personal challenge into a source of strength and inspiration for those around him.",
       "localized": {
@@ -61272,7 +61702,7 @@
         "Reality"
       ],
       "rating": 5.855,
-      "popularity": 95.8867,
+      "popularity": 83.2337,
       "overview": "The strongest vocalists from across the United states compete in a blockbusters vocal competition, the winner becomes “The Voice.” The show's innovative format features four stages of competition: the blind auditions, the battle rounds, the knockouts and, finally, the live performance shows.",
       "localized": {
         "en": {
@@ -61523,66 +61953,6 @@
         }
       },
       "poster": "https://image.tmdb.org/t/p/w342/wGOxv5fCxdQ8pfyR2A2X7Vv0d4d.jpg",
-      "trailer_key": null,
-      "watch_providers": {
-        "watch_url": "",
-        "flatrate": [],
-        "rent": [],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
-      "tmdb_id": 1826728,
-      "media_type": "movie",
-      "date": "2027-02-08",
-      "title": "The Last Spy-fi Series",
-      "type": "BLURAY",
-      "platform": "4K Ultra HD / Blu-ray",
-      "genres": [
-        "Documentary"
-      ],
-      "rating": 0.0,
-      "popularity": 0.1825,
-      "overview": "Exploring the influence of 1960s spy mania on the latter Supermarionation series, from Thunderbirds to The Secret Service.",
-      "localized": {
-        "en": {
-          "title": "The Last Spy-fi Series",
-          "overview": "Exploring the influence of 1960s spy mania on the latter Supermarionation series, from Thunderbirds to The Secret Service.",
-          "genres": [
-            "Documentary"
-          ]
-        },
-        "nl": {
-          "title": "The Last Spy-fi Series",
-          "overview": "Exploring the influence of 1960s spy mania on the latter Supermarionation series, from Thunderbirds to The Secret Service.",
-          "genres": [
-            "Documentaire"
-          ]
-        },
-        "de": {
-          "title": "The Last Spy-fi Series",
-          "overview": "Exploring the influence of 1960s spy mania on the latter Supermarionation series, from Thunderbirds to The Secret Service.",
-          "genres": [
-            "Dokumentarfilm"
-          ]
-        },
-        "es": {
-          "title": "The Last Spy-fi Series",
-          "overview": "Exploring the influence of 1960s spy mania on the latter Supermarionation series, from Thunderbirds to The Secret Service.",
-          "genres": [
-            "Documental"
-          ]
-        },
-        "fr": {
-          "title": "The Last Spy-fi Series",
-          "overview": "Exploring the influence of 1960s spy mania on the latter Supermarionation series, from Thunderbirds to The Secret Service.",
-          "genres": [
-            "Documentaire"
-          ]
-        }
-      },
-      "poster": "https://placehold.co/342x513/18181b/a1a1aa?text=No+Poster",
       "trailer_key": null,
       "watch_providers": {
         "watch_url": "",
@@ -62367,7 +62737,7 @@
         "Comedy"
       ],
       "rating": 7.419,
-      "popularity": 210.5161,
+      "popularity": 198.8962,
       "overview": "Sick, twisted, politically incorrect and Freakin' Sweet animated series featuring the adventures of the dysfunctional Griffin family. Bumbling Peter and long-suffering Lois have three kids. Stewie (a brilliant but sadistic baby bent on killing his mother and taking over the world), Meg (the oldest, and is the most unpopular girl in town) and Chris (the middle kid, he's not very bright but has a passion for movies). The final member of the family is Brian - a talking dog and much more than a pet, he keeps Stewie in check whilst sipping Martinis and sorting through his own life issues.",
       "localized": {
         "en": {
@@ -62462,7 +62832,7 @@
         "Drama",
         "History"
       ],
-      "rating": 7.034,
+      "rating": 7.042,
       "popularity": 15.512,
       "overview": "In 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar.",
       "localized": {
@@ -63170,7 +63540,7 @@
         "Mystery",
         "Drama"
       ],
-      "rating": 8.677,
+      "rating": 8.7,
       "popularity": 95.8348,
       "overview": "Maomao lived a peaceful life with her apothecary father. Until one day, she's sold as a lowly servant to the emperor's palace. But she wasn't meant for a compliant life among royalty. So when imperial heirs fall ill, she decides to step in and find a cure! This catches the eye of Jinshi, a handsome palace official who promotes her. Now, she's making a name for herself solving medical mysteries!",
       "localized": {
@@ -63882,7 +64252,7 @@
         "Reality"
       ],
       "rating": 6.6,
-      "popularity": 99.8223,
+      "popularity": 88.3878,
       "overview": "2 Days & 1 Night is a South Korean reality-variety show with the motto \"real wild road variety.\" Its main concept is to recommend various places of interest that viewers can visit in South Korea.",
       "localized": {
         "en": {
@@ -64233,7 +64603,7 @@
         "Mystery"
       ],
       "rating": 5.4,
-      "popularity": 215.6579,
+      "popularity": 191.4964,
       "overview": "A team of dedicated men and women in the Crime Investigation Department will risk everything to solve Mumbai's toughest, most complicated crimes.",
       "localized": {
         "en": {
@@ -64652,7 +65022,7 @@
         "Comedy"
       ],
       "rating": 6.9,
-      "popularity": 180.8527,
+      "popularity": 160.706,
       "overview": "Two \"Internetainers\" (Rhett & Link) go far out and do the weirdest things, giving you a daily dose of casual comedy every Monday-Friday.",
       "localized": {
         "en": {
@@ -65067,7 +65437,7 @@
         "Family"
       ],
       "rating": 8.5,
-      "popularity": 100.8046,
+      "popularity": 97.0406,
       "overview": "Kang's Family; Migrant Wives, Local Husbands (Chinese: 外来媳妇本地郎 is a Cantonese sitcom produced by Guangdong Radio and Television. Filming began on April 18, 2000, and has been broadcast on GRT Pearl River Channel since November 4, 2000, with two episodes on Saturdays and Sundays at 19:00. It is the longest-running and most frequently aired sitcom in Chinese television history. As of May 15, 2021, the show has aired more than 4,000 episodes.",
       "localized": {
         "en": {
@@ -66823,73 +67193,6 @@
       }
     },
     {
-      "tmdb_id": 64369,
-      "media_type": "tv",
-      "date": "",
-      "title": "TV Animal Farm",
-      "type": "TBA",
-      "tba_category": "TV Series",
-      "platform": "Release date not announced",
-      "genres": [
-        "Family",
-        "Reality"
-      ],
-      "rating": 7.6,
-      "popularity": 107.0694,
-      "overview": "A variety show where touching true stories of human-animal relationship are introduced.",
-      "localized": {
-        "en": {
-          "title": "TV Animal Farm",
-          "overview": "A variety show where touching true stories of human-animal relationship are introduced.",
-          "genres": [
-            "Family",
-            "Reality"
-          ]
-        },
-        "nl": {
-          "title": "TV Animal Farm",
-          "overview": "Honderdduizenden diersoorten zwerven door de wilde natuur of leven naast ons! Hoe begrijpen we degenen met wie we een hecht leven delen werkelijk? Dit project is een speciaal dierenprogramma dat zich losmaakt van de mensgerichte samenleving en echte communicatie tussen mens en dier nastreeft.",
-          "genres": [
-            "Familie",
-            "Reality"
-          ]
-        },
-        "de": {
-          "title": "TV Animal Farm",
-          "overview": "A variety show where touching true stories of human-animal relationship are introduced.",
-          "genres": [
-            "Familie",
-            "Reality"
-          ]
-        },
-        "es": {
-          "title": "TV Animal Farm",
-          "overview": "A variety show where touching true stories of human-animal relationship are introduced.",
-          "genres": [
-            "Familia",
-            "Reality"
-          ]
-        },
-        "fr": {
-          "title": "TV Animal Farm",
-          "overview": "A variety show where touching true stories of human-animal relationship are introduced.",
-          "genres": [
-            "Familial",
-            "Reality"
-          ]
-        }
-      },
-      "poster": "https://image.tmdb.org/t/p/w342/1KlFhfN7PEWXHo70w8XejLyNdam.jpg",
-      "trailer_key": null,
-      "watch_providers": {
-        "watch_url": "",
-        "flatrate": [],
-        "rent": [],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
       "tmdb_id": 45140,
       "media_type": "tv",
       "date": "",
@@ -66905,7 +67208,7 @@
         "Sci-Fi & Fantasy"
       ],
       "rating": 6.4,
-      "popularity": 100.5435,
+      "popularity": 91.1242,
       "overview": "Robin, Starfire, Raven, Beast Boy and Cyborg return in all-new, comedic adventures. They may be super heroes who save the world every day ... but somebody still has to do the laundry!",
       "localized": {
         "en": {
@@ -67296,7 +67599,7 @@
         "Sci-Fi & Fantasy"
       ],
       "rating": 7.22,
-      "popularity": 96.1457,
+      "popularity": 92.4863,
       "overview": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
       "localized": {
         "en": {
@@ -67379,7 +67682,7 @@
         "Comedy"
       ],
       "rating": 8.316,
-      "popularity": 191.7413,
+      "popularity": 180.8015,
       "overview": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
       "localized": {
         "en": {
