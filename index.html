@@ -2929,7 +2929,7 @@
       window.dataLayer = window.dataLayer || [];
       window.gtag = window.gtag || function() { window.dataLayer.push(arguments); };
       window.gtag("js", new Date());
-      window.gtag("config", GA_MEASUREMENT_ID);
+      window.gtag("config", GA_MEASUREMENT_ID, { transport_type: "beacon" });
       const gaScript = document.createElement("script");
       gaScript.async = true;
       gaScript.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(GA_MEASUREMENT_ID);
@@ -2954,8 +2954,7 @@
         item_id: link.dataset.itemId || "",
         item_name: link.dataset.itemName || "",
         media_type: link.dataset.mediaType || "unknown",
-        region: link.dataset.region || currentRegion,
-        transport_type: "beacon"
+        region: link.dataset.region || currentRegion
       });
     }, true);
 
