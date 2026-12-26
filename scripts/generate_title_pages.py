@@ -307,7 +307,10 @@ def page_for(key, items, all_titles):
 <meta name="twitter:description" content="{esc(description)}">
 {og_image_html}
 {twitter_image_html}
-<link rel="icon" href="/favicon.png">
+ <link rel="icon" href="/favicon.ico?v=2" sizes="any">
+ <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png?v=2">
+ <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2">
+ <link rel="manifest" href="/site.webmanifest">
 <script defer src="/analytics-consent.js"></script>
 <link rel="preconnect" href="https://image.tmdb.org" crossorigin>
 <script type="application/ld+json">{schema_json}</script>
