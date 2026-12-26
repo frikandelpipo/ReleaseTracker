@@ -18,16 +18,13 @@ BASE = "https://releasestracker.com"
 SITEMAP_NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 ET.register_namespace("", SITEMAP_NS)
 
-
 def slugify(value):
     value = unicodedata.normalize("NFKD", str(value or "").lower()).encode("ascii", "ignore").decode("ascii")
     value = re.sub(r"[^a-z0-9]+", "-", value).strip("-")
     return value[:80].strip("-") or "title"
 
-
 def esc(value):
     return html.escape(str(value or ""), quote=True)
-
 
 def trim_words(value, limit):
     """Keep metadata within a character limit without cutting a word in half."""
@@ -36,7 +33,6 @@ def trim_words(value, limit):
         return value
     shortened = value[:limit + 1].rsplit(" ", 1)[0].rstrip(" ,;:-")
     return shortened + "…"
-
 
 def metadata_for(title, overview):
     """Create concise, readable search metadata for each title page."""
@@ -55,7 +51,6 @@ def metadata_for(title, overview):
         description += " Find cinema, streaming, digital and physical release information."
     return seo_title, trim_words(description, 155)
 
-
 def release_label(item):
     return {
         "CINEMA": "Cinema",
@@ -63,7 +58,6 @@ def release_label(item):
         "BLURAY": "Blu-ray",
         "TV": "TV episode / premiere",
     }.get(item.get("type"), "Release")
-
 
 def provider_groups(item):
     groups = item.get("watch_providers") or {}
@@ -83,7 +77,6 @@ def provider_groups(item):
         if names:
             result.append((label, names))
     return result
-
 
 def page_for(key, items, all_titles):
     media_type, tmdb_id = key.split(":", 1)
@@ -304,14 +297,7 @@ def page_for(key, items, all_titles):
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png?v=4">
   <link rel="shortcut icon" href="/favicon.ico?v=4">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=4">
-  <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-capable" content="yes">
   <link rel="manifest" href="/site.webmanifest">
-
-
-
-
-
 
 <meta property="og:type" content="website">
 <meta property="og:title" content="{esc(seo_title)}">
@@ -322,9 +308,6 @@ def page_for(key, items, all_titles):
 <meta name="twitter:description" content="{esc(description)}">
 {og_image_html}
 {twitter_image_html}
-
-
-
 
 <script defer src="/analytics-consent.js"></script>
 <link rel="preconnect" href="https://image.tmdb.org" crossorigin>
@@ -350,7 +333,6 @@ def page_for(key, items, all_titles):
 <a class="back" href="{guide_route}">← Back to {esc(guide_name)}</a>
 </main></body></html>
 """
-
 
 def main():
     data = json.loads((ROOT / "releases.json").read_text(encoding="utf-8"))
@@ -446,7 +428,6 @@ def main():
     tree.write(sitemap_path, encoding="utf-8", xml_declaration=True)
 
     print(f"Generated {len(generated)} title pages (movies and TV series); sitemap now contains {len(root)} URLs.")
-
 
 if __name__ == "__main__":
     main()
