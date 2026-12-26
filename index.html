@@ -1785,22 +1785,51 @@
         { key: "buy", label: "Buy" },
         { key: "free", label: "Free" }
       ];
+      const officialProviderUrls = [
+        [/^netflix$/i, "https://www.netflix.com/"],
+        [/^(hbo max|max)$/i, "https://www.hbomax.com/"],
+        [/^prime video$/i, "https://www.primevideo.com/"],
+        [/^amazon prime video$/i, "https://www.primevideo.com/"],
+        [/^disney\+?$/i, "https://www.disneyplus.com/"],
+        [/^apple tv\+?$/i, "https://tv.apple.com/"],
+        [/^paramount\+$/i, "https://www.paramountplus.com/"],
+        [/^hulu$/i, "https://www.hulu.com/"],
+        [/^peacock$/i, "https://www.peacocktv.com/"],
+        [/^skyshowtime$/i, "https://www.skyshowtime.com/"],
+        [/^viaplay$/i, "https://viaplay.com/"],
+        [/^videoland$/i, "https://www.videoland.com/"],
+        [/^bbc iplayer$/i, "https://www.bbc.co.uk/iplayer"],
+        [/^itvx$/i, "https://www.itv.com/"],
+        [/^channel 4$/i, "https://www.channel4.com/"],
+        [/^mubi$/i, "https://mubi.com/"],
+        [/^crunchyroll$/i, "https://www.crunchyroll.com/"],
+        [/^rakuten tv$/i, "https://www.rakuten.tv/"],
+        [/^google play movies?$/i, "https://play.google.com/store/movies"],
+        [/^youtube$/i, "https://www.youtube.com/"]
+      ];
+      const getOfficialProviderUrl = providerName => {
+        const match = officialProviderUrls.find(([pattern]) => pattern.test(String(providerName || "").trim()));
+        return match ? match[1] : "";
+      };
       const providerSections = providerGroups.map(group => {
         const providers = Array.isArray(providerData[group.key]) ? providerData[group.key] : [];
         if (!providers.length) return "";
         const buttons = providers.map(provider => {
-          const name = escapeProviderText(provider.provider_name);
+          const rawName = String(provider.provider_name || "").trim();
+          const name = escapeProviderText(rawName);
           const logo = typeof provider.logo_path === "string" && provider.logo_path.startsWith("/")
             ? `<img src="https://image.tmdb.org/t/p/w185${provider.logo_path}" alt="${name}" width="48" height="48" loading="lazy" decoding="async" class="h-12 w-12 rounded-xl object-contain">`
             : `<span class="flex h-12 w-12 items-center justify-center rounded-xl bg-zinc-800 text-sm font-bold text-zinc-300">${name.slice(0, 1)}</span>`;
-          // Only make a provider tile clickable when a real provider-specific affiliate URL exists.
-          // TMDB's regional watch URL is a discovery link, not an affiliate link for this provider.
-          const affiliateTarget = typeof provider.affiliate_url === "string" && /^https:\/\//i.test(provider.affiliate_url)
-            ? provider.affiliate_url
-            : "";
-          return affiliateTarget
-            ? `<a href="${affiliateTarget}" target="_blank" rel="nofollow sponsored noopener noreferrer" aria-label="Find ${name} availability" title="Find on ${name}" class="provider-affiliate-link group flex w-[88px] flex-col items-center gap-2 rounded-xl border border-zinc-800 bg-zinc-900/80 p-2 text-center transition hover:border-sky-400 hover:bg-zinc-800" data-provider-name="${name}" data-item-id="${String(item.tmdb_id || "")}" data-item-name="${escapeProviderText(item.title || "")}" data-media-type="${item.media_type || "unknown"}" data-region="${currentRegion}">${logo}<span class="line-clamp-2 text-[10px] font-semibold leading-tight text-zinc-200 group-hover:text-white">${name}</span></a>`
-            : `<div title="${name}" class="flex w-[88px] flex-col items-center gap-2 rounded-xl border border-zinc-800 bg-zinc-900/80 p-2 text-center">${logo}<span class="line-clamp-2 text-[10px] font-semibold leading-tight text-zinc-200">${name}</span></div>`;
+          // Prefer an approved provider-specific affiliate URL; otherwise link to the provider's official site.
+          // Never use TMDB's watch URL as a provider destination.
+          const hasAffiliateUrl = typeof provider.affiliate_url === "string" && /^https:\/\//i.test(provider.affiliate_url);
+          const targetUrl = hasAffiliateUrl ? provider.affiliate_url : getOfficialProviderUrl(rawName);
+          if (!targetUrl) {
+            return `<div title="${name} — official link not configured" class="flex w-[88px] flex-col items-center gap-2 rounded-xl border border-zinc-800 bg-zinc-900/80 p-2 text-center opacity-70">${logo}<span class="line-clamp-2 text-[10px] font-semibold leading-tight text-zinc-300">${name}</span></div>`;
+          }
+          const linkClass = hasAffiliateUrl ? "provider-affiliate-link" : "provider-official-link";
+          const rel = hasAffiliateUrl ? "nofollow sponsored noopener noreferrer" : "noopener noreferrer";
+          return `<a href="${escapeHtml(targetUrl)}" target="_blank" rel="${rel}" aria-label="Visit official ${name} website" title="Visit ${name}" class="${linkClass} group flex w-[88px] flex-col items-center gap-2 rounded-xl border border-zinc-800 bg-zinc-900/80 p-2 text-center transition hover:border-sky-400 hover:bg-zinc-800" data-provider-name="${name}" data-item-id="${String(item.tmdb_id || "")}" data-item-name="${escapeProviderText(item.title || "")}" data-media-type="${item.media_type || "unknown"}" data-region="${currentRegion}">${logo}<span class="line-clamp-2 text-[10px] font-semibold leading-tight text-zinc-200 group-hover:text-white">${name}</span></a>`;
         }).join("");
         return `<div class="space-y-1.5 sm:space-y-2.5"><h4 class="text-[11px] font-bold uppercase tracking-[0.16em] text-zinc-400">${group.label}</h4><div class="flex flex-wrap gap-2.5">${buttons}</div></div>`;
       }).join("");
@@ -2947,15 +2976,15 @@
       window.gtag("event", eventName, params);
     }
 
-    // Track streaming-provider clicks centrally so dynamically rendered links are always covered.
+    // Track genuine affiliate clicks separately from ordinary official-site outbound clicks.
     document.addEventListener("click", (event) => {
       if (!(event.target instanceof Element)) return;
-      const link = event.target.closest("a.provider-affiliate-link");
+      const link = event.target.closest("a.provider-affiliate-link, a.provider-official-link");
       if (!link) return;
-
-      trackAnalyticsEvent("affiliate_click", {
+      const isAffiliate = link.classList.contains("provider-affiliate-link");
+      trackAnalyticsEvent(isAffiliate ? "affiliate_click" : "outbound_click", {
         provider: link.dataset.providerName || "streaming",
-        link_type: "streaming",
+        link_type: isAffiliate ? "streaming_affiliate" : "official_streaming_site",
         item_id: link.dataset.itemId || "",
         item_name: link.dataset.itemName || "",
         media_type: link.dataset.mediaType || "unknown",
