@@ -9,6 +9,8 @@ on:
       - "wrangler.jsonc"
       - "_redirects"
       - "index.html"
+      - "analytics-consent.js"
+      - "scripts/generate_title_pages.py"
       - "sitemap.xml"
       - "robots.txt"
       - "upcoming-tv-series.html"
@@ -98,3 +100,10 @@ jobs:
           check_status_200 "https://releasestracker.com/sitemap.xml"
           check_status_200 "https://releasestracker.com/robots.txt"
           check_contains "https://releasestracker.com/" '<p class="rt-tagline-gradient text-xl sm:text-2xl md:text-[28px] leading-tight font-bold">Movie Release Tracker — Upcoming Movies, Series &amp; Episodes</p>'
+          check_status_200 "https://releasestracker.com/analytics-consent.js"
+          check_contains "https://releasestracker.com/analytics-consent.js" 'G-734ZXP14W0'
+          for page in upcoming-tv-series upcoming-movies movie-release-calendar movies-coming-out-this-month where-to-watch new-movies-this-week movies-in-theaters-this-week; do
+            check_contains "https://releasestracker.com/${page}" '<script defer src="/analytics-consent.js"></script>'
+          done
+          check_contains "https://releasestracker.com/movie/a-dog-s-perfect-christmas-1570488" '<script defer src="/analytics-consent.js"></script>'
+          check_contains "https://releasestracker.com/" 'With your consent, Google Analytics 4 measures visits and page usage.'
