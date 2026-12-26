@@ -59,10 +59,15 @@ jobs:
           check_contains() {
             local url="$1"
             local expected="$2"
-            local attempt
+            local attempt body
             echo "Checking live content: $url"
             for attempt in $(seq 1 5); do
-              if curl -fsS --max-time 20 "$url" | grep -Fq "$expected"; then
+              if ! body="$(curl -fsS --max-time 20 "$url")"; then
+                echo "Attempt $attempt: could not fetch live content; waiting for production deployment"
+                sleep 5
+                continue
+              fi
+              if grep -Fq "$expected" <<<"$body"; then
                 echo "PASS: expected content found at $url"
                 return 0
               fi
