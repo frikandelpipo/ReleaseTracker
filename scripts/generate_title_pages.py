@@ -129,12 +129,19 @@ def page_for(key, items, all_titles):
         (item for item in items if item.get("date")),
         key=lambda item: (item.get("date"), item.get("_region", ""), item.get("type", "")),
     )
+    upcoming_items = [item for item in dated_items if item.get("date") >= TODAY.isoformat()]
     next_release_text = ""
-    if dated_items:
-        next_item = dated_items[0]
+    if upcoming_items:
+        next_item = upcoming_items[0]
         next_release_text = (
-            f" The next listed date is {next_item.get('date')} "
+            f" The next upcoming date is {next_item.get('date')} "
             f"({next_item.get('_region', 'regional')} {release_label(next_item).lower()})."
+        )
+    elif dated_items:
+        latest_item = dated_items[-1]
+        next_release_text = (
+            f" The most recent listed release date is {latest_item.get('date')} "
+            f"({latest_item.get('_region', 'regional')} {release_label(latest_item).lower()})."
         )
     provider_names = sorted({
         str(provider.get("provider_name") or "").strip()
