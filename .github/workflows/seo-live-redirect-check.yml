@@ -108,4 +108,4 @@ jobs:
           check_contains "https://releasestracker.com/movie/a-dog-s-perfect-christmas-1570488" '<script defer src="/analytics-consent.js"></script>'
           check_contains "https://releasestracker.com/" 'With your consent, Google Analytics 4 measures visits and page usage.'
           check_contains "https://releasestracker.com/" 'event.target.closest("a.provider-affiliate-link")'
-          check_contains "https://releasestracker.com/" 'transport_type: "beacon"'
+          check_contains "https://releasestracker.com/" 'window.gtag("config", GA_MEASUREMENT_ID, { transport_type: "beacon" });'
