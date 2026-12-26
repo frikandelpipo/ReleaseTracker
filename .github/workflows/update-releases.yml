@@ -8,6 +8,10 @@ on:
     paths:
       - '.github/workflows/update-releases.yml'
       - 'scripts/generate_title_pages.py'
+      - 'scripts/generate_favicon_assets.py'
+      - 'site.webmanifest'
+      - 'favicon.png'
+      - '_headers'
       - 'analytics-consent.js'
       - 'index.html'
       - 'upcoming-movies.html'
@@ -45,6 +49,11 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+
+      - name: Generate browser, iOS and Android favicon assets
+        run: |
+          python -m pip install --quiet Pillow
+          python scripts/generate_favicon_assets.py
 
       - name: Fetch TMDB Movies, TV Series, VOD, 4K Blu-ray & Sitemap
         env:
@@ -766,7 +775,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add releases.json sitemap.xml robots.txt *.html movie tv scripts/generate_title_pages.py
+          git add releases.json sitemap.xml robots.txt *.html movie tv scripts/generate_title_pages.py scripts/generate_favicon_assets.py site.webmanifest favicon.ico favicon.png apple-touch-icon.png android-chrome-192x192.png android-chrome-512x512.png _headers
           git diff --staged --quiet || git commit -m "Update releases.json and SEO files for releasestracker.com"
           for attempt in 1 2 3 4 5; do
             git pull --rebase origin main
