@@ -12,6 +12,7 @@ def main():
         if image.width != image.height:
             raise ValueError(f"favicon.png must be square, got {image.size}")
         for size, filename in (
+            (48, "favicon-48x48.png"),
             (180, "apple-touch-icon.png"),
             (192, "android-chrome-192x192.png"),
             (512, "android-chrome-512x512.png"),
