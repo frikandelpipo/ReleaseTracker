@@ -1,4 +1,5 @@
 name: Update Releases Daily
+# Regenerate favicon.ico and iOS/Android icon sizes from favicon.png on each run.
 
 on:
   schedule:
