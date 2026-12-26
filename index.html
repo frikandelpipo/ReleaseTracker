@@ -1841,7 +1841,15 @@
         [/^the cw$/i, "https://www.cwtv.com/"],
         [/^thirteen$/i, "https://www.thirteen.org/"],
         [/^wetv$/i, "https://www.wetv.com/"],
-        [/^fubo tv$/i, "https://www.fubo.tv/"]
+        [/^fubo tv$|^fubotv$/i, "https://www.fubo.tv/"],
+        [/^nbc$/i, "https://www.nbc.com/"],
+        [/^tbs$/i, "https://www.tbs.com/"],
+        [/^tnt$/i, "https://www.tntdrama.com/"],
+        [/^usa network$/i, "https://www.usanetwork.com/"],
+        [/^tru tv$/i, "https://www.trutv.com/"],
+        [/^weta\+$/i, "https://weta.org/"],
+        [/^wow presents plus$/i, "https://www.wowpresentsplus.com/"],
+        [/^justwatch tv store$/i, "https://www.justwatch.com/"]
       ];
       const getOfficialProviderUrl = providerName => {
         const match = officialProviderUrls.find(([pattern]) => pattern.test(String(providerName || "").trim()));
