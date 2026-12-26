@@ -106,6 +106,10 @@ jobs:
             check_contains "https://releasestracker.com/${page}" '<script defer src="/analytics-consent.js"></script>'
           done
           check_contains "https://releasestracker.com/movie/a-dog-s-perfect-christmas-1570488" '<script defer src="/analytics-consent.js"></script>'
+          check_contains "https://releasestracker.com/movie/a-dog-s-perfect-christmas-1570488" '<link rel="canonical" href="https://releasestracker.com/movie/a-dog-s-perfect-christmas-1570488">'
+          check_contains "https://releasestracker.com/movie/a-dog-s-perfect-christmas-1570488" '<section class="release-summary">'
+          check_contains "https://releasestracker.com/movie/a-dog-s-perfect-christmas-1570488" '"@type": "Movie"'
+          check_contains "https://releasestracker.com/sitemap.xml" 'https://releasestracker.com/movie/a-dog-s-perfect-christmas-1570488'
           check_contains "https://releasestracker.com/" 'With your consent, Google Analytics 4 measures visits and page usage.'
           check_contains "https://releasestracker.com/" 'event.target.closest("a.provider-affiliate-link, a.provider-official-link")'
           check_contains "https://releasestracker.com/" 'Prefer an approved provider-specific affiliate URL'
