@@ -8,6 +8,16 @@ on:
       - "worker.js"
       - "wrangler.jsonc"
       - "_redirects"
+      - "index.html"
+      - "sitemap.xml"
+      - "robots.txt"
+      - "upcoming-tv-series.html"
+      - "upcoming-movies.html"
+      - "movie-release-calendar.html"
+      - "movies-coming-out-this-month.html"
+      - "new-movies-this-week.html"
+      - "movies-in-theaters-this-week.html"
+      - "where-to-watch.html"
       - ".github/workflows/seo-live-redirect-check.yml"
   schedule:
     - cron: "15 6 * * *"
@@ -46,6 +56,23 @@ jobs:
             return 1
           }
 
+          check_contains() {
+            local url="$1"
+            local expected="$2"
+            local attempt
+            echo "Checking live content: $url"
+            for attempt in $(seq 1 5); do
+              if curl -fsS --max-time 20 "$url" | grep -Fq "$expected"; then
+                echo "PASS: expected content found at $url"
+                return 0
+              fi
+              echo "Attempt $attempt: expected content not live yet; waiting for production deployment"
+              sleep 5
+            done
+            echo "FAIL: expected content was not found at $url"
+            return 1
+          }
+
           check_status_200() {
             local url="$1"
             local code
@@ -63,3 +90,6 @@ jobs:
           check_redirect "https://releasestracker.com/upcoming-movies.html?seo-smoke=1" "https://releasestracker.com/upcoming-movies?seo-smoke=1"
           check_redirect "https://releasestracker.com/tv/emily-in-paris-82596.html?seo-smoke=1" "https://releasestracker.com/tv/emily-in-paris-82596?seo-smoke=1"
           check_status_200 "https://releasestracker.com/upcoming-movies"
+          check_status_200 "https://releasestracker.com/sitemap.xml"
+          check_status_200 "https://releasestracker.com/robots.txt"
+          check_contains "https://releasestracker.com/" '<p class="rt-tagline-gradient text-xl sm:text-2xl md:text-[28px] leading-tight font-bold">Movie Release Tracker — Upcoming Movies, Series &amp; Episodes</p>'
