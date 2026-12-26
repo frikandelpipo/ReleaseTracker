@@ -263,6 +263,7 @@ def page_for(key, items, all_titles):
 {og_image_html}
 {twitter_image_html}
 <link rel="icon" href="/favicon.png">
+<script defer src="/analytics-consent.js"></script>
 <link rel="preconnect" href="https://image.tmdb.org" crossorigin>
 <script type="application/ld+json">{schema_json}</script>
 <script type="application/ld+json">{breadcrumb_json}</script>
