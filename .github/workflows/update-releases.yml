@@ -8,6 +8,7 @@ on:
     paths:
       - '.github/workflows/update-releases.yml'
       - 'scripts/generate_title_pages.py'
+      - 'analytics-consent.js'
       - 'index.html'
       - 'upcoming-movies.html'
       - 'movie-release-calendar.html'
@@ -656,6 +657,8 @@ jobs:
           }
           for filename, canonical in landing_pages.items():
               content = Path(filename).read_text(encoding='utf-8')
+              if filename != 'index.html':
+                  assert '<script defer src="/analytics-consent.js"></script>' in content, f'Missing consent-aware GA4 loader: {filename}'
               canonical_tag = re.search(r"<link\b[^>]*rel=['\"]canonical['\"][^>]*>", content, re.IGNORECASE)
               assert canonical_tag and canonical in canonical_tag.group(0), f'Incorrect canonical: {filename}'
               title = re.search(r'<title>(.*?)</title>', content, re.IGNORECASE | re.DOTALL)
@@ -693,6 +696,9 @@ jobs:
               file_path = Path('index.html') if path in ('', '/') else Path(path.lstrip('/') + '.html')
               assert file_path.is_file(), f'Sitemap URL has no matching HTML file: {url}'
 
+          analytics = Path('analytics-consent.js').read_text(encoding='utf-8')
+          assert 'G-734ZXP14W0' in analytics, 'Missing GA4 measurement ID in consent loader'
+          assert 'releasestrackers_cookie_consent_v1' in analytics, 'Consent loader must reuse the existing consent choice'
           worker = Path('worker.js').read_text(encoding='utf-8')
           assert 'hostname === "www.releasestracker.com"' in worker, 'Missing www-to-apex redirect'
           assert 'hostname === "releasestracker.com" && url.protocol === "http:"' in worker, 'Missing HTTP-to-HTTPS redirect'
@@ -711,6 +717,7 @@ jobs:
           for page in title_pages:
               content = page.read_text(encoding='utf-8')
               assert 'RELEASESTRACKER_GENERATED_TITLE_PAGE' in content, f'Missing generator marker: {page}'
+              assert '<script defer src="/analytics-consent.js"></script>' in content, f'Missing consent-aware GA4 loader: {page}'
               assert '<link rel="preconnect" href="https://image.tmdb.org" crossorigin>' in content, f'Missing TMDB image preconnect: {page}'
               poster_match = re.search(r'<img class="poster"[^>]*>', content, re.IGNORECASE)
               assert poster_match and 'fetchpriority="high"' in poster_match.group(0), f'Poster must have high fetch priority: {page}'
