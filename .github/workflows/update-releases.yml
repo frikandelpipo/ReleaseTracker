@@ -33,8 +33,13 @@ jobs:
   update-json:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
+      - name: Checkout latest main branch
         uses: actions/checkout@v4
+        with:
+          # Push-triggered runs may queue behind another release update.
+          # Always build from the current main branch, not the older event SHA,
+          # to avoid rebasing generated HTML over newer generated HTML.
+          ref: main
 
       - name: Setup Python
         uses: actions/setup-python@v5
