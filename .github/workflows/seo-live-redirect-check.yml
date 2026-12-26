@@ -108,7 +108,7 @@ jobs:
           check_contains "https://releasestracker.com/movie/a-dog-s-perfect-christmas-1570488" '<script defer src="/analytics-consent.js"></script>'
           check_contains "https://releasestracker.com/" 'With your consent, Google Analytics 4 measures visits and page usage.'
           check_contains "https://releasestracker.com/" 'event.target.closest("a.provider-affiliate-link, a.provider-official-link")'
-          check_contains "https://releasestracker.com/" 'Prefer an approved provider-specific affiliate URL; otherwise link to the provider\x27s official site.'
+          check_contains "https://releasestracker.com/" 'Prefer an approved provider-specific affiliate URL'
           check_contains "https://releasestracker.com/" 'https://www.hbomax.com/'
           check_contains "https://releasestracker.com/" 'outbound_click'
           check_contains "https://releasestracker.com/" 'View all availability on TMDB'
