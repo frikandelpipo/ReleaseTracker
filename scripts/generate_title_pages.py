@@ -8,7 +8,7 @@ import shutil
 import xml.etree.ElementTree as ET
 from datetime import date, timedelta
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import quote, urlparse
 
 ROOT = Path(".")
 MARKER = "<!-- RELEASESTRACKER_GENERATED_TITLE_PAGE -->"
@@ -407,7 +407,7 @@ def main():
         if loc_node is None or not loc_node.text:
             continue
         existing_url = loc_node.text
-        parsed = __import__("urllib.parse", fromlist=["urlparse"]).urlparse(existing_url)
+        parsed = urlparse(existing_url)
         if parsed.path.startswith(("/movie/", "/tv/")) and existing_url not in current_title_urls:
             root.remove(node)
             continue
