@@ -8338,6 +8338,13 @@
             "logo_path": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png",
             "display_priority": 44,
             "affiliate_url": null
+          },
+          {
+            "provider_id": 538,
+            "provider_name": "Plex",
+            "logo_path": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
+            "display_priority": 131,
+            "affiliate_url": null
           }
         ],
         "buy": [
