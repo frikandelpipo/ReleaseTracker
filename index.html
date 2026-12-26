@@ -1797,7 +1797,7 @@
             ? provider.affiliate_url
             : providerWatchUrl;
           return affiliateTarget
-            ? `<a href="${affiliateTarget}" target="_blank" rel="nofollow sponsored noopener noreferrer" aria-label="Find ${name} availability" title="Find on ${name}" class="group flex w-[88px] flex-col items-center gap-2 rounded-xl border border-zinc-800 bg-zinc-900/80 p-2 text-center transition hover:border-sky-400 hover:bg-zinc-800">${logo}<span class="line-clamp-2 text-[10px] font-semibold leading-tight text-zinc-200 group-hover:text-white">${name}</span></a>`
+            ? `<a href="${affiliateTarget}" target="_blank" rel="nofollow sponsored noopener noreferrer" aria-label="Find ${name} availability" title="Find on ${name}" class="provider-affiliate-link group flex w-[88px] flex-col items-center gap-2 rounded-xl border border-zinc-800 bg-zinc-900/80 p-2 text-center transition hover:border-sky-400 hover:bg-zinc-800" data-provider-name="${name}">${logo}<span class="line-clamp-2 text-[10px] font-semibold leading-tight text-zinc-200 group-hover:text-white">${name}</span></a>`
             : `<div title="${name}" class="flex w-[88px] flex-col items-center gap-2 rounded-xl border border-zinc-800 bg-zinc-900/80 p-2 text-center">${logo}<span class="line-clamp-2 text-[10px] font-semibold leading-tight text-zinc-200">${name}</span></div>`;
         }).join("");
         return `<div class="space-y-1.5 sm:space-y-2.5"><h4 class="text-[11px] font-bold uppercase tracking-[0.16em] text-zinc-400">${group.label}</h4><div class="flex flex-wrap gap-2.5">${buttons}</div></div>`;
@@ -1849,6 +1849,19 @@
             trackAmazonClick(release, release.release_region || currentRegion, release.platform);
           });
         }
+      });
+
+      body.querySelectorAll(".provider-affiliate-link").forEach(link => {
+        link.addEventListener("click", () => {
+          trackAnalyticsEvent("affiliate_click", {
+            provider: link.dataset.providerName || "streaming",
+            link_type: "streaming",
+            item_id: String(item.tmdb_id || ""),
+            item_name: item.title || "",
+            media_type: item.media_type || "unknown",
+            region: currentRegion
+          });
+        });
       });
 
       document.getElementById("modalFavBtn").addEventListener("click", () => {
