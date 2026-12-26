@@ -3669,7 +3669,7 @@
       "genres": [
         "Documentary"
       ],
-      "rating": 8.252,
+      "rating": 8.247,
       "popularity": 60.491,
       "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
       "localized": {
@@ -4077,7 +4077,7 @@
         "Thriller",
         "Science Fiction"
       ],
-      "rating": 7.721,
+      "rating": 7.72,
       "popularity": 77.819,
       "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
       "localized": {
@@ -5058,7 +5058,7 @@
         "Fantasy",
         "Adventure"
       ],
-      "rating": 8.253,
+      "rating": 8.248,
       "popularity": 66.3961,
       "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
       "localized": {
@@ -7536,7 +7536,7 @@
         "Science Fiction",
         "Adventure"
       ],
-      "rating": 7.497,
+      "rating": 7.495,
       "popularity": 71.4933,
       "overview": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
       "localized": {
@@ -8977,7 +8977,7 @@
         "Drama",
         "History"
       ],
-      "rating": 8.106,
+      "rating": 8.098,
       "popularity": 70.5831,
       "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
       "localized": {
@@ -9905,7 +9905,7 @@
         "Adventure",
         "Thriller"
       ],
-      "rating": 7.903,
+      "rating": 7.904,
       "popularity": 56.7303,
       "overview": "After a harrowing plane crash, Special Forces officer James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements.",
       "localized": {
@@ -11205,7 +11205,7 @@
         "Fantasy",
         "Comedy"
       ],
-      "rating": 7.5,
+      "rating": 7.534,
       "popularity": 78.238,
       "overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
       "localized": {
@@ -11422,7 +11422,7 @@
         "Drama",
         "History"
       ],
-      "rating": 8.106,
+      "rating": 8.098,
       "popularity": 70.5831,
       "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
       "localized": {
@@ -13449,7 +13449,7 @@
         "Drama",
         "History"
       ],
-      "rating": 8.106,
+      "rating": 8.098,
       "popularity": 70.5831,
       "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
       "localized": {
@@ -14862,7 +14862,7 @@
       "genres": [
         "Documentary"
       ],
-      "rating": 8.252,
+      "rating": 8.247,
       "popularity": 60.491,
       "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
       "localized": {
@@ -18040,6 +18040,93 @@
       }
     },
     {
+      "tmdb_id": 1860352,
+      "media_type": "movie",
+      "date": "2026-12-04",
+      "title": "Jagun Jagun 2 (War of Warriors)",
+      "type": "VOD",
+      "platform": "Netflix",
+      "genres": [
+        "Action",
+        "Drama",
+        "History"
+      ],
+      "rating": 7.0,
+      "popularity": 79.9059,
+      "overview": "In the aftermath of Ogundiji's death, the fragile balance of power begins to collapse. Long-standing rivalries resurface, rival factions seize the opportunity to advance their ambitions, and alliances once thought unbreakable are pushed to their limits. While some seek to resurrect the fallen warrior, believing his return could restore order, others are determined to ensure he remains gone, fearing the destruction his return could unleash. As revenge, loyalty, and ambition collide, warriors are forced to choose where they stand in a conflict that threatens to reshape their world. With old enemies emerging and new battles taking shape, the struggle for power becomes a fight for survival, and the war is far from over.",
+      "localized": {
+        "en": {
+          "title": "Jagun Jagun 2 (War of Warriors)",
+          "overview": "In the aftermath of Ogundiji's death, the fragile balance of power begins to collapse. Long-standing rivalries resurface, rival factions seize the opportunity to advance their ambitions, and alliances once thought unbreakable are pushed to their limits. While some seek to resurrect the fallen warrior, believing his return could restore order, others are determined to ensure he remains gone, fearing the destruction his return could unleash. As revenge, loyalty, and ambition collide, warriors are forced to choose where they stand in a conflict that threatens to reshape their world. With old enemies emerging and new battles taking shape, the struggle for power becomes a fight for survival, and the war is far from over.",
+          "genres": [
+            "Action",
+            "Drama",
+            "History"
+          ]
+        },
+        "nl": {
+          "title": "Jagun Jagun 2 (War of Warriors)",
+          "overview": "In the aftermath of Ogundiji's death, the fragile balance of power begins to collapse. Long-standing rivalries resurface, rival factions seize the opportunity to advance their ambitions, and alliances once thought unbreakable are pushed to their limits. While some seek to resurrect the fallen warrior, believing his return could restore order, others are determined to ensure he remains gone, fearing the destruction his return could unleash. As revenge, loyalty, and ambition collide, warriors are forced to choose where they stand in a conflict that threatens to reshape their world. With old enemies emerging and new battles taking shape, the struggle for power becomes a fight for survival, and the war is far from over.",
+          "genres": [
+            "Actie",
+            "Drama",
+            "Historisch"
+          ]
+        },
+        "de": {
+          "title": "Jagun Jagun 2 (War of Warriors)",
+          "overview": "In the aftermath of Ogundiji's death, the fragile balance of power begins to collapse. Long-standing rivalries resurface, rival factions seize the opportunity to advance their ambitions, and alliances once thought unbreakable are pushed to their limits. While some seek to resurrect the fallen warrior, believing his return could restore order, others are determined to ensure he remains gone, fearing the destruction his return could unleash. As revenge, loyalty, and ambition collide, warriors are forced to choose where they stand in a conflict that threatens to reshape their world. With old enemies emerging and new battles taking shape, the struggle for power becomes a fight for survival, and the war is far from over.",
+          "genres": [
+            "Action",
+            "Drama",
+            "Historie"
+          ]
+        },
+        "es": {
+          "title": "Jagun Jagun 2 (War of Warriors)",
+          "overview": "In the aftermath of Ogundiji's death, the fragile balance of power begins to collapse. Long-standing rivalries resurface, rival factions seize the opportunity to advance their ambitions, and alliances once thought unbreakable are pushed to their limits. While some seek to resurrect the fallen warrior, believing his return could restore order, others are determined to ensure he remains gone, fearing the destruction his return could unleash. As revenge, loyalty, and ambition collide, warriors are forced to choose where they stand in a conflict that threatens to reshape their world. With old enemies emerging and new battles taking shape, the struggle for power becomes a fight for survival, and the war is far from over.",
+          "genres": [
+            "Acción",
+            "Drama",
+            "Historia"
+          ]
+        },
+        "fr": {
+          "title": "Jagun Jagun Le Retour du Guerrier",
+          "overview": "Au lendemain de la mort d'Ogundiji, le fragile équilibre des pouvoirs s'effondre. Les vieilles rivalités refont surface, des factions adverses saisissent l'occasion de faire avancer leurs ambitions, et des alliances que l'on croyait indestructibles sont poussées à leurs limites. Tandis que certains cherchent à ressusciter le guerrier tombé, convaincus que son retour pourrait rétablir l'ordre, d'autres sont déterminés à s'assurer qu'il reste disparu, craignant la destruction que son retour pourrait déchaîner. Alors que la vengeance, la loyauté et l'ambition s'entrechoquent, les guerriers sont forcés de choisir leur camp dans un conflit qui menace de transformer leur monde. Avec le retour d'anciens ennemis et de nouvelles batailles qui se dessinent, la lutte pour le pouvoir devient une lutte pour la survie, et la guerre est loin d'être terminée.",
+          "genres": [
+            "Action",
+            "Drame",
+            "Histoire"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/6UFLqNmlHZMYeYWq3dyGEBbJIUf.jpg",
+      "trailer_key": "9j-NO0VFCH0",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/movie/1860352-jagun-jagun-2-war-of-warriors/watch?locale=US",
+        "flatrate": [
+          {
+            "provider_id": 8,
+            "provider_name": "Netflix",
+            "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+            "display_priority": 2,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 1796,
+            "provider_name": "Netflix Standard with Ads",
+            "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+            "display_priority": 156,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
       "tmdb_id": 1299329,
       "media_type": "movie",
       "date": "2026-12-04",
@@ -18926,7 +19013,7 @@
         "Thriller",
         "Science Fiction"
       ],
-      "rating": 7.721,
+      "rating": 7.72,
       "popularity": 77.819,
       "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
       "localized": {
@@ -19455,7 +19542,7 @@
         "Fantasy",
         "Adventure"
       ],
-      "rating": 8.253,
+      "rating": 8.248,
       "popularity": 66.3961,
       "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
       "localized": {
@@ -19678,7 +19765,7 @@
       "genres": [
         "Comedy"
       ],
-      "rating": 6.211,
+      "rating": 6.209,
       "popularity": 52.8099,
       "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
       "localized": {
@@ -21364,7 +21451,7 @@
         "Drama",
         "History"
       ],
-      "rating": 8.106,
+      "rating": 8.098,
       "popularity": 70.5831,
       "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
       "localized": {
@@ -24914,7 +25001,7 @@
         "Adventure",
         "Thriller"
       ],
-      "rating": 7.903,
+      "rating": 7.904,
       "popularity": 56.7303,
       "overview": "After a harrowing plane crash, Special Forces officer James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements.",
       "localized": {
@@ -25891,7 +25978,7 @@
       "genres": [
         "Horror"
       ],
-      "rating": 7.611,
+      "rating": 7.8,
       "popularity": 60.597,
       "overview": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
       "localized": {
@@ -28291,7 +28378,7 @@
         "Fantasy",
         "Comedy"
       ],
-      "rating": 7.5,
+      "rating": 7.534,
       "popularity": 78.238,
       "overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
       "localized": {
@@ -28737,7 +28824,7 @@
         "Science Fiction",
         "Adventure"
       ],
-      "rating": 7.497,
+      "rating": 7.495,
       "popularity": 71.4933,
       "overview": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
       "localized": {
@@ -32690,7 +32777,7 @@
         "Thriller",
         "Science Fiction"
       ],
-      "rating": 7.721,
+      "rating": 7.72,
       "popularity": 77.819,
       "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
       "localized": {
@@ -33405,7 +33492,7 @@
         "Fantasy",
         "Adventure"
       ],
-      "rating": 8.253,
+      "rating": 8.248,
       "popularity": 66.3961,
       "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
       "localized": {
@@ -36080,7 +36167,7 @@
         "Adventure",
         "Thriller"
       ],
-      "rating": 7.903,
+      "rating": 7.904,
       "popularity": 56.7303,
       "overview": "After a harrowing plane crash, Special Forces officer James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements.",
       "localized": {
@@ -46590,7 +46677,7 @@
         "Thriller",
         "Science Fiction"
       ],
-      "rating": 7.721,
+      "rating": 7.72,
       "popularity": 77.819,
       "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
       "localized": {
@@ -46720,7 +46807,7 @@
         "Thriller",
         "Science Fiction"
       ],
-      "rating": 7.721,
+      "rating": 7.72,
       "popularity": 77.819,
       "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
       "localized": {
@@ -47289,7 +47376,7 @@
         "Fantasy",
         "Adventure"
       ],
-      "rating": 8.253,
+      "rating": 8.248,
       "popularity": 66.3961,
       "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
       "localized": {
@@ -48386,7 +48473,7 @@
         "Drama",
         "History"
       ],
-      "rating": 8.106,
+      "rating": 8.098,
       "popularity": 70.5831,
       "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
       "localized": {
@@ -49128,7 +49215,7 @@
         "Fantasy",
         "Comedy"
       ],
-      "rating": 7.5,
+      "rating": 7.534,
       "popularity": 78.238,
       "overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
       "localized": {
@@ -50207,7 +50294,7 @@
       "genres": [
         "Documentary"
       ],
-      "rating": 8.252,
+      "rating": 8.247,
       "popularity": 60.491,
       "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
       "localized": {
@@ -52419,7 +52506,7 @@
       "genres": [
         "Comedy"
       ],
-      "rating": 6.211,
+      "rating": 6.209,
       "popularity": 52.8099,
       "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
       "localized": {
@@ -56038,7 +56125,7 @@
         "Science Fiction",
         "Adventure"
       ],
-      "rating": 7.497,
+      "rating": 7.495,
       "popularity": 71.4933,
       "overview": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
       "localized": {
@@ -57853,7 +57940,7 @@
       "genres": [
         "Horror"
       ],
-      "rating": 7.611,
+      "rating": 7.8,
       "popularity": 60.597,
       "overview": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
       "localized": {
@@ -61239,7 +61326,7 @@
         "Thriller",
         "Science Fiction"
       ],
-      "rating": 7.721,
+      "rating": 7.72,
       "popularity": 77.819,
       "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
       "localized": {
