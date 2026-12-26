@@ -737,7 +737,9 @@ jobs:
               assert entity_schema.get('mainEntityOfPage', {}).get('@id') == canonical_match.group(1), f'Missing mainEntityOfPage: {page}'
               assert entity_schema.get('dateModified'), f'Missing dateModified: {page}'
               assert 'aria-label="Breadcrumb"' in content, f'Missing accessible breadcrumb label: {page}'
-              assert 'class="release-intro"' in content, f'Missing unique release intro: {page}'
+              assert 'class="release-intro"' in content, f'Missing release intro: {page}'
+              assert 'class="release-summary"' in content, f'Missing page-specific release summary: {page}'
+              assert 'Release schedule at a glance' in content, f'Missing release summary heading: {page}'
               assert breadcrumb_schema, f'Missing BreadcrumbList schema: {page}'
               breadcrumb_items = breadcrumb_schema.get('itemListElement', [])
               assert len(breadcrumb_items) == 3, f'Incorrect breadcrumb depth: {page}'
