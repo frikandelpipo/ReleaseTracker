@@ -9,6 +9,8 @@ on:
       - "wrangler.jsonc"
       - "_redirects"
       - ".github/workflows/seo-live-redirect-check.yml"
+  schedule:
+    - cron: "15 6 * * *"
   workflow_dispatch:
 
 permissions:
