@@ -2324,6 +2324,13 @@
             "affiliate_url": null
           },
           {
+            "provider_id": 331,
+            "provider_name": "FlixFling",
+            "logo_path": "/hkw2s2Su8EyifB9EbbQP64Fj1xA.png",
+            "display_priority": 101,
+            "affiliate_url": null
+          },
+          {
             "provider_id": 538,
             "provider_name": "Plex",
             "logo_path": "/blAEhvx3XX8sV0fFVFk88FFjubs.png",
@@ -26281,8 +26288,23 @@
       "poster": "https://image.tmdb.org/t/p/w342/hENLQClvW3STH0OFD4ZnnDnHaiy.jpg",
       "trailer_key": "aDrr_NnPoAY",
       "watch_providers": {
-        "watch_url": "",
-        "flatrate": [],
+        "watch_url": "https://www.themoviedb.org/movie/1579433-keuloseu-2/watch?locale=US",
+        "flatrate": [
+          {
+            "provider_id": 8,
+            "provider_name": "Netflix",
+            "logo_path": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+            "display_priority": 2,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 1796,
+            "provider_name": "Netflix Standard with Ads",
+            "logo_path": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png",
+            "display_priority": 156,
+            "affiliate_url": null
+          }
+        ],
         "rent": [],
         "buy": [],
         "free": []
