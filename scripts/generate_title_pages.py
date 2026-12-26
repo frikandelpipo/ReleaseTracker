@@ -299,11 +299,20 @@ def page_for(key, items, all_titles):
 <meta name="description" content="{esc(description)}">
 <link rel="canonical" href="{esc(canonical)}">
 
-  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png?v=3">
-  <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png?v=3">
-  <link rel="shortcut icon" href="/favicon.ico?v=3">
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3">
+  <link rel="icon" type="image/png" sizes="192x192" href="/android-chrome-192x192.png?v=4">
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png?v=4">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png?v=4">
+  <link rel="shortcut icon" href="/favicon.ico?v=4">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=4">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
   <link rel="manifest" href="/site.webmanifest">
+
+
+
+
+
+
 <meta property="og:type" content="website">
 <meta property="og:title" content="{esc(seo_title)}">
 <meta property="og:description" content="{esc(description)}">
