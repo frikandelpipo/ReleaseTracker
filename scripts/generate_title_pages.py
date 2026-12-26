@@ -397,11 +397,21 @@ def main():
     sitemap_path = ROOT / "sitemap.xml"
     tree = ET.parse(sitemap_path)
     root = tree.getroot()
+    # Keep the sitemap aligned with the pages generated from the current
+    # release dataset. Old movie/TV URLs otherwise accumulate indefinitely
+    # when a title no longer has eligible release records.
+    current_title_urls = set(urls)
     existing_nodes = {}
-    for node in root.findall(f"{{{SITEMAP_NS}}}url"):
+    for node in list(root.findall(f"{{{SITEMAP_NS}}}url")):
         loc_node = node.find(f"{{{SITEMAP_NS}}}loc")
-        if loc_node is not None and loc_node.text:
-            existing_nodes[loc_node.text] = node
+        if loc_node is None or not loc_node.text:
+            continue
+        existing_url = loc_node.text
+        parsed = __import__("urllib.parse", fromlist=["urlparse"]).urlparse(existing_url)
+        if parsed.path.startswith(("/movie/", "/tv/")) and existing_url not in current_title_urls:
+            root.remove(node)
+            continue
+        existing_nodes[existing_url] = node
     for url in sorted(urls):
         if url in existing_nodes:
             if url in changed_urls:
