@@ -10,6 +10,7 @@ on:
     paths:
       - '.github/workflows/update-releases.yml'
       - 'scripts/generate_title_pages.py'
+      - 'scripts/update_title_archive.py'
       - 'scripts/generate_favicon_assets.py'
       - 'site.webmanifest'
       - 'favicon.png'
@@ -38,6 +39,7 @@ concurrency:
 
 jobs:
   update-json:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout latest main branch
