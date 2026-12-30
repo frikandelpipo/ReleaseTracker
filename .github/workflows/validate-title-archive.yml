@@ -213,6 +213,9 @@ jobs:
               shutil.copy2(script, root / "scripts/generate_title_pages.py")
               (root / "movie").mkdir()
               (root / "tv").mkdir()
+              (root / "upcoming-movies.html").write_text("<html><body>Movies</body></html>", encoding="utf-8")
+              (root / "upcoming-tv-series.html").write_text("<html><body>TV</body></html>", encoding="utf-8")
+              (root / "movie-release-calendar.html").write_text("<html><body>Calendar</body></html>", encoding="utf-8")
               (root / "sitemap.xml").write_text(
                   '<?xml version="1.0" encoding="UTF-8"?>'
                   '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
