@@ -404,7 +404,6 @@ def main():
                 continue
             canonical_match = re.search(r'<link rel="canonical" href="([^"]+)"', old_content)
             if canonical_match and canonical_match.group(1).startswith(BASE + "/"):
-                generated.add(old_path.resolve())
                 if canonical_match.group(1) not in urls:
                     urls.append(canonical_match.group(1))
 
