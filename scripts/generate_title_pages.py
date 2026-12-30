@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate useful, static movie and TV release detail pages from releases.json."""
+"""Generate static movie and TV detail pages from the permanent title archive."""
 import html
 import json
 import re
