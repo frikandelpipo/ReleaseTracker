@@ -8,6 +8,8 @@ ROOT = Path(".")
 SOURCE = ROOT / "releases.json"
 ARCHIVE = ROOT / "title_archive.json"
 REGIONS = ("US", "UK")
+# Preserve metadata-only records for high-value titles surfaced as GSC 404s.
+GSC_404_METADATA_ONLY_IDS = {"2912", "107113", "31991"}
 
 
 def record_key(item):
@@ -35,7 +37,7 @@ def main():
         for current in source.get(region, []):
             if current.get("media_type") not in ("movie", "tv") or not current.get("tmdb_id"):
                 continue
-            if current.get("type") == "TBA":
+            if current.get("type") == "TBA" and str(current.get("tmdb_id")) not in GSC_404_METADATA_ONLY_IDS:
                 continue
             item = dict(current)
             key = record_key(item)
