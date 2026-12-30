@@ -393,6 +393,21 @@ def main():
         generated.add(path.resolve())
         urls.append(BASE + route)
 
+    # Re-adopt older generated detail pages that are still present in the
+    # repository but were previously dropped from the manifest or sitemap.
+    for media_dir in (ROOT / "movie", ROOT / "tv"):
+        if not media_dir.is_dir():
+            continue
+        for old_path in media_dir.glob("*.html"):
+            old_content = old_path.read_text(encoding="utf-8")
+            if MARKER not in old_content:
+                continue
+            canonical_match = re.search(r'<link rel="canonical" href="([^"]+)"', old_content)
+            if canonical_match and canonical_match.group(1).startswith(BASE + "/"):
+                generated.add(old_path.resolve())
+                if canonical_match.group(1) not in urls:
+                    urls.append(canonical_match.group(1))
+
     manifest_path = ROOT / ".generated-title-pages.txt"
     if manifest_path.exists():
         for line in manifest_path.read_text(encoding="utf-8").splitlines():
