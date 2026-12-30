@@ -181,6 +181,7 @@ tv/all-elite-wrestling-dynamite-91555.html
 tv/amazing-saturday-78648.html
 tv/american-dad-1433.html
 tv/avatar-seven-havens-284833.html
+tv/bad-monkey-130853.html
 tv/beast-games-249522.html
 tv/blue-eye-samurai-225180.html
 tv/bob-s-burgers-32726.html
@@ -191,6 +192,8 @@ tv/chicago-med-62650.html
 tv/chicago-p-d-58841.html
 tv/critical-role-254002.html
 tv/dexter-resurrection-259909.html
+tv/die-rosenheim-cops-41149.html
+tv/doraemon-65733.html
 tv/dragon-ball-super-beerus-312359.html
 tv/family-guy-1434.html
 tv/far-away-274556.html
@@ -222,6 +225,7 @@ tv/nature-14951.html
 tv/ncis-4614.html
 tv/nova-3562.html
 tv/off-campus-273240.html
+tv/one-hundred-thousand-years-of-qi-refining-220850.html
 tv/only-murders-in-the-building-107113.html
 tv/paradise-245927.html
 tv/perfect-world-124003.html
@@ -230,6 +234,7 @@ tv/raw-4656.html
 tv/renegade-immortal-223911.html
 tv/running-man-33238.html
 tv/scene-of-the-crime-3034.html
+tv/shrouding-the-heavens-224839.html
 tv/soko-leipzig-19758.html
 tv/soul-land-2-the-peerless-tang-clan-228429.html
 tv/supreme-god-emperor-107116.html
@@ -245,6 +250,7 @@ tv/the-rookie-79744.html
 tv/the-simpsons-456.html
 tv/the-studio-247767.html
 tv/tracker-211288.html
+tv/us-in-wonderland-294484.html
 tv/will-trent-208569.html
 tv/wwe-nxt-31991.html
 tv/yellowjackets-117488.html
