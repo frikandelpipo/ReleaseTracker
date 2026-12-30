@@ -38,11 +38,17 @@ def main():
             if current.get("type") == "TBA":
                 continue
             item = dict(current)
-            item["_archive_last_checked"] = checked
             key = record_key(item)
-            if key in records:
+            previous = records.get(key)
+            if previous:
+                previous_content = {k: v for k, v in previous.items() if k != "_archive_last_checked"}
+                item["_archive_last_checked"] = (
+                    previous.get("_archive_last_checked", checked)
+                    if previous_content == item else checked
+                )
                 updated += 1
             else:
+                item["_archive_last_checked"] = checked
                 added += 1
             records[key] = item
 
