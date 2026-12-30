@@ -1,0 +1,94 @@
+name: Validate permanent title archive
+
+on:
+  pull_request:
+    branches:
+      - main
+    paths:
+      - "scripts/update_title_archive.py"
+      - "scripts/generate_title_pages.py"
+      - ".github/workflows/update-releases.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  archive-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Compile title archive scripts
+        run: python -m py_compile scripts/update_title_archive.py scripts/generate_title_pages.py
+
+      - name: Test archive retention and snapshot timestamps
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          import subprocess
+          import sys
+          import tempfile
+          from datetime import date
+          from pathlib import Path
+
+          script = Path("scripts/update_title_archive.py").resolve()
+          with tempfile.TemporaryDirectory() as temp:
+              root = Path(temp)
+              source = root / "releases.json"
+              archive = root / "title_archive.json"
+
+              item = {
+                  "tmdb_id": 123,
+                  "media_type": "movie",
+                  "date": "2020-01-01",
+                  "type": "CINEMA",
+                  "platform": "In Theaters",
+                  "title": "Archive Test",
+                  "watch_providers": {
+                      "flatrate": [{"provider_name": "Example Stream"}],
+                      "rent": [],
+                      "buy": [],
+                      "free": []
+                  }
+              }
+              source.write_text(json.dumps({"US": [item], "UK": []}), encoding="utf-8")
+
+              def run_archive():
+                  subprocess.run([sys.executable, str(script)], cwd=root, check=True)
+
+              run_archive()
+              saved = json.loads(archive.read_text(encoding="utf-8"))
+              assert len(saved["US"]) == 1
+              assert saved["US"][0]["_archive_last_checked"] == date.today().isoformat()
+
+              # Unchanged records must retain their original snapshot date.
+              saved["US"][0]["_archive_last_checked"] = "2000-01-01"
+              archive.write_text(json.dumps(saved), encoding="utf-8")
+              run_archive()
+              saved = json.loads(archive.read_text(encoding="utf-8"))
+              assert saved["US"][0]["_archive_last_checked"] == "2000-01-01"
+
+              # Removing a record from the rolling source must not delete history.
+              source.write_text(json.dumps({"US": [], "UK": []}), encoding="utf-8")
+              run_archive()
+              saved = json.loads(archive.read_text(encoding="utf-8"))
+              assert len(saved["US"]) == 1
+              assert saved["US"][0]["title"] == "Archive Test"
+
+              # A changed provider snapshot updates the snapshot date.
+              item["watch_providers"]["flatrate"][0]["provider_name"] = "New Example Stream"
+              source.write_text(json.dumps({"US": [item], "UK": []}), encoding="utf-8")
+              run_archive()
+              saved = json.loads(archive.read_text(encoding="utf-8"))
+              assert saved["US"][0]["watch_providers"]["flatrate"][0]["provider_name"] == "New Example Stream"
+              assert saved["US"][0]["_archive_last_checked"] == date.today().isoformat()
+
+          print("Archive retention and snapshot timestamp tests passed.")
+          PY
