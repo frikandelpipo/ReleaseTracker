@@ -2198,6 +2198,7 @@
       quickInput.addEventListener("input", (e) => {
         searchQuery = e.target.value;
         document.getElementById("searchInput").value = searchQuery;
+        trackSiteSearch(searchQuery);
         render();
         const nextQuick = document.getElementById("homeQuickSearch");
         if (nextQuick) {
@@ -2837,6 +2838,7 @@
 
     document.getElementById("searchInput").addEventListener("input", (e) => {
       searchQuery = e.target.value;
+      trackSiteSearch(searchQuery);
       const quickEl = document.getElementById("homeQuickSearch");
       if (quickEl && quickEl.value !== searchQuery) {
         quickEl.value = searchQuery;
@@ -3033,6 +3035,23 @@
     function trackAnalyticsEvent(eventName, params = {}) {
       if (!window.releasestrackersTrackingAllowed || typeof window.gtag !== "function") return;
       window.gtag("event", eventName, params);
+    }
+
+    // Record a search after the visitor pauses typing, rather than sending an event per keystroke.
+    let siteSearchTimer = null;
+    let lastTrackedSiteSearch = "";
+    function trackSiteSearch(query) {
+      const term = String(query || "").trim();
+      if (siteSearchTimer) window.clearTimeout(siteSearchTimer);
+      if (term.length < 2) return;
+      siteSearchTimer = window.setTimeout(() => {
+        if (term === lastTrackedSiteSearch) return;
+        lastTrackedSiteSearch = term;
+        trackAnalyticsEvent("search", {
+          search_term: term,
+          search_location: "release_catalog"
+        });
+      }, 900);
     }
 
     // Track genuine affiliate clicks separately from ordinary official-site outbound clicks.
