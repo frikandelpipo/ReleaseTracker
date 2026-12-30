@@ -397,8 +397,8 @@ def directory_page(media_type, grouped):
     route = "/movie-release-dates" if media_type == "movie" else "/tv-series-release-dates"
     heading = f"{label} release dates A–Z"
     description = (
-        f"Browse {len(entries)} individual {plural} pages with listed US and UK release dates, "
-        "availability details and updates when information is announced."
+        f"Browse {len(entries)} individual {plural} pages with available US and UK release information, "
+        "including confirmed dates and availability details when announced."
     )
     groups = {}
     for entry in entries:
