@@ -207,6 +207,7 @@ tv/home-alone-65282.html
 tv/how-do-you-play-91121.html
 tv/invincible-95557.html
 tv/it-s-florida-man-273801.html
+tv/jeopardy-2912.html
 tv/jojo-s-bizarre-adventure-45790.html
 tv/kamen-rider-2661.html
 tv/law-order-549.html
@@ -221,6 +222,7 @@ tv/nature-14951.html
 tv/ncis-4614.html
 tv/nova-3562.html
 tv/off-campus-273240.html
+tv/only-murders-in-the-building-107113.html
 tv/paradise-245927.html
 tv/perfect-world-124003.html
 tv/presumed-innocent-156933.html
@@ -244,4 +246,5 @@ tv/the-simpsons-456.html
 tv/the-studio-247767.html
 tv/tracker-211288.html
 tv/will-trent-208569.html
+tv/wwe-nxt-31991.html
 tv/yellowjackets-117488.html

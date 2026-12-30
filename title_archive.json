@@ -30919,6 +30919,74 @@
       "_archive_last_checked": "2026-12-30"
     },
     {
+      "tmdb_id": 257161,
+      "media_type": "tv",
+      "date": "2027-01-08",
+      "title": "Amazing Night",
+      "type": "TV",
+      "platform": "Tencent Video",
+      "episode_info": "S03E09 — Episode 5 (Part 1)",
+      "genres": [
+        "Reality",
+        "Comedy"
+      ],
+      "rating": 6.1,
+      "popularity": 93.9027,
+      "overview": "Amazing Night is an original new comedy variety show jointly produced by Tencent Video and Mi Wei. Huang Bo, Qin Hao, Jia Bing, Gao Yuanyuan, Ma Dong, Jin Jing, Song Muzi will be the audience representatives, in addition, each issue there is a mysterious audience representative, to accompany you to spend a wonderful comedy night!",
+      "localized": {
+        "en": {
+          "title": "Amazing Night",
+          "overview": "Amazing Night is an original new comedy variety show jointly produced by Tencent Video and Mi Wei. Huang Bo, Qin Hao, Jia Bing, Gao Yuanyuan, Ma Dong, Jin Jing, Song Muzi will be the audience representatives, in addition, each issue there is a mysterious audience representative, to accompany you to spend a wonderful comedy night!",
+          "genres": [
+            "Reality",
+            "Comedy"
+          ]
+        },
+        "nl": {
+          "title": "Amazing Night",
+          "overview": "Amazing Night is an original new comedy variety show jointly produced by Tencent Video and Mi Wei. Huang Bo, Qin Hao, Jia Bing, Gao Yuanyuan, Ma Dong, Jin Jing, Song Muzi will be the audience representatives, in addition, each issue there is a mysterious audience representative, to accompany you to spend a wonderful comedy night!",
+          "genres": [
+            "Reality",
+            "Komedie"
+          ]
+        },
+        "de": {
+          "title": "Amazing Night",
+          "overview": "Amazing Night is an original new comedy variety show jointly produced by Tencent Video and Mi Wei. Huang Bo, Qin Hao, Jia Bing, Gao Yuanyuan, Ma Dong, Jin Jing, Song Muzi will be the audience representatives, in addition, each issue there is a mysterious audience representative, to accompany you to spend a wonderful comedy night!",
+          "genres": [
+            "Reality",
+            "Komödie"
+          ]
+        },
+        "es": {
+          "title": "Amazing Night",
+          "overview": "Amazing Night is an original new comedy variety show jointly produced by Tencent Video and Mi Wei. Huang Bo, Qin Hao, Jia Bing, Gao Yuanyuan, Ma Dong, Jin Jing, Song Muzi will be the audience representatives, in addition, each issue there is a mysterious audience representative, to accompany you to spend a wonderful comedy night!",
+          "genres": [
+            "Reality",
+            "Comedia"
+          ]
+        },
+        "fr": {
+          "title": "Amazing Night",
+          "overview": "Amazing Night is an original new comedy variety show jointly produced by Tencent Video and Mi Wei. Huang Bo, Qin Hao, Jia Bing, Gao Yuanyuan, Ma Dong, Jin Jing, Song Muzi will be the audience representatives, in addition, each issue there is a mysterious audience representative, to accompany you to spend a wonderful comedy night!",
+          "genres": [
+            "Reality",
+            "Comédie"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/jOoIvXpHOj8xnFHMMbXhw5OHnBq.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      },
+      "_archive_last_checked": "2026-12-30"
+    },
+    {
       "tmdb_id": 8514,
       "media_type": "tv",
       "date": "2027-01-08",
@@ -39983,6 +40051,268 @@
             "provider_name": "Hoopla",
             "logo_path": "/qlHxyyvtFt5M101P1ELnVUI6IGR.png",
             "display_priority": 43,
+            "affiliate_url": null
+          }
+        ]
+      },
+      "_archive_last_checked": "2026-12-30"
+    },
+    {
+      "tmdb_id": 2912,
+      "media_type": "tv",
+      "date": "",
+      "title": "Jeopardy!",
+      "type": "TBA",
+      "tba_category": "TV Series",
+      "platform": "Release date not announced",
+      "genres": [
+        "Reality",
+        "Family"
+      ],
+      "rating": 6.9,
+      "popularity": 110.0894,
+      "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
+      "localized": {
+        "en": {
+          "title": "Jeopardy!",
+          "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
+          "genres": [
+            "Reality",
+            "Family"
+          ]
+        },
+        "nl": {
+          "title": "Jeopardy!",
+          "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
+          "genres": [
+            "Reality",
+            "Familie"
+          ]
+        },
+        "de": {
+          "title": "Jeopardy!",
+          "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
+          "genres": [
+            "Reality",
+            "Familie"
+          ]
+        },
+        "es": {
+          "title": "Jeopardy!",
+          "overview": "Jeopardy! es un concurso de televisión estadounidense creado por Merv Griffin. Es un concurso de conocimientos con preguntas sobre numerosos temas como historia, idiomas, literatura, cultura popular, bellas artes, ciencia, geografía, y deportes. Consiste en que uno de los tres concursantes elige uno de los paneles del tablero de juego, el cual, al ser descubierto, revela una pista en forma de respuesta; los concursantes entonces tienen que dar sus respuestas en forma de una pregunta.",
+          "genres": [
+            "Reality",
+            "Familia"
+          ]
+        },
+        "fr": {
+          "title": "Jeopardy!",
+          "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
+          "genres": [
+            "Reality",
+            "Familial"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/11rWvQOEZBouD7wet0sWHwu7NDs.jpg",
+      "trailer_key": "UNiCrolP7hA",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/tv/2912-jeopardy/watch?locale=US",
+        "flatrate": [
+          {
+            "provider_id": 15,
+            "provider_name": "Hulu",
+            "logo_path": "/liS0wrb71JJQaA3aAx1CqdXl04v.png",
+            "display_priority": 11,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2383,
+            "provider_name": "Philo",
+            "logo_path": "/ayl159JbbPi1VccsaNeLxkKTCgv.png",
+            "display_priority": 24,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 387,
+            "provider_name": "Peacock Premium Plus",
+            "logo_path": "/6MvLdeqEyoOvqnkpiiaTWZ6isbJ.png",
+            "display_priority": 217,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [],
+        "buy": [],
+        "free": []
+      },
+      "_archive_last_checked": "2026-12-30"
+    },
+    {
+      "tmdb_id": 107113,
+      "media_type": "tv",
+      "date": "",
+      "title": "Only Murders in the Building",
+      "type": "TBA",
+      "tba_category": "TV Series",
+      "platform": "Release date not announced",
+      "genres": [
+        "Comedy",
+        "Mystery",
+        "Crime"
+      ],
+      "rating": 8.388,
+      "popularity": 256.1513,
+      "overview": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
+      "localized": {
+        "en": {
+          "title": "Only Murders in the Building",
+          "overview": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
+          "genres": [
+            "Comedy",
+            "Mystery",
+            "Crime"
+          ]
+        },
+        "nl": {
+          "title": "Only Murders in the Building",
+          "overview": "Drie vreemden uit New York delen dezelfde obsessie van het oplossen van misdaden. Wanneer er een gruwelijke dood plaatsvindt in hun exclusieve flatgebouw aan de Upper West Side, vermoedt het trio moord en gebruiken ze hun precieze kennis van echte misdaad om de waarheid te onderzoeken. Terwijl ze een eigen podcast opnemen om de zaak te documenteren, ontrafelen de drie de complexe geheimen van het gebouw dat jaren teruggaat.",
+          "genres": [
+            "Komedie",
+            "Mysterie",
+            "Misdaad"
+          ]
+        },
+        "de": {
+          "title": "Only Murders in the Building",
+          "overview": "Drei Fremde, die eine Obsession für wahre Verbrechen teilen, finden sich plötzlich in einem solchen wieder, als sie dem mysteriösen Tod eines Nachbarn in ihrem New Yorker Wohnhaus nachgehen.",
+          "genres": [
+            "Komödie",
+            "Mystery",
+            "Krimi"
+          ]
+        },
+        "es": {
+          "title": "Solo asesinatos en el edificio",
+          "overview": "Tres extraños que comparten la obsesión por los crímenes reales y de repente se ven envueltos en uno al investigar la misteriosa muerte de un vecino en su edificio de Nueva York.",
+          "genres": [
+            "Comedia",
+            "Misterio",
+            "Crimen"
+          ]
+        },
+        "fr": {
+          "title": "Only Murders in the Building",
+          "overview": "Only Murders In The Building suit trois inconnus qui partagent une passion pour les faits divers et qui se retrouvent soudain mêlés à l'une de ces aventures, alors qu'ils enquêtent sur la mort mystérieuse d'un voisin dans leur immeuble de New York.",
+          "genres": [
+            "Comédie",
+            "Mystère",
+            "Crime"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/tv/107113-only-murders-in-the-building/watch?locale=US",
+        "flatrate": [
+          {
+            "provider_id": 15,
+            "provider_name": "Hulu",
+            "logo_path": "/liS0wrb71JJQaA3aAx1CqdXl04v.png",
+            "display_priority": 11,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [],
+        "buy": [],
+        "free": []
+      },
+      "_archive_last_checked": "2026-12-30"
+    },
+    {
+      "tmdb_id": 31991,
+      "media_type": "tv",
+      "date": "",
+      "title": "WWE NXT",
+      "type": "TBA",
+      "tba_category": "TV Series",
+      "platform": "Release date not announced",
+      "genres": [
+        "Action & Adventure",
+        "Drama",
+        "Reality"
+      ],
+      "rating": 6.6,
+      "popularity": 65.5086,
+      "overview": "Wrestlers will portray heroes or villains as they follow a series of events that build tension and culminate in a wrestling match or series of matches.",
+      "localized": {
+        "en": {
+          "title": "WWE NXT",
+          "overview": "Wrestlers will portray heroes or villains as they follow a series of events that build tension and culminate in a wrestling match or series of matches.",
+          "genres": [
+            "Action & Adventure",
+            "Drama",
+            "Reality"
+          ]
+        },
+        "nl": {
+          "title": "WWE NXT",
+          "overview": "Worstelaars vertolken helden of schurken in een reeks gebeurtenissen die de spanning opbouwen en culmineren in een worstelwedstrijd of een reeks wedstrijden.",
+          "genres": [
+            "Action & Adventure",
+            "Drama",
+            "Reality"
+          ]
+        },
+        "de": {
+          "title": "WWE NXT",
+          "overview": "ProSieben MAXX präsentiert die WWE Superstars von morgen bei \"NXT\". Woche für Woche treffen hier junge Talente aufeinander und beweisen sich im Ring. .",
+          "genres": [
+            "Action & Adventure",
+            "Drama",
+            "Reality"
+          ]
+        },
+        "es": {
+          "title": "WWE NXT",
+          "overview": "Los competidores más brillantes y prometedores se enfrentan en su deseo por convertirse en los Superstars más destacados del entretenimiento deportivo.",
+          "genres": [
+            "Action & Adventure",
+            "Drama",
+            "Reality"
+          ]
+        },
+        "fr": {
+          "title": "WWE NXT",
+          "overview": "WWE NXT est une émission et une académie de catch de la World Wrestling Entertainment (WWE), devenue depuis le 20 juin 2012, la troisième division de la WWE avec Raw et SmackDown. Cette nouvelle division met en avant des nouveaux catcheurs, d'abord sélectionnés dans l'ancien club-école de la WWE, la Florida Championship Wrestling, puis sur la scène indépendante internationale.",
+          "genres": [
+            "Action & Adventure",
+            "Drame",
+            "Reality"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/9nLBX5Bf7PW4FAaWJLXpFFdeTlV.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/tv/31991-wwe-nxt/watch?locale=US",
+        "flatrate": [
+          {
+            "provider_id": 257,
+            "provider_name": "fuboTV",
+            "logo_path": "/7jEI6TaNr6V9jZrd19NFnxQAGUt.png",
+            "display_priority": 15,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [],
+        "buy": [],
+        "free": [
+          {
+            "provider_id": 83,
+            "provider_name": "The CW",
+            "logo_path": "/bnCAFLOb6yVCYtuOKXT9c7iLWWD.png",
+            "display_priority": 41,
             "affiliate_url": null
           }
         ]
@@ -54716,6 +55046,74 @@
       "_archive_last_checked": "2026-12-30"
     },
     {
+      "tmdb_id": 257161,
+      "media_type": "tv",
+      "date": "2027-01-08",
+      "title": "Amazing Night",
+      "type": "TV",
+      "platform": "Tencent Video",
+      "episode_info": "S03E09 — Episode 5 (Part 1)",
+      "genres": [
+        "Reality",
+        "Comedy"
+      ],
+      "rating": 6.1,
+      "popularity": 93.9027,
+      "overview": "Amazing Night is an original new comedy variety show jointly produced by Tencent Video and Mi Wei. Huang Bo, Qin Hao, Jia Bing, Gao Yuanyuan, Ma Dong, Jin Jing, Song Muzi will be the audience representatives, in addition, each issue there is a mysterious audience representative, to accompany you to spend a wonderful comedy night!",
+      "localized": {
+        "en": {
+          "title": "Amazing Night",
+          "overview": "Amazing Night is an original new comedy variety show jointly produced by Tencent Video and Mi Wei. Huang Bo, Qin Hao, Jia Bing, Gao Yuanyuan, Ma Dong, Jin Jing, Song Muzi will be the audience representatives, in addition, each issue there is a mysterious audience representative, to accompany you to spend a wonderful comedy night!",
+          "genres": [
+            "Reality",
+            "Comedy"
+          ]
+        },
+        "nl": {
+          "title": "Amazing Night",
+          "overview": "Amazing Night is an original new comedy variety show jointly produced by Tencent Video and Mi Wei. Huang Bo, Qin Hao, Jia Bing, Gao Yuanyuan, Ma Dong, Jin Jing, Song Muzi will be the audience representatives, in addition, each issue there is a mysterious audience representative, to accompany you to spend a wonderful comedy night!",
+          "genres": [
+            "Reality",
+            "Komedie"
+          ]
+        },
+        "de": {
+          "title": "Amazing Night",
+          "overview": "Amazing Night is an original new comedy variety show jointly produced by Tencent Video and Mi Wei. Huang Bo, Qin Hao, Jia Bing, Gao Yuanyuan, Ma Dong, Jin Jing, Song Muzi will be the audience representatives, in addition, each issue there is a mysterious audience representative, to accompany you to spend a wonderful comedy night!",
+          "genres": [
+            "Reality",
+            "Komödie"
+          ]
+        },
+        "es": {
+          "title": "Amazing Night",
+          "overview": "Amazing Night is an original new comedy variety show jointly produced by Tencent Video and Mi Wei. Huang Bo, Qin Hao, Jia Bing, Gao Yuanyuan, Ma Dong, Jin Jing, Song Muzi will be the audience representatives, in addition, each issue there is a mysterious audience representative, to accompany you to spend a wonderful comedy night!",
+          "genres": [
+            "Reality",
+            "Comedia"
+          ]
+        },
+        "fr": {
+          "title": "Amazing Night",
+          "overview": "Amazing Night is an original new comedy variety show jointly produced by Tencent Video and Mi Wei. Huang Bo, Qin Hao, Jia Bing, Gao Yuanyuan, Ma Dong, Jin Jing, Song Muzi will be the audience representatives, in addition, each issue there is a mysterious audience representative, to accompany you to spend a wonderful comedy night!",
+          "genres": [
+            "Reality",
+            "Comédie"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/jOoIvXpHOj8xnFHMMbXhw5OHnBq.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      },
+      "_archive_last_checked": "2026-12-30"
+    },
+    {
       "tmdb_id": 8514,
       "media_type": "tv",
       "date": "2027-01-08",
@@ -60406,6 +60804,245 @@
             "provider_name": "Crunchyroll Amazon Channel",
             "logo_path": "/gvP8rDAjZuScR8KGlsSMgax3uFJ.png",
             "display_priority": 19,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 1796,
+            "provider_name": "Netflix Standard with Ads",
+            "logo_path": "/5LI5vushNklC7TYvvKit2uLZP38.png",
+            "display_priority": 87,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [],
+        "buy": [],
+        "free": []
+      },
+      "_archive_last_checked": "2026-12-30"
+    },
+    {
+      "tmdb_id": 2912,
+      "media_type": "tv",
+      "date": "",
+      "title": "Jeopardy!",
+      "type": "TBA",
+      "tba_category": "TV Series",
+      "platform": "Release date not announced",
+      "genres": [
+        "Reality",
+        "Family"
+      ],
+      "rating": 6.9,
+      "popularity": 110.0894,
+      "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
+      "localized": {
+        "en": {
+          "title": "Jeopardy!",
+          "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
+          "genres": [
+            "Reality",
+            "Family"
+          ]
+        },
+        "nl": {
+          "title": "Jeopardy!",
+          "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
+          "genres": [
+            "Reality",
+            "Familie"
+          ]
+        },
+        "de": {
+          "title": "Jeopardy!",
+          "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
+          "genres": [
+            "Reality",
+            "Familie"
+          ]
+        },
+        "es": {
+          "title": "Jeopardy!",
+          "overview": "Jeopardy! es un concurso de televisión estadounidense creado por Merv Griffin. Es un concurso de conocimientos con preguntas sobre numerosos temas como historia, idiomas, literatura, cultura popular, bellas artes, ciencia, geografía, y deportes. Consiste en que uno de los tres concursantes elige uno de los paneles del tablero de juego, el cual, al ser descubierto, revela una pista en forma de respuesta; los concursantes entonces tienen que dar sus respuestas en forma de una pregunta.",
+          "genres": [
+            "Reality",
+            "Familia"
+          ]
+        },
+        "fr": {
+          "title": "Jeopardy!",
+          "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
+          "genres": [
+            "Reality",
+            "Familial"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/11rWvQOEZBouD7wet0sWHwu7NDs.jpg",
+      "trailer_key": "UNiCrolP7hA",
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      },
+      "_archive_last_checked": "2026-12-30"
+    },
+    {
+      "tmdb_id": 107113,
+      "media_type": "tv",
+      "date": "",
+      "title": "Only Murders in the Building",
+      "type": "TBA",
+      "tba_category": "TV Series",
+      "platform": "Release date not announced",
+      "genres": [
+        "Comedy",
+        "Mystery",
+        "Crime"
+      ],
+      "rating": 8.388,
+      "popularity": 256.1513,
+      "overview": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
+      "localized": {
+        "en": {
+          "title": "Only Murders in the Building",
+          "overview": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
+          "genres": [
+            "Comedy",
+            "Mystery",
+            "Crime"
+          ]
+        },
+        "nl": {
+          "title": "Only Murders in the Building",
+          "overview": "Drie vreemden uit New York delen dezelfde obsessie van het oplossen van misdaden. Wanneer er een gruwelijke dood plaatsvindt in hun exclusieve flatgebouw aan de Upper West Side, vermoedt het trio moord en gebruiken ze hun precieze kennis van echte misdaad om de waarheid te onderzoeken. Terwijl ze een eigen podcast opnemen om de zaak te documenteren, ontrafelen de drie de complexe geheimen van het gebouw dat jaren teruggaat.",
+          "genres": [
+            "Komedie",
+            "Mysterie",
+            "Misdaad"
+          ]
+        },
+        "de": {
+          "title": "Only Murders in the Building",
+          "overview": "Drei Fremde, die eine Obsession für wahre Verbrechen teilen, finden sich plötzlich in einem solchen wieder, als sie dem mysteriösen Tod eines Nachbarn in ihrem New Yorker Wohnhaus nachgehen.",
+          "genres": [
+            "Komödie",
+            "Mystery",
+            "Krimi"
+          ]
+        },
+        "es": {
+          "title": "Solo asesinatos en el edificio",
+          "overview": "Tres extraños que comparten la obsesión por los crímenes reales y de repente se ven envueltos en uno al investigar la misteriosa muerte de un vecino en su edificio de Nueva York.",
+          "genres": [
+            "Comedia",
+            "Misterio",
+            "Crimen"
+          ]
+        },
+        "fr": {
+          "title": "Only Murders in the Building",
+          "overview": "Only Murders In The Building suit trois inconnus qui partagent une passion pour les faits divers et qui se retrouvent soudain mêlés à l'une de ces aventures, alors qu'ils enquêtent sur la mort mystérieuse d'un voisin dans leur immeuble de New York.",
+          "genres": [
+            "Comédie",
+            "Mystère",
+            "Crime"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/tv/107113-only-murders-in-the-building/watch?locale=GB",
+        "flatrate": [
+          {
+            "provider_id": 337,
+            "provider_name": "Disney Plus",
+            "logo_path": "/iLCmLLMD70OxdD9URgc9pHUpwV.png",
+            "display_priority": 6,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [],
+        "buy": [],
+        "free": []
+      },
+      "_archive_last_checked": "2026-12-30"
+    },
+    {
+      "tmdb_id": 31991,
+      "media_type": "tv",
+      "date": "",
+      "title": "WWE NXT",
+      "type": "TBA",
+      "tba_category": "TV Series",
+      "platform": "Release date not announced",
+      "genres": [
+        "Action & Adventure",
+        "Drama",
+        "Reality"
+      ],
+      "rating": 6.6,
+      "popularity": 65.5086,
+      "overview": "Wrestlers will portray heroes or villains as they follow a series of events that build tension and culminate in a wrestling match or series of matches.",
+      "localized": {
+        "en": {
+          "title": "WWE NXT",
+          "overview": "Wrestlers will portray heroes or villains as they follow a series of events that build tension and culminate in a wrestling match or series of matches.",
+          "genres": [
+            "Action & Adventure",
+            "Drama",
+            "Reality"
+          ]
+        },
+        "nl": {
+          "title": "WWE NXT",
+          "overview": "Worstelaars vertolken helden of schurken in een reeks gebeurtenissen die de spanning opbouwen en culmineren in een worstelwedstrijd of een reeks wedstrijden.",
+          "genres": [
+            "Action & Adventure",
+            "Drama",
+            "Reality"
+          ]
+        },
+        "de": {
+          "title": "WWE NXT",
+          "overview": "ProSieben MAXX präsentiert die WWE Superstars von morgen bei \"NXT\". Woche für Woche treffen hier junge Talente aufeinander und beweisen sich im Ring. .",
+          "genres": [
+            "Action & Adventure",
+            "Drama",
+            "Reality"
+          ]
+        },
+        "es": {
+          "title": "WWE NXT",
+          "overview": "Los competidores más brillantes y prometedores se enfrentan en su deseo por convertirse en los Superstars más destacados del entretenimiento deportivo.",
+          "genres": [
+            "Action & Adventure",
+            "Drama",
+            "Reality"
+          ]
+        },
+        "fr": {
+          "title": "WWE NXT",
+          "overview": "WWE NXT est une émission et une académie de catch de la World Wrestling Entertainment (WWE), devenue depuis le 20 juin 2012, la troisième division de la WWE avec Raw et SmackDown. Cette nouvelle division met en avant des nouveaux catcheurs, d'abord sélectionnés dans l'ancien club-école de la WWE, la Florida Championship Wrestling, puis sur la scène indépendante internationale.",
+          "genres": [
+            "Action & Adventure",
+            "Drame",
+            "Reality"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/9nLBX5Bf7PW4FAaWJLXpFFdeTlV.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/tv/31991-wwe-nxt/watch?locale=GB",
+        "flatrate": [
+          {
+            "provider_id": 8,
+            "provider_name": "Netflix",
+            "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
+            "display_priority": 1,
             "affiliate_url": null
           },
           {
