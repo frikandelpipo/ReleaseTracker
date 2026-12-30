@@ -647,6 +647,9 @@ jobs:
               print(f"Saved {len(releases[region])} {region} releases ({bluray_count} BLURAY)")
           EOF
 
+      - name: Validate title archive scripts
+        run: python -m py_compile scripts/update_title_archive.py scripts/generate_title_pages.py
+
       - name: Build permanent movie and TV title archive
         run: python scripts/update_title_archive.py
 
