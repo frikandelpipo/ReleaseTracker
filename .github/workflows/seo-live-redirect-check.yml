@@ -91,6 +91,18 @@ jobs:
             echo "PASS: HTTP 200 $url"
           }
 
+          check_noindex_header() {
+            local url="$1"
+            local headers
+            headers="$(curl -sSI --max-time 20 "$url")"
+            if grep -Eiq '^x-robots-tag:[[:space:]]*noindex' <<<"$headers"; then
+              echo "PASS: X-Robots-Tag noindex $url"
+              return 0
+            fi
+            echo "FAIL: missing X-Robots-Tag noindex for $url"
+            return 1
+          }
+
           check_redirect "https://www.releasestracker.com/upcoming-movies?seo-smoke=1" "https://releasestracker.com/upcoming-movies?seo-smoke=1"
           check_redirect "http://releasestracker.com/upcoming-movies?seo-smoke=1" "https://releasestracker.com/upcoming-movies?seo-smoke=1"
           check_redirect "http://www.releasestracker.com/upcoming-movies?seo-smoke=1" "https://releasestracker.com/upcoming-movies?seo-smoke=1"
@@ -99,6 +111,11 @@ jobs:
           check_status_200 "https://releasestracker.com/upcoming-movies"
           check_status_200 "https://releasestracker.com/sitemap.xml"
           check_status_200 "https://releasestracker.com/robots.txt"
+          check_status_200 "https://releasestracker.com/movie-release-dates"
+          check_status_200 "https://releasestracker.com/tv-series-release-dates"
+          check_noindex_header "https://releasestracker.com/releases.json"
+          check_noindex_header "https://releasestracker.com/api/location"
+          check_noindex_header "https://releasestracker.com/api/likes?keys=movie_123"
           check_contains "https://releasestracker.com/" '<p class="rt-tagline-gradient text-xl sm:text-2xl md:text-[28px] leading-tight font-bold">Movie Release Tracker — Upcoming Movies, Series &amp; Episodes</p>'
           check_status_200 "https://releasestracker.com/analytics-consent.js"
           check_contains "https://releasestracker.com/analytics-consent.js" 'G-734ZXP14W0'
@@ -110,6 +127,11 @@ jobs:
           check_contains "https://releasestracker.com/movie/a-dog-s-perfect-christmas-1570488" '<section class="release-summary">'
           check_contains "https://releasestracker.com/movie/a-dog-s-perfect-christmas-1570488" '"@type": "Movie"'
           check_contains "https://releasestracker.com/sitemap.xml" 'https://releasestracker.com/movie/a-dog-s-perfect-christmas-1570488'
+          check_contains "https://releasestracker.com/sitemap.xml" 'https://releasestracker.com/movie-release-dates'
+          check_contains "https://releasestracker.com/sitemap.xml" 'https://releasestracker.com/tv-series-release-dates'
+          check_contains "https://releasestracker.com/movie-release-dates" '/movie/a-dog-s-perfect-christmas-1570488'
+          check_contains "https://releasestracker.com/tv-series-release-dates" '/tv/jeopardy-2912'
+          check_contains "https://releasestracker.com/tv/jeopardy-2912" 'No confirmed US or UK release dates are currently listed'
           check_contains "https://releasestracker.com/" 'With your consent, Google Analytics 4 measures visits and page usage.'
           check_contains "https://releasestracker.com/" 'event.target.closest("a.provider-affiliate-link, a.provider-official-link")'
           check_contains "https://releasestracker.com/" 'Prefer an approved provider-specific affiliate URL'
