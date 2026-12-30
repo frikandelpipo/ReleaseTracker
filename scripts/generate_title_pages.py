@@ -32,6 +32,9 @@ GSC_404_RECOVERY_TITLE_IDS = {
     "80736",   # The Manager
     "1300926", # The Angry Birds Movie 3
 }
+# These popular GSC 404 titles exist in the live feed as TBA records. Keep
+# their detail pages available without inventing a release date.
+GSC_404_METADATA_ONLY_IDS = {"2912", "107113", "31991"}
 ET.register_namespace("", SITEMAP_NS)
 
 def slugify(value):
@@ -131,7 +134,10 @@ def page_for(key, items, all_titles):
 
     # Add a page-specific overview using the release records shown below.
     region_counts = {
-        region: sum(1 for item in items if item.get("_region") == region)
+        region: sum(
+            1 for item in items
+            if item.get("_region") == region and item.get("date") and item.get("type") != "TBA"
+        )
         for region in ("US", "UK")
     }
     dated_items = sorted(
@@ -164,11 +170,19 @@ def page_for(key, items, all_titles):
         if provider_names else
         " Streaming and rental availability has not been listed in the current release data."
     )
-    summary_text = (
-        f"This page currently contains {len(items)} release entries: "
-        f"{region_counts['US']} for the US and {region_counts['UK']} for the UK."
-        + next_release_text + provider_text
-    )
+    dated_entry_count = sum(1 for item in items if item.get("date") and item.get("type") != "TBA")
+    if dated_entry_count:
+        summary_text = (
+            f"This page currently contains {dated_entry_count} confirmed release entries: "
+            f"{region_counts['US']} for the US and {region_counts['UK']} for the UK."
+            + next_release_text + provider_text
+        )
+    else:
+        summary_text = (
+            f"No confirmed US or UK release dates are currently listed for {title}. "
+            "This page is kept available so release information can be added when dates are announced."
+            + provider_text
+        )
     summary_html = (
         '<section class="release-summary"><h2>Release schedule at a glance</h2>'
         f'<p>{esc(summary_text)}</p></section>'
@@ -245,10 +259,12 @@ def page_for(key, items, all_titles):
         ("Movies in theaters this week", "/movies-in-theaters-this-week"),
         ("Movie release calendar", "/movie-release-calendar"),
         ("Where to watch", "/where-to-watch"),
+        ("All movie release pages A–Z", "/movie-release-dates"),
     ] if media_type == "movie" else [
         ("Upcoming TV series", "/upcoming-tv-series"),
         ("Movie and TV release calendar", "/movie-release-calendar"),
         ("Where to watch", "/where-to-watch"),
+        ("All TV series release pages A–Z", "/tv-series-release-dates"),
     ]
     guides_html = '<section class="related"><h2>Explore release guides</h2><ul>' + "".join(
         f'<li><a href="{esc(route)}">{esc(name)}</a></li>' for name, route in guide_links
@@ -256,7 +272,7 @@ def page_for(key, items, all_titles):
 
     rows = []
     for region in ("US", "UK"):
-        regional = [x for x in unique if x.get("_region") == region]
+        regional = [x for x in unique if x.get("_region") == region and x.get("date") and x.get("type") != "TBA"]
         if not regional:
             continue
         rows.append(f'<section class="region"><h2>{region} release dates</h2><ul>')
@@ -353,6 +369,126 @@ def page_for(key, items, all_titles):
 </main></body></html>
 """
 
+def directory_page(media_type, grouped):
+    """Build a crawlable A–Z index of generated title pages."""
+    entries = []
+    for key, items in grouped.items():
+        if not key.startswith(media_type + ":"):
+            continue
+        primary = max(items, key=lambda x: (len((x.get("overview") or "")), float(x.get("popularity") or 0)))
+        localized = (primary.get("localized") or {}).get("en") or {}
+        title = str(localized.get("title") or primary.get("title") or "Untitled")
+        tmdb_id = key.split(":", 1)[1]
+        route = f"/{media_type}/{slugify(title)}-{tmdb_id}"
+        dated = sorted((x for x in items if x.get("date") and x.get("type") != "TBA"), key=lambda x: x["date"])
+        upcoming = [x for x in dated if x["date"] >= TODAY.isoformat()]
+        display_date = upcoming[0] if upcoming else (dated[-1] if dated else None)
+        date_text = ""
+        if display_date:
+            qualifier = "Next listed date" if upcoming else "Most recent listed date"
+            date_text = f'<span class="date-note">{qualifier}: {esc(display_date["date"])} ({esc(display_date.get("_region") or "regional")})</span>'
+        else:
+            date_text = '<span class="date-note">Release date not confirmed</span>'
+        entries.append((title, route, date_text))
+
+    entries.sort(key=lambda item: item[0].casefold())
+    label = "Movie" if media_type == "movie" else "TV series"
+    plural = "movies" if media_type == "movie" else "TV series"
+    route = "/movie-release-dates" if media_type == "movie" else "/tv-series-release-dates"
+    heading = f"{label} release dates A–Z"
+    description = (
+        f"Browse {len(entries)} individual {plural} pages with available US and UK release information, "
+        "including confirmed dates and availability details when announced."
+    )
+    groups = {}
+    for entry in entries:
+        letter = entry[0][0].upper() if entry[0] and entry[0][0].isalpha() else "#"
+        groups.setdefault(letter, []).append(entry)
+
+    sections = []
+    for letter, group in sorted(groups.items()):
+        list_items = "".join(
+            f'<li><a href="{esc(item_route)}">{esc(title)}</a>{date_note}</li>'
+            for title, item_route, date_note in group
+        )
+        sections.append(f'<section><h2 id="letter-{esc(letter.lower())}">{esc(letter)}</h2><ul>{list_items}</ul></section>')
+
+    schema = {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": heading,
+        "description": description,
+        "url": BASE + route,
+        "mainEntity": {
+            "@type": "ItemList",
+            "numberOfItems": len(entries),
+            "itemListElement": [
+                {"@type": "ListItem", "position": i + 1, "name": title, "url": BASE + item_route}
+                for i, (title, item_route, _) in enumerate(entries)
+            ],
+        },
+    }
+    schema_json = json.dumps(schema, ensure_ascii=False).replace("</", "<\\/")
+    style = (
+        "body{margin:0;background:#09090b;color:#e4e4e7;font:16px/1.65 system-ui,-apple-system,Segoe UI,sans-serif}"
+        "main{max-width:980px;margin:0 auto;padding:28px 20px 60px}a{color:#7dd3fc}"
+        "h1{font-size:clamp(28px,5vw,44px);line-height:1.12}h2{font-size:22px;margin:24px 0 8px}"
+        "p{color:#d4d4d8;max-width:760px}ul{list-style:none;padding:0;margin:0}"
+        "li{padding:9px 0;border-bottom:1px solid #27272a}li a{font-weight:650}"
+        ".date-note{display:block;color:#a1a1aa;font-size:13px}"
+        ".letters{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 28px}"
+        ".letters a{padding:3px 8px;border:1px solid #3f3f46;border-radius:6px;text-decoration:none}"
+    )
+    letters = "".join(
+        f'<a href="#letter-{esc(letter.lower())}">{esc(letter)}</a>'
+        for letter in sorted(groups)
+    )
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{esc(heading)} | ReleasesTracker</title>
+<meta name="description" content="{esc(trim_words(description, 155))}">
+<link rel="canonical" href="{esc(BASE + route)}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{esc(heading)} | ReleasesTracker">
+<meta property="og:description" content="{esc(trim_words(description, 155))}">
+<meta property="og:url" content="{esc(BASE + route)}">
+<script type="application/ld+json">{schema_json}</script>
+<style>{style}</style>
+</head>
+<body><main>
+<nav aria-label="Breadcrumb"><a href="/">Home</a> / {esc(heading)}</nav>
+<h1>{esc(heading)}</h1>
+<p>{esc(description)} Dates can change; an unannounced date is shown as unconfirmed rather than estimated.</p>
+<nav class="letters" aria-label="Jump to letter">{letters}</nav>
+{"".join(sections)}
+<p><a href="{"/upcoming-movies" if media_type == "movie" else "/upcoming-tv-series"}">Back to {esc("upcoming movies" if media_type == "movie" else "upcoming TV series")}</a></p>
+</main></body></html>"""
+
+
+def add_directory_links(path, media_type):
+    """Add a stable crawl path from the main guide to its full title index."""
+    if not path.is_file():
+        return
+    marker = "<!-- RELEASESTRACKER_TITLE_DIRECTORY_LINKS -->"
+    href = "/movie-release-dates" if media_type == "movie" else "/tv-series-release-dates"
+    label = "Browse all movie release pages A–Z" if media_type == "movie" else "Browse all TV series release pages A–Z"
+    block = (
+        marker
+        + f'<footer aria-label="Title archive" style="max-width:980px;margin:28px auto;padding:16px 20px;border-top:1px solid #3f3f46">'
+        + f'<p><a href="{href}">{label}</a></p></footer>'
+    )
+    content = path.read_text(encoding="utf-8")
+    content = re.sub(re.escape(marker) + r'.*?</footer>', "", content, flags=re.DOTALL)
+    if "</body>" in content:
+        content = content.replace("</body>", block + "</body>", 1)
+    else:
+        content += block
+    path.write_text(content, encoding="utf-8")
+
+
 def main():
     archive_path = ROOT / "title_archive.json"
     source_path = archive_path if archive_path.exists() else ROOT / "releases.json"
@@ -361,25 +497,28 @@ def main():
     for region in ("US", "UK"):
         for raw in data.get(region, []):
             raw_date = raw.get("date") or ""
+            title_id = str(raw.get("tmdb_id") or "")
+            metadata_only = raw.get("type") == "TBA" and title_id in GSC_404_METADATA_ONLY_IDS
             try:
-                release_date = date.fromisoformat(raw_date)
+                release_date = date.fromisoformat(raw_date) if raw_date else None
             except ValueError:
                 continue
-            if release_date > WINDOW_END:
+            if release_date and release_date > WINDOW_END:
                 continue
-            if raw.get("type") == "TBA" or raw.get("media_type") not in ("movie", "tv"):
+            if raw.get("type") == "TBA" and not metadata_only:
                 continue
-            title_id = str(raw.get("tmdb_id") or "")
+            if raw.get("media_type") not in ("movie", "tv"):
+                continue
             recover_gsc_404 = title_id in GSC_404_RECOVERY_TITLE_IDS
             if not title_id or not raw.get("poster"):
                 continue
-            if len((raw.get("overview") or "").strip()) < 100 and not recover_gsc_404:
+            if len((raw.get("overview") or "").strip()) < 100 and not (recover_gsc_404 or metadata_only):
                 continue
             popularity = float(raw.get("popularity") or 0)
             if popularity < 1:
                 continue
             genres = {str(g).lower() for g in (raw.get("genres") or [])}
-            if raw.get("media_type") == "tv" and genres.intersection({"reality", "talk", "news"}) and not recover_gsc_404:
+            if raw.get("media_type") == "tv" and genres.intersection({"reality", "talk", "news"}) and not (recover_gsc_404 or metadata_only):
                 continue
             item = dict(raw)
             item["_region"] = region
@@ -426,6 +565,17 @@ def main():
             if canonical_match and canonical_match.group(1).startswith(BASE + "/"):
                 if canonical_match.group(1) not in urls:
                     urls.append(canonical_match.group(1))
+
+    # Create permanent, crawlable A–Z indexes so every generated title page
+    # has a direct internal link from a main guide, not only from the sitemap.
+    movie_index = ROOT / "movie-release-dates.html"
+    tv_index = ROOT / "tv-series-release-dates.html"
+    movie_index.write_text(directory_page("movie", grouped), encoding="utf-8")
+    tv_index.write_text(directory_page("tv", grouped), encoding="utf-8")
+    urls.extend([BASE + "/movie-release-dates", BASE + "/tv-series-release-dates"])
+    add_directory_links(ROOT / "upcoming-movies.html", "movie")
+    add_directory_links(ROOT / "upcoming-tv-series.html", "tv")
+    add_directory_links(ROOT / "movie-release-calendar.html", "movie")
 
     manifest_path = ROOT / ".generated-title-pages.txt"
     if manifest_path.exists():

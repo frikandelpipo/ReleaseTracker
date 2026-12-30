@@ -95,6 +95,32 @@ jobs:
           print("Archive retention and snapshot timestamp tests passed.")
           PY
 
+      - name: Test selected TBA metadata archive retention
+        run: |
+          python - <<'PY'
+          import json
+          import subprocess
+          import sys
+          import tempfile
+          from pathlib import Path
+
+          script = Path("scripts/update_title_archive.py").resolve()
+          with tempfile.TemporaryDirectory() as temp:
+              root = Path(temp)
+              tba = {"tmdb_id": 2912, "media_type": "tv", "date": "", "type": "TBA",
+                     "title": "Jeopardy!", "overview": "Quiz show overview", "poster": "poster"}
+              unrelated = {"tmdb_id": 999999, "media_type": "tv", "date": "", "type": "TBA",
+                           "title": "Unlisted Show"}
+              (root / "releases.json").write_text(
+                  json.dumps({"US": [tba, unrelated], "UK": []}), encoding="utf-8"
+              )
+              subprocess.run([sys.executable, str(script)], cwd=root, check=True)
+              saved = json.loads((root / "title_archive.json").read_text(encoding="utf-8"))
+              assert [item["tmdb_id"] for item in saved["US"]] == [2912]
+              assert saved["US"][0]["date"] == "", "Metadata-only records must not invent dates"
+          print("Selected TBA metadata archive test passed.")
+          PY
+
       - name: Test historical page generation and sitemap retention
         run: |
           python - <<'PY'
@@ -113,6 +139,9 @@ jobs:
               shutil.copy2(script, root / "scripts/generate_title_pages.py")
               (root / "movie").mkdir()
               (root / "tv").mkdir()
+              (root / "upcoming-movies.html").write_text("<html><body>Movies</body></html>", encoding="utf-8")
+              (root / "upcoming-tv-series.html").write_text("<html><body>TV</body></html>", encoding="utf-8")
+              (root / "movie-release-calendar.html").write_text("<html><body>Calendar</body></html>", encoding="utf-8")
               (root / "sitemap.xml").write_text(
                   '<?xml version="1.0" encoding="UTF-8"?>'
                   '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
@@ -184,6 +213,9 @@ jobs:
               shutil.copy2(script, root / "scripts/generate_title_pages.py")
               (root / "movie").mkdir()
               (root / "tv").mkdir()
+              (root / "upcoming-movies.html").write_text("<html><body>Movies</body></html>", encoding="utf-8")
+              (root / "upcoming-tv-series.html").write_text("<html><body>TV</body></html>", encoding="utf-8")
+              (root / "movie-release-calendar.html").write_text("<html><body>Calendar</body></html>", encoding="utf-8")
               (root / "sitemap.xml").write_text(
                   '<?xml version="1.0" encoding="UTF-8"?>'
                   '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
@@ -217,10 +249,23 @@ jobs:
                   record(1300926, "movie", "The Angry Birds Movie 3",
                          "The birds and pigs return for another animated adventure.",
                          ["Animation", "Comedy"], "2026-12-23"),
+                  record(2912, "tv", "Jeopardy!",
+                         "A quiz show where contestants respond to general knowledge clues.",
+                         ["Reality", "Family"], ""),
+                  record(107113, "tv", "Only Murders in the Building",
+                         "Three strangers share an obsession with true crime and become involved in a mystery.",
+                         ["Comedy", "Mystery", "Crime"], ""),
+                  record(31991, "tv", "WWE NXT",
+                         "Wrestlers compete in events that culminate in wrestling matches.",
+                         ["Action & Adventure", "Drama", "Reality"], ""),
                   record(999999, "tv", "Unlisted Reality Show",
                          "A sufficiently detailed synopsis for a reality show that is not on the recovery allowlist.",
                          ["Reality"], "2027-01-05"),
               ]
+              for item in records:
+                  if str(item["tmdb_id"]) in {"2912", "107113", "31991"}:
+                      item["type"] = "TBA"
+                      item["platform"] = "Release date not announced"
               (root / "title_archive.json").write_text(
                   json.dumps({"US": records, "UK": []}), encoding="utf-8"
               )
@@ -234,12 +279,26 @@ jobs:
                   root / "tv/running-man-33238.html",
                   root / "tv/raw-4656.html",
                   root / "movie/the-angry-birds-movie-3-1300926.html",
+                  root / "tv/jeopardy-2912.html",
+                  root / "tv/only-murders-in-the-building-107113.html",
+                  root / "tv/wwe-nxt-31991.html",
               ]
               for page in expected:
                   assert page.is_file(), f"Expected recovery page was not generated: {page.name}"
               assert not (root / "tv/unlisted-reality-show-999999.html").exists(), (
                   "The targeted exception must not allow unrelated reality titles"
               )
+              for slug in ["jeopardy-2912", "only-murders-in-the-building-107113", "wwe-nxt-31991"]:
+                  page_content = (root / f"tv/{slug}.html").read_text(encoding="utf-8")
+                  assert "No confirmed US or UK release dates are currently listed" in page_content
+                  assert "<time " not in page_content, "Metadata-only pages must not show a fabricated release date"
+              movie_index = (root / "movie-release-dates.html").read_text(encoding="utf-8")
+              tv_index = (root / "tv-series-release-dates.html").read_text(encoding="utf-8")
+              assert "/movie/the-angry-birds-movie-3-1300926" in movie_index
+              assert "/tv/jeopardy-2912" in tv_index
+              assert "/movie-release-dates" in (root / "upcoming-movies.html").read_text(encoding="utf-8")
+              assert "/tv-series-release-dates" in (root / "upcoming-tv-series.html").read_text(encoding="utf-8")
+              assert "/movie-release-dates" in (root / "movie-release-calendar.html").read_text(encoding="utf-8")
 
               sitemap = ET.parse(root / "sitemap.xml").getroot()
               locs = [node.text for node in sitemap.findall(".//{*}loc")]
@@ -247,6 +306,11 @@ jobs:
                   "https://releasestracker.com/tv/running-man-33238",
                   "https://releasestracker.com/tv/raw-4656",
                   "https://releasestracker.com/movie/the-angry-birds-movie-3-1300926",
+                  "https://releasestracker.com/tv/jeopardy-2912",
+                  "https://releasestracker.com/tv/only-murders-in-the-building-107113",
+                  "https://releasestracker.com/tv/wwe-nxt-31991",
+                  "https://releasestracker.com/movie-release-dates",
+                  "https://releasestracker.com/tv-series-release-dates",
               ]:
                   assert canonical in locs, f"Recovered canonical missing from sitemap: {canonical}"
 
