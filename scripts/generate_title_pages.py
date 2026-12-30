@@ -134,7 +134,10 @@ def page_for(key, items, all_titles):
 
     # Add a page-specific overview using the release records shown below.
     region_counts = {
-        region: sum(1 for item in items if item.get("_region") == region)
+        region: sum(
+            1 for item in items
+            if item.get("_region") == region and item.get("date") and item.get("type") != "TBA"
+        )
         for region in ("US", "UK")
     }
     dated_items = sorted(
