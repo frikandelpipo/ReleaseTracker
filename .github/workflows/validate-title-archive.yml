@@ -2,12 +2,14 @@ name: Validate permanent title archive
 
 on:
   pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
     branches:
       - main
     paths:
       - "scripts/update_title_archive.py"
       - "scripts/generate_title_pages.py"
       - ".github/workflows/update-releases.yml"
+      - ".github/workflows/validate-title-archive.yml"
 
 permissions:
   contents: read
