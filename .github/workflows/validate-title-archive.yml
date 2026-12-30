@@ -165,3 +165,90 @@ jobs:
 
           print("Historical page generation and sitemap retention tests passed.")
           PY
+
+      - name: Test targeted recovery of valuable GSC 404 pages
+        run: |
+          python - <<'PY'
+          import json
+          import shutil
+          import subprocess
+          import sys
+          import tempfile
+          from pathlib import Path
+          import xml.etree.ElementTree as ET
+
+          script = Path("scripts/generate_title_pages.py").resolve()
+          with tempfile.TemporaryDirectory() as temp:
+              root = Path(temp)
+              (root / "scripts").mkdir()
+              shutil.copy2(script, root / "scripts/generate_title_pages.py")
+              (root / "movie").mkdir()
+              (root / "tv").mkdir()
+              (root / "sitemap.xml").write_text(
+                  '<?xml version="1.0" encoding="UTF-8"?>'
+                  '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+                  '<url><loc>https://releasestracker.com/</loc></url></urlset>',
+                  encoding="utf-8"
+              )
+
+              def record(tmdb_id, media_type, title, overview, genres, release_date):
+                  return {
+                      "tmdb_id": tmdb_id,
+                      "media_type": media_type,
+                      "date": release_date,
+                      "type": "TV" if media_type == "tv" else "CINEMA",
+                      "platform": "Example platform",
+                      "title": title,
+                      "overview": overview,
+                      "poster": "https://image.tmdb.org/t/p/w500/test.jpg",
+                      "popularity": 50,
+                      "genres": genres,
+                      "watch_providers": {"flatrate": [], "free": [], "rent": [], "buy": []},
+                      "_archive_last_checked": "2026-12-30"
+                  }
+
+              records = [
+                  record(33238, "tv", "Running Man",
+                         "A long-running variety competition follows celebrity guests through a series of energetic games and challenges.",
+                         ["Reality", "Comedy"], "2027-01-03"),
+                  record(4656, "tv", "Raw",
+                         "Weekly professional wrestling action.",
+                         ["Reality"], "2027-01-04"),
+                  record(1300926, "movie", "The Angry Birds Movie 3",
+                         "The birds and pigs return for another animated adventure.",
+                         ["Animation", "Comedy"], "2026-12-23"),
+                  record(999999, "tv", "Unlisted Reality Show",
+                         "A sufficiently detailed synopsis for a reality show that is not on the recovery allowlist.",
+                         ["Reality"], "2027-01-05"),
+              ]
+              (root / "title_archive.json").write_text(
+                  json.dumps({"US": records, "UK": []}), encoding="utf-8"
+              )
+
+              subprocess.run(
+                  [sys.executable, "scripts/generate_title_pages.py"],
+                  cwd=root, check=True
+              )
+
+              expected = [
+                  root / "tv/running-man-33238.html",
+                  root / "tv/raw-4656.html",
+                  root / "movie/the-angry-birds-movie-3-1300926.html",
+              ]
+              for page in expected:
+                  assert page.is_file(), f"Expected recovery page was not generated: {page.name}"
+              assert not (root / "tv/unlisted-reality-show-999999.html").exists(), (
+                  "The targeted exception must not allow unrelated reality titles"
+              )
+
+              sitemap = ET.parse(root / "sitemap.xml").getroot()
+              locs = [node.text for node in sitemap.findall(".//{*}loc")]
+              for canonical in [
+                  "https://releasestracker.com/tv/running-man-33238",
+                  "https://releasestracker.com/tv/raw-4656",
+                  "https://releasestracker.com/movie/the-angry-birds-movie-3-1300926",
+              ]:
+                  assert canonical in locs, f"Recovered canonical missing from sitemap: {canonical}"
+
+          print("Targeted GSC 404 recovery tests passed.")
+          PY
