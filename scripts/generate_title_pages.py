@@ -144,7 +144,7 @@ def page_for(key, items, all_titles):
         if str(provider.get("provider_name") or "").strip()
     })
     provider_text = (
-        " Listed viewing services include " + ", ".join(provider_names[:6]) + "."
+        " Last recorded viewing services include " + ", ".join(provider_names[:6]) + ". Check the release entries below for the date of each availability data snapshot."
         if provider_names else
         " Streaming and rental availability has not been listed in the current release data."
     )
@@ -251,10 +251,13 @@ def page_for(key, items, all_titles):
             provider_html = ""
             groups = provider_groups(item)
             if groups:
-                provider_html = '<div class="providers">' + " · ".join(
-                    f'<span><b>{esc(label)}</b>: {esc(", ".join(names[:4]))}</span>'
-                    for label, names in groups
-                ) + "</div>"
+                provider_html = (
+                    f'<div class="providers"><strong>Availability data snapshot from: {esc(item.get("_archive_last_checked") or "date unknown")}</strong><br>'
+                    + " · ".join(
+                        f'<span><b>{esc(label)}</b>: {esc(", ".join(names[:4]))}</span>'
+                        for label, names in groups
+                    ) + "</div>"
+                )
             platform_html = f'<span class="platform">{platform}</span>' if platform else ""
             rows.append(
                 f'<li><time datetime="{date_text}">{date_text}</time>'
@@ -335,7 +338,9 @@ def page_for(key, items, all_titles):
 """
 
 def main():
-    data = json.loads((ROOT / "releases.json").read_text(encoding="utf-8"))
+    archive_path = ROOT / "title_archive.json"
+    source_path = archive_path if archive_path.exists() else ROOT / "releases.json"
+    data = json.loads(source_path.read_text(encoding="utf-8"))
     grouped = {}
     for region in ("US", "UK"):
         for raw in data.get(region, []):
@@ -344,7 +349,7 @@ def main():
                 release_date = date.fromisoformat(raw_date)
             except ValueError:
                 continue
-            if release_date < TODAY - timedelta(days=365) or release_date > WINDOW_END:
+            if release_date > WINDOW_END:
                 continue
             if raw.get("type") == "TBA" or raw.get("media_type") not in ("movie", "tv"):
                 continue
@@ -388,7 +393,27 @@ def main():
         generated.add(path.resolve())
         urls.append(BASE + route)
 
+    # Re-adopt older generated detail pages that are still present in the
+    # repository but were previously dropped from the manifest or sitemap.
+    for media_dir in (ROOT / "movie", ROOT / "tv"):
+        if not media_dir.is_dir():
+            continue
+        for old_path in media_dir.glob("*.html"):
+            old_content = old_path.read_text(encoding="utf-8")
+            if MARKER not in old_content:
+                continue
+            canonical_match = re.search(r'<link rel="canonical" href="([^"]+)"', old_content)
+            if canonical_match and canonical_match.group(1).startswith(BASE + "/"):
+                generated.add(old_path.resolve())
+                if canonical_match.group(1) not in urls:
+                    urls.append(canonical_match.group(1))
+
     manifest_path = ROOT / ".generated-title-pages.txt"
+    if manifest_path.exists():
+        for line in manifest_path.read_text(encoding="utf-8").splitlines():
+            old_path = ROOT / line.strip()
+            if old_path.is_file() and MARKER in old_path.read_text(encoding="utf-8"):
+                generated.add(old_path.resolve())
     manifest_path.write_text(
         "\n".join(sorted(str(path.relative_to(Path.cwd())) for path in generated)) + "\n",
         encoding="utf-8",
@@ -409,8 +434,10 @@ def main():
         existing_url = loc_node.text
         parsed = urlparse(existing_url)
         if parsed.path.startswith(("/movie/", "/tv/")) and existing_url not in current_title_urls:
-            root.remove(node)
-            continue
+            old_page = ROOT / (parsed.path.lstrip("/") + ".html")
+            if not old_page.is_file() or MARKER not in old_page.read_text(encoding="utf-8"):
+                root.remove(node)
+                continue
         existing_nodes[existing_url] = node
     for url in sorted(urls):
         if url in existing_nodes:
