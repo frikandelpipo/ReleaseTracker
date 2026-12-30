@@ -125,6 +125,7 @@ movie/steps-1595124.html
 movie/street-fighter-1153576.html
 movie/tenzing-1288069.html
 movie/the-12-dates-of-christmas-1600653.html
+movie/the-angry-birds-movie-3-1300926.html
 movie/the-beekeeper-2-1440769.html
 movie/the-cat-in-the-hat-1117898.html
 movie/the-champs-1620662.html
@@ -177,8 +178,10 @@ tv/a-record-of-a-mortal-s-journey-to-immortality-106449.html
 tv/a-will-eternal-107371.html
 tv/aibou-tokyo-detective-duo-40663.html
 tv/all-elite-wrestling-dynamite-91555.html
+tv/amazing-saturday-78648.html
 tv/american-dad-1433.html
 tv/avatar-seven-havens-284833.html
+tv/beast-games-249522.html
 tv/blue-eye-samurai-225180.html
 tv/bob-s-burgers-32726.html
 tv/bridgerton-91239.html
@@ -199,6 +202,9 @@ tv/ginny-georgia-117581.html
 tv/great-performances-10029.html
 tv/grey-s-anatomy-1416.html
 tv/harry-potter-224377.html
+tv/hello-saturday-154770.html
+tv/home-alone-65282.html
+tv/how-do-you-play-91121.html
 tv/invincible-95557.html
 tv/it-s-florida-man-273801.html
 tv/jojo-s-bizarre-adventure-45790.html
@@ -207,8 +213,10 @@ tv/law-order-549.html
 tv/law-order-special-victims-unit-2734.html
 tv/mayday-90.html
 tv/mayor-of-kingstown-97951.html
+tv/men-on-a-mission-70672.html
 tv/miraculous-tales-of-ladybug-cat-noir-65334.html
 tv/monogatari-46195.html
+tv/mtv-roadies-8426.html
 tv/nature-14951.html
 tv/ncis-4614.html
 tv/nova-3562.html
@@ -216,7 +224,9 @@ tv/off-campus-273240.html
 tv/paradise-245927.html
 tv/perfect-world-124003.html
 tv/presumed-innocent-156933.html
+tv/raw-4656.html
 tv/renegade-immortal-223911.html
+tv/running-man-33238.html
 tv/scene-of-the-crime-3034.html
 tv/soko-leipzig-19758.html
 tv/soul-land-2-the-peerless-tang-clan-228429.html
@@ -225,6 +235,7 @@ tv/swallowed-star-101172.html
 tv/the-apothecary-diaries-220542.html
 tv/the-legend-of-vox-machina-135934.html
 tv/the-lincoln-lawyer-116799.html
+tv/the-manager-80736.html
 tv/the-morning-show-90282.html
 tv/the-oscars-27023.html
 tv/the-pitt-250307.html

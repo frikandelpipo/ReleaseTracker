@@ -27612,7 +27612,7 @@
         "Comedy"
       ],
       "rating": 7.13,
-      "popularity": 212.0203,
+      "popularity": 204.5061,
       "overview": "Male celebs play make-believe as high schoolers, welcoming star transfer students every week and engaging in battles of witty humor and slapstick.",
       "localized": {
         "en": {
@@ -36856,7 +36856,7 @@
         "Comedy"
       ],
       "rating": 7.028,
-      "popularity": 189.0747,
+      "popularity": 172.3578,
       "overview": "The series focuses on an eccentric motley crew that is the Smith family and their three housemates: Father, husband, and breadwinner Stan Smith; his better half housewife, Francine Smith; their college-aged daughter, Hayley Smith; and their high-school-aged son, Steve Smith. Outside of the Smith family, there are three additional main characters, including Hayley's boyfriend turned husband, Jeff Fischer; the family's man-in-a-goldfish-body pet, Klaus; and most notably the family's zany alien, Roger, who is \"full of masquerades, brazenness, and shocking antics.\"",
       "localized": {
         "en": {
@@ -40209,7 +40209,7 @@
         "Documentary"
       ],
       "rating": 9.0,
-      "popularity": 211.0385,
+      "popularity": 319.7471,
       "overview": "",
       "localized": {
         "en": {
@@ -40400,7 +40400,7 @@
         "Mystery"
       ],
       "rating": 8.296,
-      "popularity": 224.718,
+      "popularity": 216.1501,
       "overview": "An elite team of FBI profilers analyze the country's most twisted criminal minds, anticipating their next moves before they strike again. The Behavioral Analysis Unit's most experienced agent is David Rossi, a founding member of the BAU who returns to help the team solve new cases.",
       "localized": {
         "en": {
@@ -41001,8 +41001,8 @@
         "Drama",
         "Sci-Fi & Fantasy"
       ],
-      "rating": 8.48,
-      "popularity": 201.5407,
+      "rating": 8.479,
+      "popularity": 215.3722,
       "overview": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
       "localized": {
         "en": {
@@ -42033,7 +42033,7 @@
         "Mystery"
       ],
       "rating": 7.425,
-      "popularity": 189.2313,
+      "popularity": 217.8365,
       "overview": "The peacefulness of the Midsomer community is shattered by violent crimes, suspects are placed under suspicion, and it is up to a veteran DCI and his young sergeant to calmly and diligently eliminate the innocent and ruthlessly pursue the guilty. ",
       "localized": {
         "en": {
@@ -42579,8 +42579,8 @@
         "Mystery",
         "Crime"
       ],
-      "rating": 8.4,
-      "popularity": 221.011,
+      "rating": 8.388,
+      "popularity": 256.1513,
       "overview": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
       "localized": {
         "en": {
@@ -44432,132 +44432,6 @@
           }
         ],
         "free": []
-      }
-    },
-    {
-      "tmdb_id": 100575,
-      "media_type": "tv",
-      "date": "",
-      "title": "Tyler Perry's Ruthless",
-      "type": "TBA",
-      "tba_category": "TV Series",
-      "platform": "Release date not announced",
-      "genres": [
-        "Drama"
-      ],
-      "rating": 8.4,
-      "popularity": 12.184,
-      "overview": "A spinoff of \"The Oval,\" follows Ruth Truesdale as she's forced to play nice with a scandalous religious cult of powerful sex crazed fanatics in the hopes of freeing herself and her daughter.",
-      "localized": {
-        "en": {
-          "title": "Tyler Perry's Ruthless",
-          "overview": "A spinoff of \"The Oval,\" follows Ruth Truesdale as she's forced to play nice with a scandalous religious cult of powerful sex crazed fanatics in the hopes of freeing herself and her daughter.",
-          "genres": [
-            "Drama"
-          ]
-        },
-        "nl": {
-          "title": "Tyler Perry's Ruthless",
-          "overview": "Een spin-off van 'The Oval' volgt Ruth Truesdale terwijl ze gedwongen wordt aardig te zijn tegen een religieuze sekte van machtige seks gekke fanatici in de hoop zichzelf en haar dochter te bevrijden.",
-          "genres": [
-            "Drama"
-          ]
-        },
-        "de": {
-          "title": "Tyler Perry's Ruthless",
-          "overview": "\"Tyler Perry's Ruthless\" ist die fesselnde Geschichte einer jungen Frau, die in die Fänge einer Sekte mächtiger, sexbesessener Fanatiker gerät und nun deren Spiel mitspielen muss, während sie einen Weg sucht, sich und ihre kleine Tochter zu retten.",
-          "genres": [
-            "Drama"
-          ]
-        },
-        "es": {
-          "title": "Tyler Perry's Ruthless",
-          "overview": "A spinoff of \"The Oval,\" follows Ruth Truesdale as she's forced to play nice with a scandalous religious cult of powerful sex crazed fanatics in the hopes of freeing herself and her daughter.",
-          "genres": [
-            "Drama"
-          ]
-        },
-        "fr": {
-          "title": "Tyler Perry's Ruthless",
-          "overview": "Un spin-off de \"The Oval\", suit Ruth Truesdale alors qu'elle est forcée de jouer gentiment avec un culte religieux scandaleux de puissants fanatiques fous de sexe dans l'espoir de se libérer elle-même et sa fille.",
-          "genres": [
-            "Drame"
-          ]
-        }
-      },
-      "poster": "https://image.tmdb.org/t/p/w342/c2sBZga1A6cQnKfsDjSXddhmkad.jpg",
-      "trailer_key": "qQcL-Xj87tw",
-      "watch_providers": {
-        "watch_url": "https://www.themoviedb.org/tv/100575-tyler-perry-s-ruthless/watch?locale=US",
-        "flatrate": [
-          {
-            "provider_id": 2303,
-            "provider_name": "Paramount Plus Premium",
-            "logo_path": "/g4Y6n2mUMQbkhEVvZwMKBLLRRTU.png",
-            "display_priority": 21,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 2616,
-            "provider_name": "Paramount Plus Essential",
-            "logo_path": "/uNV1s3S8ygxzuj7H2VJas8ioeXV.png",
-            "display_priority": 22,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 1853,
-            "provider_name": "Paramount Plus Apple TV channel",
-            "logo_path": "/ds6NPHOgyb4YUg3CNxvjlVMlzhk.png",
-            "display_priority": 30,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 582,
-            "provider_name": "Paramount+ Amazon Channel",
-            "logo_path": "/lWi7AEUEPDkLKcUatGUPRGCZlv3.png",
-            "display_priority": 33,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 633,
-            "provider_name": "Paramount+ Roku Premium Channel",
-            "logo_path": "/bpsMryhgMJJ4OZuLoPc3jEKZvte.png",
-            "display_priority": 68,
-            "affiliate_url": null
-          }
-        ],
-        "rent": [],
-        "buy": [],
-        "free": [
-          {
-            "provider_id": 9,
-            "provider_name": "Amazon Prime Video",
-            "logo_path": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
-            "display_priority": 8,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 2303,
-            "provider_name": "Paramount Plus Premium",
-            "logo_path": "/g4Y6n2mUMQbkhEVvZwMKBLLRRTU.png",
-            "display_priority": 21,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 2616,
-            "provider_name": "Paramount Plus Essential",
-            "logo_path": "/uNV1s3S8ygxzuj7H2VJas8ioeXV.png",
-            "display_priority": 22,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 1853,
-            "provider_name": "Paramount Plus Apple TV channel",
-            "logo_path": "/ds6NPHOgyb4YUg3CNxvjlVMlzhk.png",
-            "display_priority": 30,
-            "affiliate_url": null
-          }
-        ]
       }
     },
     {
@@ -56920,7 +56794,7 @@
         "Comedy"
       ],
       "rating": 7.13,
-      "popularity": 212.0203,
+      "popularity": 204.5061,
       "overview": "Male celebs play make-believe as high schoolers, welcoming star transfer students every week and engaging in battles of witty humor and slapstick.",
       "localized": {
         "en": {
@@ -62791,7 +62665,7 @@
         "Comedy"
       ],
       "rating": 7.028,
-      "popularity": 189.0747,
+      "popularity": 172.3578,
       "overview": "The series focuses on an eccentric motley crew that is the Smith family and their three housemates: Father, husband, and breadwinner Stan Smith; his better half housewife, Francine Smith; their college-aged daughter, Hayley Smith; and their high-school-aged son, Steve Smith. Outside of the Smith family, there are three additional main characters, including Hayley's boyfriend turned husband, Jeff Fischer; the family's man-in-a-goldfish-body pet, Klaus; and most notably the family's zany alien, Roger, who is \"full of masquerades, brazenness, and shocking antics.\"",
       "localized": {
         "en": {
@@ -65752,7 +65626,7 @@
         "Documentary"
       ],
       "rating": 9.0,
-      "popularity": 211.0385,
+      "popularity": 319.7471,
       "overview": "",
       "localized": {
         "en": {
@@ -65943,7 +65817,7 @@
         "Mystery"
       ],
       "rating": 8.296,
-      "popularity": 224.718,
+      "popularity": 216.1501,
       "overview": "An elite team of FBI profilers analyze the country's most twisted criminal minds, anticipating their next moves before they strike again. The Behavioral Analysis Unit's most experienced agent is David Rossi, a founding member of the BAU who returns to help the team solve new cases.",
       "localized": {
         "en": {
@@ -66524,8 +66398,8 @@
         "Drama",
         "Sci-Fi & Fantasy"
       ],
-      "rating": 8.48,
-      "popularity": 201.5407,
+      "rating": 8.479,
+      "popularity": 215.3722,
       "overview": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
       "localized": {
         "en": {
@@ -67457,7 +67331,7 @@
         "Mystery"
       ],
       "rating": 7.425,
-      "popularity": 189.2313,
+      "popularity": 217.8365,
       "overview": "The peacefulness of the Midsomer community is shattered by violent crimes, suspects are placed under suspicion, and it is up to a veteran DCI and his young sergeant to calmly and diligently eliminate the innocent and ruthlessly pursue the guilty. ",
       "localized": {
         "en": {
@@ -67918,8 +67792,8 @@
         "Mystery",
         "Crime"
       ],
-      "rating": 8.4,
-      "popularity": 221.011,
+      "rating": 8.388,
+      "popularity": 256.1513,
       "overview": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
       "localized": {
         "en": {
@@ -69845,103 +69719,6 @@
             "affiliate_url": null
           }
         ],
-        "free": []
-      }
-    },
-    {
-      "tmdb_id": 100575,
-      "media_type": "tv",
-      "date": "",
-      "title": "Tyler Perry's Ruthless",
-      "type": "TBA",
-      "tba_category": "TV Series",
-      "platform": "Release date not announced",
-      "genres": [
-        "Drama"
-      ],
-      "rating": 8.4,
-      "popularity": 12.184,
-      "overview": "A spinoff of \"The Oval,\" follows Ruth Truesdale as she's forced to play nice with a scandalous religious cult of powerful sex crazed fanatics in the hopes of freeing herself and her daughter.",
-      "localized": {
-        "en": {
-          "title": "Tyler Perry's Ruthless",
-          "overview": "A spinoff of \"The Oval,\" follows Ruth Truesdale as she's forced to play nice with a scandalous religious cult of powerful sex crazed fanatics in the hopes of freeing herself and her daughter.",
-          "genres": [
-            "Drama"
-          ]
-        },
-        "nl": {
-          "title": "Tyler Perry's Ruthless",
-          "overview": "Een spin-off van 'The Oval' volgt Ruth Truesdale terwijl ze gedwongen wordt aardig te zijn tegen een religieuze sekte van machtige seks gekke fanatici in de hoop zichzelf en haar dochter te bevrijden.",
-          "genres": [
-            "Drama"
-          ]
-        },
-        "de": {
-          "title": "Tyler Perry's Ruthless",
-          "overview": "\"Tyler Perry's Ruthless\" ist die fesselnde Geschichte einer jungen Frau, die in die Fänge einer Sekte mächtiger, sexbesessener Fanatiker gerät und nun deren Spiel mitspielen muss, während sie einen Weg sucht, sich und ihre kleine Tochter zu retten.",
-          "genres": [
-            "Drama"
-          ]
-        },
-        "es": {
-          "title": "Tyler Perry's Ruthless",
-          "overview": "A spinoff of \"The Oval,\" follows Ruth Truesdale as she's forced to play nice with a scandalous religious cult of powerful sex crazed fanatics in the hopes of freeing herself and her daughter.",
-          "genres": [
-            "Drama"
-          ]
-        },
-        "fr": {
-          "title": "Tyler Perry's Ruthless",
-          "overview": "Un spin-off de \"The Oval\", suit Ruth Truesdale alors qu'elle est forcée de jouer gentiment avec un culte religieux scandaleux de puissants fanatiques fous de sexe dans l'espoir de se libérer elle-même et sa fille.",
-          "genres": [
-            "Drame"
-          ]
-        }
-      },
-      "poster": "https://image.tmdb.org/t/p/w342/c2sBZga1A6cQnKfsDjSXddhmkad.jpg",
-      "trailer_key": "qQcL-Xj87tw",
-      "watch_providers": {
-        "watch_url": "https://www.themoviedb.org/tv/100575-tyler-perry-s-ruthless/watch?locale=GB",
-        "flatrate": [
-          {
-            "provider_id": 531,
-            "provider_name": "Paramount Plus",
-            "logo_path": "/vwr41qF1boRccLUnglH9c5tO12R.png",
-            "display_priority": 13,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 582,
-            "provider_name": "Paramount+ Amazon Channel",
-            "logo_path": "/lWi7AEUEPDkLKcUatGUPRGCZlv3.png",
-            "display_priority": 76,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 1853,
-            "provider_name": "Paramount Plus Apple TV channel",
-            "logo_path": "/ds6NPHOgyb4YUg3CNxvjlVMlzhk.png",
-            "display_priority": 88,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 2303,
-            "provider_name": "Paramount Plus Premium",
-            "logo_path": "/g4Y6n2mUMQbkhEVvZwMKBLLRRTU.png",
-            "display_priority": 120,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 2304,
-            "provider_name": "Paramount Plus Basic with Ads",
-            "logo_path": "/tPbQLJmnNVe4cPgDBO6lZk6kToL.png",
-            "display_priority": 121,
-            "affiliate_url": null
-          }
-        ],
-        "rent": [],
-        "buy": [],
         "free": []
       }
     },
