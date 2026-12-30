@@ -251,10 +251,13 @@ def page_for(key, items, all_titles):
             provider_html = ""
             groups = provider_groups(item)
             if groups:
-                provider_html = '<div class="providers">' + " · ".join(
-                    f'<span><b>{esc(label)}</b>: {esc(", ".join(names[:4]))}</span>'
-                    for label, names in groups
-                ) + "</div>"
+                provider_html = (
+                    f'<div class="providers"><strong>Availability snapshot last checked: {esc(item.get("_archive_last_checked") or "date unknown")}</strong><br>'
+                    + " · ".join(
+                        f'<span><b>{esc(label)}</b>: {esc(", ".join(names[:4]))}</span>'
+                        for label, names in groups
+                    ) + "</div>"
+                )
             platform_html = f'<span class="platform">{platform}</span>' if platform else ""
             rows.append(
                 f'<li><time datetime="{date_text}">{date_text}</time>'
@@ -335,7 +338,9 @@ def page_for(key, items, all_titles):
 """
 
 def main():
-    data = json.loads((ROOT / "releases.json").read_text(encoding="utf-8"))
+    archive_path = ROOT / "title_archive.json"
+    source_path = archive_path if archive_path.exists() else ROOT / "releases.json"
+    data = json.loads(source_path.read_text(encoding="utf-8"))
     grouped = {}
     for region in ("US", "UK"):
         for raw in data.get(region, []):
@@ -344,7 +349,7 @@ def main():
                 release_date = date.fromisoformat(raw_date)
             except ValueError:
                 continue
-            if release_date < TODAY - timedelta(days=365) or release_date > WINDOW_END:
+            if release_date > WINDOW_END:
                 continue
             if raw.get("type") == "TBA" or raw.get("media_type") not in ("movie", "tv"):
                 continue
@@ -389,6 +394,11 @@ def main():
         urls.append(BASE + route)
 
     manifest_path = ROOT / ".generated-title-pages.txt"
+    if manifest_path.exists():
+        for line in manifest_path.read_text(encoding="utf-8").splitlines():
+            old_path = ROOT / line.strip()
+            if old_path.is_file() and MARKER in old_path.read_text(encoding="utf-8"):
+                generated.add(old_path.resolve())
     manifest_path.write_text(
         "\n".join(sorted(str(path.relative_to(Path.cwd())) for path in generated)) + "\n",
         encoding="utf-8",
@@ -409,8 +419,10 @@ def main():
         existing_url = loc_node.text
         parsed = urlparse(existing_url)
         if parsed.path.startswith(("/movie/", "/tv/")) and existing_url not in current_title_urls:
-            root.remove(node)
-            continue
+            old_page = ROOT / (parsed.path.lstrip("/") + ".html")
+            if not old_page.is_file() or MARKER not in old_page.read_text(encoding="utf-8"):
+                root.remove(node)
+                continue
         existing_nodes[existing_url] = node
     for url in sorted(urls):
         if url in existing_nodes:
