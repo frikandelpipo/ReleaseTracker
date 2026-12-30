@@ -16,6 +16,22 @@ TODAY = date.today()
 WINDOW_END = TODAY + timedelta(days=180)
 BASE = "https://releasestracker.com"
 SITEMAP_NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
+# Restore a small set of popular titles found as 404s in Google Search Console.
+# These IDs have archived US/UK release records; the allowlist avoids opening
+# the reality-TV and short-overview filters for every low-value title.
+GSC_404_RECOVERY_TITLE_IDS = {
+    "33238",   # Running Man
+    "4656",    # Raw
+    "249522",  # Beast Games
+    "65282",   # Home Alone
+    "8426",    # MTV Roadies
+    "78648",   # Amazing Saturday
+    "154770",  # Hello Saturday
+    "91121",   # How Do You Play?
+    "70672",   # Men on a Mission
+    "80736",   # The Manager
+    "1300926", # The Angry Birds Movie 3
+}
 ET.register_namespace("", SITEMAP_NS)
 
 def slugify(value):
@@ -353,13 +369,17 @@ def main():
                 continue
             if raw.get("type") == "TBA" or raw.get("media_type") not in ("movie", "tv"):
                 continue
-            if not raw.get("tmdb_id") or not raw.get("poster") or len((raw.get("overview") or "").strip()) < 100:
+            title_id = str(raw.get("tmdb_id") or "")
+            recover_gsc_404 = title_id in GSC_404_RECOVERY_TITLE_IDS
+            if not title_id or not raw.get("poster"):
+                continue
+            if len((raw.get("overview") or "").strip()) < 100 and not recover_gsc_404:
                 continue
             popularity = float(raw.get("popularity") or 0)
             if popularity < 1:
                 continue
             genres = {str(g).lower() for g in (raw.get("genres") or [])}
-            if raw.get("media_type") == "tv" and genres.intersection({"reality", "talk", "news"}):
+            if raw.get("media_type") == "tv" and genres.intersection({"reality", "talk", "news"}) and not recover_gsc_404:
                 continue
             item = dict(raw)
             item["_region"] = region
