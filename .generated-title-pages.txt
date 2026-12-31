@@ -19,6 +19,7 @@ movie/behemoth-1452168.html
 movie/between-2-families-1301248.html
 movie/beware-boiuna-1244523.html
 movie/breeder-1496696.html
+movie/buried-secrets-1644213.html
 movie/carnivotter-1478348.html
 movie/children-of-blood-and-bone-621304.html
 movie/chor-nikal-ke-bhaga-2-1417487.html
@@ -108,6 +109,7 @@ movie/recep-ivedik-8-part-1-on-tab-1584720.html
 movie/remain-1425859.html
 movie/resident-evil-1423191.html
 movie/revenge-1620334.html
+movie/river-1520592.html
 movie/robotica-1644210.html
 movie/runner-1377237.html
 movie/scene-1402181.html
@@ -126,6 +128,7 @@ movie/street-fighter-1153576.html
 movie/tenzing-1288069.html
 movie/the-12-dates-of-christmas-1600653.html
 movie/the-angry-birds-movie-3-1300926.html
+movie/the-apothecary-diaries-the-late-lady-s-treasure-1566920.html
 movie/the-beekeeper-2-1440769.html
 movie/the-cat-in-the-hat-1117898.html
 movie/the-champs-1620662.html
@@ -156,6 +159,7 @@ movie/the-polar-express-5255.html
 movie/the-prestige-1124.html
 movie/the-shadow-s-edge-1419406.html
 movie/the-social-reckoning-1281331.html
+movie/the-super-mario-galaxy-movie-1226863.html
 movie/the-uprising-977942.html
 movie/the-watcher-1692422.html
 movie/traces-of-justice-1439171.html
@@ -191,10 +195,12 @@ tv/chicago-fire-44006.html
 tv/chicago-med-62650.html
 tv/chicago-p-d-58841.html
 tv/critical-role-254002.html
+tv/detective-conan-30983.html
 tv/dexter-resurrection-259909.html
 tv/die-rosenheim-cops-41149.html
 tv/doraemon-65733.html
 tv/dragon-ball-super-beerus-312359.html
+tv/eshref-tek-337372.html
 tv/family-guy-1434.html
 tv/far-away-274556.html
 tv/fbi-80748.html
@@ -215,6 +221,9 @@ tv/jojo-s-bizarre-adventure-45790.html
 tv/kamen-rider-2661.html
 tv/law-order-549.html
 tv/law-order-special-victims-unit-2734.html
+tv/making-magic-346891.html
+tv/marriagetoxin-301944.html
+tv/marshals-290856.html
 tv/mayday-90.html
 tv/mayor-of-kingstown-97951.html
 tv/men-on-a-mission-70672.html
