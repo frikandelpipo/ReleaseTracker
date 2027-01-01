@@ -3052,7 +3052,7 @@
       siteSearchTimer = window.setTimeout(() => {
         if (term === lastTrackedSiteSearch) return;
         lastTrackedSiteSearch = term;
-        trackAnalyticsEvent("search", {
+        trackAnalyticsEvent("view_search_results", {
           search_term: term,
           search_location: "release_catalog"
         });
