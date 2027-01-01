@@ -53,8 +53,21 @@ def trim_words(value, limit):
     shortened = value[:limit + 1].rsplit(" ", 1)[0].rstrip(" ,;:-")
     return shortened + "…"
 
-def metadata_for(title, overview):
+def metadata_for(title, overview, media_type):
     """Create concise, readable search metadata for each title page."""
+    if media_type == "tv":
+        # Series pages primarily answer episode and premiere-date searches.
+        title_candidate = f"{title} Episode Release Dates"
+        if len(title_candidate) + len(" | ReleasesTracker") <= 60:
+            seo_title = title_candidate + " | ReleasesTracker"
+        else:
+            seo_title = trim_words(title_candidate, 60)
+        description = (
+            f"Check {title} episode release dates in the US and UK. "
+            "See upcoming premieres, TV schedules and streaming availability."
+        )
+        return seo_title, trim_words(description, 155)
+
     title_candidate = f"{title} Release Date"
     if len(title_candidate) <= 60:
         seo_title = title_candidate
@@ -125,7 +138,7 @@ def page_for(key, items, all_titles):
             unique.append(item)
 
     meta_date = earliest or "upcoming"
-    seo_title, description = metadata_for(title, overview)
+    seo_title, description = metadata_for(title, overview, media_type)
     media_label = "movie" if media_type == "movie" else "TV series"
     release_intro = (
         f"Browse announced and listed {media_label} release dates for {title} in the US and UK. "
