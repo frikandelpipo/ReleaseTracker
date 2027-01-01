@@ -10,9 +10,13 @@ on:
       - "scripts/generate_title_pages.py"
       - ".github/workflows/update-releases.yml"
       - ".github/workflows/validate-title-archive.yml"
+      - "index.html"
+      - "tailwind.config.cjs"
+      - "styles/tailwind.input.css"
+      - "scripts/validate_tailwind_build.py"
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   archive-tests:
@@ -94,6 +98,34 @@ jobs:
 
           print("Archive retention and snapshot timestamp tests passed.")
           PY
+
+      - name: Set up Node for Tailwind CSS
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Check out PR branch for CSS generation
+        if: github.event.pull_request.head.repo.full_name == github.repository
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository }}
+          ref: ${{ github.head_ref }}
+          path: pr-branch
+          persist-credentials: true
+
+      - name: Build, validate and commit local Tailwind CSS
+        if: github.event.pull_request.head.repo.full_name == github.repository
+        working-directory: pr-branch
+        run: |
+          npx --yes tailwindcss@3.4.17 --config tailwind.config.cjs --input styles/tailwind.input.css --output tailwind.min.css --minify
+          python scripts/validate_tailwind_build.py
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add tailwind.min.css
+          if ! git diff --cached --quiet; then
+            git commit -m "Build local Tailwind CSS"
+            git push origin HEAD:${{ github.head_ref }}
+          fi
 
       - name: Test selected TBA metadata archive retention
         run: |
