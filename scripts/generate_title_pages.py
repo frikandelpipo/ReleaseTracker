@@ -55,6 +55,14 @@ def trim_words(value, limit):
 
 def metadata_for(title, overview):
     """Create concise, readable search metadata for each title page."""
+    # Match the high-impression Search Console query for this title with a
+    # specific, accurate snippet instead of the generic synopsis template.
+    if title.strip().casefold() == "the rookie":
+        return (
+            "The Rookie Release Date & Episodes | ReleasesTracker",
+            "Check The Rookie release dates and upcoming episode premieres in the US and UK, with the latest listed streaming and purchase options.",
+        )
+
     title_candidate = f"{title} Release Date"
     if len(title_candidate) <= 60:
         seo_title = title_candidate
