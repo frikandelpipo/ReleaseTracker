@@ -1287,7 +1287,7 @@
         "Mystery",
         "Action"
       ],
-      "rating": 7.119,
+      "rating": 7.117,
       "popularity": 51.2303,
       "overview": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
       "localized": {
@@ -6100,7 +6100,7 @@
         "Drama",
         "Crime"
       ],
-      "rating": 6.635,
+      "rating": 6.629,
       "popularity": 48.6539,
       "overview": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice.",
       "localized": {
@@ -6347,172 +6347,6 @@
             "provider_name": "FlixFling",
             "logo_path": "/evn6Ed6uIHQnTMKt9cuHtV9IqfJ.png",
             "display_priority": 101,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 538,
-            "provider_name": "Plex",
-            "logo_path": "/c9uUCqNjgwqgv9K6NlwDpmDQSjg.png",
-            "display_priority": 131,
-            "affiliate_url": null
-          }
-        ],
-        "buy": [
-          {
-            "provider_id": 10,
-            "provider_name": "Amazon Video",
-            "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
-            "display_priority": 13,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 2,
-            "provider_name": "Apple TV Store",
-            "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
-            "display_priority": 14,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 3,
-            "provider_name": "Google Play Movies",
-            "logo_path": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
-            "display_priority": 27,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 192,
-            "provider_name": "YouTube",
-            "logo_path": "/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
-            "display_priority": 28,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 7,
-            "provider_name": "Fandango At Home",
-            "logo_path": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
-            "display_priority": 44,
-            "affiliate_url": null
-          }
-        ],
-        "free": []
-      }
-    },
-    {
-      "tmdb_id": 1101383,
-      "media_type": "movie",
-      "date": "2026-11-03",
-      "title": "The End of Oak Street",
-      "type": "BLURAY",
-      "platform": "4K Ultra HD / Blu-ray / DVD",
-      "genres": [
-        "Science Fiction",
-        "Mystery",
-        "Thriller"
-      ],
-      "rating": 6.893,
-      "popularity": 53.2824,
-      "overview": "After a mysterious cosmic event rips Oak Street from suburbia and transports their neighborhood to someplace unknown, the Platt family soon discovers that their very survival depends on them sticking together as they navigate their now unrecognizable surroundings.",
-      "localized": {
-        "en": {
-          "title": "The End of Oak Street",
-          "overview": "After a mysterious cosmic event rips Oak Street from suburbia and transports their neighborhood to someplace unknown, the Platt family soon discovers that their very survival depends on them sticking together as they navigate their now unrecognizable surroundings.",
-          "genres": [
-            "Science Fiction",
-            "Mystery",
-            "Thriller"
-          ]
-        },
-        "nl": {
-          "title": "The End of Oak Street",
-          "overview": "De aan Oak Street wonende leden van het gezin Platt komen erachter dat hun buurt door een mysterieuze kosmische gebeurtenis naar een onbekende plek is getransporteerd. Al snel dringt het tot hen door dat ze het in deze inmiddels onherkenbare omgeving alleen kunnen overleven als ze samenwerken.",
-          "genres": [
-            "Sciencefiction",
-            "Mysterie",
-            "Thriller"
-          ]
-        },
-        "de": {
-          "title": "The End of Oak Street",
-          "overview": "Ein unerklärliches kosmisches Ereignis reißt die Oak Street aus ihrem Vorstadtidyll heraus und befördert die gesamte Nachbarschaft an einen unbekannten Ort. Die Mitglieder der Familie Platt müssen in dieser für sie völlig fremden Umgebung schnell feststellen, dass sie nur dann überleben können, wenn sie eng zusammenstehen.",
-          "genres": [
-            "Science Fiction",
-            "Mystery",
-            "Thriller"
-          ]
-        },
-        "es": {
-          "title": "El final de Oak Street",
-          "overview": "Después de que un misterioso fenómeno cósmico arranque Oak Street de su entorno suburbano y transporte a sus habitantes a un lugar desconocido, la familia Platt pronto descubre que su propia supervivencia depende de que permanezcan unidos mientras se orientan en un entorno que ya no reconocen.",
-          "genres": [
-            "Ciencia ficción",
-            "Misterio",
-            "Suspense"
-          ]
-        },
-        "fr": {
-          "title": "La Fin d'Oak Street",
-          "overview": "Lorsqu’un mystérieux événement cosmique arrache Oak Street à sa paisible banlieue et la transporte vers un lieu inconnu, la famille Platt, désorientée dans ce nouvel environnement hostile, comprend vite qu’il leur faudra rester unis pour survivre.",
-          "genres": [
-            "Science-Fiction",
-            "Mystère",
-            "Thriller"
-          ]
-        }
-      },
-      "poster": "https://image.tmdb.org/t/p/w342/7DmtuAK5gYGlMFA45Oxkl1bEpIC.jpg",
-      "trailer_key": "u4tgctWuHc0",
-      "watch_providers": {
-        "watch_url": "https://www.themoviedb.org/movie/1101383-the-end-of-oak-street/watch?locale=US",
-        "flatrate": [
-          {
-            "provider_id": 1825,
-            "provider_name": "HBO Max Amazon Channel",
-            "logo_path": "/m7cewZTFp8XPc8srBKeEwdnOQCv.png",
-            "display_priority": 17,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 1899,
-            "provider_name": "HBO Max",
-            "logo_path": "/726xnvmkuvv7jkz1byAdffROEX4.png",
-            "display_priority": 157,
-            "affiliate_url": null
-          }
-        ],
-        "rent": [
-          {
-            "provider_id": 10,
-            "provider_name": "Amazon Video",
-            "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
-            "display_priority": 13,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 2,
-            "provider_name": "Apple TV Store",
-            "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
-            "display_priority": 14,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 3,
-            "provider_name": "Google Play Movies",
-            "logo_path": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
-            "display_priority": 27,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 192,
-            "provider_name": "YouTube",
-            "logo_path": "/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
-            "display_priority": 28,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 7,
-            "provider_name": "Fandango At Home",
-            "logo_path": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
-            "display_priority": 44,
             "affiliate_url": null
           },
           {
@@ -7642,7 +7476,7 @@
         "Horror",
         "Action"
       ],
-      "rating": 7.626,
+      "rating": 7.629,
       "popularity": 45.965,
       "overview": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
       "localized": {
@@ -8208,7 +8042,7 @@
         "Family",
         "Comedy"
       ],
-      "rating": 7.095,
+      "rating": 7.056,
       "popularity": 43.5376,
       "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
       "localized": {
@@ -10547,172 +10381,6 @@
             "provider_name": "Apple TV Store",
             "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
             "display_priority": 14,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 7,
-            "provider_name": "Fandango At Home",
-            "logo_path": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
-            "display_priority": 44,
-            "affiliate_url": null
-          }
-        ],
-        "free": []
-      }
-    },
-    {
-      "tmdb_id": 1101383,
-      "media_type": "movie",
-      "date": "2026-11-13",
-      "title": "The End of Oak Street",
-      "type": "VOD",
-      "platform": "HBO / Max",
-      "genres": [
-        "Science Fiction",
-        "Mystery",
-        "Thriller"
-      ],
-      "rating": 6.893,
-      "popularity": 53.2824,
-      "overview": "After a mysterious cosmic event rips Oak Street from suburbia and transports their neighborhood to someplace unknown, the Platt family soon discovers that their very survival depends on them sticking together as they navigate their now unrecognizable surroundings.",
-      "localized": {
-        "en": {
-          "title": "The End of Oak Street",
-          "overview": "After a mysterious cosmic event rips Oak Street from suburbia and transports their neighborhood to someplace unknown, the Platt family soon discovers that their very survival depends on them sticking together as they navigate their now unrecognizable surroundings.",
-          "genres": [
-            "Science Fiction",
-            "Mystery",
-            "Thriller"
-          ]
-        },
-        "nl": {
-          "title": "The End of Oak Street",
-          "overview": "De aan Oak Street wonende leden van het gezin Platt komen erachter dat hun buurt door een mysterieuze kosmische gebeurtenis naar een onbekende plek is getransporteerd. Al snel dringt het tot hen door dat ze het in deze inmiddels onherkenbare omgeving alleen kunnen overleven als ze samenwerken.",
-          "genres": [
-            "Sciencefiction",
-            "Mysterie",
-            "Thriller"
-          ]
-        },
-        "de": {
-          "title": "The End of Oak Street",
-          "overview": "Ein unerklärliches kosmisches Ereignis reißt die Oak Street aus ihrem Vorstadtidyll heraus und befördert die gesamte Nachbarschaft an einen unbekannten Ort. Die Mitglieder der Familie Platt müssen in dieser für sie völlig fremden Umgebung schnell feststellen, dass sie nur dann überleben können, wenn sie eng zusammenstehen.",
-          "genres": [
-            "Science Fiction",
-            "Mystery",
-            "Thriller"
-          ]
-        },
-        "es": {
-          "title": "El final de Oak Street",
-          "overview": "Después de que un misterioso fenómeno cósmico arranque Oak Street de su entorno suburbano y transporte a sus habitantes a un lugar desconocido, la familia Platt pronto descubre que su propia supervivencia depende de que permanezcan unidos mientras se orientan en un entorno que ya no reconocen.",
-          "genres": [
-            "Ciencia ficción",
-            "Misterio",
-            "Suspense"
-          ]
-        },
-        "fr": {
-          "title": "La Fin d'Oak Street",
-          "overview": "Lorsqu’un mystérieux événement cosmique arrache Oak Street à sa paisible banlieue et la transporte vers un lieu inconnu, la famille Platt, désorientée dans ce nouvel environnement hostile, comprend vite qu’il leur faudra rester unis pour survivre.",
-          "genres": [
-            "Science-Fiction",
-            "Mystère",
-            "Thriller"
-          ]
-        }
-      },
-      "poster": "https://image.tmdb.org/t/p/w342/7DmtuAK5gYGlMFA45Oxkl1bEpIC.jpg",
-      "trailer_key": "u4tgctWuHc0",
-      "watch_providers": {
-        "watch_url": "https://www.themoviedb.org/movie/1101383-the-end-of-oak-street/watch?locale=US",
-        "flatrate": [
-          {
-            "provider_id": 1825,
-            "provider_name": "HBO Max Amazon Channel",
-            "logo_path": "/m7cewZTFp8XPc8srBKeEwdnOQCv.png",
-            "display_priority": 17,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 1899,
-            "provider_name": "HBO Max",
-            "logo_path": "/726xnvmkuvv7jkz1byAdffROEX4.png",
-            "display_priority": 157,
-            "affiliate_url": null
-          }
-        ],
-        "rent": [
-          {
-            "provider_id": 10,
-            "provider_name": "Amazon Video",
-            "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
-            "display_priority": 13,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 2,
-            "provider_name": "Apple TV Store",
-            "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
-            "display_priority": 14,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 3,
-            "provider_name": "Google Play Movies",
-            "logo_path": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
-            "display_priority": 27,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 192,
-            "provider_name": "YouTube",
-            "logo_path": "/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
-            "display_priority": 28,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 7,
-            "provider_name": "Fandango At Home",
-            "logo_path": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
-            "display_priority": 44,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 538,
-            "provider_name": "Plex",
-            "logo_path": "/c9uUCqNjgwqgv9K6NlwDpmDQSjg.png",
-            "display_priority": 131,
-            "affiliate_url": null
-          }
-        ],
-        "buy": [
-          {
-            "provider_id": 10,
-            "provider_name": "Amazon Video",
-            "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
-            "display_priority": 13,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 2,
-            "provider_name": "Apple TV Store",
-            "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
-            "display_priority": 14,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 3,
-            "provider_name": "Google Play Movies",
-            "logo_path": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
-            "display_priority": 27,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 192,
-            "provider_name": "YouTube",
-            "logo_path": "/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
-            "display_priority": 28,
             "affiliate_url": null
           },
           {
@@ -18339,7 +18007,7 @@
         "Horror",
         "Action"
       ],
-      "rating": 7.626,
+      "rating": 7.629,
       "popularity": 45.965,
       "overview": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
       "localized": {
@@ -20860,7 +20528,7 @@
       "genres": [
         "Drama"
       ],
-      "rating": 7.7,
+      "rating": 7.653,
       "popularity": 40.8505,
       "overview": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpected.",
       "localized": {
@@ -21916,7 +21584,7 @@
         "Mystery",
         "Action"
       ],
-      "rating": 7.119,
+      "rating": 7.117,
       "popularity": 51.2303,
       "overview": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
       "localized": {
@@ -22100,7 +21768,7 @@
         "Family",
         "Comedy"
       ],
-      "rating": 7.095,
+      "rating": 7.056,
       "popularity": 43.5376,
       "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
       "localized": {
@@ -22476,7 +22144,7 @@
         "Family",
         "Science Fiction"
       ],
-      "rating": 7.196,
+      "rating": 7.1,
       "popularity": 52.2797,
       "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
       "localized": {
@@ -34267,7 +33935,7 @@
         "Horror",
         "Action"
       ],
-      "rating": 7.626,
+      "rating": 7.629,
       "popularity": 45.965,
       "overview": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
       "localized": {
@@ -34339,7 +34007,7 @@
         "Mystery",
         "Action"
       ],
-      "rating": 7.119,
+      "rating": 7.117,
       "popularity": 51.2303,
       "overview": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
       "localized": {
@@ -35118,7 +34786,7 @@
         "Drama",
         "Crime"
       ],
-      "rating": 6.635,
+      "rating": 6.629,
       "popularity": 48.6539,
       "overview": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice.",
       "localized": {
@@ -35686,7 +35354,7 @@
         "Drama",
         "Crime"
       ],
-      "rating": 6.635,
+      "rating": 6.629,
       "popularity": 48.6539,
       "overview": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice.",
       "localized": {
@@ -47751,7 +47419,7 @@
         "Drama",
         "Crime"
       ],
-      "rating": 6.635,
+      "rating": 6.629,
       "popularity": 48.6539,
       "overview": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice.",
       "localized": {
@@ -48575,7 +48243,7 @@
         "Horror",
         "Action"
       ],
-      "rating": 7.626,
+      "rating": 7.629,
       "popularity": 45.965,
       "overview": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
       "localized": {
@@ -48647,7 +48315,7 @@
         "Horror",
         "Action"
       ],
-      "rating": 7.626,
+      "rating": 7.629,
       "popularity": 45.965,
       "overview": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
       "localized": {
@@ -52398,7 +52066,7 @@
         "Family",
         "Comedy"
       ],
-      "rating": 7.095,
+      "rating": 7.056,
       "popularity": 43.5376,
       "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
       "localized": {
@@ -54233,7 +53901,7 @@
         "Family",
         "Science Fiction"
       ],
-      "rating": 7.196,
+      "rating": 7.1,
       "popularity": 52.2797,
       "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
       "localized": {
@@ -54840,7 +54508,7 @@
         "Mystery",
         "Action"
       ],
-      "rating": 7.119,
+      "rating": 7.117,
       "popularity": 51.2303,
       "overview": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
       "localized": {
