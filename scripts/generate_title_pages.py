@@ -59,8 +59,8 @@ def metadata_for(title, overview):
     normalized_title = title.strip().casefold()
     if normalized_title == "the rookie":
         return (
-            "The Rookie Release Date & Episodes | ReleasesTracker",
-            "Check The Rookie release dates and upcoming episode premieres in the US and UK, with the latest listed streaming and purchase options.",
+            "The Rookie Release Date & Next Episode | ReleasesTracker",
+            "The Rookie premiered on ABC on October 16, 2018. Check upcoming US and UK episode dates, the latest season schedule, and where to watch.",
         )
     if normalized_title == "emily in paris":
         return (
@@ -149,6 +149,11 @@ def page_for(key, items, all_titles):
             "Emily in Paris first premiered on Netflix on October 2, 2020. "
             "The release records below separately show the latest listed US and UK season premiere information."
         )
+    if title.strip().casefold() == "the rookie":
+        release_intro = (
+            "The Rookie first premiered on ABC on October 16, 2018. "
+            "The entries below show the currently listed upcoming episode dates for the US and UK."
+        )
 
     # Add a page-specific overview using the release records shown below.
     region_counts = {
@@ -207,6 +212,24 @@ def page_for(key, items, all_titles):
             "The current release records list a further US and UK season premiere entry dated December 24, 2026; "
             "Netflix is listed in both regions. This later date is not the series' original premiere."
         )
+    if title.strip().casefold() == "the rookie":
+        if upcoming_items:
+            next_date = upcoming_items[0].get("date")
+            next_items = [item for item in upcoming_items if item.get("date") == next_date]
+            next_regions = list(dict.fromkeys(item.get("_region", "") for item in next_items if item.get("_region")))
+            next_platforms = list(dict.fromkeys(item.get("platform", "") for item in next_items if item.get("platform")))
+            region_text = " and ".join(next_regions) if next_regions else "the listed regions"
+            broadcaster_text = " and ".join(next_platforms) if next_platforms else "the listed broadcaster"
+            summary_text = (
+                "The Rookie first premiered on ABC on October 16, 2018. "
+                f"The next listed episode date is {next_date} in the {region_text}, "
+                f"with {broadcaster_text} listed as the broadcaster."
+            )
+        else:
+            summary_text = (
+                "The Rookie first premiered on ABC on October 16, 2018. "
+                "No upcoming US or UK episode date is currently listed."
+            )
     summary_html = (
         '<section class="release-summary"><h2>Release schedule at a glance</h2>'
         f'<p>{esc(summary_text)}</p></section>'
@@ -244,6 +267,9 @@ def page_for(key, items, all_titles):
         # TVSeries datePublished describes the original series premiere, not
         # the latest season/episode date in the release feed.
         schema["datePublished"] = "2020-10-02"
+    if media_type == "tv" and title.strip().casefold() == "the rookie":
+        # Use the original series premiere, not the next scheduled episode.
+        schema["datePublished"] = "2018-10-16"
     schema["sameAs"] = [
         f"https://www.themoviedb.org/{media_type}/{tmdb_id}"
     ]
