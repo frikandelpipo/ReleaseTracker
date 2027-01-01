@@ -67,6 +67,11 @@ def metadata_for(title, overview):
             "When Did Emily in Paris Come Out? Release Dates",
             "Emily in Paris first premiered on Netflix on October 2, 2020. See the latest US and UK season and episode release dates.",
         )
+    if normalized_title == "rain catcher":
+        return (
+            "Rain Catcher Movie Release Date | ReleasesTracker",
+            "Rain Catcher has a US digital/VOD release listed for December 18, 2026. Check the movie synopsis, release details and where to watch; no UK date is listed.",
+        )
 
     title_candidate = f"{title} Release Date"
     if len(title_candidate) <= 60:
@@ -154,6 +159,11 @@ def page_for(key, items, all_titles):
             "The Rookie first premiered on ABC on October 16, 2018. "
             "The entries below show the currently listed upcoming episode dates for the US and UK."
         )
+    if title.strip().casefold() == "rain catcher":
+        release_intro = (
+            "Rain Catcher has a US digital/VOD release listed for December 18, 2026. "
+            "No UK release date is currently listed."
+        )
 
     # Add a page-specific overview using the release records shown below.
     region_counts = {
@@ -230,6 +240,21 @@ def page_for(key, items, all_titles):
                 "The Rookie first premiered on ABC on October 16, 2018. "
                 "No upcoming US or UK episode date is currently listed."
             )
+    if title.strip().casefold() == "rain catcher":
+        us_entries = [item for item in dated_items if item.get("_region") == "US"]
+        uk_entries = [item for item in dated_items if item.get("_region") == "UK"]
+        if us_entries:
+            latest_us = max(us_entries, key=lambda item: item.get("date", ""))
+            summary_text = (
+                f"Rain Catcher has a US {release_label(latest_us).lower()} release listed for {latest_us.get('date')}. "
+            )
+        else:
+            summary_text = "No confirmed US release date is currently listed for Rain Catcher. "
+        summary_text += (
+            "No UK release date is currently listed."
+            if not uk_entries else
+            f"A UK release date is listed for {min(item.get('date') for item in uk_entries)}."
+        )
     summary_html = (
         '<section class="release-summary"><h2>Release schedule at a glance</h2>'
         f'<p>{esc(summary_text)}</p></section>'
@@ -256,13 +281,7 @@ def page_for(key, items, all_titles):
     ]
     if cinema_release_dates:
         schema["datePublished"] = min(cinema_release_dates)
-    elif media_type == "tv":
-        premiere_dates = [
-            item.get("date") for item in items
-            if item.get("date") and item.get("type") == "TV"
-        ]
-        if premiere_dates:
-            schema["datePublished"] = min(premiere_dates)
+    # Episode/season release dates are not necessarily the original TVSeries premiere.
     if media_type == "tv" and title.strip().casefold() == "emily in paris":
         # TVSeries datePublished describes the original series premiere, not
         # the latest season/episode date in the release feed.
