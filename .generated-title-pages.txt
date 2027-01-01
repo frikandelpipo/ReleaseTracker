@@ -1,8 +1,10 @@
+movie/a-cool-fish-3-1357301.html
 movie/a-dog-s-perfect-christmas-1570488.html
 movie/a-story-of-derry-1813355.html
 movie/a-talent-for-murder-1084409.html
 movie/adhure-hum-adhure-tum-1395907.html
 movie/after-the-silence-1393964.html
+movie/alias-rukmini-1713050.html
 movie/animals-1236045.html
 movie/anything-but-ghosts-1540936.html
 movie/apocalypse-z-new-world-1507696.html
@@ -90,14 +92,17 @@ movie/mission-cross-2-1579433.html
 movie/mouse-1241052.html
 movie/mr-irrelevant-1372443.html
 movie/mutiny-1288445.html
+movie/mystic-river-322.html
 movie/narnia-the-magician-s-nephew-1147572.html
 movie/never-surrender-1616687.html
+movie/not-alone-1718699.html
 movie/november-1963-1287520.html
 movie/o-m-operation-mole-1384528.html
 movie/obsession-1339713.html
 movie/omega-1796104.html
 movie/once-upon-a-time-in-hollywood-466272.html
 movie/once-upon-a-time-in-the-middle-east-1391021.html
+movie/onwards-and-sideways-1567265.html
 movie/other-mommy-1400837.html
 movie/paper-tiger-1381273.html
 movie/permafrost-1625106.html
@@ -249,6 +254,7 @@ tv/one-hundred-thousand-years-of-qi-refining-220850.html
 tv/only-murders-in-the-building-107113.html
 tv/paradise-245927.html
 tv/perfect-world-124003.html
+tv/pili-19530.html
 tv/presumed-innocent-156933.html
 tv/raw-4656.html
 tv/renegade-immortal-223911.html
