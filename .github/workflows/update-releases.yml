@@ -1,6 +1,13 @@
 name: Update Releases Daily
 
 on:
+  push:
+    branches:
+      - main
+    paths:
+      - '.github/workflows/update-releases.yml'
+      - 'scripts/generate_title_pages.py'
+      - 'scripts/optimize_logo_asset.py'
   schedule:
     - cron: '0 6 * * *'
   workflow_dispatch:
