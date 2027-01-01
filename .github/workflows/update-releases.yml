@@ -11,6 +11,9 @@ on:
       - '.github/workflows/update-releases.yml'
       - 'scripts/generate_title_pages.py'
       - 'scripts/optimize_logo_asset.py'
+      - 'tailwind.config.cjs'
+      - 'styles/tailwind.input.css'
+      - 'scripts/validate_tailwind_build.py'
       - 'scripts/update_title_archive.py'
       - 'scripts/generate_favicon_assets.py'
       - 'site.webmanifest'
@@ -55,6 +58,16 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+      - name: Setup Node for Tailwind CSS
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Build and validate local Tailwind CSS
+        run: |
+          npx --yes tailwindcss@3.4.17 --config tailwind.config.cjs --input styles/tailwind.input.css --output tailwind.min.css --minify
+          python scripts/validate_tailwind_build.py
+
 
       - name: Generate browser, iOS and Android favicon assets
         run: |
@@ -792,7 +805,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add releases.json title_archive.json .generated-title-pages.txt sitemap.xml robots.txt *.html movie tv scripts/update_title_archive.py scripts/generate_title_pages.py scripts/generate_favicon_assets.py scripts/optimize_logo_asset.py ReleasesTracker.com-Glossy-Media-Logo.webp site.webmanifest favicon.ico favicon.png favicon-48x48.png apple-touch-icon.png android-chrome-192x192.png android-chrome-512x512.png _headers
+          git add releases.json title_archive.json .generated-title-pages.txt sitemap.xml robots.txt *.html movie tv scripts/update_title_archive.py scripts/generate_title_pages.py scripts/generate_favicon_assets.py scripts/optimize_logo_asset.py scripts/validate_tailwind_build.py tailwind.config.cjs styles/tailwind.input.css tailwind.min.css ReleasesTracker.com-Glossy-Media-Logo.webp site.webmanifest favicon.ico favicon.png favicon-48x48.png apple-touch-icon.png android-chrome-192x192.png android-chrome-512x512.png _headers
           git diff --staged --quiet || git commit -m "Update releases.json and SEO files for releasestracker.com"
           for attempt in 1 2 3 4 5; do
             git pull --rebase origin main
