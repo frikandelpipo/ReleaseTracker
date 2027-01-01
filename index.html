@@ -1387,7 +1387,7 @@
     function getPosterSrcSet(poster) {
       const url = String(poster || "").trim();
       const small = url.replace("/t/p/w342/", "/t/p/w185/");
-      return small !== url ? `${small} 185w, `${url} 342w` : "";
+      return small !== url ? `${small} 185w, ${url} 342w` : "";
     }
     function getDisplayOverview(item) {
       const localized = getLocalizedItem(item);
