@@ -1,13 +1,24 @@
 #!/usr/bin/env python3
-"""Create a smaller WebP site logo and update HTML references after page generation."""
+"""Create responsive WebP logo variants and update generated/static HTML references."""
 from pathlib import Path
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCE = ROOT / "ReleasesTracker.com-Glossy-Media-Logo.png"
 OUTPUT = ROOT / "ReleasesTracker.com-Glossy-Media-Logo.webp"
+VARIANTS = {
+    560: ROOT / "ReleasesTracker.com-Glossy-Media-Logo-560.webp",
+    380: ROOT / "ReleasesTracker.com-Glossy-Media-Logo-380.webp",
+}
 OLD_NAME = SOURCE.name
 NEW_NAME = OUTPUT.name
+
+
+def save_webp(image, path):
+    image.save(path, format="WEBP", quality=88, method=6)
+    if path.stat().st_size >= SOURCE.stat().st_size:
+        path.unlink(missing_ok=True)
+        raise RuntimeError(f"WebP asset is not smaller than original: {path.name}")
 
 
 def main():
@@ -16,15 +27,12 @@ def main():
 
     with Image.open(SOURCE) as source:
         image = source.convert("RGBA")
-        image.save(OUTPUT, format="WEBP", quality=90, method=6)
-
-    original_bytes = SOURCE.stat().st_size
-    optimized_bytes = OUTPUT.stat().st_size
-    if optimized_bytes >= original_bytes:
-        OUTPUT.unlink(missing_ok=True)
-        raise RuntimeError(
-            f"WebP logo is not smaller ({optimized_bytes} >= {original_bytes} bytes)"
-        )
+        save_webp(image, OUTPUT)
+        original_width, original_height = image.size
+        for width, path in VARIANTS.items():
+            height = round(original_height * width / original_width)
+            resized = image.resize((width, height), Image.Resampling.LANCZOS)
+            save_webp(resized, path)
 
     updated_pages = 0
     for page in ROOT.rglob("*.html"):
@@ -36,10 +44,10 @@ def main():
             page.write_text(updated, encoding="utf-8")
             updated_pages += 1
 
+    sizes = {path.name: path.stat().st_size for path in [OUTPUT, *VARIANTS.values()]}
     print(
-        f"Optimized logo: {original_bytes:,} -> {optimized_bytes:,} bytes "
-        f"({100 * (1 - optimized_bytes / original_bytes):.1f}% smaller); "
-        f"updated {updated_pages} HTML pages."
+        f"Original PNG: {SOURCE.stat().st_size:,} bytes; "
+        f"responsive WebP variants: {sizes}; updated {updated_pages} HTML pages."
     )
 
 
