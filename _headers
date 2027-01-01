@@ -29,3 +29,6 @@
 
 /site.webmanifest
   Cache-Control: public, max-age=86400
+
+/tailwind.min.css
+  Cache-Control: public, max-age=86400
