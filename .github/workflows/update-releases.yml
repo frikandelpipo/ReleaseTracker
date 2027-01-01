@@ -1,6 +1,13 @@
 name: Update Releases Daily
 
 on:
+  push:
+    branches:
+      - main
+    paths:
+      - '.github/workflows/update-releases.yml'
+      - 'scripts/generate_title_pages.py'
+      - 'scripts/optimize_logo_asset.py'
   schedule:
     - cron: '0 6 * * *'
   workflow_dispatch:
@@ -656,6 +663,9 @@ jobs:
       - name: Generate static movie and TV title pages
         run: python scripts/generate_title_pages.py
 
+      - name: Optimize site logo for faster image delivery
+        run: python scripts/optimize_logo_asset.py
+
       - name: Validate generated SEO pages and sitemap
         run: |
           python - << 'PY'
@@ -788,7 +798,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add releases.json title_archive.json .generated-title-pages.txt sitemap.xml robots.txt *.html movie tv scripts/update_title_archive.py scripts/generate_title_pages.py scripts/generate_favicon_assets.py site.webmanifest favicon.ico favicon.png favicon-48x48.png apple-touch-icon.png android-chrome-192x192.png android-chrome-512x512.png _headers
+          git add releases.json title_archive.json .generated-title-pages.txt sitemap.xml robots.txt *.html movie tv scripts/update_title_archive.py scripts/generate_title_pages.py scripts/generate_favicon_assets.py scripts/optimize_logo_asset.py ReleasesTracker.com-Glossy-Media-Logo.webp site.webmanifest favicon.ico favicon.png favicon-48x48.png apple-touch-icon.png android-chrome-192x192.png android-chrome-512x512.png _headers
           git diff --staged --quiet || git commit -m "Update releases.json and SEO files for releasestracker.com"
           for attempt in 1 2 3 4 5; do
             git pull --rebase origin main
