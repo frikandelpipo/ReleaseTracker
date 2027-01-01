@@ -31,7 +31,7 @@ if missing:
 html = HTML.read_text(encoding="utf-8")
 if "cdn.tailwindcss.com" in html:
     raise SystemExit("The runtime Tailwind CDN must not be included")
-if 'href="/tailwind.min.css?v=1"' not in html:
+if 'href="/tailwind.min.css?v=2"' not in html:
     raise SystemExit("Homepage must load the local compiled Tailwind stylesheet")
 
 print(f"Validated local Tailwind CSS: {size:,} bytes; expected core selectors found.")
