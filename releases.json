@@ -1287,7 +1287,7 @@
         "Mystery",
         "Action"
       ],
-      "rating": 7.117,
+      "rating": 7.119,
       "popularity": 51.2303,
       "overview": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
       "localized": {
@@ -3645,6 +3645,151 @@
       }
     },
     {
+      "tmdb_id": 950028,
+      "media_type": "movie",
+      "date": "2026-10-23",
+      "title": "The Invite",
+      "type": "VOD",
+      "platform": "HBO / Max",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "rating": 7.183,
+      "popularity": 38.859,
+      "overview": "Joe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places. Have they reignited the spark or lit the match that burns it all down?",
+      "localized": {
+        "en": {
+          "title": "The Invite",
+          "overview": "Joe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places. Have they reignited the spark or lit the match that burns it all down?",
+          "genres": [
+            "Comedy",
+            "Drama",
+            "Romance"
+          ]
+        },
+        "nl": {
+          "title": "The Invite",
+          "overview": "Het huwelijk van Angela en Joe zit al een tijdje in een sleur en staat in het teken van neurotisch gekibbel. Hun excentrieke bovenburen Hawk en Pina blijken vooral ‘s nachts bijzonder actief, tot grote ergernis van Joe. Wanneer Angela hen uitnodigt voor een etentje, ziet Joe dit als dé uitgelezen kans om hen te confronteren. Wat volgt is een avond vol onverwachte wendingen, die geen van hen snel zal vergeten…",
+          "genres": [
+            "Komedie",
+            "Drama",
+            "Romantiek"
+          ]
+        },
+        "de": {
+          "title": "The Invite",
+          "overview": "Nach 15 Jahren Ehe steckt die Beziehung von Angela und Joe in der Krise. Gemeinsame Abendessen mit anderen Paaren gab es schon lange nicht mehr. Als Angela spontan die Nachbarn aus der Wohnung über ihnen einlädt, zeigt sich, dass Pina und Hawk ihnen mehr Sympathie entgegenbringen als die distanzierten Begegnungen im Fahrstuhl bislang vermuten ließen. Was als geselliger Abend mit Smalltalk über Käse, Wein und Inneneinrichtung gedacht war, entwickelt sich zu einer aberwitzigen Achterbahnfahrt der Gefühle. Wer spielt hier mit wem, und wer wird am Ende die Kontrolle verlieren?",
+          "genres": [
+            "Komödie",
+            "Drama",
+            "Liebesfilm"
+          ]
+        },
+        "es": {
+          "title": "La invitación",
+          "overview": "Una pareja invita a los vecinos a su casa, lo que desencadena una velada llena de giros inesperados, revelando emociones profundamente reprimidas y una sexualidad inexplorada en esta historia que explora las complejidades de las relaciones de hoy en día.",
+          "genres": [
+            "Comedia",
+            "Drama",
+            "Romance"
+          ]
+        },
+        "fr": {
+          "title": "L'Invitation",
+          "overview": "Le mariage de Joe et Angela ne tient plus qu’à un fil. Lorsqu’ils invitent leurs énigmatiques voisins à souper, la soirée prend une tournure inattendue. Est-ce que ce sera l’étincelle qui ravivera la flamme de leur couple, ou le feu qui le réduira en cendres?",
+          "genres": [
+            "Comédie",
+            "Drame",
+            "Romance"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/b7Dr8Chzse8VagexAporUu2RtLx.jpg",
+      "trailer_key": "nelkiuezJxg",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/movie/950028-the-invite/watch?locale=US",
+        "flatrate": [
+          {
+            "provider_id": 1825,
+            "provider_name": "HBO Max Amazon Channel",
+            "logo_path": "/m7cewZTFp8XPc8srBKeEwdnOQCv.png",
+            "display_priority": 17,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 1899,
+            "provider_name": "HBO Max",
+            "logo_path": "/726xnvmkuvv7jkz1byAdffROEX4.png",
+            "display_priority": 157,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
+            "display_priority": 13,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
+            "display_priority": 14,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 7,
+            "provider_name": "Fandango At Home",
+            "logo_path": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
+            "display_priority": 44,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 331,
+            "provider_name": "FlixFling",
+            "logo_path": "/evn6Ed6uIHQnTMKt9cuHtV9IqfJ.png",
+            "display_priority": 101,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 538,
+            "provider_name": "Plex",
+            "logo_path": "/c9uUCqNjgwqgv9K6NlwDpmDQSjg.png",
+            "display_priority": 131,
+            "affiliate_url": null
+          }
+        ],
+        "buy": [
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
+            "display_priority": 13,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
+            "display_priority": 14,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 7,
+            "provider_name": "Fandango At Home",
+            "logo_path": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
+            "display_priority": 44,
+            "affiliate_url": null
+          }
+        ],
+        "free": []
+      }
+    },
+    {
       "tmdb_id": 1458099,
       "media_type": "movie",
       "date": "2026-10-23",
@@ -5955,7 +6100,7 @@
         "Drama",
         "Crime"
       ],
-      "rating": 6.629,
+      "rating": 6.635,
       "popularity": 48.6539,
       "overview": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice.",
       "localized": {
@@ -6202,6 +6347,172 @@
             "provider_name": "FlixFling",
             "logo_path": "/evn6Ed6uIHQnTMKt9cuHtV9IqfJ.png",
             "display_priority": 101,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 538,
+            "provider_name": "Plex",
+            "logo_path": "/c9uUCqNjgwqgv9K6NlwDpmDQSjg.png",
+            "display_priority": 131,
+            "affiliate_url": null
+          }
+        ],
+        "buy": [
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
+            "display_priority": 13,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
+            "display_priority": 14,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 3,
+            "provider_name": "Google Play Movies",
+            "logo_path": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
+            "display_priority": 27,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 192,
+            "provider_name": "YouTube",
+            "logo_path": "/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
+            "display_priority": 28,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 7,
+            "provider_name": "Fandango At Home",
+            "logo_path": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
+            "display_priority": 44,
+            "affiliate_url": null
+          }
+        ],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 1101383,
+      "media_type": "movie",
+      "date": "2026-11-03",
+      "title": "The End of Oak Street",
+      "type": "BLURAY",
+      "platform": "4K Ultra HD / Blu-ray / DVD",
+      "genres": [
+        "Science Fiction",
+        "Mystery",
+        "Thriller"
+      ],
+      "rating": 6.893,
+      "popularity": 53.2824,
+      "overview": "After a mysterious cosmic event rips Oak Street from suburbia and transports their neighborhood to someplace unknown, the Platt family soon discovers that their very survival depends on them sticking together as they navigate their now unrecognizable surroundings.",
+      "localized": {
+        "en": {
+          "title": "The End of Oak Street",
+          "overview": "After a mysterious cosmic event rips Oak Street from suburbia and transports their neighborhood to someplace unknown, the Platt family soon discovers that their very survival depends on them sticking together as they navigate their now unrecognizable surroundings.",
+          "genres": [
+            "Science Fiction",
+            "Mystery",
+            "Thriller"
+          ]
+        },
+        "nl": {
+          "title": "The End of Oak Street",
+          "overview": "De aan Oak Street wonende leden van het gezin Platt komen erachter dat hun buurt door een mysterieuze kosmische gebeurtenis naar een onbekende plek is getransporteerd. Al snel dringt het tot hen door dat ze het in deze inmiddels onherkenbare omgeving alleen kunnen overleven als ze samenwerken.",
+          "genres": [
+            "Sciencefiction",
+            "Mysterie",
+            "Thriller"
+          ]
+        },
+        "de": {
+          "title": "The End of Oak Street",
+          "overview": "Ein unerklärliches kosmisches Ereignis reißt die Oak Street aus ihrem Vorstadtidyll heraus und befördert die gesamte Nachbarschaft an einen unbekannten Ort. Die Mitglieder der Familie Platt müssen in dieser für sie völlig fremden Umgebung schnell feststellen, dass sie nur dann überleben können, wenn sie eng zusammenstehen.",
+          "genres": [
+            "Science Fiction",
+            "Mystery",
+            "Thriller"
+          ]
+        },
+        "es": {
+          "title": "El final de Oak Street",
+          "overview": "Después de que un misterioso fenómeno cósmico arranque Oak Street de su entorno suburbano y transporte a sus habitantes a un lugar desconocido, la familia Platt pronto descubre que su propia supervivencia depende de que permanezcan unidos mientras se orientan en un entorno que ya no reconocen.",
+          "genres": [
+            "Ciencia ficción",
+            "Misterio",
+            "Suspense"
+          ]
+        },
+        "fr": {
+          "title": "La Fin d'Oak Street",
+          "overview": "Lorsqu’un mystérieux événement cosmique arrache Oak Street à sa paisible banlieue et la transporte vers un lieu inconnu, la famille Platt, désorientée dans ce nouvel environnement hostile, comprend vite qu’il leur faudra rester unis pour survivre.",
+          "genres": [
+            "Science-Fiction",
+            "Mystère",
+            "Thriller"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/7DmtuAK5gYGlMFA45Oxkl1bEpIC.jpg",
+      "trailer_key": "u4tgctWuHc0",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/movie/1101383-the-end-of-oak-street/watch?locale=US",
+        "flatrate": [
+          {
+            "provider_id": 1825,
+            "provider_name": "HBO Max Amazon Channel",
+            "logo_path": "/m7cewZTFp8XPc8srBKeEwdnOQCv.png",
+            "display_priority": 17,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 1899,
+            "provider_name": "HBO Max",
+            "logo_path": "/726xnvmkuvv7jkz1byAdffROEX4.png",
+            "display_priority": 157,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
+            "display_priority": 13,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
+            "display_priority": 14,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 3,
+            "provider_name": "Google Play Movies",
+            "logo_path": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
+            "display_priority": 27,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 192,
+            "provider_name": "YouTube",
+            "logo_path": "/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
+            "display_priority": 28,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 7,
+            "provider_name": "Fandango At Home",
+            "logo_path": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
+            "display_priority": 44,
             "affiliate_url": null
           },
           {
@@ -7331,7 +7642,7 @@
         "Horror",
         "Action"
       ],
-      "rating": 7.629,
+      "rating": 7.626,
       "popularity": 45.965,
       "overview": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
       "localized": {
@@ -7897,7 +8208,7 @@
         "Family",
         "Comedy"
       ],
-      "rating": 7.056,
+      "rating": 7.095,
       "popularity": 43.5376,
       "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
       "localized": {
@@ -10236,6 +10547,172 @@
             "provider_name": "Apple TV Store",
             "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
             "display_priority": 14,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 7,
+            "provider_name": "Fandango At Home",
+            "logo_path": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
+            "display_priority": 44,
+            "affiliate_url": null
+          }
+        ],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 1101383,
+      "media_type": "movie",
+      "date": "2026-11-13",
+      "title": "The End of Oak Street",
+      "type": "VOD",
+      "platform": "HBO / Max",
+      "genres": [
+        "Science Fiction",
+        "Mystery",
+        "Thriller"
+      ],
+      "rating": 6.893,
+      "popularity": 53.2824,
+      "overview": "After a mysterious cosmic event rips Oak Street from suburbia and transports their neighborhood to someplace unknown, the Platt family soon discovers that their very survival depends on them sticking together as they navigate their now unrecognizable surroundings.",
+      "localized": {
+        "en": {
+          "title": "The End of Oak Street",
+          "overview": "After a mysterious cosmic event rips Oak Street from suburbia and transports their neighborhood to someplace unknown, the Platt family soon discovers that their very survival depends on them sticking together as they navigate their now unrecognizable surroundings.",
+          "genres": [
+            "Science Fiction",
+            "Mystery",
+            "Thriller"
+          ]
+        },
+        "nl": {
+          "title": "The End of Oak Street",
+          "overview": "De aan Oak Street wonende leden van het gezin Platt komen erachter dat hun buurt door een mysterieuze kosmische gebeurtenis naar een onbekende plek is getransporteerd. Al snel dringt het tot hen door dat ze het in deze inmiddels onherkenbare omgeving alleen kunnen overleven als ze samenwerken.",
+          "genres": [
+            "Sciencefiction",
+            "Mysterie",
+            "Thriller"
+          ]
+        },
+        "de": {
+          "title": "The End of Oak Street",
+          "overview": "Ein unerklärliches kosmisches Ereignis reißt die Oak Street aus ihrem Vorstadtidyll heraus und befördert die gesamte Nachbarschaft an einen unbekannten Ort. Die Mitglieder der Familie Platt müssen in dieser für sie völlig fremden Umgebung schnell feststellen, dass sie nur dann überleben können, wenn sie eng zusammenstehen.",
+          "genres": [
+            "Science Fiction",
+            "Mystery",
+            "Thriller"
+          ]
+        },
+        "es": {
+          "title": "El final de Oak Street",
+          "overview": "Después de que un misterioso fenómeno cósmico arranque Oak Street de su entorno suburbano y transporte a sus habitantes a un lugar desconocido, la familia Platt pronto descubre que su propia supervivencia depende de que permanezcan unidos mientras se orientan en un entorno que ya no reconocen.",
+          "genres": [
+            "Ciencia ficción",
+            "Misterio",
+            "Suspense"
+          ]
+        },
+        "fr": {
+          "title": "La Fin d'Oak Street",
+          "overview": "Lorsqu’un mystérieux événement cosmique arrache Oak Street à sa paisible banlieue et la transporte vers un lieu inconnu, la famille Platt, désorientée dans ce nouvel environnement hostile, comprend vite qu’il leur faudra rester unis pour survivre.",
+          "genres": [
+            "Science-Fiction",
+            "Mystère",
+            "Thriller"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/7DmtuAK5gYGlMFA45Oxkl1bEpIC.jpg",
+      "trailer_key": "u4tgctWuHc0",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/movie/1101383-the-end-of-oak-street/watch?locale=US",
+        "flatrate": [
+          {
+            "provider_id": 1825,
+            "provider_name": "HBO Max Amazon Channel",
+            "logo_path": "/m7cewZTFp8XPc8srBKeEwdnOQCv.png",
+            "display_priority": 17,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 1899,
+            "provider_name": "HBO Max",
+            "logo_path": "/726xnvmkuvv7jkz1byAdffROEX4.png",
+            "display_priority": 157,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
+            "display_priority": 13,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
+            "display_priority": 14,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 3,
+            "provider_name": "Google Play Movies",
+            "logo_path": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
+            "display_priority": 27,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 192,
+            "provider_name": "YouTube",
+            "logo_path": "/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
+            "display_priority": 28,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 7,
+            "provider_name": "Fandango At Home",
+            "logo_path": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
+            "display_priority": 44,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 538,
+            "provider_name": "Plex",
+            "logo_path": "/c9uUCqNjgwqgv9K6NlwDpmDQSjg.png",
+            "display_priority": 131,
+            "affiliate_url": null
+          }
+        ],
+        "buy": [
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
+            "display_priority": 13,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
+            "display_priority": 14,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 3,
+            "provider_name": "Google Play Movies",
+            "logo_path": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
+            "display_priority": 27,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 192,
+            "provider_name": "YouTube",
+            "logo_path": "/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
+            "display_priority": 28,
             "affiliate_url": null
           },
           {
@@ -17785,7 +18262,7 @@
       "genres": [
         "Comedy"
       ],
-      "rating": 6.321,
+      "rating": 6.316,
       "popularity": 33.6024,
       "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
       "localized": {
@@ -17862,7 +18339,7 @@
         "Horror",
         "Action"
       ],
-      "rating": 7.629,
+      "rating": 7.626,
       "popularity": 45.965,
       "overview": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
       "localized": {
@@ -20383,7 +20860,7 @@
       "genres": [
         "Drama"
       ],
-      "rating": 7.653,
+      "rating": 7.7,
       "popularity": 40.8505,
       "overview": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpected.",
       "localized": {
@@ -21439,7 +21916,7 @@
         "Mystery",
         "Action"
       ],
-      "rating": 7.117,
+      "rating": 7.119,
       "popularity": 51.2303,
       "overview": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
       "localized": {
@@ -21623,7 +22100,7 @@
         "Family",
         "Comedy"
       ],
-      "rating": 7.056,
+      "rating": 7.095,
       "popularity": 43.5376,
       "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
       "localized": {
@@ -21999,7 +22476,7 @@
         "Family",
         "Science Fiction"
       ],
-      "rating": 7.1,
+      "rating": 7.196,
       "popularity": 52.2797,
       "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
       "localized": {
@@ -33790,7 +34267,7 @@
         "Horror",
         "Action"
       ],
-      "rating": 7.629,
+      "rating": 7.626,
       "popularity": 45.965,
       "overview": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
       "localized": {
@@ -33862,7 +34339,7 @@
         "Mystery",
         "Action"
       ],
-      "rating": 7.117,
+      "rating": 7.119,
       "popularity": 51.2303,
       "overview": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
       "localized": {
@@ -34641,7 +35118,7 @@
         "Drama",
         "Crime"
       ],
-      "rating": 6.629,
+      "rating": 6.635,
       "popularity": 48.6539,
       "overview": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice.",
       "localized": {
@@ -35209,7 +35686,7 @@
         "Drama",
         "Crime"
       ],
-      "rating": 6.629,
+      "rating": 6.635,
       "popularity": 48.6539,
       "overview": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice.",
       "localized": {
@@ -40534,205 +41011,6 @@
       }
     },
     {
-      "tmdb_id": 1413,
-      "media_type": "tv",
-      "date": "",
-      "title": "American Horror Story",
-      "type": "TBA",
-      "tba_category": "TV Series",
-      "platform": "Release date not announced",
-      "genres": [
-        "Drama",
-        "Mystery",
-        "Sci-Fi & Fantasy"
-      ],
-      "rating": 8.069,
-      "popularity": 96.8881,
-      "overview": "An anthology horror drama series centering on different characters and locations, including a house with a murderous past, an asylum, a witch coven, a freak show, a hotel, a farmhouse in Roanoke, a cult, the apocalypse and a summer camp.",
-      "localized": {
-        "en": {
-          "title": "American Horror Story",
-          "overview": "An anthology horror drama series centering on different characters and locations, including a house with a murderous past, an asylum, a witch coven, a freak show, a hotel, a farmhouse in Roanoke, a cult, the apocalypse and a summer camp.",
-          "genres": [
-            "Drama",
-            "Mystery",
-            "Sci-Fi & Fantasy"
-          ]
-        },
-        "nl": {
-          "title": "American Horror Story",
-          "overview": "American Horror Story is een Amerikaanse drama/horror serie bedacht door Ryan Murphy en Brad Falchuk. Ieder seizoen heeft een volledig op zichzelf staand verhaal met nieuwe personages. Dit betreft een bezeten huis (Murder House), een gekkenhuis (Asylum), een groep heksen (Coven), een tentoonstelling met aparte verschijnselen (Freak Show), een mysterieus hotel (Hotel), een boerderij waar gruwelijke dingen plaatsvinden (Roanoke), een sekte (Cult) en het einde der tijden (Apocalypse). Een aantal van de hoofdrolspelers duikt desondanks toch in meerdere seizoenen op, telkens in een andere rol.",
-          "genres": [
-            "Drama",
-            "Mysterie",
-            "Sci-Fi & Fantasy"
-          ]
-        },
-        "de": {
-          "title": "American Horror Story",
-          "overview": "Die Serienanthologie American Horror Story erzählt von Staffel zu Staffel verschiedene, in sich abgeschlossene Geschichten, die sich mit unterschiedlichen Arten von Horror beschäftigen. Während jedes Jahr die Thematik sowie das Setting und viele Darsteller gewechselt werden, kehren einige Schauspieler mehrmals in unterschiedlichen Rollen zur Serie zurück.",
-          "genres": [
-            "Drama",
-            "Mystery",
-            "Sci-Fi & Fantasy"
-          ]
-        },
-        "es": {
-          "title": "American Horror Story",
-          "overview": "American Horror Story es una serie antológica de televisión, creada y producida por Ryan Murphy y Brad Falchuk. Cada una de sus temporadas narra una trama independiente, ambientada en lugares diferentes y cerrando siempre la historia; donde muchos actores repiten, pero siempre interpretando personajes distintos.",
-          "genres": [
-            "Drama",
-            "Misterio",
-            "Sci-Fi & Fantasy"
-          ]
-        },
-        "fr": {
-          "title": "American Horror Story",
-          "overview": "À chaque saison, son histoire. American Horror Story nous embarque dans des récits à la fois poignants et cauchemardesques, mêlant la peur, le gore et le politiquement correct. De quoi vous confronter à vos plus grandes frayeurs !",
-          "genres": [
-            "Drame",
-            "Mystère",
-            "Science-Fiction & Fantastique"
-          ]
-        }
-      },
-      "poster": "https://image.tmdb.org/t/p/w342/yCkPLQ10qKIUgRBXmQVVMF1h96d.jpg",
-      "trailer_key": "nLJR2twdK00",
-      "watch_providers": {
-        "watch_url": "https://www.themoviedb.org/tv/1413-american-horror-story/watch?locale=US",
-        "flatrate": [
-          {
-            "provider_id": 9,
-            "provider_name": "Amazon Prime Video",
-            "logo_path": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
-            "display_priority": 8,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 15,
-            "provider_name": "Hulu",
-            "logo_path": "/liS0wrb71JJQaA3aAx1CqdXl04v.png",
-            "display_priority": 11,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 257,
-            "provider_name": "fuboTV",
-            "logo_path": "/7jEI6TaNr6V9jZrd19NFnxQAGUt.png",
-            "display_priority": 15,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 123,
-            "provider_name": "FXNow",
-            "logo_path": "/hKMr0q8EBEKh9BbMwlvZMHuf2FL.png",
-            "display_priority": 49,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 2100,
-            "provider_name": "Amazon Prime Video with Ads",
-            "logo_path": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png",
-            "display_priority": 205,
-            "affiliate_url": null
-          }
-        ],
-        "rent": [],
-        "buy": [
-          {
-            "provider_id": 10,
-            "provider_name": "Amazon Video",
-            "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
-            "display_priority": 13,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 2,
-            "provider_name": "Apple TV Store",
-            "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
-            "display_priority": 14,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 3,
-            "provider_name": "Google Play Movies",
-            "logo_path": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
-            "display_priority": 27,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 7,
-            "provider_name": "Fandango At Home",
-            "logo_path": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
-            "display_priority": 44,
-            "affiliate_url": null
-          }
-        ],
-        "free": []
-      }
-    },
-    {
-      "tmdb_id": 88939,
-      "media_type": "tv",
-      "date": "",
-      "title": "Back to Field",
-      "type": "TBA",
-      "tba_category": "TV Series",
-      "platform": "Release date not announced",
-      "genres": [
-        "Reality"
-      ],
-      "rating": 8.1,
-      "popularity": 96.5008,
-      "overview": "The show documents the simplistic lifestyle of living away from the bustling city centers. Each season takes place in a different rural part of China. The cast members are only provided with the basic life necessities and have to take care of everything else such as cooking their own meals and building their own furniture. To \"buy\" different cooking ingredients and other tools, they have to complete certain tasks assigned by the production crew, such as planting and harvesting crops. Different guests join the cast in each episode and help out with the daily chores. The goal of the program is to bring the audience along on a slower pace of life and to illustrate the joys of a simple lifestyle.",
-      "localized": {
-        "en": {
-          "title": "Back to Field",
-          "overview": "The show documents the simplistic lifestyle of living away from the bustling city centers. Each season takes place in a different rural part of China. The cast members are only provided with the basic life necessities and have to take care of everything else such as cooking their own meals and building their own furniture. To \"buy\" different cooking ingredients and other tools, they have to complete certain tasks assigned by the production crew, such as planting and harvesting crops. Different guests join the cast in each episode and help out with the daily chores. The goal of the program is to bring the audience along on a slower pace of life and to illustrate the joys of a simple lifestyle.",
-          "genres": [
-            "Reality"
-          ]
-        },
-        "nl": {
-          "title": "Back to Field",
-          "overview": "The show documents the simplistic lifestyle of living away from the bustling city centers. Each season takes place in a different rural part of China. The cast members are only provided with the basic life necessities and have to take care of everything else such as cooking their own meals and building their own furniture. To \"buy\" different cooking ingredients and other tools, they have to complete certain tasks assigned by the production crew, such as planting and harvesting crops. Different guests join the cast in each episode and help out with the daily chores. The goal of the program is to bring the audience along on a slower pace of life and to illustrate the joys of a simple lifestyle.",
-          "genres": [
-            "Reality"
-          ]
-        },
-        "de": {
-          "title": "Back to Field",
-          "overview": "The show documents the simplistic lifestyle of living away from the bustling city centers. Each season takes place in a different rural part of China. The cast members are only provided with the basic life necessities and have to take care of everything else such as cooking their own meals and building their own furniture. To \"buy\" different cooking ingredients and other tools, they have to complete certain tasks assigned by the production crew, such as planting and harvesting crops. Different guests join the cast in each episode and help out with the daily chores. The goal of the program is to bring the audience along on a slower pace of life and to illustrate the joys of a simple lifestyle.",
-          "genres": [
-            "Reality"
-          ]
-        },
-        "es": {
-          "title": "Back to Field",
-          "overview": "The show documents the simplistic lifestyle of living away from the bustling city centers. Each season takes place in a different rural part of China. The cast members are only provided with the basic life necessities and have to take care of everything else such as cooking their own meals and building their own furniture. To \"buy\" different cooking ingredients and other tools, they have to complete certain tasks assigned by the production crew, such as planting and harvesting crops. Different guests join the cast in each episode and help out with the daily chores. The goal of the program is to bring the audience along on a slower pace of life and to illustrate the joys of a simple lifestyle.",
-          "genres": [
-            "Reality"
-          ]
-        },
-        "fr": {
-          "title": "Back to Field",
-          "overview": "The show documents the simplistic lifestyle of living away from the bustling city centers. Each season takes place in a different rural part of China. The cast members are only provided with the basic life necessities and have to take care of everything else such as cooking their own meals and building their own furniture. To \"buy\" different cooking ingredients and other tools, they have to complete certain tasks assigned by the production crew, such as planting and harvesting crops. Different guests join the cast in each episode and help out with the daily chores. The goal of the program is to bring the audience along on a slower pace of life and to illustrate the joys of a simple lifestyle.",
-          "genres": [
-            "Reality"
-          ]
-        }
-      },
-      "poster": "https://image.tmdb.org/t/p/w342/vyKJRdzZaOyWTJt62O3vBTbdz96.jpg",
-      "trailer_key": null,
-      "watch_providers": {
-        "watch_url": "",
-        "flatrate": [],
-        "rent": [],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
       "tmdb_id": 15226,
       "media_type": "tv",
       "date": "",
@@ -40887,6 +41165,91 @@
       "trailer_key": "QhYZOyOiHKI",
       "watch_providers": {
         "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 194916,
+      "media_type": "tv",
+      "date": "",
+      "title": "Chiikawa",
+      "type": "TBA",
+      "tba_category": "TV Series",
+      "platform": "Release date not announced",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Family",
+        "Kids",
+        "Sci-Fi & Fantasy"
+      ],
+      "rating": 8.5,
+      "popularity": 93.259,
+      "overview": "The story follows the sometimes happy, sometimes sad, and a tad stressful daily life of \"some sort of small, cute creature\" (Nanka Chiisakute Kawaii Yatsu) known as Chiikawa. Chiikawa enjoys delicious food with bees and rabbits, toils hard every day for the rewards of work, and still maintains a smile.",
+      "localized": {
+        "en": {
+          "title": "Chiikawa",
+          "overview": "The story follows the sometimes happy, sometimes sad, and a tad stressful daily life of \"some sort of small, cute creature\" (Nanka Chiisakute Kawaii Yatsu) known as Chiikawa. Chiikawa enjoys delicious food with bees and rabbits, toils hard every day for the rewards of work, and still maintains a smile.",
+          "genres": [
+            "Animation",
+            "Comedy",
+            "Family",
+            "Kids",
+            "Sci-Fi & Fantasy"
+          ]
+        },
+        "nl": {
+          "title": "Chiikawa",
+          "overview": "The story follows the sometimes happy, sometimes sad, and a tad stressful daily life of \"some sort of small, cute creature\" (Nanka Chiisakute Kawaii Yatsu) known as Chiikawa. Chiikawa enjoys delicious food with bees and rabbits, toils hard every day for the rewards of work, and still maintains a smile.",
+          "genres": [
+            "Animatie",
+            "Komedie",
+            "Familie",
+            "Kids",
+            "Sci-Fi & Fantasy"
+          ]
+        },
+        "de": {
+          "title": "Chiikawa",
+          "overview": "Erlebe das tägliche Leben eines niedlichen Wesens namens Chiikawa und seinen Freunden! Begleite sie bei den Freuden und Herausforderungen des täglichen",
+          "genres": [
+            "Animation",
+            "Komödie",
+            "Familie",
+            "Kids",
+            "Sci-Fi & Fantasy"
+          ]
+        },
+        "es": {
+          "title": "Chiikawa",
+          "overview": "Un grupo de lindos y pequeños amigos pasa sus días riendo y ayudándose los unos a los otros mientras viven y juegan en un mundo un poco extraño.",
+          "genres": [
+            "Animación",
+            "Comedia",
+            "Familia",
+            "Kids",
+            "Sci-Fi & Fantasy"
+          ]
+        },
+        "fr": {
+          "title": "Chiikawa",
+          "overview": "Suivez le quotidien d’une adorable créature baptisée “Chiikawa”.",
+          "genres": [
+            "Animation",
+            "Comédie",
+            "Familial",
+            "Kids",
+            "Science-Fiction & Fantastique"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/t3chlG59sTIXNRYqbuBN7g5kX5o.jpg",
+      "trailer_key": "s8jnEmaDcjI",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/tv/194916-chiikawa/watch?locale=US",
         "flatrate": [],
         "rent": [],
         "buy": [],
@@ -43643,135 +44006,6 @@
       }
     },
     {
-      "tmdb_id": 65942,
-      "media_type": "tv",
-      "date": "",
-      "title": "Re:ZERO -Starting Life in Another World-",
-      "type": "TBA",
-      "tba_category": "TV Series",
-      "platform": "Release date not announced",
-      "genres": [
-        "Drama",
-        "Animation",
-        "Mystery",
-        "Sci-Fi & Fantasy",
-        "Action & Adventure"
-      ],
-      "rating": 8.1,
-      "popularity": 99.2151,
-      "overview": "Natsuki Subaru, an ordinary high school  student, is on his way home from the convenience store when he finds  himself transported to another world. As he's lost and confused in a new  world where he doesn't even know left from right, the only person to  reach out to him was a beautiful girl with silver hair. Determined to  repay her somehow for saving him from his own despair, Subaru agrees to  help the girl find something she's looking for.",
-      "localized": {
-        "en": {
-          "title": "Re:ZERO -Starting Life in Another World-",
-          "overview": "Natsuki Subaru, an ordinary high school  student, is on his way home from the convenience store when he finds  himself transported to another world. As he's lost and confused in a new  world where he doesn't even know left from right, the only person to  reach out to him was a beautiful girl with silver hair. Determined to  repay her somehow for saving him from his own despair, Subaru agrees to  help the girl find something she's looking for.",
-          "genres": [
-            "Drama",
-            "Animation",
-            "Mystery",
-            "Sci-Fi & Fantasy",
-            "Action & Adventure"
-          ]
-        },
-        "nl": {
-          "title": "Re:ZERO -Starting Life in Another World-",
-          "overview": "Natsuki Subaru, een gewone middelbare scholier, ontmoet een mooi zilverharig meisje uit een andere wereld. Subaru wil aan haar zijde staan ​​en haar helpen, maar ze moet een last dragen die alles te boven gaat wat Subaru zich ooit had kunnen voorstellen. Samen moeten ze het ene na het andere monster onder ogen zien: verraad, krankzinnig geweld en uiteindelijk de dood. Subaru wil haar van alle kwaad behoeden en daarom zweert hij elke tegenstander en elk lot te trotseren. En zo verkrijgt de feitelijk zwakke jongen de unieke vaardigheid Return by Death, waarmee hij de tijd kan terugdraaien - door zelf te sterven.",
-          "genres": [
-            "Drama",
-            "Animatie",
-            "Mysterie",
-            "Sci-Fi & Fantasy",
-            "Action & Adventure"
-          ]
-        },
-        "de": {
-          "title": "Re:ZERO - Starting Life in Another World",
-          "overview": "Natsuki Subaru, ein gewöhnlicher Oberschüler, trifft auf ein wunderschönes silberhaariges Mädchen aus einer anderen Welt. Subaru möchte an ihrer Seite sein und ihr helfen, doch hat sie eine Last zu tragen, die alles übersteigt, was sich Subaru jemals hätte ausmalen können. Zusammen müssen sie sich einem Monster nach dem anderen stellen – zudem Verrat, irrsinnige Gewalt und schließlich auch dem Tod. Subaru möchte jeden Schaden von ihr fernhalten und so schwört er, jedem Gegner und jedem Schicksal zu trotzen. Und so erlangt der eigentlich schwache Junge, die einzigartige Fähigkeit Return by Death, mit der er die Zeit zurückdrehen kann – indem er selbst stirbt.",
-          "genres": [
-            "Drama",
-            "Animation",
-            "Mystery",
-            "Sci-Fi & Fantasy",
-            "Action & Adventure"
-          ]
-        },
-        "es": {
-          "title": "Re:Zero - Empezar de cero en un mundo diferente",
-          "overview": "Subaru Natsuki es un estudiante corriente de preparatoria que conoce a una hermosa chica de pelo plateado de otro mundo que lo rescata. Para devolverle el favor decide quedarse con ella, pero el destino con el que carga la muchacha es mucho más pesado de lo que Subaru puede imaginar. Los enemigos atacan sin descanso, uno tras otro, hasta que finalmente mueren tanto él como la chica. Subaru no quiere que la chica resulte herida, con lo que jura acabar con cualquier enemigo, con cualquier destino que le aguarde, siempre por protegerla.",
-          "genres": [
-            "Drama",
-            "Animación",
-            "Misterio",
-            "Sci-Fi & Fantasy",
-            "Action & Adventure"
-          ]
-        },
-        "fr": {
-          "title": "Re:ZERO -Starting Life in Another World-",
-          "overview": "Subaru Natsuki a basculé dans un monde fantastique où il fait la connaissance d’Émilia, une jeune fille aux longs cheveux d’argent qu’il jure de protéger. Malheureusement, le jeune homme ne résiste pas longtemps en se faisant tuer rapidement. Pourtant, il revient d’entre les morts, un phénomène qui se répète sans cesse, le ramenant toujours à son point de départ. Subaru entame alors un combat perpétuel dans lequel il essaie, peu à peu, de changer le futur...",
-          "genres": [
-            "Drame",
-            "Animation",
-            "Mystère",
-            "Science-Fiction & Fantastique",
-            "Action & Adventure"
-          ]
-        }
-      },
-      "poster": "https://image.tmdb.org/t/p/w342/oHqYrPAsIiTD5m4DuxumV4er8BU.jpg",
-      "trailer_key": "P4l9d-rlD4o",
-      "watch_providers": {
-        "watch_url": "https://www.themoviedb.org/tv/65942-re/watch?locale=US",
-        "flatrate": [
-          {
-            "provider_id": 15,
-            "provider_name": "Hulu",
-            "logo_path": "/liS0wrb71JJQaA3aAx1CqdXl04v.png",
-            "display_priority": 11,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 283,
-            "provider_name": "Crunchyroll",
-            "logo_path": "/9TI3yfZq3DrTtLFKD7nNULgOLCf.png",
-            "display_priority": 19,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 1968,
-            "provider_name": "Crunchyroll Amazon Channel",
-            "logo_path": "/gvP8rDAjZuScR8KGlsSMgax3uFJ.png",
-            "display_priority": 29,
-            "affiliate_url": null
-          }
-        ],
-        "rent": [],
-        "buy": [
-          {
-            "provider_id": 10,
-            "provider_name": "Amazon Video",
-            "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
-            "display_priority": 13,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 2,
-            "provider_name": "Apple TV Store",
-            "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
-            "display_priority": 14,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 3,
-            "provider_name": "Google Play Movies",
-            "logo_path": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
-            "display_priority": 27,
-            "affiliate_url": null
-          }
-        ],
-        "free": []
-      }
-    },
-    {
       "tmdb_id": 108978,
       "media_type": "tv",
       "date": "",
@@ -44176,6 +44410,73 @@
             "affiliate_url": null
           }
         ],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 68726,
+      "media_type": "tv",
+      "date": "",
+      "title": "SashaTanya",
+      "type": "TBA",
+      "tba_category": "TV Series",
+      "platform": "Release date not announced",
+      "genres": [
+        "Comedy",
+        "Family"
+      ],
+      "rating": 5.593,
+      "popularity": 75.9037,
+      "overview": "Sasha and Tanya have graduated and moved out of the dormitory. They now live with their son Alyosha in their own two-room apartment in the Moscow suburb of Yuzhnoe Butovo. And, boy, are their neighbors ever weird.",
+      "localized": {
+        "en": {
+          "title": "SashaTanya",
+          "overview": "Sasha and Tanya have graduated and moved out of the dormitory. They now live with their son Alyosha in their own two-room apartment in the Moscow suburb of Yuzhnoe Butovo. And, boy, are their neighbors ever weird.",
+          "genres": [
+            "Comedy",
+            "Family"
+          ]
+        },
+        "nl": {
+          "title": "SashaTanya",
+          "overview": "Sasha and Tanya have graduated and moved out of the dormitory. They now live with their son Alyosha in their own two-room apartment in the Moscow suburb of Yuzhnoe Butovo. And, boy, are their neighbors ever weird.",
+          "genres": [
+            "Komedie",
+            "Familie"
+          ]
+        },
+        "de": {
+          "title": "SashaTanya",
+          "overview": "Sasha and Tanya have graduated and moved out of the dormitory. They now live with their son Alyosha in their own two-room apartment in the Moscow suburb of Yuzhnoe Butovo. And, boy, are their neighbors ever weird.",
+          "genres": [
+            "Komödie",
+            "Familie"
+          ]
+        },
+        "es": {
+          "title": "SashaTanya",
+          "overview": "Sasha y Tanya se graduaron y se mudaron del dormitorio. Ahora viven con su hijo Alyosha en su propio apartamento de dos habitaciones en Yuzhnoe Butovo, un suburbio de Moscú. Y, chico, sus vecinos son siempre raros.",
+          "genres": [
+            "Comedia",
+            "Familia"
+          ]
+        },
+        "fr": {
+          "title": "SashaTanya",
+          "overview": "Sasha and Tanya have graduated and moved out of the dormitory. They now live with their son Alyosha in their own two-room apartment in the Moscow suburb of Yuzhnoe Butovo. And, boy, are their neighbors ever weird.",
+          "genres": [
+            "Comédie",
+            "Familial"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/xPeTmxol8JhoOBgxngcbpO0qbnf.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
         "free": []
       }
     },
@@ -44959,88 +45260,6 @@
       }
     },
     {
-      "tmdb_id": 84773,
-      "media_type": "tv",
-      "date": "",
-      "title": "The Lord of the Rings: The Rings of Power",
-      "type": "TBA",
-      "tba_category": "TV Series",
-      "platform": "Release date not announced",
-      "genres": [
-        "Action & Adventure",
-        "Sci-Fi & Fantasy"
-      ],
-      "rating": 7.22,
-      "popularity": 100.7354,
-      "overview": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
-      "localized": {
-        "en": {
-          "title": "The Lord of the Rings: The Rings of Power",
-          "overview": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
-          "genres": [
-            "Action & Adventure",
-            "Sci-Fi & Fantasy"
-          ]
-        },
-        "nl": {
-          "title": "The Lord of the Rings: The Rings of Power",
-          "overview": "Beginnend in een tijd van relatieve vrede, volgen we een cast van personages die de confrontatie aangaan met de hernieuwde opkomst van het kwaad in Midden-aarde. Van de donkerste diepten van de Misty Mountains, tot de majestueuze bossen van Lindon, tot het adembenemende eilandenrijk Númenor, tot de verste uithoeken van de kaart, deze koninkrijken en personages zullen erfenissen uithouwen die nog lang voortleven nadat ze verdwenen zijn.",
-          "genres": [
-            "Action & Adventure",
-            "Sci-Fi & Fantasy"
-          ]
-        },
-        "de": {
-          "title": "Der Herr der Ringe: Die Ringe der Macht",
-          "overview": "Bekannte und neue Charaktere müssen sich dem Wiedererstarken des Bösen in Mittelerde stellen. Von den dunkelsten Tiefen des Nebelgebirges bis zu den majestätischen Wäldern von Lindon, vom Inselkönigreich Númenor bis zu den entlegensten Winkeln der Landkarte werden diese Reiche und Charaktere ein Vermächtnis schaffen, das die Zukunft von Mittelerde prägen wird.",
-          "genres": [
-            "Action & Adventure",
-            "Sci-Fi & Fantasy"
-          ]
-        },
-        "es": {
-          "title": "El Señor de los Anillos: Los Anillos de Poder",
-          "overview": "Un reparto coral de personajes —unos conocidos y otros nuevos— debe afrontar la reaparición del mal en la Tierra Media. Desde las profundidades más oscuras de las Montañas Nubladas hasta los majestuosos bosques de Lindon, desde el reino insular de Númenor hasta los extremos más remotos del mapa, estos parajes y personajes forjarán los legados que perdurarán más allá de su desaparición.",
-          "genres": [
-            "Action & Adventure",
-            "Sci-Fi & Fantasy"
-          ]
-        },
-        "fr": {
-          "title": "Le Seigneur des anneaux : Les Anneaux de pouvoir",
-          "overview": "Divers personnages, connus et inconnus, doivent faire face à la résurgence du mal en Terre du Milieu. Des profondeurs des Montagnes de Brume aux forêts majestueuses du Lindon, de l'île des Rois de Númenor aux contrées les plus éloignées du monde, ces royaumes et personnages vont forger un héritage qui demeurera bien après leur disparition.",
-          "genres": [
-            "Action & Adventure",
-            "Science-Fiction & Fantastique"
-          ]
-        }
-      },
-      "poster": "https://image.tmdb.org/t/p/w342/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
-      "trailer_key": "x8UAUAuKNcU",
-      "watch_providers": {
-        "watch_url": "https://www.themoviedb.org/tv/84773-the-lord-of-the-rings-the-rings-of-power/watch?locale=US",
-        "flatrate": [
-          {
-            "provider_id": 9,
-            "provider_name": "Amazon Prime Video",
-            "logo_path": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
-            "display_priority": 8,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 2100,
-            "provider_name": "Amazon Prime Video with Ads",
-            "logo_path": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png",
-            "display_priority": 205,
-            "affiliate_url": null
-          }
-        ],
-        "rent": [],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
       "tmdb_id": 153312,
       "media_type": "tv",
       "date": "",
@@ -45252,6 +45471,67 @@
       }
     },
     {
+      "tmdb_id": 126398,
+      "media_type": "tv",
+      "date": "",
+      "title": "Wonderland",
+      "type": "TBA",
+      "tba_category": "TV Series",
+      "platform": "Release date not announced",
+      "genres": [
+        "Reality"
+      ],
+      "rating": 6.8,
+      "popularity": 94.6941,
+      "overview": "A social experiment reality show about the cultivation of an ideal community, inviting 15 guests to Taohuawu, 15KM away from the city center, to live together for 21 days, creating an ideal society in their hearts. See how they live, work, and live in harmony in friction and cooperation. It is also a journey to explore the source of material and spiritual consensus.",
+      "localized": {
+        "en": {
+          "title": "Wonderland",
+          "overview": "A social experiment reality show about the cultivation of an ideal community, inviting 15 guests to Taohuawu, 15KM away from the city center, to live together for 21 days, creating an ideal society in their hearts. See how they live, work, and live in harmony in friction and cooperation. It is also a journey to explore the source of material and spiritual consensus.",
+          "genres": [
+            "Reality"
+          ]
+        },
+        "nl": {
+          "title": "Wonderland",
+          "overview": "50 KM Taohuawu is een realityshow met sociaal experiment over het cultiveren van een ideale gemeenschap. We nodigen 15 gasten uit in Taohuawu, op 15 km afstand van het stadscentrum, om 21 dagen samen te leven en in hun hart een ideale samenleving te creëren. Zie hoe ze in harmonie leven, werken en leven in wrijving en samenwerking. Het is ook een reis om de bron van materiële en spirituele consensus te verkennen.",
+          "genres": [
+            "Reality"
+          ]
+        },
+        "de": {
+          "title": "Wonderland",
+          "overview": "A social experiment reality show about the cultivation of an ideal community, inviting 15 guests to Taohuawu, 15KM away from the city center, to live together for 21 days, creating an ideal society in their hearts. See how they live, work, and live in harmony in friction and cooperation. It is also a journey to explore the source of material and spiritual consensus.",
+          "genres": [
+            "Reality"
+          ]
+        },
+        "es": {
+          "title": "Wonderland",
+          "overview": "A social experiment reality show about the cultivation of an ideal community, inviting 15 guests to Taohuawu, 15KM away from the city center, to live together for 21 days, creating an ideal society in their hearts. See how they live, work, and live in harmony in friction and cooperation. It is also a journey to explore the source of material and spiritual consensus.",
+          "genres": [
+            "Reality"
+          ]
+        },
+        "fr": {
+          "title": "Wonderland",
+          "overview": "A social experiment reality show about the cultivation of an ideal community, inviting 15 guests to Taohuawu, 15KM away from the city center, to live together for 21 days, creating an ideal society in their hearts. See how they live, work, and live in harmony in friction and cooperation. It is also a journey to explore the source of material and spiritual consensus.",
+          "genres": [
+            "Reality"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/A3C6crK4GQPNt2f43Vq6l2c845Y.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
       "tmdb_id": 119353,
       "media_type": "tv",
       "date": "",
@@ -45435,6 +45715,151 @@
             "provider_name": "BFI Player",
             "logo_path": "/dyM9xPCxYMhBVsKA2oHbOljKxgz.png",
             "display_priority": 25,
+            "affiliate_url": null
+          }
+        ],
+        "buy": [
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
+            "display_priority": 8,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 35,
+            "provider_name": "Rakuten TV",
+            "logo_path": "/t0q9c8oABop8dkiTlDUI75hEsVq.png",
+            "display_priority": 9,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
+            "display_priority": 12,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 130,
+            "provider_name": "Sky Store",
+            "logo_path": "/uF182ClYT4AyO1BsaEQFzzwVOMp.png",
+            "display_priority": 22,
+            "affiliate_url": null
+          }
+        ],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 950028,
+      "media_type": "movie",
+      "date": "2026-10-05",
+      "title": "The Invite",
+      "type": "BLURAY",
+      "platform": "Blu-ray / DVD",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "rating": 7.183,
+      "popularity": 38.859,
+      "overview": "Joe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places. Have they reignited the spark or lit the match that burns it all down?",
+      "localized": {
+        "en": {
+          "title": "The Invite",
+          "overview": "Joe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places. Have they reignited the spark or lit the match that burns it all down?",
+          "genres": [
+            "Comedy",
+            "Drama",
+            "Romance"
+          ]
+        },
+        "nl": {
+          "title": "The Invite",
+          "overview": "Het huwelijk van Angela en Joe zit al een tijdje in een sleur en staat in het teken van neurotisch gekibbel. Hun excentrieke bovenburen Hawk en Pina blijken vooral ‘s nachts bijzonder actief, tot grote ergernis van Joe. Wanneer Angela hen uitnodigt voor een etentje, ziet Joe dit als dé uitgelezen kans om hen te confronteren. Wat volgt is een avond vol onverwachte wendingen, die geen van hen snel zal vergeten…",
+          "genres": [
+            "Komedie",
+            "Drama",
+            "Romantiek"
+          ]
+        },
+        "de": {
+          "title": "The Invite",
+          "overview": "Nach 15 Jahren Ehe steckt die Beziehung von Angela und Joe in der Krise. Gemeinsame Abendessen mit anderen Paaren gab es schon lange nicht mehr. Als Angela spontan die Nachbarn aus der Wohnung über ihnen einlädt, zeigt sich, dass Pina und Hawk ihnen mehr Sympathie entgegenbringen als die distanzierten Begegnungen im Fahrstuhl bislang vermuten ließen. Was als geselliger Abend mit Smalltalk über Käse, Wein und Inneneinrichtung gedacht war, entwickelt sich zu einer aberwitzigen Achterbahnfahrt der Gefühle. Wer spielt hier mit wem, und wer wird am Ende die Kontrolle verlieren?",
+          "genres": [
+            "Komödie",
+            "Drama",
+            "Liebesfilm"
+          ]
+        },
+        "es": {
+          "title": "La invitación",
+          "overview": "Una pareja invita a los vecinos a su casa, lo que desencadena una velada llena de giros inesperados, revelando emociones profundamente reprimidas y una sexualidad inexplorada en esta historia que explora las complejidades de las relaciones de hoy en día.",
+          "genres": [
+            "Comedia",
+            "Drama",
+            "Romance"
+          ]
+        },
+        "fr": {
+          "title": "L'Invitation",
+          "overview": "Le mariage de Joe et Angela ne tient plus qu’à un fil. Lorsqu’ils invitent leurs énigmatiques voisins à souper, la soirée prend une tournure inattendue. Est-ce que ce sera l’étincelle qui ravivera la flamme de leur couple, ou le feu qui le réduira en cendres?",
+          "genres": [
+            "Comédie",
+            "Drame",
+            "Romance"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/b7Dr8Chzse8VagexAporUu2RtLx.jpg",
+      "trailer_key": "nelkiuezJxg",
+      "watch_providers": {
+        "watch_url": "https://www.themoviedb.org/movie/950028-the-invite/watch?locale=GB",
+        "flatrate": [
+          {
+            "provider_id": 9,
+            "provider_name": "Amazon Prime Video",
+            "logo_path": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
+            "display_priority": 4,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2100,
+            "provider_name": "Amazon Prime Video with Ads",
+            "logo_path": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png",
+            "display_priority": 99,
+            "affiliate_url": null
+          }
+        ],
+        "rent": [
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
+            "display_priority": 8,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 35,
+            "provider_name": "Rakuten TV",
+            "logo_path": "/t0q9c8oABop8dkiTlDUI75hEsVq.png",
+            "display_priority": 9,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
+            "display_priority": 12,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 130,
+            "provider_name": "Sky Store",
+            "logo_path": "/uF182ClYT4AyO1BsaEQFzzwVOMp.png",
+            "display_priority": 22,
             "affiliate_url": null
           }
         ],
@@ -47347,7 +47772,7 @@
         "Drama",
         "Crime"
       ],
-      "rating": 6.629,
+      "rating": 6.635,
       "popularity": 48.6539,
       "overview": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice.",
       "localized": {
@@ -48171,7 +48596,7 @@
         "Horror",
         "Action"
       ],
-      "rating": 7.629,
+      "rating": 7.626,
       "popularity": 45.965,
       "overview": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
       "localized": {
@@ -48243,7 +48668,7 @@
         "Horror",
         "Action"
       ],
-      "rating": 7.629,
+      "rating": 7.626,
       "popularity": 45.965,
       "overview": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
       "localized": {
@@ -51994,7 +52419,7 @@
         "Family",
         "Comedy"
       ],
-      "rating": 7.056,
+      "rating": 7.095,
       "popularity": 43.5376,
       "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
       "localized": {
@@ -52509,7 +52934,7 @@
       "genres": [
         "Comedy"
       ],
-      "rating": 6.321,
+      "rating": 6.316,
       "popularity": 33.6024,
       "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
       "localized": {
@@ -53829,7 +54254,7 @@
         "Family",
         "Science Fiction"
       ],
-      "rating": 7.1,
+      "rating": 7.196,
       "popularity": 52.2797,
       "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
       "localized": {
@@ -54436,7 +54861,7 @@
         "Mystery",
         "Action"
       ],
-      "rating": 7.117,
+      "rating": 7.119,
       "popularity": 51.2303,
       "overview": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
       "localized": {
@@ -66347,109 +66772,6 @@
       }
     },
     {
-      "tmdb_id": 1413,
-      "media_type": "tv",
-      "date": "",
-      "title": "American Horror Story",
-      "type": "TBA",
-      "tba_category": "TV Series",
-      "platform": "Release date not announced",
-      "genres": [
-        "Drama",
-        "Mystery",
-        "Sci-Fi & Fantasy"
-      ],
-      "rating": 8.069,
-      "popularity": 96.8881,
-      "overview": "An anthology horror drama series centering on different characters and locations, including a house with a murderous past, an asylum, a witch coven, a freak show, a hotel, a farmhouse in Roanoke, a cult, the apocalypse and a summer camp.",
-      "localized": {
-        "en": {
-          "title": "American Horror Story",
-          "overview": "An anthology horror drama series centering on different characters and locations, including a house with a murderous past, an asylum, a witch coven, a freak show, a hotel, a farmhouse in Roanoke, a cult, the apocalypse and a summer camp.",
-          "genres": [
-            "Drama",
-            "Mystery",
-            "Sci-Fi & Fantasy"
-          ]
-        },
-        "nl": {
-          "title": "American Horror Story",
-          "overview": "American Horror Story is een Amerikaanse drama/horror serie bedacht door Ryan Murphy en Brad Falchuk. Ieder seizoen heeft een volledig op zichzelf staand verhaal met nieuwe personages. Dit betreft een bezeten huis (Murder House), een gekkenhuis (Asylum), een groep heksen (Coven), een tentoonstelling met aparte verschijnselen (Freak Show), een mysterieus hotel (Hotel), een boerderij waar gruwelijke dingen plaatsvinden (Roanoke), een sekte (Cult) en het einde der tijden (Apocalypse). Een aantal van de hoofdrolspelers duikt desondanks toch in meerdere seizoenen op, telkens in een andere rol.",
-          "genres": [
-            "Drama",
-            "Mysterie",
-            "Sci-Fi & Fantasy"
-          ]
-        },
-        "de": {
-          "title": "American Horror Story",
-          "overview": "Die Serienanthologie American Horror Story erzählt von Staffel zu Staffel verschiedene, in sich abgeschlossene Geschichten, die sich mit unterschiedlichen Arten von Horror beschäftigen. Während jedes Jahr die Thematik sowie das Setting und viele Darsteller gewechselt werden, kehren einige Schauspieler mehrmals in unterschiedlichen Rollen zur Serie zurück.",
-          "genres": [
-            "Drama",
-            "Mystery",
-            "Sci-Fi & Fantasy"
-          ]
-        },
-        "es": {
-          "title": "American Horror Story",
-          "overview": "American Horror Story es una serie antológica de televisión, creada y producida por Ryan Murphy y Brad Falchuk. Cada una de sus temporadas narra una trama independiente, ambientada en lugares diferentes y cerrando siempre la historia; donde muchos actores repiten, pero siempre interpretando personajes distintos.",
-          "genres": [
-            "Drama",
-            "Misterio",
-            "Sci-Fi & Fantasy"
-          ]
-        },
-        "fr": {
-          "title": "American Horror Story",
-          "overview": "À chaque saison, son histoire. American Horror Story nous embarque dans des récits à la fois poignants et cauchemardesques, mêlant la peur, le gore et le politiquement correct. De quoi vous confronter à vos plus grandes frayeurs !",
-          "genres": [
-            "Drame",
-            "Mystère",
-            "Science-Fiction & Fantastique"
-          ]
-        }
-      },
-      "poster": "https://image.tmdb.org/t/p/w342/yCkPLQ10qKIUgRBXmQVVMF1h96d.jpg",
-      "trailer_key": "nLJR2twdK00",
-      "watch_providers": {
-        "watch_url": "https://www.themoviedb.org/tv/1413-american-horror-story/watch?locale=GB",
-        "flatrate": [
-          {
-            "provider_id": 337,
-            "provider_name": "Disney Plus",
-            "logo_path": "/iLCmLLMD70OxdD9URgc9pHUpwV.png",
-            "display_priority": 6,
-            "affiliate_url": null
-          }
-        ],
-        "rent": [],
-        "buy": [
-          {
-            "provider_id": 2,
-            "provider_name": "Apple TV Store",
-            "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
-            "display_priority": 8,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 10,
-            "provider_name": "Amazon Video",
-            "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
-            "display_priority": 12,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 130,
-            "provider_name": "Sky Store",
-            "logo_path": "/uF182ClYT4AyO1BsaEQFzzwVOMp.png",
-            "display_priority": 22,
-            "affiliate_url": null
-          }
-        ],
-        "free": []
-      }
-    },
-    {
       "tmdb_id": 1003598,
       "media_type": "movie",
       "date": "",
@@ -66513,67 +66835,6 @@
         }
       },
       "poster": "https://image.tmdb.org/t/p/w342/f0YBuh4hyiAheXhh4JnJWoKi9g5.jpg",
-      "trailer_key": null,
-      "watch_providers": {
-        "watch_url": "",
-        "flatrate": [],
-        "rent": [],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
-      "tmdb_id": 88939,
-      "media_type": "tv",
-      "date": "",
-      "title": "Back to Field",
-      "type": "TBA",
-      "tba_category": "TV Series",
-      "platform": "Release date not announced",
-      "genres": [
-        "Reality"
-      ],
-      "rating": 8.1,
-      "popularity": 96.5008,
-      "overview": "The show documents the simplistic lifestyle of living away from the bustling city centers. Each season takes place in a different rural part of China. The cast members are only provided with the basic life necessities and have to take care of everything else such as cooking their own meals and building their own furniture. To \"buy\" different cooking ingredients and other tools, they have to complete certain tasks assigned by the production crew, such as planting and harvesting crops. Different guests join the cast in each episode and help out with the daily chores. The goal of the program is to bring the audience along on a slower pace of life and to illustrate the joys of a simple lifestyle.",
-      "localized": {
-        "en": {
-          "title": "Back to Field",
-          "overview": "The show documents the simplistic lifestyle of living away from the bustling city centers. Each season takes place in a different rural part of China. The cast members are only provided with the basic life necessities and have to take care of everything else such as cooking their own meals and building their own furniture. To \"buy\" different cooking ingredients and other tools, they have to complete certain tasks assigned by the production crew, such as planting and harvesting crops. Different guests join the cast in each episode and help out with the daily chores. The goal of the program is to bring the audience along on a slower pace of life and to illustrate the joys of a simple lifestyle.",
-          "genres": [
-            "Reality"
-          ]
-        },
-        "nl": {
-          "title": "Back to Field",
-          "overview": "The show documents the simplistic lifestyle of living away from the bustling city centers. Each season takes place in a different rural part of China. The cast members are only provided with the basic life necessities and have to take care of everything else such as cooking their own meals and building their own furniture. To \"buy\" different cooking ingredients and other tools, they have to complete certain tasks assigned by the production crew, such as planting and harvesting crops. Different guests join the cast in each episode and help out with the daily chores. The goal of the program is to bring the audience along on a slower pace of life and to illustrate the joys of a simple lifestyle.",
-          "genres": [
-            "Reality"
-          ]
-        },
-        "de": {
-          "title": "Back to Field",
-          "overview": "The show documents the simplistic lifestyle of living away from the bustling city centers. Each season takes place in a different rural part of China. The cast members are only provided with the basic life necessities and have to take care of everything else such as cooking their own meals and building their own furniture. To \"buy\" different cooking ingredients and other tools, they have to complete certain tasks assigned by the production crew, such as planting and harvesting crops. Different guests join the cast in each episode and help out with the daily chores. The goal of the program is to bring the audience along on a slower pace of life and to illustrate the joys of a simple lifestyle.",
-          "genres": [
-            "Reality"
-          ]
-        },
-        "es": {
-          "title": "Back to Field",
-          "overview": "The show documents the simplistic lifestyle of living away from the bustling city centers. Each season takes place in a different rural part of China. The cast members are only provided with the basic life necessities and have to take care of everything else such as cooking their own meals and building their own furniture. To \"buy\" different cooking ingredients and other tools, they have to complete certain tasks assigned by the production crew, such as planting and harvesting crops. Different guests join the cast in each episode and help out with the daily chores. The goal of the program is to bring the audience along on a slower pace of life and to illustrate the joys of a simple lifestyle.",
-          "genres": [
-            "Reality"
-          ]
-        },
-        "fr": {
-          "title": "Back to Field",
-          "overview": "The show documents the simplistic lifestyle of living away from the bustling city centers. Each season takes place in a different rural part of China. The cast members are only provided with the basic life necessities and have to take care of everything else such as cooking their own meals and building their own furniture. To \"buy\" different cooking ingredients and other tools, they have to complete certain tasks assigned by the production crew, such as planting and harvesting crops. Different guests join the cast in each episode and help out with the daily chores. The goal of the program is to bring the audience along on a slower pace of life and to illustrate the joys of a simple lifestyle.",
-          "genres": [
-            "Reality"
-          ]
-        }
-      },
-      "poster": "https://image.tmdb.org/t/p/w342/vyKJRdzZaOyWTJt62O3vBTbdz96.jpg",
       "trailer_key": null,
       "watch_providers": {
         "watch_url": "",
@@ -66736,6 +66997,91 @@
       },
       "poster": "https://image.tmdb.org/t/p/w342/bfn54AAMuh47IFqeoco0jgeVH1a.jpg",
       "trailer_key": "QhYZOyOiHKI",
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 194916,
+      "media_type": "tv",
+      "date": "",
+      "title": "Chiikawa",
+      "type": "TBA",
+      "tba_category": "TV Series",
+      "platform": "Release date not announced",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Family",
+        "Kids",
+        "Sci-Fi & Fantasy"
+      ],
+      "rating": 8.5,
+      "popularity": 93.259,
+      "overview": "The story follows the sometimes happy, sometimes sad, and a tad stressful daily life of \"some sort of small, cute creature\" (Nanka Chiisakute Kawaii Yatsu) known as Chiikawa. Chiikawa enjoys delicious food with bees and rabbits, toils hard every day for the rewards of work, and still maintains a smile.",
+      "localized": {
+        "en": {
+          "title": "Chiikawa",
+          "overview": "The story follows the sometimes happy, sometimes sad, and a tad stressful daily life of \"some sort of small, cute creature\" (Nanka Chiisakute Kawaii Yatsu) known as Chiikawa. Chiikawa enjoys delicious food with bees and rabbits, toils hard every day for the rewards of work, and still maintains a smile.",
+          "genres": [
+            "Animation",
+            "Comedy",
+            "Family",
+            "Kids",
+            "Sci-Fi & Fantasy"
+          ]
+        },
+        "nl": {
+          "title": "Chiikawa",
+          "overview": "The story follows the sometimes happy, sometimes sad, and a tad stressful daily life of \"some sort of small, cute creature\" (Nanka Chiisakute Kawaii Yatsu) known as Chiikawa. Chiikawa enjoys delicious food with bees and rabbits, toils hard every day for the rewards of work, and still maintains a smile.",
+          "genres": [
+            "Animatie",
+            "Komedie",
+            "Familie",
+            "Kids",
+            "Sci-Fi & Fantasy"
+          ]
+        },
+        "de": {
+          "title": "Chiikawa",
+          "overview": "Erlebe das tägliche Leben eines niedlichen Wesens namens Chiikawa und seinen Freunden! Begleite sie bei den Freuden und Herausforderungen des täglichen",
+          "genres": [
+            "Animation",
+            "Komödie",
+            "Familie",
+            "Kids",
+            "Sci-Fi & Fantasy"
+          ]
+        },
+        "es": {
+          "title": "Chiikawa",
+          "overview": "Un grupo de lindos y pequeños amigos pasa sus días riendo y ayudándose los unos a los otros mientras viven y juegan en un mundo un poco extraño.",
+          "genres": [
+            "Animación",
+            "Comedia",
+            "Familia",
+            "Kids",
+            "Sci-Fi & Fantasy"
+          ]
+        },
+        "fr": {
+          "title": "Chiikawa",
+          "overview": "Suivez le quotidien d’une adorable créature baptisée “Chiikawa”.",
+          "genres": [
+            "Animation",
+            "Comédie",
+            "Familial",
+            "Kids",
+            "Science-Fiction & Fantastique"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/t3chlG59sTIXNRYqbuBN7g5kX5o.jpg",
+      "trailer_key": "s8jnEmaDcjI",
       "watch_providers": {
         "watch_url": "",
         "flatrate": [],
@@ -69286,114 +69632,6 @@
       }
     },
     {
-      "tmdb_id": 65942,
-      "media_type": "tv",
-      "date": "",
-      "title": "Re:ZERO -Starting Life in Another World-",
-      "type": "TBA",
-      "tba_category": "TV Series",
-      "platform": "Release date not announced",
-      "genres": [
-        "Drama",
-        "Animation",
-        "Mystery",
-        "Sci-Fi & Fantasy",
-        "Action & Adventure"
-      ],
-      "rating": 8.1,
-      "popularity": 99.2151,
-      "overview": "Natsuki Subaru, an ordinary high school  student, is on his way home from the convenience store when he finds  himself transported to another world. As he's lost and confused in a new  world where he doesn't even know left from right, the only person to  reach out to him was a beautiful girl with silver hair. Determined to  repay her somehow for saving him from his own despair, Subaru agrees to  help the girl find something she's looking for.",
-      "localized": {
-        "en": {
-          "title": "Re:ZERO -Starting Life in Another World-",
-          "overview": "Natsuki Subaru, an ordinary high school  student, is on his way home from the convenience store when he finds  himself transported to another world. As he's lost and confused in a new  world where he doesn't even know left from right, the only person to  reach out to him was a beautiful girl with silver hair. Determined to  repay her somehow for saving him from his own despair, Subaru agrees to  help the girl find something she's looking for.",
-          "genres": [
-            "Drama",
-            "Animation",
-            "Mystery",
-            "Sci-Fi & Fantasy",
-            "Action & Adventure"
-          ]
-        },
-        "nl": {
-          "title": "Re:ZERO -Starting Life in Another World-",
-          "overview": "Natsuki Subaru, een gewone middelbare scholier, ontmoet een mooi zilverharig meisje uit een andere wereld. Subaru wil aan haar zijde staan ​​en haar helpen, maar ze moet een last dragen die alles te boven gaat wat Subaru zich ooit had kunnen voorstellen. Samen moeten ze het ene na het andere monster onder ogen zien: verraad, krankzinnig geweld en uiteindelijk de dood. Subaru wil haar van alle kwaad behoeden en daarom zweert hij elke tegenstander en elk lot te trotseren. En zo verkrijgt de feitelijk zwakke jongen de unieke vaardigheid Return by Death, waarmee hij de tijd kan terugdraaien - door zelf te sterven.",
-          "genres": [
-            "Drama",
-            "Animatie",
-            "Mysterie",
-            "Sci-Fi & Fantasy",
-            "Action & Adventure"
-          ]
-        },
-        "de": {
-          "title": "Re:ZERO - Starting Life in Another World",
-          "overview": "Natsuki Subaru, ein gewöhnlicher Oberschüler, trifft auf ein wunderschönes silberhaariges Mädchen aus einer anderen Welt. Subaru möchte an ihrer Seite sein und ihr helfen, doch hat sie eine Last zu tragen, die alles übersteigt, was sich Subaru jemals hätte ausmalen können. Zusammen müssen sie sich einem Monster nach dem anderen stellen – zudem Verrat, irrsinnige Gewalt und schließlich auch dem Tod. Subaru möchte jeden Schaden von ihr fernhalten und so schwört er, jedem Gegner und jedem Schicksal zu trotzen. Und so erlangt der eigentlich schwache Junge, die einzigartige Fähigkeit Return by Death, mit der er die Zeit zurückdrehen kann – indem er selbst stirbt.",
-          "genres": [
-            "Drama",
-            "Animation",
-            "Mystery",
-            "Sci-Fi & Fantasy",
-            "Action & Adventure"
-          ]
-        },
-        "es": {
-          "title": "Re:Zero - Empezar de cero en un mundo diferente",
-          "overview": "Subaru Natsuki es un estudiante corriente de preparatoria que conoce a una hermosa chica de pelo plateado de otro mundo que lo rescata. Para devolverle el favor decide quedarse con ella, pero el destino con el que carga la muchacha es mucho más pesado de lo que Subaru puede imaginar. Los enemigos atacan sin descanso, uno tras otro, hasta que finalmente mueren tanto él como la chica. Subaru no quiere que la chica resulte herida, con lo que jura acabar con cualquier enemigo, con cualquier destino que le aguarde, siempre por protegerla.",
-          "genres": [
-            "Drama",
-            "Animación",
-            "Misterio",
-            "Sci-Fi & Fantasy",
-            "Action & Adventure"
-          ]
-        },
-        "fr": {
-          "title": "Re:ZERO -Starting Life in Another World-",
-          "overview": "Subaru Natsuki a basculé dans un monde fantastique où il fait la connaissance d’Émilia, une jeune fille aux longs cheveux d’argent qu’il jure de protéger. Malheureusement, le jeune homme ne résiste pas longtemps en se faisant tuer rapidement. Pourtant, il revient d’entre les morts, un phénomène qui se répète sans cesse, le ramenant toujours à son point de départ. Subaru entame alors un combat perpétuel dans lequel il essaie, peu à peu, de changer le futur...",
-          "genres": [
-            "Drame",
-            "Animation",
-            "Mystère",
-            "Science-Fiction & Fantastique",
-            "Action & Adventure"
-          ]
-        }
-      },
-      "poster": "https://image.tmdb.org/t/p/w342/oHqYrPAsIiTD5m4DuxumV4er8BU.jpg",
-      "trailer_key": "P4l9d-rlD4o",
-      "watch_providers": {
-        "watch_url": "https://www.themoviedb.org/tv/65942-re/watch?locale=GB",
-        "flatrate": [
-          {
-            "provider_id": 283,
-            "provider_name": "Crunchyroll",
-            "logo_path": "/9TI3yfZq3DrTtLFKD7nNULgOLCf.png",
-            "display_priority": 10,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 1968,
-            "provider_name": "Crunchyroll Amazon Channel",
-            "logo_path": "/gvP8rDAjZuScR8KGlsSMgax3uFJ.png",
-            "display_priority": 19,
-            "affiliate_url": null
-          }
-        ],
-        "rent": [],
-        "buy": [
-          {
-            "provider_id": 2,
-            "provider_name": "Apple TV Store",
-            "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
-            "display_priority": 8,
-            "affiliate_url": null
-          }
-        ],
-        "free": []
-      }
-    },
-    {
       "tmdb_id": 108978,
       "media_type": "tv",
       "date": "",
@@ -69777,6 +70015,73 @@
             "affiliate_url": null
           }
         ],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 68726,
+      "media_type": "tv",
+      "date": "",
+      "title": "SashaTanya",
+      "type": "TBA",
+      "tba_category": "TV Series",
+      "platform": "Release date not announced",
+      "genres": [
+        "Comedy",
+        "Family"
+      ],
+      "rating": 5.593,
+      "popularity": 75.9037,
+      "overview": "Sasha and Tanya have graduated and moved out of the dormitory. They now live with their son Alyosha in their own two-room apartment in the Moscow suburb of Yuzhnoe Butovo. And, boy, are their neighbors ever weird.",
+      "localized": {
+        "en": {
+          "title": "SashaTanya",
+          "overview": "Sasha and Tanya have graduated and moved out of the dormitory. They now live with their son Alyosha in their own two-room apartment in the Moscow suburb of Yuzhnoe Butovo. And, boy, are their neighbors ever weird.",
+          "genres": [
+            "Comedy",
+            "Family"
+          ]
+        },
+        "nl": {
+          "title": "SashaTanya",
+          "overview": "Sasha and Tanya have graduated and moved out of the dormitory. They now live with their son Alyosha in their own two-room apartment in the Moscow suburb of Yuzhnoe Butovo. And, boy, are their neighbors ever weird.",
+          "genres": [
+            "Komedie",
+            "Familie"
+          ]
+        },
+        "de": {
+          "title": "SashaTanya",
+          "overview": "Sasha and Tanya have graduated and moved out of the dormitory. They now live with their son Alyosha in their own two-room apartment in the Moscow suburb of Yuzhnoe Butovo. And, boy, are their neighbors ever weird.",
+          "genres": [
+            "Komödie",
+            "Familie"
+          ]
+        },
+        "es": {
+          "title": "SashaTanya",
+          "overview": "Sasha y Tanya se graduaron y se mudaron del dormitorio. Ahora viven con su hijo Alyosha en su propio apartamento de dos habitaciones en Yuzhnoe Butovo, un suburbio de Moscú. Y, chico, sus vecinos son siempre raros.",
+          "genres": [
+            "Comedia",
+            "Familia"
+          ]
+        },
+        "fr": {
+          "title": "SashaTanya",
+          "overview": "Sasha and Tanya have graduated and moved out of the dormitory. They now live with their son Alyosha in their own two-room apartment in the Moscow suburb of Yuzhnoe Butovo. And, boy, are their neighbors ever weird.",
+          "genres": [
+            "Comédie",
+            "Familial"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/xPeTmxol8JhoOBgxngcbpO0qbnf.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
         "free": []
       }
     },
@@ -70610,88 +70915,6 @@
       }
     },
     {
-      "tmdb_id": 84773,
-      "media_type": "tv",
-      "date": "",
-      "title": "The Lord of the Rings: The Rings of Power",
-      "type": "TBA",
-      "tba_category": "TV Series",
-      "platform": "Release date not announced",
-      "genres": [
-        "Action & Adventure",
-        "Sci-Fi & Fantasy"
-      ],
-      "rating": 7.22,
-      "popularity": 100.7354,
-      "overview": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
-      "localized": {
-        "en": {
-          "title": "The Lord of the Rings: The Rings of Power",
-          "overview": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
-          "genres": [
-            "Action & Adventure",
-            "Sci-Fi & Fantasy"
-          ]
-        },
-        "nl": {
-          "title": "The Lord of the Rings: The Rings of Power",
-          "overview": "Beginnend in een tijd van relatieve vrede, volgen we een cast van personages die de confrontatie aangaan met de hernieuwde opkomst van het kwaad in Midden-aarde. Van de donkerste diepten van de Misty Mountains, tot de majestueuze bossen van Lindon, tot het adembenemende eilandenrijk Númenor, tot de verste uithoeken van de kaart, deze koninkrijken en personages zullen erfenissen uithouwen die nog lang voortleven nadat ze verdwenen zijn.",
-          "genres": [
-            "Action & Adventure",
-            "Sci-Fi & Fantasy"
-          ]
-        },
-        "de": {
-          "title": "Der Herr der Ringe: Die Ringe der Macht",
-          "overview": "Bekannte und neue Charaktere müssen sich dem Wiedererstarken des Bösen in Mittelerde stellen. Von den dunkelsten Tiefen des Nebelgebirges bis zu den majestätischen Wäldern von Lindon, vom Inselkönigreich Númenor bis zu den entlegensten Winkeln der Landkarte werden diese Reiche und Charaktere ein Vermächtnis schaffen, das die Zukunft von Mittelerde prägen wird.",
-          "genres": [
-            "Action & Adventure",
-            "Sci-Fi & Fantasy"
-          ]
-        },
-        "es": {
-          "title": "El Señor de los Anillos: Los Anillos de Poder",
-          "overview": "Un reparto coral de personajes —unos conocidos y otros nuevos— debe afrontar la reaparición del mal en la Tierra Media. Desde las profundidades más oscuras de las Montañas Nubladas hasta los majestuosos bosques de Lindon, desde el reino insular de Númenor hasta los extremos más remotos del mapa, estos parajes y personajes forjarán los legados que perdurarán más allá de su desaparición.",
-          "genres": [
-            "Action & Adventure",
-            "Sci-Fi & Fantasy"
-          ]
-        },
-        "fr": {
-          "title": "Le Seigneur des anneaux : Les Anneaux de pouvoir",
-          "overview": "Divers personnages, connus et inconnus, doivent faire face à la résurgence du mal en Terre du Milieu. Des profondeurs des Montagnes de Brume aux forêts majestueuses du Lindon, de l'île des Rois de Númenor aux contrées les plus éloignées du monde, ces royaumes et personnages vont forger un héritage qui demeurera bien après leur disparition.",
-          "genres": [
-            "Action & Adventure",
-            "Science-Fiction & Fantastique"
-          ]
-        }
-      },
-      "poster": "https://image.tmdb.org/t/p/w342/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
-      "trailer_key": "x8UAUAuKNcU",
-      "watch_providers": {
-        "watch_url": "https://www.themoviedb.org/tv/84773-the-lord-of-the-rings-the-rings-of-power/watch?locale=GB",
-        "flatrate": [
-          {
-            "provider_id": 9,
-            "provider_name": "Amazon Prime Video",
-            "logo_path": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
-            "display_priority": 4,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 2100,
-            "provider_name": "Amazon Prime Video with Ads",
-            "logo_path": "/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png",
-            "display_priority": 99,
-            "affiliate_url": null
-          }
-        ],
-        "rent": [],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
       "tmdb_id": 153312,
       "media_type": "tv",
       "date": "",
@@ -70886,6 +71109,67 @@
         }
       },
       "poster": "https://image.tmdb.org/t/p/w342/bBtd3p4DZmVEuv8L9SelQ0MVE2B.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "tmdb_id": 126398,
+      "media_type": "tv",
+      "date": "",
+      "title": "Wonderland",
+      "type": "TBA",
+      "tba_category": "TV Series",
+      "platform": "Release date not announced",
+      "genres": [
+        "Reality"
+      ],
+      "rating": 6.8,
+      "popularity": 94.6941,
+      "overview": "A social experiment reality show about the cultivation of an ideal community, inviting 15 guests to Taohuawu, 15KM away from the city center, to live together for 21 days, creating an ideal society in their hearts. See how they live, work, and live in harmony in friction and cooperation. It is also a journey to explore the source of material and spiritual consensus.",
+      "localized": {
+        "en": {
+          "title": "Wonderland",
+          "overview": "A social experiment reality show about the cultivation of an ideal community, inviting 15 guests to Taohuawu, 15KM away from the city center, to live together for 21 days, creating an ideal society in their hearts. See how they live, work, and live in harmony in friction and cooperation. It is also a journey to explore the source of material and spiritual consensus.",
+          "genres": [
+            "Reality"
+          ]
+        },
+        "nl": {
+          "title": "Wonderland",
+          "overview": "50 KM Taohuawu is een realityshow met sociaal experiment over het cultiveren van een ideale gemeenschap. We nodigen 15 gasten uit in Taohuawu, op 15 km afstand van het stadscentrum, om 21 dagen samen te leven en in hun hart een ideale samenleving te creëren. Zie hoe ze in harmonie leven, werken en leven in wrijving en samenwerking. Het is ook een reis om de bron van materiële en spirituele consensus te verkennen.",
+          "genres": [
+            "Reality"
+          ]
+        },
+        "de": {
+          "title": "Wonderland",
+          "overview": "A social experiment reality show about the cultivation of an ideal community, inviting 15 guests to Taohuawu, 15KM away from the city center, to live together for 21 days, creating an ideal society in their hearts. See how they live, work, and live in harmony in friction and cooperation. It is also a journey to explore the source of material and spiritual consensus.",
+          "genres": [
+            "Reality"
+          ]
+        },
+        "es": {
+          "title": "Wonderland",
+          "overview": "A social experiment reality show about the cultivation of an ideal community, inviting 15 guests to Taohuawu, 15KM away from the city center, to live together for 21 days, creating an ideal society in their hearts. See how they live, work, and live in harmony in friction and cooperation. It is also a journey to explore the source of material and spiritual consensus.",
+          "genres": [
+            "Reality"
+          ]
+        },
+        "fr": {
+          "title": "Wonderland",
+          "overview": "A social experiment reality show about the cultivation of an ideal community, inviting 15 guests to Taohuawu, 15KM away from the city center, to live together for 21 days, creating an ideal society in their hearts. See how they live, work, and live in harmony in friction and cooperation. It is also a journey to explore the source of material and spiritual consensus.",
+          "genres": [
+            "Reality"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/A3C6crK4GQPNt2f43Vq6l2c845Y.jpg",
       "trailer_key": null,
       "watch_providers": {
         "watch_url": "",
