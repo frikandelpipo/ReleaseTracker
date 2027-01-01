@@ -1287,7 +1287,7 @@
         "Mystery",
         "Action"
       ],
-      "rating": 7.119,
+      "rating": 7.117,
       "popularity": 51.2303,
       "overview": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
       "localized": {
@@ -6100,7 +6100,7 @@
         "Drama",
         "Crime"
       ],
-      "rating": 6.635,
+      "rating": 6.629,
       "popularity": 48.6539,
       "overview": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice.",
       "localized": {
@@ -6347,172 +6347,6 @@
             "provider_name": "FlixFling",
             "logo_path": "/evn6Ed6uIHQnTMKt9cuHtV9IqfJ.png",
             "display_priority": 101,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 538,
-            "provider_name": "Plex",
-            "logo_path": "/c9uUCqNjgwqgv9K6NlwDpmDQSjg.png",
-            "display_priority": 131,
-            "affiliate_url": null
-          }
-        ],
-        "buy": [
-          {
-            "provider_id": 10,
-            "provider_name": "Amazon Video",
-            "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
-            "display_priority": 13,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 2,
-            "provider_name": "Apple TV Store",
-            "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
-            "display_priority": 14,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 3,
-            "provider_name": "Google Play Movies",
-            "logo_path": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
-            "display_priority": 27,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 192,
-            "provider_name": "YouTube",
-            "logo_path": "/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
-            "display_priority": 28,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 7,
-            "provider_name": "Fandango At Home",
-            "logo_path": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
-            "display_priority": 44,
-            "affiliate_url": null
-          }
-        ],
-        "free": []
-      }
-    },
-    {
-      "tmdb_id": 1101383,
-      "media_type": "movie",
-      "date": "2026-11-03",
-      "title": "The End of Oak Street",
-      "type": "BLURAY",
-      "platform": "4K Ultra HD / Blu-ray / DVD",
-      "genres": [
-        "Science Fiction",
-        "Mystery",
-        "Thriller"
-      ],
-      "rating": 6.893,
-      "popularity": 53.2824,
-      "overview": "After a mysterious cosmic event rips Oak Street from suburbia and transports their neighborhood to someplace unknown, the Platt family soon discovers that their very survival depends on them sticking together as they navigate their now unrecognizable surroundings.",
-      "localized": {
-        "en": {
-          "title": "The End of Oak Street",
-          "overview": "After a mysterious cosmic event rips Oak Street from suburbia and transports their neighborhood to someplace unknown, the Platt family soon discovers that their very survival depends on them sticking together as they navigate their now unrecognizable surroundings.",
-          "genres": [
-            "Science Fiction",
-            "Mystery",
-            "Thriller"
-          ]
-        },
-        "nl": {
-          "title": "The End of Oak Street",
-          "overview": "De aan Oak Street wonende leden van het gezin Platt komen erachter dat hun buurt door een mysterieuze kosmische gebeurtenis naar een onbekende plek is getransporteerd. Al snel dringt het tot hen door dat ze het in deze inmiddels onherkenbare omgeving alleen kunnen overleven als ze samenwerken.",
-          "genres": [
-            "Sciencefiction",
-            "Mysterie",
-            "Thriller"
-          ]
-        },
-        "de": {
-          "title": "The End of Oak Street",
-          "overview": "Ein unerklärliches kosmisches Ereignis reißt die Oak Street aus ihrem Vorstadtidyll heraus und befördert die gesamte Nachbarschaft an einen unbekannten Ort. Die Mitglieder der Familie Platt müssen in dieser für sie völlig fremden Umgebung schnell feststellen, dass sie nur dann überleben können, wenn sie eng zusammenstehen.",
-          "genres": [
-            "Science Fiction",
-            "Mystery",
-            "Thriller"
-          ]
-        },
-        "es": {
-          "title": "El final de Oak Street",
-          "overview": "Después de que un misterioso fenómeno cósmico arranque Oak Street de su entorno suburbano y transporte a sus habitantes a un lugar desconocido, la familia Platt pronto descubre que su propia supervivencia depende de que permanezcan unidos mientras se orientan en un entorno que ya no reconocen.",
-          "genres": [
-            "Ciencia ficción",
-            "Misterio",
-            "Suspense"
-          ]
-        },
-        "fr": {
-          "title": "La Fin d'Oak Street",
-          "overview": "Lorsqu’un mystérieux événement cosmique arrache Oak Street à sa paisible banlieue et la transporte vers un lieu inconnu, la famille Platt, désorientée dans ce nouvel environnement hostile, comprend vite qu’il leur faudra rester unis pour survivre.",
-          "genres": [
-            "Science-Fiction",
-            "Mystère",
-            "Thriller"
-          ]
-        }
-      },
-      "poster": "https://image.tmdb.org/t/p/w342/7DmtuAK5gYGlMFA45Oxkl1bEpIC.jpg",
-      "trailer_key": "u4tgctWuHc0",
-      "watch_providers": {
-        "watch_url": "https://www.themoviedb.org/movie/1101383-the-end-of-oak-street/watch?locale=US",
-        "flatrate": [
-          {
-            "provider_id": 1825,
-            "provider_name": "HBO Max Amazon Channel",
-            "logo_path": "/m7cewZTFp8XPc8srBKeEwdnOQCv.png",
-            "display_priority": 17,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 1899,
-            "provider_name": "HBO Max",
-            "logo_path": "/726xnvmkuvv7jkz1byAdffROEX4.png",
-            "display_priority": 157,
-            "affiliate_url": null
-          }
-        ],
-        "rent": [
-          {
-            "provider_id": 10,
-            "provider_name": "Amazon Video",
-            "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
-            "display_priority": 13,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 2,
-            "provider_name": "Apple TV Store",
-            "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
-            "display_priority": 14,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 3,
-            "provider_name": "Google Play Movies",
-            "logo_path": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
-            "display_priority": 27,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 192,
-            "provider_name": "YouTube",
-            "logo_path": "/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
-            "display_priority": 28,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 7,
-            "provider_name": "Fandango At Home",
-            "logo_path": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
-            "display_priority": 44,
             "affiliate_url": null
           },
           {
@@ -7642,7 +7476,7 @@
         "Horror",
         "Action"
       ],
-      "rating": 7.626,
+      "rating": 7.629,
       "popularity": 45.965,
       "overview": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
       "localized": {
@@ -8208,7 +8042,7 @@
         "Family",
         "Comedy"
       ],
-      "rating": 7.095,
+      "rating": 7.056,
       "popularity": 43.5376,
       "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
       "localized": {
@@ -10547,172 +10381,6 @@
             "provider_name": "Apple TV Store",
             "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
             "display_priority": 14,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 7,
-            "provider_name": "Fandango At Home",
-            "logo_path": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
-            "display_priority": 44,
-            "affiliate_url": null
-          }
-        ],
-        "free": []
-      }
-    },
-    {
-      "tmdb_id": 1101383,
-      "media_type": "movie",
-      "date": "2026-11-13",
-      "title": "The End of Oak Street",
-      "type": "VOD",
-      "platform": "HBO / Max",
-      "genres": [
-        "Science Fiction",
-        "Mystery",
-        "Thriller"
-      ],
-      "rating": 6.893,
-      "popularity": 53.2824,
-      "overview": "After a mysterious cosmic event rips Oak Street from suburbia and transports their neighborhood to someplace unknown, the Platt family soon discovers that their very survival depends on them sticking together as they navigate their now unrecognizable surroundings.",
-      "localized": {
-        "en": {
-          "title": "The End of Oak Street",
-          "overview": "After a mysterious cosmic event rips Oak Street from suburbia and transports their neighborhood to someplace unknown, the Platt family soon discovers that their very survival depends on them sticking together as they navigate their now unrecognizable surroundings.",
-          "genres": [
-            "Science Fiction",
-            "Mystery",
-            "Thriller"
-          ]
-        },
-        "nl": {
-          "title": "The End of Oak Street",
-          "overview": "De aan Oak Street wonende leden van het gezin Platt komen erachter dat hun buurt door een mysterieuze kosmische gebeurtenis naar een onbekende plek is getransporteerd. Al snel dringt het tot hen door dat ze het in deze inmiddels onherkenbare omgeving alleen kunnen overleven als ze samenwerken.",
-          "genres": [
-            "Sciencefiction",
-            "Mysterie",
-            "Thriller"
-          ]
-        },
-        "de": {
-          "title": "The End of Oak Street",
-          "overview": "Ein unerklärliches kosmisches Ereignis reißt die Oak Street aus ihrem Vorstadtidyll heraus und befördert die gesamte Nachbarschaft an einen unbekannten Ort. Die Mitglieder der Familie Platt müssen in dieser für sie völlig fremden Umgebung schnell feststellen, dass sie nur dann überleben können, wenn sie eng zusammenstehen.",
-          "genres": [
-            "Science Fiction",
-            "Mystery",
-            "Thriller"
-          ]
-        },
-        "es": {
-          "title": "El final de Oak Street",
-          "overview": "Después de que un misterioso fenómeno cósmico arranque Oak Street de su entorno suburbano y transporte a sus habitantes a un lugar desconocido, la familia Platt pronto descubre que su propia supervivencia depende de que permanezcan unidos mientras se orientan en un entorno que ya no reconocen.",
-          "genres": [
-            "Ciencia ficción",
-            "Misterio",
-            "Suspense"
-          ]
-        },
-        "fr": {
-          "title": "La Fin d'Oak Street",
-          "overview": "Lorsqu’un mystérieux événement cosmique arrache Oak Street à sa paisible banlieue et la transporte vers un lieu inconnu, la famille Platt, désorientée dans ce nouvel environnement hostile, comprend vite qu’il leur faudra rester unis pour survivre.",
-          "genres": [
-            "Science-Fiction",
-            "Mystère",
-            "Thriller"
-          ]
-        }
-      },
-      "poster": "https://image.tmdb.org/t/p/w342/7DmtuAK5gYGlMFA45Oxkl1bEpIC.jpg",
-      "trailer_key": "u4tgctWuHc0",
-      "watch_providers": {
-        "watch_url": "https://www.themoviedb.org/movie/1101383-the-end-of-oak-street/watch?locale=US",
-        "flatrate": [
-          {
-            "provider_id": 1825,
-            "provider_name": "HBO Max Amazon Channel",
-            "logo_path": "/m7cewZTFp8XPc8srBKeEwdnOQCv.png",
-            "display_priority": 17,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 1899,
-            "provider_name": "HBO Max",
-            "logo_path": "/726xnvmkuvv7jkz1byAdffROEX4.png",
-            "display_priority": 157,
-            "affiliate_url": null
-          }
-        ],
-        "rent": [
-          {
-            "provider_id": 10,
-            "provider_name": "Amazon Video",
-            "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
-            "display_priority": 13,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 2,
-            "provider_name": "Apple TV Store",
-            "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
-            "display_priority": 14,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 3,
-            "provider_name": "Google Play Movies",
-            "logo_path": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
-            "display_priority": 27,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 192,
-            "provider_name": "YouTube",
-            "logo_path": "/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
-            "display_priority": 28,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 7,
-            "provider_name": "Fandango At Home",
-            "logo_path": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
-            "display_priority": 44,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 538,
-            "provider_name": "Plex",
-            "logo_path": "/c9uUCqNjgwqgv9K6NlwDpmDQSjg.png",
-            "display_priority": 131,
-            "affiliate_url": null
-          }
-        ],
-        "buy": [
-          {
-            "provider_id": 10,
-            "provider_name": "Amazon Video",
-            "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
-            "display_priority": 13,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 2,
-            "provider_name": "Apple TV Store",
-            "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
-            "display_priority": 14,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 3,
-            "provider_name": "Google Play Movies",
-            "logo_path": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
-            "display_priority": 27,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 192,
-            "provider_name": "YouTube",
-            "logo_path": "/azVokk6IrHkDzb0HdxP8Hv2UdRL.png",
-            "display_priority": 28,
             "affiliate_url": null
           },
           {
@@ -18339,7 +18007,7 @@
         "Horror",
         "Action"
       ],
-      "rating": 7.626,
+      "rating": 7.629,
       "popularity": 45.965,
       "overview": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
       "localized": {
@@ -20860,7 +20528,7 @@
       "genres": [
         "Drama"
       ],
-      "rating": 7.7,
+      "rating": 7.653,
       "popularity": 40.8505,
       "overview": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpected.",
       "localized": {
@@ -21916,7 +21584,7 @@
         "Mystery",
         "Action"
       ],
-      "rating": 7.119,
+      "rating": 7.117,
       "popularity": 51.2303,
       "overview": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
       "localized": {
@@ -22100,7 +21768,7 @@
         "Family",
         "Comedy"
       ],
-      "rating": 7.095,
+      "rating": 7.056,
       "popularity": 43.5376,
       "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
       "localized": {
@@ -22476,7 +22144,7 @@
         "Family",
         "Science Fiction"
       ],
-      "rating": 7.196,
+      "rating": 7.1,
       "popularity": 52.2797,
       "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
       "localized": {
@@ -34267,7 +33935,7 @@
         "Horror",
         "Action"
       ],
-      "rating": 7.626,
+      "rating": 7.629,
       "popularity": 45.965,
       "overview": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
       "localized": {
@@ -34339,7 +34007,7 @@
         "Mystery",
         "Action"
       ],
-      "rating": 7.119,
+      "rating": 7.117,
       "popularity": 51.2303,
       "overview": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
       "localized": {
@@ -35118,7 +34786,7 @@
         "Drama",
         "Crime"
       ],
-      "rating": 6.635,
+      "rating": 6.629,
       "popularity": 48.6539,
       "overview": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice.",
       "localized": {
@@ -35686,7 +35354,7 @@
         "Drama",
         "Crime"
       ],
-      "rating": 6.635,
+      "rating": 6.629,
       "popularity": 48.6539,
       "overview": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice.",
       "localized": {
@@ -41011,67 +40679,6 @@
       }
     },
     {
-      "tmdb_id": 88939,
-      "media_type": "tv",
-      "date": "",
-      "title": "Back to Field",
-      "type": "TBA",
-      "tba_category": "TV Series",
-      "platform": "Release date not announced",
-      "genres": [
-        "Reality"
-      ],
-      "rating": 8.1,
-      "popularity": 96.5008,
-      "overview": "The show documents the simplistic lifestyle of living away from the bustling city centers. Each season takes place in a different rural part of China. The cast members are only provided with the basic life necessities and have to take care of everything else such as cooking their own meals and building their own furniture. To \"buy\" different cooking ingredients and other tools, they have to complete certain tasks assigned by the production crew, such as planting and harvesting crops. Different guests join the cast in each episode and help out with the daily chores. The goal of the program is to bring the audience along on a slower pace of life and to illustrate the joys of a simple lifestyle.",
-      "localized": {
-        "en": {
-          "title": "Back to Field",
-          "overview": "The show documents the simplistic lifestyle of living away from the bustling city centers. Each season takes place in a different rural part of China. The cast members are only provided with the basic life necessities and have to take care of everything else such as cooking their own meals and building their own furniture. To \"buy\" different cooking ingredients and other tools, they have to complete certain tasks assigned by the production crew, such as planting and harvesting crops. Different guests join the cast in each episode and help out with the daily chores. The goal of the program is to bring the audience along on a slower pace of life and to illustrate the joys of a simple lifestyle.",
-          "genres": [
-            "Reality"
-          ]
-        },
-        "nl": {
-          "title": "Back to Field",
-          "overview": "The show documents the simplistic lifestyle of living away from the bustling city centers. Each season takes place in a different rural part of China. The cast members are only provided with the basic life necessities and have to take care of everything else such as cooking their own meals and building their own furniture. To \"buy\" different cooking ingredients and other tools, they have to complete certain tasks assigned by the production crew, such as planting and harvesting crops. Different guests join the cast in each episode and help out with the daily chores. The goal of the program is to bring the audience along on a slower pace of life and to illustrate the joys of a simple lifestyle.",
-          "genres": [
-            "Reality"
-          ]
-        },
-        "de": {
-          "title": "Back to Field",
-          "overview": "The show documents the simplistic lifestyle of living away from the bustling city centers. Each season takes place in a different rural part of China. The cast members are only provided with the basic life necessities and have to take care of everything else such as cooking their own meals and building their own furniture. To \"buy\" different cooking ingredients and other tools, they have to complete certain tasks assigned by the production crew, such as planting and harvesting crops. Different guests join the cast in each episode and help out with the daily chores. The goal of the program is to bring the audience along on a slower pace of life and to illustrate the joys of a simple lifestyle.",
-          "genres": [
-            "Reality"
-          ]
-        },
-        "es": {
-          "title": "Back to Field",
-          "overview": "The show documents the simplistic lifestyle of living away from the bustling city centers. Each season takes place in a different rural part of China. The cast members are only provided with the basic life necessities and have to take care of everything else such as cooking their own meals and building their own furniture. To \"buy\" different cooking ingredients and other tools, they have to complete certain tasks assigned by the production crew, such as planting and harvesting crops. Different guests join the cast in each episode and help out with the daily chores. The goal of the program is to bring the audience along on a slower pace of life and to illustrate the joys of a simple lifestyle.",
-          "genres": [
-            "Reality"
-          ]
-        },
-        "fr": {
-          "title": "Back to Field",
-          "overview": "The show documents the simplistic lifestyle of living away from the bustling city centers. Each season takes place in a different rural part of China. The cast members are only provided with the basic life necessities and have to take care of everything else such as cooking their own meals and building their own furniture. To \"buy\" different cooking ingredients and other tools, they have to complete certain tasks assigned by the production crew, such as planting and harvesting crops. Different guests join the cast in each episode and help out with the daily chores. The goal of the program is to bring the audience along on a slower pace of life and to illustrate the joys of a simple lifestyle.",
-          "genres": [
-            "Reality"
-          ]
-        }
-      },
-      "poster": "https://image.tmdb.org/t/p/w342/vyKJRdzZaOyWTJt62O3vBTbdz96.jpg",
-      "trailer_key": null,
-      "watch_providers": {
-        "watch_url": "",
-        "flatrate": [],
-        "rent": [],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
       "tmdb_id": 15226,
       "media_type": "tv",
       "date": "",
@@ -42698,6 +42305,73 @@
       }
     },
     {
+      "tmdb_id": 98031,
+      "media_type": "tv",
+      "date": "",
+      "title": "Keep Running",
+      "type": "TBA",
+      "tba_category": "TV Series",
+      "platform": "Release date not announced",
+      "genres": [
+        "Comedy",
+        "Reality"
+      ],
+      "rating": 6.2,
+      "popularity": 108.5994,
+      "overview": "Hurry Up, Brother! is a Chinese variety show based off the original Korean variety show, Running Man. It is created by SBS and co-produced with Zhejiang Television. It first aired on October 10, 2014. This show is classified as a game-variety show, where the MCs and guests complete missions in a landmark to win a race. In 2017, the show officially changed its name to \"Keep Running\".",
+      "localized": {
+        "en": {
+          "title": "Keep Running",
+          "overview": "Hurry Up, Brother! is a Chinese variety show based off the original Korean variety show, Running Man. It is created by SBS and co-produced with Zhejiang Television. It first aired on October 10, 2014. This show is classified as a game-variety show, where the MCs and guests complete missions in a landmark to win a race. In 2017, the show officially changed its name to \"Keep Running\".",
+          "genres": [
+            "Comedy",
+            "Reality"
+          ]
+        },
+        "nl": {
+          "title": "Keep Running",
+          "overview": "Schiet op, broeder! is een Chinese variétéshow gebaseerd op de originele Koreaanse variétéshow Running Man. Het is gemaakt door SBS en gecoproduceerd met Zhejiang Television. De show werd voor het eerst uitgezonden op 10 oktober 2014. Deze show is geclassificeerd als een spelvariatieshow, waarbij de MC's en gasten missies voltooien op een mijlpaal om een ​​race te winnen. In 2017 veranderde de show officieel zijn naam in 'Keep Running'.",
+          "genres": [
+            "Komedie",
+            "Reality"
+          ]
+        },
+        "de": {
+          "title": "Keep Running",
+          "overview": "Hurry Up, Brother! is a Chinese variety show based off the original Korean variety show, Running Man. It is created by SBS and co-produced with Zhejiang Television. It first aired on October 10, 2014. This show is classified as a game-variety show, where the MCs and guests complete missions in a landmark to win a race. In 2017, the show officially changed its name to \"Keep Running\".",
+          "genres": [
+            "Komödie",
+            "Reality"
+          ]
+        },
+        "es": {
+          "title": "Keep Running",
+          "overview": "Hurry Up, Brother! is a Chinese variety show based off the original Korean variety show, Running Man. It is created by SBS and co-produced with Zhejiang Television. It first aired on October 10, 2014. This show is classified as a game-variety show, where the MCs and guests complete missions in a landmark to win a race. In 2017, the show officially changed its name to \"Keep Running\".",
+          "genres": [
+            "Comedia",
+            "Reality"
+          ]
+        },
+        "fr": {
+          "title": "Keep Running",
+          "overview": "Hurry Up, Brother! is a Chinese variety show based off the original Korean variety show, Running Man. It is created by SBS and co-produced with Zhejiang Television. It first aired on October 10, 2014. This show is classified as a game-variety show, where the MCs and guests complete missions in a landmark to win a race. In 2017, the show officially changed its name to \"Keep Running\".",
+          "genres": [
+            "Comédie",
+            "Reality"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/lr4er9w2jHqFx8VFyASN8Q1LWzB.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
       "tmdb_id": 2122,
       "media_type": "tv",
       "date": "",
@@ -42999,6 +42673,67 @@
       }
     },
     {
+      "tmdb_id": 137726,
+      "media_type": "tv",
+      "date": "",
+      "title": "Mao Xue Woof",
+      "type": "TBA",
+      "tba_category": "TV Series",
+      "platform": "Release date not announced",
+      "genres": [
+        "Reality"
+      ],
+      "rating": 8.8,
+      "popularity": 107.1474,
+      "overview": "Mao Xue Woof is a scene-based reality show variety show with the relationship of original friends as the starting point. The program takes friendship as the link, and takes \"Mao Xue Woof's Home\" as the main shooting scene, telling the real and interesting stories of Mao Bu, Li Xueqin and their friends who meet here every week, tearing apart the status quo of daily life in laughter, showing the rich youth life and spiritual world of young people and recording the real growth. The program is broadcast every week all the year round, bringing companionship and emotional health healing to the hard-working young people in the city.",
+      "localized": {
+        "en": {
+          "title": "Mao Xue Woof",
+          "overview": "Mao Xue Woof is a scene-based reality show variety show with the relationship of original friends as the starting point. The program takes friendship as the link, and takes \"Mao Xue Woof's Home\" as the main shooting scene, telling the real and interesting stories of Mao Bu, Li Xueqin and their friends who meet here every week, tearing apart the status quo of daily life in laughter, showing the rich youth life and spiritual world of young people and recording the real growth. The program is broadcast every week all the year round, bringing companionship and emotional health healing to the hard-working young people in the city.",
+          "genres": [
+            "Reality"
+          ]
+        },
+        "nl": {
+          "title": "Mao Xue Woof",
+          "overview": "Mao Xue Woof is a scene-based reality show variety show with the relationship of original friends as the starting point. The program takes friendship as the link, and takes \"Mao Xue Woof's Home\" as the main shooting scene, telling the real and interesting stories of Mao Bu, Li Xueqin and their friends who meet here every week, tearing apart the status quo of daily life in laughter, showing the rich youth life and spiritual world of young people and recording the real growth. The program is broadcast every week all the year round, bringing companionship and emotional health healing to the hard-working young people in the city.",
+          "genres": [
+            "Reality"
+          ]
+        },
+        "de": {
+          "title": "Mao Xue Woof",
+          "overview": "Mao Xue Woof is a scene-based reality show variety show with the relationship of original friends as the starting point. The program takes friendship as the link, and takes \"Mao Xue Woof's Home\" as the main shooting scene, telling the real and interesting stories of Mao Bu, Li Xueqin and their friends who meet here every week, tearing apart the status quo of daily life in laughter, showing the rich youth life and spiritual world of young people and recording the real growth. The program is broadcast every week all the year round, bringing companionship and emotional health healing to the hard-working young people in the city.",
+          "genres": [
+            "Reality"
+          ]
+        },
+        "es": {
+          "title": "Mao Xue Woof",
+          "overview": "Mao Xue Woof is a scene-based reality show variety show with the relationship of original friends as the starting point. The program takes friendship as the link, and takes \"Mao Xue Woof's Home\" as the main shooting scene, telling the real and interesting stories of Mao Bu, Li Xueqin and their friends who meet here every week, tearing apart the status quo of daily life in laughter, showing the rich youth life and spiritual world of young people and recording the real growth. The program is broadcast every week all the year round, bringing companionship and emotional health healing to the hard-working young people in the city.",
+          "genres": [
+            "Reality"
+          ]
+        },
+        "fr": {
+          "title": "Mao Xue Woof",
+          "overview": "Mao Xue Woof is a scene-based reality show variety show with the relationship of original friends as the starting point. The program takes friendship as the link, and takes \"Mao Xue Woof's Home\" as the main shooting scene, telling the real and interesting stories of Mao Bu, Li Xueqin and their friends who meet here every week, tearing apart the status quo of daily life in laughter, showing the rich youth life and spiritual world of young people and recording the real growth. The program is broadcast every week all the year round, bringing companionship and emotional health healing to the hard-working young people in the city.",
+          "genres": [
+            "Reality"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/biarmEDDU3W5WSxCo8rYsykPOpP.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
       "tmdb_id": 764,
       "media_type": "tv",
       "date": "",
@@ -43163,7 +42898,7 @@
         "Crime",
         "Drama"
       ],
-      "rating": 8.672,
+      "rating": 8.673,
       "popularity": 120.5705,
       "overview": "Two mob families clash in a war that threatens to topple empires and lives.",
       "localized": {
@@ -43939,135 +43674,6 @@
       }
     },
     {
-      "tmdb_id": 65942,
-      "media_type": "tv",
-      "date": "",
-      "title": "Re:ZERO -Starting Life in Another World-",
-      "type": "TBA",
-      "tba_category": "TV Series",
-      "platform": "Release date not announced",
-      "genres": [
-        "Drama",
-        "Animation",
-        "Mystery",
-        "Sci-Fi & Fantasy",
-        "Action & Adventure"
-      ],
-      "rating": 8.1,
-      "popularity": 99.2151,
-      "overview": "Natsuki Subaru, an ordinary high school  student, is on his way home from the convenience store when he finds  himself transported to another world. As he's lost and confused in a new  world where he doesn't even know left from right, the only person to  reach out to him was a beautiful girl with silver hair. Determined to  repay her somehow for saving him from his own despair, Subaru agrees to  help the girl find something she's looking for.",
-      "localized": {
-        "en": {
-          "title": "Re:ZERO -Starting Life in Another World-",
-          "overview": "Natsuki Subaru, an ordinary high school  student, is on his way home from the convenience store when he finds  himself transported to another world. As he's lost and confused in a new  world where he doesn't even know left from right, the only person to  reach out to him was a beautiful girl with silver hair. Determined to  repay her somehow for saving him from his own despair, Subaru agrees to  help the girl find something she's looking for.",
-          "genres": [
-            "Drama",
-            "Animation",
-            "Mystery",
-            "Sci-Fi & Fantasy",
-            "Action & Adventure"
-          ]
-        },
-        "nl": {
-          "title": "Re:ZERO -Starting Life in Another World-",
-          "overview": "Natsuki Subaru, een gewone middelbare scholier, ontmoet een mooi zilverharig meisje uit een andere wereld. Subaru wil aan haar zijde staan ​​en haar helpen, maar ze moet een last dragen die alles te boven gaat wat Subaru zich ooit had kunnen voorstellen. Samen moeten ze het ene na het andere monster onder ogen zien: verraad, krankzinnig geweld en uiteindelijk de dood. Subaru wil haar van alle kwaad behoeden en daarom zweert hij elke tegenstander en elk lot te trotseren. En zo verkrijgt de feitelijk zwakke jongen de unieke vaardigheid Return by Death, waarmee hij de tijd kan terugdraaien - door zelf te sterven.",
-          "genres": [
-            "Drama",
-            "Animatie",
-            "Mysterie",
-            "Sci-Fi & Fantasy",
-            "Action & Adventure"
-          ]
-        },
-        "de": {
-          "title": "Re:ZERO - Starting Life in Another World",
-          "overview": "Natsuki Subaru, ein gewöhnlicher Oberschüler, trifft auf ein wunderschönes silberhaariges Mädchen aus einer anderen Welt. Subaru möchte an ihrer Seite sein und ihr helfen, doch hat sie eine Last zu tragen, die alles übersteigt, was sich Subaru jemals hätte ausmalen können. Zusammen müssen sie sich einem Monster nach dem anderen stellen – zudem Verrat, irrsinnige Gewalt und schließlich auch dem Tod. Subaru möchte jeden Schaden von ihr fernhalten und so schwört er, jedem Gegner und jedem Schicksal zu trotzen. Und so erlangt der eigentlich schwache Junge, die einzigartige Fähigkeit Return by Death, mit der er die Zeit zurückdrehen kann – indem er selbst stirbt.",
-          "genres": [
-            "Drama",
-            "Animation",
-            "Mystery",
-            "Sci-Fi & Fantasy",
-            "Action & Adventure"
-          ]
-        },
-        "es": {
-          "title": "Re:Zero - Empezar de cero en un mundo diferente",
-          "overview": "Subaru Natsuki es un estudiante corriente de preparatoria que conoce a una hermosa chica de pelo plateado de otro mundo que lo rescata. Para devolverle el favor decide quedarse con ella, pero el destino con el que carga la muchacha es mucho más pesado de lo que Subaru puede imaginar. Los enemigos atacan sin descanso, uno tras otro, hasta que finalmente mueren tanto él como la chica. Subaru no quiere que la chica resulte herida, con lo que jura acabar con cualquier enemigo, con cualquier destino que le aguarde, siempre por protegerla.",
-          "genres": [
-            "Drama",
-            "Animación",
-            "Misterio",
-            "Sci-Fi & Fantasy",
-            "Action & Adventure"
-          ]
-        },
-        "fr": {
-          "title": "Re:ZERO -Starting Life in Another World-",
-          "overview": "Subaru Natsuki a basculé dans un monde fantastique où il fait la connaissance d’Émilia, une jeune fille aux longs cheveux d’argent qu’il jure de protéger. Malheureusement, le jeune homme ne résiste pas longtemps en se faisant tuer rapidement. Pourtant, il revient d’entre les morts, un phénomène qui se répète sans cesse, le ramenant toujours à son point de départ. Subaru entame alors un combat perpétuel dans lequel il essaie, peu à peu, de changer le futur...",
-          "genres": [
-            "Drame",
-            "Animation",
-            "Mystère",
-            "Science-Fiction & Fantastique",
-            "Action & Adventure"
-          ]
-        }
-      },
-      "poster": "https://image.tmdb.org/t/p/w342/oHqYrPAsIiTD5m4DuxumV4er8BU.jpg",
-      "trailer_key": "P4l9d-rlD4o",
-      "watch_providers": {
-        "watch_url": "https://www.themoviedb.org/tv/65942-re/watch?locale=US",
-        "flatrate": [
-          {
-            "provider_id": 15,
-            "provider_name": "Hulu",
-            "logo_path": "/liS0wrb71JJQaA3aAx1CqdXl04v.png",
-            "display_priority": 11,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 283,
-            "provider_name": "Crunchyroll",
-            "logo_path": "/9TI3yfZq3DrTtLFKD7nNULgOLCf.png",
-            "display_priority": 19,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 1968,
-            "provider_name": "Crunchyroll Amazon Channel",
-            "logo_path": "/gvP8rDAjZuScR8KGlsSMgax3uFJ.png",
-            "display_priority": 29,
-            "affiliate_url": null
-          }
-        ],
-        "rent": [],
-        "buy": [
-          {
-            "provider_id": 10,
-            "provider_name": "Amazon Video",
-            "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
-            "display_priority": 13,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 2,
-            "provider_name": "Apple TV Store",
-            "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
-            "display_priority": 14,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 3,
-            "provider_name": "Google Play Movies",
-            "logo_path": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
-            "display_priority": 27,
-            "affiliate_url": null
-          }
-        ],
-        "free": []
-      }
-    },
-    {
       "tmdb_id": 108978,
       "media_type": "tv",
       "date": "",
@@ -44332,63 +43938,146 @@
       }
     },
     {
-      "tmdb_id": 104716,
+      "tmdb_id": 60625,
       "media_type": "tv",
       "date": "",
-      "title": "Ride the Wind",
+      "title": "Rick and Morty",
       "type": "TBA",
       "tba_category": "TV Series",
       "platform": "Release date not announced",
       "genres": [
-        "Reality"
+        "Animation",
+        "Comedy",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
       ],
-      "rating": 6.9,
-      "popularity": 93.0157,
-      "overview": "A chinese variety show which features 30 female artists over 30 years old. Through three months of training and competition, with the help of a professional production team and audience votes, a select group ultimately debuts as a pop idol group. The show is the first ever to provide a stage for female artists over 30 and to create an anti-aging music girl group for the public.",
+      "rating": 8.677,
+      "popularity": 105.8775,
+      "overview": "Follows a sociopathic genius scientist who drags his inherently timid grandson on adventures across the universe.",
       "localized": {
         "en": {
-          "title": "Ride the Wind",
-          "overview": "A chinese variety show which features 30 female artists over 30 years old. Through three months of training and competition, with the help of a professional production team and audience votes, a select group ultimately debuts as a pop idol group. The show is the first ever to provide a stage for female artists over 30 and to create an anti-aging music girl group for the public.",
+          "title": "Rick and Morty",
+          "overview": "Follows a sociopathic genius scientist who drags his inherently timid grandson on adventures across the universe.",
           "genres": [
-            "Reality"
+            "Animation",
+            "Comedy",
+            "Sci-Fi & Fantasy",
+            "Action & Adventure"
           ]
         },
         "nl": {
-          "title": "Ride the Wind",
-          "overview": "Dit gevarieerde programma toont het proces van diverse vrouwen (vanaf 30 jaar) die hun dromen nastreven, met het realistische dilemma en de evenwichtige keuzes die daarmee gepaard gaan, waardoor kijkers kunnen nadenken over hun keuzes en dromen in het proces en de beste manier kunnen vinden om hun dromen waar te maken. en de beste optie vinden om hun eigen waarde te realiseren.",
+          "title": "Rick and Morty",
+          "overview": "Rick is een psychisch onstabiele maar talentvolle wetenschapper die recent de banden met zijn familie heeft aangehaald. Hij spendeert het meeste van zijn tijd met zijn kleinzoon Morty waarbij ze grootse avonturen beleven in de ruimte en alternatieve universums. Morty is dan wellicht niet de slimste, hij zorgt wel voor het morele kompas in de avonturen. Samen exploreren Rick en Morty de ontelbare universums waarbij ze geregeld in de problemen komen.",
           "genres": [
-            "Reality"
+            "Animatie",
+            "Komedie",
+            "Sci-Fi & Fantasy",
+            "Action & Adventure"
           ]
         },
         "de": {
-          "title": "Ride the Wind",
-          "overview": "A chinese variety show which features 30 female artists over 30 years old. Through three months of training and competition, with the help of a professional production team and audience votes, a select group ultimately debuts as a pop idol group. The show is the first ever to provide a stage for female artists over 30 and to create an anti-aging music girl group for the public.",
+          "title": "Rick and Morty",
+          "overview": "Rick ist ein geistig unausgeglichener, aber wissenschaftlich begabter alter Mann, der vor kurzem wieder mit seiner Familie zusammengefunden hat. Er verbringt die meiste Zeit damit, seinen jungen Enkel Morty in gefährliche, ausgefallene Abenteuer im Weltraum und in alternativen Universen zu verwickeln. Zusammen mit Mortys ohnehin schon instabilem Familienleben verursachen diese Ereignisse Morty viel Kummer zu Hause und in der Schule.",
           "genres": [
-            "Reality"
+            "Animation",
+            "Komödie",
+            "Sci-Fi & Fantasy",
+            "Action & Adventure"
           ]
         },
         "es": {
-          "title": "Cabalga el viento (2020)",
-          "overview": "A chinese variety show which features 30 female artists over 30 years old. Through three months of training and competition, with the help of a professional production team and audience votes, a select group ultimately debuts as a pop idol group. The show is the first ever to provide a stage for female artists over 30 and to create an anti-aging music girl group for the public.",
+          "title": "Rick y Morty",
+          "overview": "Comedia animada que narra las aventuras de un científico loco Rick Sánchez, que regresa después de 20 años para vivir con su hija, su marido y sus hijos Morty y Summer.",
           "genres": [
-            "Reality"
+            "Animación",
+            "Comedia",
+            "Sci-Fi & Fantasy",
+            "Action & Adventure"
           ]
         },
         "fr": {
-          "title": "Ride the Wind",
-          "overview": "A chinese variety show which features 30 female artists over 30 years old. Through three months of training and competition, with the help of a professional production team and audience votes, a select group ultimately debuts as a pop idol group. The show is the first ever to provide a stage for female artists over 30 and to create an anti-aging music girl group for the public.",
+          "title": "Rick et Morty",
+          "overview": "Rick, un scientifique sociopathe, entraîne son nigaud de petit-fils Morty dans des aventures extrêmement périlleuses aux quatre coins de l’univers.",
           "genres": [
-            "Reality"
+            "Animation",
+            "Comédie",
+            "Science-Fiction & Fantastique",
+            "Action & Adventure"
           ]
         }
       },
-      "poster": "https://image.tmdb.org/t/p/w342/y3ZzkYM26UZ536SzQIhIcswtdGO.jpg",
-      "trailer_key": "7hJnqQjlDaw",
+      "poster": "https://image.tmdb.org/t/p/w342/owhkU6KRqdXoUQpjV8uyZGPtX58.jpg",
+      "trailer_key": "WNhH00OIPP0",
       "watch_providers": {
-        "watch_url": "",
-        "flatrate": [],
+        "watch_url": "https://www.themoviedb.org/tv/60625-rick-and-morty/watch?locale=US",
+        "flatrate": [
+          {
+            "provider_id": 15,
+            "provider_name": "Hulu",
+            "logo_path": "/liS0wrb71JJQaA3aAx1CqdXl04v.png",
+            "display_priority": 11,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 1825,
+            "provider_name": "HBO Max Amazon Channel",
+            "logo_path": "/m7cewZTFp8XPc8srBKeEwdnOQCv.png",
+            "display_priority": 17,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2528,
+            "provider_name": "YouTube TV",
+            "logo_path": "/8IZzPSbNeBX72X5Jb3iRUVbSnK7.png",
+            "display_priority": 45,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 318,
+            "provider_name": "Adult Swim",
+            "logo_path": "/8kxQ2sWiGQJGdRgP7yeKiWp93Sg.png",
+            "display_priority": 99,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 1899,
+            "provider_name": "HBO Max",
+            "logo_path": "/726xnvmkuvv7jkz1byAdffROEX4.png",
+            "display_priority": 157,
+            "affiliate_url": null
+          }
+        ],
         "rent": [],
-        "buy": [],
+        "buy": [
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
+            "display_priority": 13,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
+            "display_priority": 14,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 3,
+            "provider_name": "Google Play Movies",
+            "logo_path": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png",
+            "display_priority": 27,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 7,
+            "provider_name": "Fandango At Home",
+            "logo_path": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png",
+            "display_priority": 44,
+            "affiliate_url": null
+          }
+        ],
         "free": []
       }
     },
@@ -47751,7 +47440,7 @@
         "Drama",
         "Crime"
       ],
-      "rating": 6.635,
+      "rating": 6.629,
       "popularity": 48.6539,
       "overview": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice.",
       "localized": {
@@ -48575,7 +48264,7 @@
         "Horror",
         "Action"
       ],
-      "rating": 7.626,
+      "rating": 7.629,
       "popularity": 45.965,
       "overview": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
       "localized": {
@@ -48647,7 +48336,7 @@
         "Horror",
         "Action"
       ],
-      "rating": 7.626,
+      "rating": 7.629,
       "popularity": 45.965,
       "overview": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
       "localized": {
@@ -52398,7 +52087,7 @@
         "Family",
         "Comedy"
       ],
-      "rating": 7.095,
+      "rating": 7.056,
       "popularity": 43.5376,
       "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
       "localized": {
@@ -54233,7 +53922,7 @@
         "Family",
         "Science Fiction"
       ],
-      "rating": 7.196,
+      "rating": 7.1,
       "popularity": 52.2797,
       "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
       "localized": {
@@ -54840,7 +54529,7 @@
         "Mystery",
         "Action"
       ],
-      "rating": 7.119,
+      "rating": 7.117,
       "popularity": 51.2303,
       "overview": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
       "localized": {
@@ -66824,67 +66513,6 @@
       }
     },
     {
-      "tmdb_id": 88939,
-      "media_type": "tv",
-      "date": "",
-      "title": "Back to Field",
-      "type": "TBA",
-      "tba_category": "TV Series",
-      "platform": "Release date not announced",
-      "genres": [
-        "Reality"
-      ],
-      "rating": 8.1,
-      "popularity": 96.5008,
-      "overview": "The show documents the simplistic lifestyle of living away from the bustling city centers. Each season takes place in a different rural part of China. The cast members are only provided with the basic life necessities and have to take care of everything else such as cooking their own meals and building their own furniture. To \"buy\" different cooking ingredients and other tools, they have to complete certain tasks assigned by the production crew, such as planting and harvesting crops. Different guests join the cast in each episode and help out with the daily chores. The goal of the program is to bring the audience along on a slower pace of life and to illustrate the joys of a simple lifestyle.",
-      "localized": {
-        "en": {
-          "title": "Back to Field",
-          "overview": "The show documents the simplistic lifestyle of living away from the bustling city centers. Each season takes place in a different rural part of China. The cast members are only provided with the basic life necessities and have to take care of everything else such as cooking their own meals and building their own furniture. To \"buy\" different cooking ingredients and other tools, they have to complete certain tasks assigned by the production crew, such as planting and harvesting crops. Different guests join the cast in each episode and help out with the daily chores. The goal of the program is to bring the audience along on a slower pace of life and to illustrate the joys of a simple lifestyle.",
-          "genres": [
-            "Reality"
-          ]
-        },
-        "nl": {
-          "title": "Back to Field",
-          "overview": "The show documents the simplistic lifestyle of living away from the bustling city centers. Each season takes place in a different rural part of China. The cast members are only provided with the basic life necessities and have to take care of everything else such as cooking their own meals and building their own furniture. To \"buy\" different cooking ingredients and other tools, they have to complete certain tasks assigned by the production crew, such as planting and harvesting crops. Different guests join the cast in each episode and help out with the daily chores. The goal of the program is to bring the audience along on a slower pace of life and to illustrate the joys of a simple lifestyle.",
-          "genres": [
-            "Reality"
-          ]
-        },
-        "de": {
-          "title": "Back to Field",
-          "overview": "The show documents the simplistic lifestyle of living away from the bustling city centers. Each season takes place in a different rural part of China. The cast members are only provided with the basic life necessities and have to take care of everything else such as cooking their own meals and building their own furniture. To \"buy\" different cooking ingredients and other tools, they have to complete certain tasks assigned by the production crew, such as planting and harvesting crops. Different guests join the cast in each episode and help out with the daily chores. The goal of the program is to bring the audience along on a slower pace of life and to illustrate the joys of a simple lifestyle.",
-          "genres": [
-            "Reality"
-          ]
-        },
-        "es": {
-          "title": "Back to Field",
-          "overview": "The show documents the simplistic lifestyle of living away from the bustling city centers. Each season takes place in a different rural part of China. The cast members are only provided with the basic life necessities and have to take care of everything else such as cooking their own meals and building their own furniture. To \"buy\" different cooking ingredients and other tools, they have to complete certain tasks assigned by the production crew, such as planting and harvesting crops. Different guests join the cast in each episode and help out with the daily chores. The goal of the program is to bring the audience along on a slower pace of life and to illustrate the joys of a simple lifestyle.",
-          "genres": [
-            "Reality"
-          ]
-        },
-        "fr": {
-          "title": "Back to Field",
-          "overview": "The show documents the simplistic lifestyle of living away from the bustling city centers. Each season takes place in a different rural part of China. The cast members are only provided with the basic life necessities and have to take care of everything else such as cooking their own meals and building their own furniture. To \"buy\" different cooking ingredients and other tools, they have to complete certain tasks assigned by the production crew, such as planting and harvesting crops. Different guests join the cast in each episode and help out with the daily chores. The goal of the program is to bring the audience along on a slower pace of life and to illustrate the joys of a simple lifestyle.",
-          "genres": [
-            "Reality"
-          ]
-        }
-      },
-      "poster": "https://image.tmdb.org/t/p/w342/vyKJRdzZaOyWTJt62O3vBTbdz96.jpg",
-      "trailer_key": null,
-      "watch_providers": {
-        "watch_url": "",
-        "flatrate": [],
-        "rent": [],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
       "tmdb_id": 15226,
       "media_type": "tv",
       "date": "",
@@ -68429,6 +68057,73 @@
       }
     },
     {
+      "tmdb_id": 98031,
+      "media_type": "tv",
+      "date": "",
+      "title": "Keep Running",
+      "type": "TBA",
+      "tba_category": "TV Series",
+      "platform": "Release date not announced",
+      "genres": [
+        "Comedy",
+        "Reality"
+      ],
+      "rating": 6.2,
+      "popularity": 108.5994,
+      "overview": "Hurry Up, Brother! is a Chinese variety show based off the original Korean variety show, Running Man. It is created by SBS and co-produced with Zhejiang Television. It first aired on October 10, 2014. This show is classified as a game-variety show, where the MCs and guests complete missions in a landmark to win a race. In 2017, the show officially changed its name to \"Keep Running\".",
+      "localized": {
+        "en": {
+          "title": "Keep Running",
+          "overview": "Hurry Up, Brother! is a Chinese variety show based off the original Korean variety show, Running Man. It is created by SBS and co-produced with Zhejiang Television. It first aired on October 10, 2014. This show is classified as a game-variety show, where the MCs and guests complete missions in a landmark to win a race. In 2017, the show officially changed its name to \"Keep Running\".",
+          "genres": [
+            "Comedy",
+            "Reality"
+          ]
+        },
+        "nl": {
+          "title": "Keep Running",
+          "overview": "Schiet op, broeder! is een Chinese variétéshow gebaseerd op de originele Koreaanse variétéshow Running Man. Het is gemaakt door SBS en gecoproduceerd met Zhejiang Television. De show werd voor het eerst uitgezonden op 10 oktober 2014. Deze show is geclassificeerd als een spelvariatieshow, waarbij de MC's en gasten missies voltooien op een mijlpaal om een ​​race te winnen. In 2017 veranderde de show officieel zijn naam in 'Keep Running'.",
+          "genres": [
+            "Komedie",
+            "Reality"
+          ]
+        },
+        "de": {
+          "title": "Keep Running",
+          "overview": "Hurry Up, Brother! is a Chinese variety show based off the original Korean variety show, Running Man. It is created by SBS and co-produced with Zhejiang Television. It first aired on October 10, 2014. This show is classified as a game-variety show, where the MCs and guests complete missions in a landmark to win a race. In 2017, the show officially changed its name to \"Keep Running\".",
+          "genres": [
+            "Komödie",
+            "Reality"
+          ]
+        },
+        "es": {
+          "title": "Keep Running",
+          "overview": "Hurry Up, Brother! is a Chinese variety show based off the original Korean variety show, Running Man. It is created by SBS and co-produced with Zhejiang Television. It first aired on October 10, 2014. This show is classified as a game-variety show, where the MCs and guests complete missions in a landmark to win a race. In 2017, the show officially changed its name to \"Keep Running\".",
+          "genres": [
+            "Comedia",
+            "Reality"
+          ]
+        },
+        "fr": {
+          "title": "Keep Running",
+          "overview": "Hurry Up, Brother! is a Chinese variety show based off the original Korean variety show, Running Man. It is created by SBS and co-produced with Zhejiang Television. It first aired on October 10, 2014. This show is classified as a game-variety show, where the MCs and guests complete missions in a landmark to win a race. In 2017, the show officially changed its name to \"Keep Running\".",
+          "genres": [
+            "Comédie",
+            "Reality"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/lr4er9w2jHqFx8VFyASN8Q1LWzB.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
       "tmdb_id": 2122,
       "media_type": "tv",
       "date": "",
@@ -68702,6 +68397,67 @@
       }
     },
     {
+      "tmdb_id": 137726,
+      "media_type": "tv",
+      "date": "",
+      "title": "Mao Xue Woof",
+      "type": "TBA",
+      "tba_category": "TV Series",
+      "platform": "Release date not announced",
+      "genres": [
+        "Reality"
+      ],
+      "rating": 8.8,
+      "popularity": 107.1474,
+      "overview": "Mao Xue Woof is a scene-based reality show variety show with the relationship of original friends as the starting point. The program takes friendship as the link, and takes \"Mao Xue Woof's Home\" as the main shooting scene, telling the real and interesting stories of Mao Bu, Li Xueqin and their friends who meet here every week, tearing apart the status quo of daily life in laughter, showing the rich youth life and spiritual world of young people and recording the real growth. The program is broadcast every week all the year round, bringing companionship and emotional health healing to the hard-working young people in the city.",
+      "localized": {
+        "en": {
+          "title": "Mao Xue Woof",
+          "overview": "Mao Xue Woof is a scene-based reality show variety show with the relationship of original friends as the starting point. The program takes friendship as the link, and takes \"Mao Xue Woof's Home\" as the main shooting scene, telling the real and interesting stories of Mao Bu, Li Xueqin and their friends who meet here every week, tearing apart the status quo of daily life in laughter, showing the rich youth life and spiritual world of young people and recording the real growth. The program is broadcast every week all the year round, bringing companionship and emotional health healing to the hard-working young people in the city.",
+          "genres": [
+            "Reality"
+          ]
+        },
+        "nl": {
+          "title": "Mao Xue Woof",
+          "overview": "Mao Xue Woof is a scene-based reality show variety show with the relationship of original friends as the starting point. The program takes friendship as the link, and takes \"Mao Xue Woof's Home\" as the main shooting scene, telling the real and interesting stories of Mao Bu, Li Xueqin and their friends who meet here every week, tearing apart the status quo of daily life in laughter, showing the rich youth life and spiritual world of young people and recording the real growth. The program is broadcast every week all the year round, bringing companionship and emotional health healing to the hard-working young people in the city.",
+          "genres": [
+            "Reality"
+          ]
+        },
+        "de": {
+          "title": "Mao Xue Woof",
+          "overview": "Mao Xue Woof is a scene-based reality show variety show with the relationship of original friends as the starting point. The program takes friendship as the link, and takes \"Mao Xue Woof's Home\" as the main shooting scene, telling the real and interesting stories of Mao Bu, Li Xueqin and their friends who meet here every week, tearing apart the status quo of daily life in laughter, showing the rich youth life and spiritual world of young people and recording the real growth. The program is broadcast every week all the year round, bringing companionship and emotional health healing to the hard-working young people in the city.",
+          "genres": [
+            "Reality"
+          ]
+        },
+        "es": {
+          "title": "Mao Xue Woof",
+          "overview": "Mao Xue Woof is a scene-based reality show variety show with the relationship of original friends as the starting point. The program takes friendship as the link, and takes \"Mao Xue Woof's Home\" as the main shooting scene, telling the real and interesting stories of Mao Bu, Li Xueqin and their friends who meet here every week, tearing apart the status quo of daily life in laughter, showing the rich youth life and spiritual world of young people and recording the real growth. The program is broadcast every week all the year round, bringing companionship and emotional health healing to the hard-working young people in the city.",
+          "genres": [
+            "Reality"
+          ]
+        },
+        "fr": {
+          "title": "Mao Xue Woof",
+          "overview": "Mao Xue Woof is a scene-based reality show variety show with the relationship of original friends as the starting point. The program takes friendship as the link, and takes \"Mao Xue Woof's Home\" as the main shooting scene, telling the real and interesting stories of Mao Bu, Li Xueqin and their friends who meet here every week, tearing apart the status quo of daily life in laughter, showing the rich youth life and spiritual world of young people and recording the real growth. The program is broadcast every week all the year round, bringing companionship and emotional health healing to the hard-working young people in the city.",
+          "genres": [
+            "Reality"
+          ]
+        }
+      },
+      "poster": "https://image.tmdb.org/t/p/w342/biarmEDDU3W5WSxCo8rYsykPOpP.jpg",
+      "trailer_key": null,
+      "watch_providers": {
+        "watch_url": "",
+        "flatrate": [],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
       "tmdb_id": 764,
       "media_type": "tv",
       "date": "",
@@ -68816,7 +68572,7 @@
         "Crime",
         "Drama"
       ],
-      "rating": 8.672,
+      "rating": 8.673,
       "popularity": 120.5705,
       "overview": "Two mob families clash in a war that threatens to topple empires and lives.",
       "localized": {
@@ -69544,114 +69300,6 @@
       }
     },
     {
-      "tmdb_id": 65942,
-      "media_type": "tv",
-      "date": "",
-      "title": "Re:ZERO -Starting Life in Another World-",
-      "type": "TBA",
-      "tba_category": "TV Series",
-      "platform": "Release date not announced",
-      "genres": [
-        "Drama",
-        "Animation",
-        "Mystery",
-        "Sci-Fi & Fantasy",
-        "Action & Adventure"
-      ],
-      "rating": 8.1,
-      "popularity": 99.2151,
-      "overview": "Natsuki Subaru, an ordinary high school  student, is on his way home from the convenience store when he finds  himself transported to another world. As he's lost and confused in a new  world where he doesn't even know left from right, the only person to  reach out to him was a beautiful girl with silver hair. Determined to  repay her somehow for saving him from his own despair, Subaru agrees to  help the girl find something she's looking for.",
-      "localized": {
-        "en": {
-          "title": "Re:ZERO -Starting Life in Another World-",
-          "overview": "Natsuki Subaru, an ordinary high school  student, is on his way home from the convenience store when he finds  himself transported to another world. As he's lost and confused in a new  world where he doesn't even know left from right, the only person to  reach out to him was a beautiful girl with silver hair. Determined to  repay her somehow for saving him from his own despair, Subaru agrees to  help the girl find something she's looking for.",
-          "genres": [
-            "Drama",
-            "Animation",
-            "Mystery",
-            "Sci-Fi & Fantasy",
-            "Action & Adventure"
-          ]
-        },
-        "nl": {
-          "title": "Re:ZERO -Starting Life in Another World-",
-          "overview": "Natsuki Subaru, een gewone middelbare scholier, ontmoet een mooi zilverharig meisje uit een andere wereld. Subaru wil aan haar zijde staan ​​en haar helpen, maar ze moet een last dragen die alles te boven gaat wat Subaru zich ooit had kunnen voorstellen. Samen moeten ze het ene na het andere monster onder ogen zien: verraad, krankzinnig geweld en uiteindelijk de dood. Subaru wil haar van alle kwaad behoeden en daarom zweert hij elke tegenstander en elk lot te trotseren. En zo verkrijgt de feitelijk zwakke jongen de unieke vaardigheid Return by Death, waarmee hij de tijd kan terugdraaien - door zelf te sterven.",
-          "genres": [
-            "Drama",
-            "Animatie",
-            "Mysterie",
-            "Sci-Fi & Fantasy",
-            "Action & Adventure"
-          ]
-        },
-        "de": {
-          "title": "Re:ZERO - Starting Life in Another World",
-          "overview": "Natsuki Subaru, ein gewöhnlicher Oberschüler, trifft auf ein wunderschönes silberhaariges Mädchen aus einer anderen Welt. Subaru möchte an ihrer Seite sein und ihr helfen, doch hat sie eine Last zu tragen, die alles übersteigt, was sich Subaru jemals hätte ausmalen können. Zusammen müssen sie sich einem Monster nach dem anderen stellen – zudem Verrat, irrsinnige Gewalt und schließlich auch dem Tod. Subaru möchte jeden Schaden von ihr fernhalten und so schwört er, jedem Gegner und jedem Schicksal zu trotzen. Und so erlangt der eigentlich schwache Junge, die einzigartige Fähigkeit Return by Death, mit der er die Zeit zurückdrehen kann – indem er selbst stirbt.",
-          "genres": [
-            "Drama",
-            "Animation",
-            "Mystery",
-            "Sci-Fi & Fantasy",
-            "Action & Adventure"
-          ]
-        },
-        "es": {
-          "title": "Re:Zero - Empezar de cero en un mundo diferente",
-          "overview": "Subaru Natsuki es un estudiante corriente de preparatoria que conoce a una hermosa chica de pelo plateado de otro mundo que lo rescata. Para devolverle el favor decide quedarse con ella, pero el destino con el que carga la muchacha es mucho más pesado de lo que Subaru puede imaginar. Los enemigos atacan sin descanso, uno tras otro, hasta que finalmente mueren tanto él como la chica. Subaru no quiere que la chica resulte herida, con lo que jura acabar con cualquier enemigo, con cualquier destino que le aguarde, siempre por protegerla.",
-          "genres": [
-            "Drama",
-            "Animación",
-            "Misterio",
-            "Sci-Fi & Fantasy",
-            "Action & Adventure"
-          ]
-        },
-        "fr": {
-          "title": "Re:ZERO -Starting Life in Another World-",
-          "overview": "Subaru Natsuki a basculé dans un monde fantastique où il fait la connaissance d’Émilia, une jeune fille aux longs cheveux d’argent qu’il jure de protéger. Malheureusement, le jeune homme ne résiste pas longtemps en se faisant tuer rapidement. Pourtant, il revient d’entre les morts, un phénomène qui se répète sans cesse, le ramenant toujours à son point de départ. Subaru entame alors un combat perpétuel dans lequel il essaie, peu à peu, de changer le futur...",
-          "genres": [
-            "Drame",
-            "Animation",
-            "Mystère",
-            "Science-Fiction & Fantastique",
-            "Action & Adventure"
-          ]
-        }
-      },
-      "poster": "https://image.tmdb.org/t/p/w342/oHqYrPAsIiTD5m4DuxumV4er8BU.jpg",
-      "trailer_key": "P4l9d-rlD4o",
-      "watch_providers": {
-        "watch_url": "https://www.themoviedb.org/tv/65942-re/watch?locale=GB",
-        "flatrate": [
-          {
-            "provider_id": 283,
-            "provider_name": "Crunchyroll",
-            "logo_path": "/9TI3yfZq3DrTtLFKD7nNULgOLCf.png",
-            "display_priority": 10,
-            "affiliate_url": null
-          },
-          {
-            "provider_id": 1968,
-            "provider_name": "Crunchyroll Amazon Channel",
-            "logo_path": "/gvP8rDAjZuScR8KGlsSMgax3uFJ.png",
-            "display_priority": 19,
-            "affiliate_url": null
-          }
-        ],
-        "rent": [],
-        "buy": [
-          {
-            "provider_id": 2,
-            "provider_name": "Apple TV Store",
-            "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
-            "display_priority": 8,
-            "affiliate_url": null
-          }
-        ],
-        "free": []
-      }
-    },
-    {
       "tmdb_id": 108978,
       "media_type": "tv",
       "date": "",
@@ -69902,63 +69550,139 @@
       }
     },
     {
-      "tmdb_id": 104716,
+      "tmdb_id": 60625,
       "media_type": "tv",
       "date": "",
-      "title": "Ride the Wind",
+      "title": "Rick and Morty",
       "type": "TBA",
       "tba_category": "TV Series",
       "platform": "Release date not announced",
       "genres": [
-        "Reality"
+        "Animation",
+        "Comedy",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
       ],
-      "rating": 6.9,
-      "popularity": 93.0157,
-      "overview": "A chinese variety show which features 30 female artists over 30 years old. Through three months of training and competition, with the help of a professional production team and audience votes, a select group ultimately debuts as a pop idol group. The show is the first ever to provide a stage for female artists over 30 and to create an anti-aging music girl group for the public.",
+      "rating": 8.677,
+      "popularity": 105.8775,
+      "overview": "Follows a sociopathic genius scientist who drags his inherently timid grandson on adventures across the universe.",
       "localized": {
         "en": {
-          "title": "Ride the Wind",
-          "overview": "A chinese variety show which features 30 female artists over 30 years old. Through three months of training and competition, with the help of a professional production team and audience votes, a select group ultimately debuts as a pop idol group. The show is the first ever to provide a stage for female artists over 30 and to create an anti-aging music girl group for the public.",
+          "title": "Rick and Morty",
+          "overview": "Follows a sociopathic genius scientist who drags his inherently timid grandson on adventures across the universe.",
           "genres": [
-            "Reality"
+            "Animation",
+            "Comedy",
+            "Sci-Fi & Fantasy",
+            "Action & Adventure"
           ]
         },
         "nl": {
-          "title": "Ride the Wind",
-          "overview": "Dit gevarieerde programma toont het proces van diverse vrouwen (vanaf 30 jaar) die hun dromen nastreven, met het realistische dilemma en de evenwichtige keuzes die daarmee gepaard gaan, waardoor kijkers kunnen nadenken over hun keuzes en dromen in het proces en de beste manier kunnen vinden om hun dromen waar te maken. en de beste optie vinden om hun eigen waarde te realiseren.",
+          "title": "Rick and Morty",
+          "overview": "Rick is een psychisch onstabiele maar talentvolle wetenschapper die recent de banden met zijn familie heeft aangehaald. Hij spendeert het meeste van zijn tijd met zijn kleinzoon Morty waarbij ze grootse avonturen beleven in de ruimte en alternatieve universums. Morty is dan wellicht niet de slimste, hij zorgt wel voor het morele kompas in de avonturen. Samen exploreren Rick en Morty de ontelbare universums waarbij ze geregeld in de problemen komen.",
           "genres": [
-            "Reality"
+            "Animatie",
+            "Komedie",
+            "Sci-Fi & Fantasy",
+            "Action & Adventure"
           ]
         },
         "de": {
-          "title": "Ride the Wind",
-          "overview": "A chinese variety show which features 30 female artists over 30 years old. Through three months of training and competition, with the help of a professional production team and audience votes, a select group ultimately debuts as a pop idol group. The show is the first ever to provide a stage for female artists over 30 and to create an anti-aging music girl group for the public.",
+          "title": "Rick and Morty",
+          "overview": "Rick ist ein geistig unausgeglichener, aber wissenschaftlich begabter alter Mann, der vor kurzem wieder mit seiner Familie zusammengefunden hat. Er verbringt die meiste Zeit damit, seinen jungen Enkel Morty in gefährliche, ausgefallene Abenteuer im Weltraum und in alternativen Universen zu verwickeln. Zusammen mit Mortys ohnehin schon instabilem Familienleben verursachen diese Ereignisse Morty viel Kummer zu Hause und in der Schule.",
           "genres": [
-            "Reality"
+            "Animation",
+            "Komödie",
+            "Sci-Fi & Fantasy",
+            "Action & Adventure"
           ]
         },
         "es": {
-          "title": "Cabalga el viento (2020)",
-          "overview": "A chinese variety show which features 30 female artists over 30 years old. Through three months of training and competition, with the help of a professional production team and audience votes, a select group ultimately debuts as a pop idol group. The show is the first ever to provide a stage for female artists over 30 and to create an anti-aging music girl group for the public.",
+          "title": "Rick y Morty",
+          "overview": "Comedia animada que narra las aventuras de un científico loco Rick Sánchez, que regresa después de 20 años para vivir con su hija, su marido y sus hijos Morty y Summer.",
           "genres": [
-            "Reality"
+            "Animación",
+            "Comedia",
+            "Sci-Fi & Fantasy",
+            "Action & Adventure"
           ]
         },
         "fr": {
-          "title": "Ride the Wind",
-          "overview": "A chinese variety show which features 30 female artists over 30 years old. Through three months of training and competition, with the help of a professional production team and audience votes, a select group ultimately debuts as a pop idol group. The show is the first ever to provide a stage for female artists over 30 and to create an anti-aging music girl group for the public.",
+          "title": "Rick et Morty",
+          "overview": "Rick, un scientifique sociopathe, entraîne son nigaud de petit-fils Morty dans des aventures extrêmement périlleuses aux quatre coins de l’univers.",
           "genres": [
-            "Reality"
+            "Animation",
+            "Comédie",
+            "Science-Fiction & Fantastique",
+            "Action & Adventure"
           ]
         }
       },
-      "poster": "https://image.tmdb.org/t/p/w342/y3ZzkYM26UZ536SzQIhIcswtdGO.jpg",
-      "trailer_key": "7hJnqQjlDaw",
+      "poster": "https://image.tmdb.org/t/p/w342/owhkU6KRqdXoUQpjV8uyZGPtX58.jpg",
+      "trailer_key": "WNhH00OIPP0",
       "watch_providers": {
-        "watch_url": "",
-        "flatrate": [],
+        "watch_url": "https://www.themoviedb.org/tv/60625-rick-and-morty/watch?locale=GB",
+        "flatrate": [
+          {
+            "provider_id": 8,
+            "provider_name": "Netflix",
+            "logo_path": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
+            "display_priority": 1,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 1825,
+            "provider_name": "HBO Max Amazon Channel",
+            "logo_path": "/m7cewZTFp8XPc8srBKeEwdnOQCv.png",
+            "display_priority": 17,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 39,
+            "provider_name": "Now TV",
+            "logo_path": "/uAc0OladNSOVvnzB6KsHEWU7XOs.png",
+            "display_priority": 47,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 1796,
+            "provider_name": "Netflix Standard with Ads",
+            "logo_path": "/5LI5vushNklC7TYvvKit2uLZP38.png",
+            "display_priority": 87,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 1899,
+            "provider_name": "HBO Max",
+            "logo_path": "/726xnvmkuvv7jkz1byAdffROEX4.png",
+            "display_priority": 176,
+            "affiliate_url": null
+          }
+        ],
         "rent": [],
-        "buy": [],
+        "buy": [
+          {
+            "provider_id": 2,
+            "provider_name": "Apple TV Store",
+            "logo_path": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
+            "display_priority": 8,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 10,
+            "provider_name": "Amazon Video",
+            "logo_path": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
+            "display_priority": 12,
+            "affiliate_url": null
+          },
+          {
+            "provider_id": 130,
+            "provider_name": "Sky Store",
+            "logo_path": "/uF182ClYT4AyO1BsaEQFzzwVOMp.png",
+            "display_priority": 22,
+            "affiliate_url": null
+          }
+        ],
         "free": []
       }
     },
