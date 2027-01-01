@@ -256,13 +256,8 @@ def page_for(key, items, all_titles):
     ]
     if cinema_release_dates:
         schema["datePublished"] = min(cinema_release_dates)
-    elif media_type == "tv":
-        premiere_dates = [
-            item.get("date") for item in items
-            if item.get("date") and item.get("type") == "TV"
-        ]
-        if premiere_dates:
-            schema["datePublished"] = min(premiere_dates)
+    # TV episode/season dates in the release feed are not the original
+    # premiere date of the series. Do not publish them as TVSeries datePublished.
     if media_type == "tv" and title.strip().casefold() == "emily in paris":
         # TVSeries datePublished describes the original series premiere, not
         # the latest season/episode date in the release feed.
