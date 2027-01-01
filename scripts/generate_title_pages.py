@@ -57,10 +57,16 @@ def metadata_for(title, overview):
     """Create concise, readable search metadata for each title page."""
     # Match the high-impression Search Console query for this title with a
     # specific, accurate snippet instead of the generic synopsis template.
-    if title.strip().casefold() == "the rookie":
+    normalized_title = title.strip().casefold()
+    if normalized_title == "the rookie":
         return (
             "The Rookie Release Date & Episodes | ReleasesTracker",
             "Check The Rookie release dates and upcoming episode premieres in the US and UK, with the latest listed streaming and purchase options.",
+        )
+    if normalized_title == "emily in paris":
+        return (
+            "When Did Emily in Paris Come Out? Release Dates",
+            "Emily in Paris first premiered on Netflix on October 2, 2020. See the latest US and UK season and episode release dates.",
         )
 
     title_candidate = f"{title} Release Date"
@@ -139,6 +145,11 @@ def page_for(key, items, all_titles):
         f"Browse announced and listed {media_label} release dates for {title} in the US and UK. "
         "Dates are grouped by region and release type when available."
     )
+    if title.strip().casefold() == "emily in paris":
+        release_intro = (
+            "Emily in Paris first premiered on Netflix on October 2, 2020. "
+            "The release records below separately show the latest listed US and UK season premiere information."
+        )
 
     # Add a page-specific overview using the release records shown below.
     region_counts = {
@@ -191,6 +202,12 @@ def page_for(key, items, all_titles):
             "This page is kept available so release information can be added when dates are announced."
             + provider_text
         )
+    if title.strip().casefold() == "emily in paris":
+        summary_text = (
+            "Emily in Paris first premiered on Netflix on October 2, 2020. "
+            "The current release records list a further US and UK season premiere entry dated December 24, 2026; "
+            "Netflix is listed in both regions. This later date is not the series' original premiere."
+        )
     summary_html = (
         '<section class="release-summary"><h2>Release schedule at a glance</h2>'
         f'<p>{esc(summary_text)}</p></section>'
@@ -224,6 +241,10 @@ def page_for(key, items, all_titles):
         ]
         if premiere_dates:
             schema["datePublished"] = min(premiere_dates)
+    if media_type == "tv" and title.strip().casefold() == "emily in paris":
+        # TVSeries datePublished describes the original series premiere, not
+        # the latest season/episode date in the release feed.
+        schema["datePublished"] = "2020-10-02"
     schema["sameAs"] = [
         f"https://www.themoviedb.org/{media_type}/{tmdb_id}"
     ]
