@@ -145,6 +145,13 @@ def page_for(key, items, all_titles):
     meta_date = earliest or "upcoming"
     seo_title, description = metadata_for(title, overview)
     media_label = "movie" if media_type == "movie" else "TV series"
+    h1_text = f"{title} release dates"
+    if title.strip().casefold() == "the rookie":
+        h1_text = "The Rookie release date and next episode"
+    elif title.strip().casefold() == "rain catcher":
+        h1_text = "Rain Catcher movie release date"
+    elif title.strip().casefold() == "emily in paris":
+        h1_text = "When did Emily in Paris come out?"
     release_intro = (
         f"Browse announced and listed {media_label} release dates for {title} in the US and UK. "
         "Dates are grouped by region and release type when available."
@@ -226,7 +233,7 @@ def page_for(key, items, all_titles):
         if upcoming_items:
             next_date = upcoming_items[0].get("date")
             next_items = [item for item in upcoming_items if item.get("date") == next_date]
-            next_regions = list(dict.fromkeys(item.get("_region", "") for item in next_items if item.get("_region")))
+            next_regions = [region for region in ("US", "UK") if any(item.get("_region") == region for item in next_items)]
             next_platforms = list(dict.fromkeys(item.get("platform", "") for item in next_items if item.get("platform")))
             region_text = " and ".join(next_regions) if next_regions else "the listed regions"
             broadcaster_text = " and ".join(next_platforms) if next_platforms else "the listed broadcaster"
@@ -427,7 +434,7 @@ def page_for(key, items, all_titles):
 </head>
 <body><main>
 <nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="{guide_route}">{esc(guide_name)}</a> / {esc(title)}</nav>
-<h1>{esc(title)} release dates</h1>
+<h1>{esc(h1_text)}</h1>
 <div class="hero">{poster_html}<div class="details"><p class="intro">{esc(overview)}</p>
 {genres_html}
 {trailer_html}</div></div>
