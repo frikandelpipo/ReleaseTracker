@@ -87,6 +87,7 @@ movie/la-bola-negra-1422041.html
 movie/la-gradiva-1154730.html
 movie/last-meal-1561834.html
 movie/matchbox-the-movie-1148365.html
+movie/minions-monsters-1315772.html
 movie/minotaur-848700.html
 movie/mission-cross-2-1579433.html
 movie/mouse-1241052.html
@@ -234,6 +235,7 @@ tv/it-s-florida-man-273801.html
 tv/jeopardy-2912.html
 tv/jojo-s-bizarre-adventure-45790.html
 tv/kamen-rider-2661.html
+tv/kang-s-family-121513.html
 tv/law-order-549.html
 tv/law-order-special-victims-unit-2734.html
 tv/liao-zhai-284200.html
